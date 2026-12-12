@@ -52,6 +52,22 @@ def measure_map():
     )
 
 
+@app.get("/measure-map/countries.svg")
+def country_map():
+    return send_from_directory(
+        Path(__file__).parent / "data/geo",
+        "NUTS_RG_03M_2024_3035_LEVL_0.svg",
+    )
+
+
+@app.get("/measure-map/country-borders.svg")
+def country_borders():
+    return send_from_directory(
+        Path(__file__).parent / "data/geo",
+        "NUTS_BN_03M_2024_3035_LEVL_0.svg",
+    )
+
+
 @app.get("/measure-map/nuts.csv")
 def nuts_names():
     return send_from_directory(Path(__file__).parent / "data/geo", "NUTS_AT_2024.csv")

@@ -7,7 +7,12 @@
       let COLOR_SCALE;
       let valueColumnName = '';
       const csvUrl = `/measure-data/${encodeURIComponent(measureName)}.csv`;
+      const VALUE_SUFFIX = measureName === 'Biowaste' ? ' kg/capita' : '%';
       const originalRegionNextSiblings = new WeakMap();
+      let latestCountryOrder = new Map();
+      let allCountryCodes = [];
+      let countryOutlineElements = new Map();
+      let countryOnlyPage = false;
 
       function parseCsv(text) {
         const rows = [];
@@ -41,10 +46,10 @@
       }
 
       function formatMeasureValue(value) {
-        return `${Number(value).toFixed(1)}%`;
+        return `${Number(value).toFixed(1)}${VALUE_SUFFIX}`;
       }
 
-      function renderCsv(rows, svgText, nutsRows, selectedYear) {
+      function renderCsv(rows, svgText, nutsRows, selectedYear, countryOnly, bordersSvgText, countryOutlinesSvgText, onCountryHover, onCountryLeave) {
         const headers = rows[0];
         const codeIndex = headers.indexOf('NUTS_ID');
         const yearIndex = headers.indexOf('Year');
@@ -90,9 +95,13 @@
           `${measureName} value legend for ${selectedYear}. Values below ${VALUE_MIN} and above ${VALUE_MAX} are black.`,
         );
 
-        const data = allData.filter(item => item.code.length >= 3);
-        const countryData = allData.filter(item => item.code.length === 2);
-        const measureByCode = new Map(data.map(item => [item.code, item]));
+        const mapData = allData.filter(item => countryOnly ? item.code.length === 2 : item.code.length >= 3);
+        const countryValues = new Map((countryOnly ? mapData : allData.filter(item => item.code.length === 2))
+          .map(item => [item.code, item]));
+        const countryData = allCountryCodes
+          .map(code => countryValues.get(code) || { code, year: selectedYear, value: null })
+          .sort((a, b) => (latestCountryOrder.get(a.code) ?? Number.MAX_SAFE_INTEGER) - (latestCountryOrder.get(b.code) ?? Number.MAX_SAFE_INTEGER) || a.code.localeCompare(b.code));
+        const measureByCode = new Map(mapData.map(item => [item.code, item]));
         const nameHeaders = nutsRows[0];
         const nameIndex = nameHeaders.indexOf('NAME_LATN');
         const nutsCodeIndex = nameHeaders.indexOf('NUTS_ID');
@@ -152,7 +161,39 @@
           title.textContent = `${regionName}, ${countryName} · ${measureName}: ${item ? formatMeasureValue(item.value) : 'No data'}`;
           region.append(title);
         });
-        document.querySelector('#map-content').replaceChildren(svg);
+        const mapContentElement = document.querySelector('#map-content');
+        mapContentElement.replaceChildren(svg);
+        countryOutlineElements = new Map();
+        if (!countryOnly && bordersSvgText) {
+          const borderDocument = new DOMParser().parseFromString(bordersSvgText, 'image/svg+xml');
+          if (borderDocument.querySelector('parsererror')) throw new Error('The country boundary SVG could not be parsed.');
+          const borderSvg = document.importNode(borderDocument.documentElement, true);
+          borderSvg.setAttribute('class', 'country-boundary-overlay');
+          borderSvg.setAttribute('aria-hidden', 'true');
+          borderSvg.setAttribute('pointer-events', 'none');
+          borderSvg.querySelectorAll('path').forEach(path => {
+            path.setAttribute('fill', 'none');
+            path.setAttribute('stroke', '#aebbc4');
+            path.setAttribute('stroke-width', '0.65');
+          });
+          mapContentElement.append(borderSvg);
+
+          if (countryOutlinesSvgText) {
+            const outlineDocument = new DOMParser().parseFromString(countryOutlinesSvgText, 'image/svg+xml');
+            if (outlineDocument.querySelector('parsererror')) throw new Error('The country outline SVG could not be parsed.');
+            const outlineSvg = document.importNode(outlineDocument.documentElement, true);
+            outlineSvg.setAttribute('class', 'country-highlight-overlay');
+            outlineSvg.setAttribute('aria-hidden', 'true');
+            outlineSvg.querySelectorAll('path[id]').forEach(path => {
+              path.setAttribute('fill', 'none');
+              path.setAttribute('stroke', 'transparent');
+              path.setAttribute('stroke-width', '0.05');
+              path.setAttribute('pointer-events', 'none');
+              countryOutlineElements.set(path.id, path);
+            });
+            mapContentElement.append(outlineSvg);
+          }
+        }
         svg.querySelectorAll('path[id]').forEach(region => {
           const item = measureByCode.get(region.id);
           if (!item) return;
@@ -166,7 +207,7 @@
           svg.append(label);
         });
 
-        const maxValue = Math.max(...countryData.map(item => item.value), 0);
+        const maxValue = Math.max(...countryData.filter(item => item.value !== null).map(item => item.value), 0);
         const chart = document.createElement('div');
         chart.className = 'bar-chart';
         chart.style.gridTemplateColumns = `repeat(${countryData.length}, minmax(0, 1fr))`;
@@ -176,19 +217,22 @@
           const line = document.createElement('div');
           line.className = 'bar-column';
           line.setAttribute('role', 'listitem');
+          const hasValue = item.value !== null;
           const code = document.createElement('span');
           code.className = 'bar-country';
           code.textContent = item.code;
           code.title = item.code;
           const track = document.createElement('div');
-          track.className = 'bar-track';
+          track.className = `bar-track${hasValue ? '' : ' bar-track-no-data'}`;
           track.setAttribute('aria-hidden', 'true');
-          const fill = document.createElement('div');
-          fill.className = 'bar-fill';
-          fill.style.height = `${maxValue ? (item.value / maxValue) * 100 : 0}%`;
-          fill.style.backgroundColor = valueColor(item.value);
-          fill.title = `${item.code}: ${formatMeasureValue(item.value)} · ${item.year}`;
-          track.append(fill);
+          if (hasValue) {
+            const fill = document.createElement('div');
+            fill.className = 'bar-fill';
+            fill.style.height = `${maxValue ? (item.value / maxValue) * 100 : 0}%`;
+            fill.style.backgroundColor = valueColor(item.value);
+            fill.title = `${item.code}: ${formatMeasureValue(item.value)} · ${item.year}`;
+            track.append(fill);
+          }
           const flag = document.createElement('img');
           const flagCode = item.code === 'EL' ? 'gr' : item.code.toLowerCase();
           flag.className = 'bar-flag';
@@ -196,19 +240,23 @@
           flag.alt = `${countryNames.get(item.code) || item.code} flag`;
           const value = document.createElement('span');
           value.className = 'bar-value';
-          value.textContent = formatMeasureValue(item.value);
-          value.title = `${formatMeasureValue(item.value)} · ${item.year}`;
+          value.textContent = hasValue ? formatMeasureValue(item.value) : '—';
+          value.title = hasValue ? `${formatMeasureValue(item.value)} · ${item.year}` : `No data for ${selectedYear}`;
+          line.setAttribute('aria-label', `${countryNames.get(item.code) || item.code}: ${hasValue ? formatMeasureValue(item.value) : 'No data'} for ${selectedYear}`);
           line.append(value, track, flag, code);
+          line.dataset.countryCode = item.code;
+          line.addEventListener('pointerenter', () => onCountryHover(item.code));
+          line.addEventListener('pointerleave', onCountryLeave);
           chart.append(line);
         });
         document.querySelector('#measure-data').replaceChildren(chart);
         document.querySelector('#load-status').textContent = `${countryData.length} countries shown for ${selectedYear}.`;
         document.querySelector('#year-description').textContent = `${valueColumnName} values by country for ${selectedYear}.`;
-        document.querySelector('#map-content').setAttribute('aria-label', `Regional map colored by ${valueColumnName} in ${selectedYear}`);
+        document.querySelector('#map-content').setAttribute('aria-label', `${countryOnly ? 'Country' : 'Regional'} map colored by ${valueColumnName} in ${selectedYear}`);
         return new Map([...svg.querySelectorAll('path[id]')].map(region => [region.id, region]));
       }
 
-      function renderTrendChart(rows, years, regionCodes, onYearHover, onRegionHover, onRegionLeave) {
+      function renderTrendChart(rows, years, mapCodes, countryOnly, onYearHover, onRegionHover, onRegionLeave) {
         const chartElement = document.querySelector('#trend-chart');
         const headers = rows[0];
         const codeIndex = headers.indexOf('NUTS_ID');
@@ -222,7 +270,7 @@
           if (!rawYear?.trim() || !rawValue?.trim()) return;
           const year = Number(values[yearIndex]);
           const value = Number(rawValue);
-          if (!code || code.length <= 2 || !regionCodes.has(code) || !Number.isFinite(year) || !Number.isFinite(value)) return;
+          if (!code || (countryOnly ? code.length !== 2 : code.length <= 2) || !mapCodes.has(code) || !Number.isFinite(year) || !Number.isFinite(value)) return;
           if (!valuesByRegion.has(code)) valuesByRegion.set(code, new Map());
           valuesByRegion.get(code).set(year, value);
         });
@@ -238,7 +286,9 @@
         const innerWidth = width - margin.left - margin.right;
         const innerHeight = height - margin.top - margin.bottom;
         const x = d3.scaleLinear(d3.extent(chartYears), [0, innerWidth]);
-        const y = d3.scaleLinear([0, 100], [innerHeight, 0]);
+        const maximumValue = Math.max(0, d3.max(series, item => d3.max(item.values, point => point.value ?? 0)) || 0);
+        const yMaximum = VALUE_SUFFIX === '%' ? 100 : maximumValue;
+        const y = d3.scaleLinear([0, yMaximum || 1], [innerHeight, 0]);
         const line = d3.line()
           .defined(point => point.value !== null)
           .x(point => x(point.year))
@@ -247,12 +297,12 @@
           .append('svg')
           .attr('viewBox', `0 0 ${width} ${height}`)
           .attr('role', 'img')
-          .attr('aria-label', `${headers[valueIndex]} trends over time for ${series.length} NUTS regions`);
+          .attr('aria-label', `${headers[valueIndex]} trends over time for ${series.length} ${countryOnly ? 'countries' : 'NUTS regions'}`);
         const plot = svg.append('g').attr('transform', `translate(${margin.left},${margin.top})`);
 
         plot.append('g')
           .attr('class', 'trend-grid')
-          .call(d3.axisLeft(y).ticks(5).tickSize(-innerWidth).tickFormat(value => `${value}%`));
+          .call(d3.axisLeft(y).ticks(5).tickSize(-innerWidth).tickFormat(value => `${value}${VALUE_SUFFIX}`));
         plot.append('g')
           .attr('class', 'trend-axis')
           .attr('transform', `translate(0,${innerHeight})`)
@@ -268,7 +318,7 @@
           .selectAll('path')
           .data(series)
           .join('path')
-          .attr('class', 'region-line')
+          .attr('class', countryOnly ? 'region-line country-line' : 'region-line')
           .attr('data-region-code', item => item.code)
           .attr('d', item => line(item.values));
         regionLines.append('title').text(item => item.code);
@@ -327,6 +377,7 @@
         const trendRegion = document.querySelector('#trend-region');
         const trendCountry = document.querySelector('#trend-country');
         const trendValue = document.querySelector('#trend-value');
+        const trendDescription = document.querySelector('.trend-description');
 
         function updateTrendTitle(code) {
           if (!code) {
@@ -347,6 +398,33 @@
             trendValue.textContent = formatMeasureValue(region.dataset.measureValue);
             trendValue.style.color = valueColor(Number(region.dataset.measureValue));
           }
+        }
+
+        function highlightCountryOutline(code) {
+          if (countryOnlyPage) {
+            const country = mapRegionElements.get(code);
+            setHighlightedRegions(country ? [country] : []);
+            return;
+          }
+          countryOutlineElements.forEach(path => {
+            path.setAttribute('stroke', 'transparent');
+            path.setAttribute('stroke-width', '0.05');
+          });
+          const outline = countryOutlineElements.get(code);
+          if (outline) {
+            outline.setAttribute('stroke', '#fff');
+            outline.setAttribute('stroke-width', '1.6');
+          }
+        }
+        function clearCountryOutlineHighlight() {
+          if (countryOnlyPage) {
+            setHighlightedRegions([]);
+            return;
+          }
+          countryOutlineElements.forEach(path => {
+            path.setAttribute('stroke', 'transparent');
+            path.setAttribute('stroke-width', '0.05');
+          });
         }
 
         function highlightChartSeries(code) {
@@ -472,20 +550,35 @@
 
         const status = document.querySelector('#load-status');
         try {
-          const [csvResponse, mapResponse, namesResponse, regionCodesResponse] = await Promise.all([
-            fetch(csvUrl),
-            fetch('/measure-map/map.svg'),
-            fetch('/measure-map/nuts.csv'),
-            fetch('/measure-map/region-codes.json'),
-          ]);
+          const csvResponse = await fetch(csvUrl);
           if (!csvResponse.ok) throw new Error(`${measureName}.csv request failed (${csvResponse.status})`);
-          if (!mapResponse.ok) throw new Error(`Regional map request failed (${mapResponse.status})`);
-          if (!namesResponse.ok) throw new Error(`NUTS names request failed (${namesResponse.status})`);
-          if (!regionCodesResponse.ok) throw new Error(`Region code list request failed (${regionCodesResponse.status})`);
-          const [csvText, svgText, namesText, regionCodes] = await Promise.all([
-            csvResponse.text(), mapResponse.text(), namesResponse.text(), regionCodesResponse.json(),
+          const rows = parseCsv(await csvResponse.text());
+          if (!rows.length) throw new Error('The CSV file is empty.');
+          const codeIndex = rows[0].indexOf('NUTS_ID');
+          if (codeIndex < 0) throw new Error('The CSV is missing its NUTS_ID column.');
+          const sourceCodes = [...new Set(rows.slice(1).map(values => values[codeIndex]?.trim()).filter(Boolean))];
+          const countryOnly = sourceCodes.length > 0 && sourceCodes.every(code => /^[A-Za-z]{2}$/.test(code));
+          countryOnlyPage = countryOnly;
+          const mapUrl = countryOnly ? '/measure-map/countries.svg' : '/measure-map/map.svg';
+          const [mapResponse, namesResponse, regionCodesResponse, bordersResponse, countryOutlinesResponse] = await Promise.all([
+            fetch(mapUrl),
+            fetch('/measure-map/nuts.csv'),
+            countryOnly ? Promise.resolve(null) : fetch('/measure-map/region-codes.json'),
+            countryOnly ? Promise.resolve(null) : fetch('/measure-map/country-borders.svg'),
+            countryOnly ? Promise.resolve(null) : fetch('/measure-map/countries.svg'),
           ]);
-          const rows = parseCsv(csvText);
+          if (!mapResponse.ok) throw new Error(`Map request failed (${mapResponse.status})`);
+          if (!namesResponse.ok) throw new Error(`NUTS names request failed (${namesResponse.status})`);
+          if (regionCodesResponse && !regionCodesResponse.ok) throw new Error(`Region code list request failed (${regionCodesResponse.status})`);
+          if (bordersResponse && !bordersResponse.ok) throw new Error(`Country boundaries request failed (${bordersResponse.status})`);
+          if (countryOutlinesResponse && !countryOutlinesResponse.ok) throw new Error(`Country outline request failed (${countryOutlinesResponse.status})`);
+          const [svgText, namesText, regionCodes, bordersSvgText, countryOutlinesSvgText] = await Promise.all([
+            mapResponse.text(),
+            namesResponse.text(),
+            regionCodesResponse ? regionCodesResponse.json() : Promise.resolve([]),
+            bordersResponse ? bordersResponse.text() : Promise.resolve(''),
+            countryOutlinesResponse ? countryOutlinesResponse.text() : Promise.resolve(''),
+          ]);
           const nutsRows = parseCsv(namesText);
           if (!rows.length) throw new Error('The CSV file is empty.');
           if (!nutsRows.length) throw new Error('The NUTS names file is empty.');
@@ -493,10 +586,28 @@
           if (yearIndex < 0) throw new Error(`The ${measureName} CSV is missing its Year column.`);
           const years = [...new Set(rows.slice(1).map(values => values[yearIndex]?.trim() ? Number(values[yearIndex]) : NaN).filter(Number.isFinite))].sort((a, b) => a - b);
           if (!years.length) throw new Error(`The ${measureName} CSV contains no years.`);
+          const latestYear = years[years.length - 1];
+          const valueIndex = 2;
+          const latestCountryValues = new Map();
+          rows.slice(1).forEach(values => {
+            const code = values[codeIndex]?.trim();
+            const year = Number(values[yearIndex]);
+            const rawValue = values[valueIndex];
+            if (!rawValue?.trim()) return;
+            const value = Number(rawValue);
+            if (code?.length === 2 && year === latestYear && Number.isFinite(value)) latestCountryValues.set(code, value);
+          });
+          const everyCountry = [...new Set(sourceCodes.map(code => code.length === 2 ? code : code.length >= 3 ? code.slice(0, 2) : '').filter(Boolean))];
+          allCountryCodes = everyCountry;
+          const orderedCountries = [...latestCountryValues]
+            .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+            .map(([code]) => code);
+          everyCountry.filter(code => !latestCountryValues.has(code)).sort().forEach(code => orderedCountries.push(code));
+          latestCountryOrder = new Map(orderedCountries.map((code, index) => [code, index]));
           const selectYear = year => {
             if (!years.includes(year)) return;
             document.querySelector('#current-year').textContent = String(year);
-            mapRegionElements = renderCsv(rows, svgText, nutsRows, year);
+            mapRegionElements = renderCsv(rows, svgText, nutsRows, year, countryOnly, bordersSvgText, countryOutlinesSvgText, highlightCountryOutline, clearCountryOutlineHighlight);
             const activeRegion = highlightedCode ? mapRegionElements.get(highlightedCode) : null;
             setHighlightedRegions(activeRegion ? [activeRegion] : []);
             if (highlightedCode) updateTrendTitle(highlightedCode);
@@ -504,9 +615,10 @@
           selectYear(years[years.length - 1]);
           const onRegionHover = code => crossHighlightRegion(code);
           const onRegionLeave = () => crossHighlightRegion(null);
-          const mappedRegionCodes = new Set(regionCodes);
-          renderTrendChart(rows, years, mappedRegionCodes, selectYear, onRegionHover, onRegionLeave);
-          window.addEventListener('resize', () => renderTrendChart(rows, years, mappedRegionCodes, selectYear, onRegionHover, onRegionLeave));
+          const mapCodes = countryOnly ? new Set(mapRegionElements.keys()) : new Set(regionCodes);
+          trendDescription.textContent = `Each line shows ${valueColumnName} over time for one ${countryOnly ? 'country' : 'NUTS region'}. Hover over the chart to move the map through the years, or hover over a line to highlight its ${countryOnly ? 'country' : 'region'}. Gaps indicate years without data.`;
+          renderTrendChart(rows, years, mapCodes, countryOnly, selectYear, onRegionHover, onRegionLeave);
+          window.addEventListener('resize', () => renderTrendChart(rows, years, mapCodes, countryOnly, selectYear, onRegionHover, onRegionLeave));
         } catch (error) {
           status.textContent = `Could not load ${measureName}.csv: ${error.message}`;
         }

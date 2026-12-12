@@ -5,7 +5,7 @@ import csv
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MEASURES = ("Activity", "AdultLearn")
+MEASURES = ("Activity", "AdultLearn", "Biowaste")
 TEMPLATE = ROOT / "static/pagetemplates/measures.html"
 DATA_DIR = ROOT / "data/csv/measures"
 OUTPUT_DIR = ROOT / "static/pages"
