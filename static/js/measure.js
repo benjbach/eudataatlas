@@ -6,13 +6,30 @@
       let VALUE_MAX;
       let COLOR_SCALE;
       let valueColumnName = '';
+      let valueColumnIndex = -1;
       const csvUrl = `/measure-data/${encodeURIComponent(measureName)}.csv`;
-      const VALUE_SUFFIX = measureName === 'Biowaste' ? ' kg/capita' : '%';
+      const VALUE_SUFFIX = measureName === 'Biowaste' ? ' kg/capita' : ['Activity', 'AdultLearn'].includes(measureName) ? '%' : '';
       const originalRegionNextSiblings = new WeakMap();
       let latestCountryOrder = new Map();
       let allCountryCodes = [];
       let countryOutlineElements = new Map();
       let countryOnlyPage = false;
+
+      function findMeasureValueIndex(rows) {
+        const metadataColumns = new Set([
+          'nuts_id', 'year', 'nuts_level', 'nuts_label', 'nuts', 'nuts_name',
+          'country', 'country_code', 'cntr_code', 'time_period',
+        ]);
+        const headers = rows[0].map(header => header.trim().toLowerCase());
+        const candidates = headers
+          .map((header, index) => ({ header, index }))
+          .filter(column => !metadataColumns.has(column.header));
+        const numericCandidate = candidates.find(({ index }) => rows.slice(1).some(values => {
+          const value = values[index]?.trim();
+          return value && Number.isFinite(Number(value));
+        }));
+        return numericCandidate?.index ?? candidates[0]?.index ?? -1;
+      }
 
       function parseCsv(text) {
         const rows = [];
@@ -53,8 +70,8 @@
         const headers = rows[0];
         const codeIndex = headers.indexOf('NUTS_ID');
         const yearIndex = headers.indexOf('Year');
-        const valueIndex = 2;
-        if (codeIndex < 0 || yearIndex < 0 || headers.length <= valueIndex) {
+        const valueIndex = valueColumnIndex;
+        if (codeIndex < 0 || yearIndex < 0 || valueIndex < 0 || headers.length <= valueIndex) {
           throw new Error('Expected NUTS_ID and Year columns, plus a third value column.');
         }
         valueColumnName = headers[valueIndex];
@@ -172,9 +189,10 @@
           borderSvg.setAttribute('aria-hidden', 'true');
           borderSvg.setAttribute('pointer-events', 'none');
           borderSvg.querySelectorAll('path').forEach(path => {
+            path.classList.add('country-boundary');
             path.setAttribute('fill', 'none');
-            path.setAttribute('stroke', '#aebbc4');
-            path.setAttribute('stroke-width', '0.65');
+            path.removeAttribute('stroke');
+            path.removeAttribute('stroke-width');
           });
           mapContentElement.append(borderSvg);
 
@@ -185,9 +203,10 @@
             outlineSvg.setAttribute('class', 'country-highlight-overlay');
             outlineSvg.setAttribute('aria-hidden', 'true');
             outlineSvg.querySelectorAll('path[id]').forEach(path => {
+              path.classList.add('country-outline');
               path.setAttribute('fill', 'none');
-              path.setAttribute('stroke', 'transparent');
-              path.setAttribute('stroke-width', '0.05');
+              path.removeAttribute('stroke');
+              path.removeAttribute('stroke-width');
               path.setAttribute('pointer-events', 'none');
               countryOutlineElements.set(path.id, path);
             });
@@ -261,7 +280,7 @@
         const headers = rows[0];
         const codeIndex = headers.indexOf('NUTS_ID');
         const yearIndex = headers.indexOf('Year');
-        const valueIndex = 2;
+        const valueIndex = valueColumnIndex;
         const valuesByRegion = new Map();
         rows.slice(1).forEach(values => {
           const code = values[codeIndex];
@@ -378,6 +397,18 @@
         const trendCountry = document.querySelector('#trend-country');
         const trendValue = document.querySelector('#trend-value');
         const trendDescription = document.querySelector('.trend-description');
+        document.querySelectorAll('.measure-menu-bar button[data-page-url]').forEach(button => {
+          button.addEventListener('click', () => {
+            const target = button.dataset.pageUrl;
+            if (button.dataset.openMode === 'new') {
+              window.open(target, '_blank', 'noopener,noreferrer');
+              const dropdown = button.closest('details');
+              if (dropdown) dropdown.open = false;
+            } else {
+              window.location.assign(target);
+            }
+          });
+        });
 
         function updateTrendTitle(code) {
           if (!code) {
@@ -407,14 +438,10 @@
             return;
           }
           countryOutlineElements.forEach(path => {
-            path.setAttribute('stroke', 'transparent');
-            path.setAttribute('stroke-width', '0.05');
+            path.classList.remove('is-highlighted');
           });
           const outline = countryOutlineElements.get(code);
-          if (outline) {
-            outline.setAttribute('stroke', '#fff');
-            outline.setAttribute('stroke-width', '1.6');
-          }
+          if (outline) outline.classList.add('is-highlighted');
         }
         function clearCountryOutlineHighlight() {
           if (countryOnlyPage) {
@@ -422,8 +449,7 @@
             return;
           }
           countryOutlineElements.forEach(path => {
-            path.setAttribute('stroke', 'transparent');
-            path.setAttribute('stroke-width', '0.05');
+            path.classList.remove('is-highlighted');
           });
         }
 
@@ -554,6 +580,9 @@
           if (!csvResponse.ok) throw new Error(`${measureName}.csv request failed (${csvResponse.status})`);
           const rows = parseCsv(await csvResponse.text());
           if (!rows.length) throw new Error('The CSV file is empty.');
+          valueColumnIndex = findMeasureValueIndex(rows);
+          if (valueColumnIndex < 0) throw new Error('The CSV does not contain a numeric measure column.');
+          valueColumnName = rows[0][valueColumnIndex];
           const codeIndex = rows[0].indexOf('NUTS_ID');
           if (codeIndex < 0) throw new Error('The CSV is missing its NUTS_ID column.');
           const sourceCodes = [...new Set(rows.slice(1).map(values => values[codeIndex]?.trim()).filter(Boolean))];
@@ -587,7 +616,7 @@
           const years = [...new Set(rows.slice(1).map(values => values[yearIndex]?.trim() ? Number(values[yearIndex]) : NaN).filter(Number.isFinite))].sort((a, b) => a - b);
           if (!years.length) throw new Error(`The ${measureName} CSV contains no years.`);
           const latestYear = years[years.length - 1];
-          const valueIndex = 2;
+          const valueIndex = valueColumnIndex;
           const latestCountryValues = new Map();
           rows.slice(1).forEach(values => {
             const code = values[codeIndex]?.trim();

@@ -31,6 +31,17 @@
         </div>
       </section>
       <div class="measure-info">
+        <nav class="measure-menu-bar" aria-label="Atlas navigation">
+          <a class="page-subtitle measure-atlas-title" href="../../"><span>EU Regional Indicators Atlas</span></a>
+          <div class="measure-menu-controls">
+            <button type="button" class="measure-order-button" data-page-url="{{PREVIOUS_URL}}" {{PREVIOUS_DISABLED}}>Previous</button>
+            <details class="measure-page-dropdown">
+              <summary>Other measures</summary>
+              <ul class="measure-page-list">{{MEASURE_MENU_ITEMS}}</ul>
+            </details>
+            <button type="button" class="measure-order-button" data-page-url="{{NEXT_URL}}" {{NEXT_DISABLED}}>Next</button>
+          </div>
+        </nav>
         <header class="page-header">
           <h1 class="page-title">{{MEASURE}} <span id="current-year" class="current-year">—</span></h1>
         </header>

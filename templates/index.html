@@ -28,9 +28,9 @@
       <nav aria-label="Measures">
         <h2>Explore the Measure Pages</h2>
         <ul>
-          <li><a href="{{ url_for('static', filename='pages/Activity.html') }}">Activity</a></li>
-          <li><a href="{{ url_for('static', filename='pages/AdultLearn.html') }}">AdultLearn</a></li>
-          <li><a href="{{ url_for('static', filename='pages/Biowaste.html') }}">Biowaste</a></li>
+          {% for measure in measures %}
+          <li><a href="{{ url_for('static', filename='pages/' ~ measure ~ '.html') }}">{{ measure }}</a></li>
+          {% endfor %}
         </ul>
       </nav>
     </main>

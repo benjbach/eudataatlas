@@ -31,17 +31,19 @@ def index():
         }
         for index, path in enumerate(csv_files)
     ]
-    return render_template("index.html", spokes=spokes)
+    measures = [path.stem for path in csv_files]
+    return render_template("index.html", spokes=spokes, measures=measures)
 
 
 @app.get("/measure-data/<measure_name>.csv")
 def measure_data(measure_name):
     if not re.fullmatch(r"[A-Za-z][A-Za-z0-9_-]*", measure_name):
         abort(404)
-    return send_from_directory(
-        Path(__file__).parent / "data/csv/measures",
-        f"{measure_name}.csv",
-    )
+    csv_root = Path(__file__).parent / "data/csv"
+    matches = list(csv_root.rglob(f"{measure_name}.csv"))
+    if not matches:
+        abort(404)
+    return send_from_directory(matches[0].parent, matches[0].name)
 
 
 @app.get("/measure-map/map.svg")

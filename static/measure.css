@@ -6,6 +6,9 @@
       .map-viewport:active { cursor: grabbing; }
       .map-content { position: absolute; inset: 0; transform-origin: 0 0; }
       .map-content > svg { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+      .country-boundary-overlay path.country-boundary { fill: none; stroke: #aebbc4; stroke-width: .1; }
+      .country-highlight-overlay path.country-outline { fill: none; stroke: transparent; stroke-width: .1; pointer-events: none; }
+      .country-highlight-overlay path.country-outline.is-highlighted { stroke: #fff; stroke-width: 1; }
       .map-content svg .region-value-label { display: none; fill: #fff; opacity: .1; font: 900 1.5px Helvetica, Arial, sans-serif; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
       .map-content.show-region-values svg .region-value-label { display: block; }
       .map-tooltip { position: absolute; z-index: 2; display: none; max-width: 16rem; padding: .6rem .75rem; border: 1px solid #536571; border-radius: .25rem; background: #11171c; color: #e6edf2; font-size: .9rem; line-height: 1.4; pointer-events: none; box-shadow: 0 4px 14px #0008; }
@@ -28,6 +31,23 @@
       .bar-fill { width: 100%; min-height: 1px; border-radius: .15rem; }
       .bar-flag { display: block; width: 100%; max-width: 1.25rem; height: .8rem; justify-self: center; object-fit: cover; }
       .bar-value { overflow: hidden; text-align: center; white-space: nowrap; font-size: .58rem; }
+      .measure-menu-bar { position: relative; z-index: 4; display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 1rem; margin: 0 0 1.5rem; }
+      .measure-info .measure-atlas-title { margin: 0 0 .5rem; font-size: clamp(.56rem, 2.8vw, 1.5rem); text-align: left; }
+      .measure-info a.measure-atlas-title { color: inherit; text-decoration: none; }
+      .measure-menu-bar .measure-atlas-title { flex: 0 1 auto; margin: 0; white-space: nowrap; }
+      .measure-menu-controls { display: flex; align-items: center; gap: .45rem; }
+      .measure-menu-bar button, .measure-page-dropdown summary { min-height: 2rem; padding: .3rem .55rem; border: 1px solid #39464e; border-radius: .2rem; background: transparent; color: #dce5eb; font: inherit; font-size: .75rem; cursor: pointer; }
+      .measure-menu-bar button:hover, .measure-page-dropdown summary:hover { background: #273139; }
+      .measure-menu-bar button:disabled { opacity: .35; cursor: default; }
+      .measure-page-dropdown { position: relative; }
+      .measure-page-dropdown summary { list-style: none; white-space: nowrap; }
+      .measure-page-dropdown summary::-webkit-details-marker { display: none; }
+      .measure-page-list { position: absolute; top: calc(100% + .4rem); right: 0; z-index: 5; width: min(30rem, calc(100vw - 2rem)); max-height: min(65vh, 34rem); margin: 0; padding: .35rem; overflow: auto; list-style: none; background: #151d22; border: 1px solid #39464e; box-shadow: 0 8px 24px #0008; }
+      .measure-page-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: .5rem; min-height: 2rem; padding: .15rem .25rem; border-bottom: 1px solid #28343b; }
+      .measure-page-item:last-child { border-bottom: 0; }
+      .measure-page-name { overflow: hidden; color: #cbd6dd; font-size: .78rem; text-overflow: ellipsis; white-space: nowrap; }
+      .measure-page-actions { display: flex; gap: .25rem; }
+      .measure-page-actions button { min-height: 1.65rem; padding: .2rem .35rem; font-size: .66rem; }
       .measure-info .page-title { display: flex; align-items: baseline; gap: .75rem; }
       .current-year { opacity: .2; font: inherit; letter-spacing: inherit; }
       .trend-section { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; align-items: start; margin-top: 2rem; }
@@ -55,6 +75,8 @@
       @media (max-width: 800px) {
         .measure-page .page { grid-template-columns: minmax(0, 1fr); grid-template-areas: "map" "info"; gap: 0; }
         .measure-info { padding: 0 1rem 2rem; }
+        .measure-menu-bar { align-items: flex-start; flex-direction: column; }
+        .measure-menu-controls { width: 100%; justify-content: space-between; }
         .trend-section { grid-template-columns: minmax(0, 1fr); }
         .trend-chart, .trend-details { grid-column: 1; }
       }
