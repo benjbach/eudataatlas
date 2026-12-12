@@ -1,0 +1,21 @@
+Source: LandCover.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: Year
+- LCA_p: Artificial Land Cover (%)
+- LCB_p: Cropland Land Cover (%)
+- LCC_p: Woodland Land Cover (%)
+- LCD_p: Shurbland Land Cover (%)
+- LCE_p: Grassland Land Cover (%)
+- LCF_p: Bareland Land Cover (%)
+- LCG_p: Water Land Cover (%)
+- LCH_p: Wetland Land Cover (%)
+- LCA: Artificial Land Cover (km2)
+- LCB: Cropland Land Cover (km2)
+- LCC: Woodland Land Cover (km2)
+- LCD: Shurbland Land Cover (km2)
+- LCE: Grassland Land Cover (km2)
+- LCF: Bareland Land Cover (km2)
+- LCG: Water Land Cover (km2)
+- LCH: Wetland Land Cover (km2)

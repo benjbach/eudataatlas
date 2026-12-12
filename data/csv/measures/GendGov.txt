@@ -1,0 +1,7 @@
+Source: GendGov.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- F_NatGov: Seats in national government held by women (%)
+- F_NatParl: Seats in national parliament held by women (%)

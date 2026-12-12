@@ -1,0 +1,7 @@
+Source: Pub_Comp.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Forms_Comp: Use internet to submit competed forms in last 12 months (% individuals)
+- Pub_Comp: Use internet to interact with public authorities in last 12 months (% individual

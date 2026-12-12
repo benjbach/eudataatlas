@@ -1,0 +1,6 @@
+Source: PreventDeath.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- PreventDeath: Standardised preventable and treatable mortality (Standardized Rate)

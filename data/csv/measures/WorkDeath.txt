@@ -1,0 +1,8 @@
+Source: WorkDeath.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- WorkDeath_T: Total killed in accidents at work (per 100,000 employed)
+- WorkDeath_F: Females killed in accidents at work (per 100,000 employed)
+- WorkDeath_M: Males killed in accidents at work (per 100,000 employed)

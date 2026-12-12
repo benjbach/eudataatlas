@@ -1,0 +1,32 @@
+Source: Employment.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Emp_TTot: Total Employment (Thousands)
+- Emp_FTot: Female Employment (Thousands)
+- Emp_MTot: Male Employment (Thousands)
+- Emp_TAgr: Total Employment Agriculture, Forestry, Fishing; Mining (Thousands)
+- Emp_FAgr: Female Employment Agriculture, Forestry, Fishing; Mining (Thousands)
+- Emp_MAgr: Male Employment Agriculture, Forestry, Fishing; Mining (Thousands)
+- Emp_TMan: Total Employment Manufacturing (Thousands)
+- Emp_FMan: Female Employment Manufacturing (Thousands)
+- Emp_MMan: Male Employment Manufacturing (Thousands)
+- Emp_TUtil: Total Employment Electricity, Gas, AC; Water; Construction (Thousands)
+- Emp_FUtil: Female Employment Electricity, Gas, AC; Water; Construction (Thousands)
+- Emp_MUtil: Male Employment Electricity, Gas, AC; Water; Construction (Thousands)
+- Emp_TServ: Total Employment Services (Thousands)
+- Emp_FServ: Female Employment Services (Thousands)
+- Emp_MServ: Male Employment Services (Thousands)
+- Emp_THT: Total Employment High-Technology Sectors (Thousands)
+- Emp_FHT: Female Employment High-Technology Sectors (Thousands)
+- Emp_MHT: Male Employment High-Technology Sectors (Thousands)
+- Emp_THK: Total Employment Knowledge-Intensive Sectors (Thousands)
+- Emp_FHK: Female Employment Knowledge-Intensive Sectors (Thousands)
+- Emp_MHK: Male Employment Knowledge-Intensive Sectors (Thousands)
+- Emp_TLK: Total Employment Low-Knowledge-Intensive Sectors (Thousands)
+- Emp_FLK: Female Employment Low-Knowledge-Intensive Sectors (Thousands)
+- Emp_MLK: Male Employment Low-Knowledge-Intensive Sectors (Thousands)
+- Emp_TLTManu: Total Employment Low-Technology Manufacturing (Thousands
+- Emp_FLTManu: Female Employment Low-Technology Manufacturing (Thousands)
+- Emp_MLTManu: Male Employment Low-Technology Manufacturing (Thousands)

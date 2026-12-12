@@ -1,0 +1,16 @@
+Source: TransportInfra.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- MWAY_KM2: Motorways (KM per 1,000KM2)
+- RL_KM2: Railway Lines (KM per 1,000KM2)
+- RL_ELC_KM2: Electrified Railway Lines (KM per 1,000KM2)
+- RL_ELC_PCT: Electrified Railway Lines (% Total Railway Lines)
+- CNL_KM: Navigable Canals (KM)
+- MWAY_KM: Motorways (KM)
+- RD_OTH_KM: Other Roads (KM)
+- RIV_KM: Navigable Rivers (KM)
+- RL_KM: Railway Lines (KM)
+- RL_ELC_KM: Electrified Railway Lines (KM)
+- Area: Area NUTS 2021 (KM2)

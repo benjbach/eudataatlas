@@ -1,0 +1,32 @@
+Source: Employment_Pct.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Emp_TTot_pct: Total Employment (% Total Employment)
+- Emp_FTot_pct: Female Employment (% Total Employment)
+- Emp_MTot_pct: Male Employment (% Total Employment)
+- Emp_TAgr_pct: Total Employment Agriculture, Forestry, Fishing; Mining (% Total Employment)
+- Emp_FAgr_pct: Female Employment Agriculture, Forestry, Fishing; Mining (% Total Employment)
+- Emp_MAgr_pct: Male Employment Agriculture, Forestry, Fishing; Mining (% Total Employment)
+- Emp_TMan_pct: Total Employment Manufacturing (% Total Employment)
+- Emp_FMan_pct: Female Employment Manufacturing (% Total Employment)
+- Emp_MMan_pct: Male Employment Manufacturing (% Total Employment)
+- Emp_TUtil_pct: Total Employment Electricity, Gas, AC; Water; Construction (% Total Employment)
+- Emp_FUtil_pct: Female Employment Electricity, Gas, AC; Water; Construction (% Total Employment)
+- Emp_MUtil_pct: Male Employment Electricity, Gas, AC; Water; Construction (% Total Employment)
+- Emp_TServ_pct: Total Employment Services (% Total Employment)
+- Emp_FServ_pct: Female Employment Services (% Total Employment)
+- Emp_MServ_pct: Male Employment Services (% Total Employment)
+- Emp_THT_pct: Total Employment High-Technology Sectors (% Total Employment)
+- Emp_FHT_pct: Female Employment High-Technology Sectors (% Total Employment)
+- Emp_MHT_pct: Male Employment High-Technology Sectors (% Total Employment)
+- Emp_THK_pct: Total Employment Knowledge-Intensive Sectors (% Total Employment)
+- Emp_FHK_pct: Female Employment Knowledge-Intensive Sectors (% Total Employment)
+- Emp_MHK_pct: Male Employment Knowledge-Intensive Sectors (% Total Employment)
+- Emp_TLK_pct: Total Employment Low-Knowledge-Intensive Sectors (% Total Employment)
+- Emp_FLK_pct: Female Employment Low-Knowledge-Intensive Sectors (% Total Employment)
+- Emp_MLK_pct: Male Employment Low-Knowledge-Intensive Sectors (% Total Employment)
+- Emp_TLTManu_pct: Total Employment Low-Technology Manufacturing (% Total Employment)
+- Emp_FLTManu_pct: Female Employment Low-Technology Manufacturing (% Total Employment)
+- Emp_MLTManu_pct: Male Employment Low-Technology Manufacturing (% Total Employment)

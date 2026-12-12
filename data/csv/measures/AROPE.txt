@@ -1,0 +1,6 @@
+Source: AROPE.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- AROPE: At Risk of Poverty or Social Exclusion Rate

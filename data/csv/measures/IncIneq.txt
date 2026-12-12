@@ -1,0 +1,6 @@
+Source: IncIneq.dta
+
+Header descriptions:
+- NUTS_ID: GEO
+- Year: TIME
+- IncIneq: Income Quintile Share Ratio S80/S20

@@ -1,0 +1,6 @@
+Source: Ethnic.dta
+
+Header descriptions:
+- NUTS_ID: Country
+- Year: Year
+- HIEF: Historical Index of Ethic Fractionalization: Pr(Different ethnic groups)

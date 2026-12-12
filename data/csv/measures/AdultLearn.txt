@@ -1,0 +1,9 @@
+Source: AdultLearn.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- AdultLearn_T: Adult participation in learning (% 25-64)
+- AdultLearn_F: Female Adult participation in learning (% 25-64)
+- AdultLearn_M: Male Adult participation in learning (% 25-64)
+- AdultLearn_Gend: Adult participation in learning (% 25-64 Female/Male)

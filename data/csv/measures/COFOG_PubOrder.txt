@@ -1,0 +1,12 @@
+Source: COFOG_PubOrder.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- GF03: Gov Exp Public Order and Safety (%GDP)
+- GF0301: Gov Exp Police Service
+- GF0302: Gov Exp Fire-Protection Service
+- GF0303: Gov Exp Law Courts
+- GF0304: Gov Exp Prisons
+- GF0305: Gov Exp R&D Public Order and Safety
+- GF0306: Gov Exp Public Order and Safety n.e.c.

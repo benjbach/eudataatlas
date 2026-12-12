@@ -1,0 +1,26 @@
+Source: EcologicalFootprint.dta
+
+Header descriptions:
+- NUTS_ID: Country
+- Year: No description recorded in the Stata file.
+- FPP_Crop: Cropland Footprint
+- FPP_Grazing: Grazing Footprint
+- FPP_Forest: Forest Product Footprint
+- FPP_Carbon: Carbon Footprint
+- FPP_Fish: Fish Footprint
+- FPP_Land: Built up land
+- EcoFP_Prod: Total Ecological Footprint (Production)
+- FPC_Crop: Cropland Footprint
+- FPC_Grazing: Grazing Footprint
+- FPC_Forest: Forest Product Footprint
+- FPC_Fish: Carbon Footprint
+- FPC_Land: Fish Footprint
+- FPC_Carbon: Built up land
+- EcoFP_Cons: Total Ecological Footprint (Consumption)
+- Bio_Crop: Cropland
+- Bio_Grazing: Grazing land
+- Bio_Forest: Forest land
+- Bio_Fishing: Fishing ground
+- Bio_Land: Built up land
+- Biocapacity: Total biocapacity
+- EcoDef: Ecological Deficit or Reserve (EcoFP_Cons-Biocapacity)

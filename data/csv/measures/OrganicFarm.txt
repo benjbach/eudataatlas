@@ -1,0 +1,6 @@
+Source: OrganicFarm.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- OrganicFarm: Area under organic farming (% Agricultural Acreage)

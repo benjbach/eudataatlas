@@ -1,0 +1,6 @@
+Source: Unemp.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- UnempAvg: Unemployment Rate (3yr avg)

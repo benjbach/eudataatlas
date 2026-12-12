@@ -1,0 +1,11 @@
+Source: COFOG_Def.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- GF02: Gov Exp Defence (%GDP)
+- GF0201: Gov Exp Military Defence
+- GF0202: Gov Exp Civil Defence
+- GF0203: Gov Exp Foreign Military Aid
+- GF0204: Gov Exp R&D Defence
+- GF0205: Gov Exp Defence n.e.c.

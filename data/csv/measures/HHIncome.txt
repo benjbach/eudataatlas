@@ -1,0 +1,7 @@
+Source: HHIncome.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- HHIncM: Household Net Disposable Income (Million PPS, EU27 from 2020)
+- HHIncPc: Household Net Disposable Income (PPS per capita, EU27 from 2020)

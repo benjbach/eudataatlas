@@ -1,0 +1,9 @@
+Source: Unemployment.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- NUTS_Level: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Unemp_T: Total Unemployment (% Labour Force)
+- Unemp_F: Total Female Unemployment (% Labour Force)
+- Unemp_M: Total Male Unemployment (% Labour Force)

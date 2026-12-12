@@ -1,0 +1,8 @@
+Source: Overcrowding.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Overcrowding_Tot: Overcrowding rate(% Total)
+- Overcrowding_A60: Overcrowding rate (% Above 60% Median Equivalized Income)
+- Overcrowding_B60: Overcrowding rate (% Below 60% Median Equivalized Income)

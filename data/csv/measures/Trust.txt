@@ -1,0 +1,6 @@
+Source: Trust.dta
+
+Header descriptions:
+- NUTS_ID: Code
+- Year: Year
+- Trust: Most people can be trusted (% Agree)

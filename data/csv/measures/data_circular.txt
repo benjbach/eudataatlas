@@ -1,0 +1,38 @@
+Source: data_circular.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Circ_Inv: Private Investment Related to Circular Economy Sectors (million Euro)
+- Circ_Invpct: Private Investment Related to Circular Economy Sectors (% GDP)
+- Circ_Emp: Employment Related to Circular Economy Sectors (Count)
+- Circ_Emppct: Employment Related to Circular Economy Sectors (% Total Employment)
+- Circ_VA: Gross Value Added Related to Circular Economy Sectors (million Euro)
+- Circ_VApct: Gross Value Added Related to Circular Economy Sectors (% GDP)
+- MunWaste: Generation of municipal waste (kg/per capita)
+- MunWasteGDP: Generation of municipal waste (kg/per 1000 Euro)
+- MunWasteCon: Generation of municipal waste (% Domestic Material Consumption)
+- RecycleMunWaste: Recycling rate of municipal waste (%)
+- RecyclePackageTotal: Recycling rate of Total packaging waste (%)
+- RecyclePackageGlass: Recycling rate of Glass packaging waste (%)
+- RecyclePackageMetallic: Recycling rate of Metallic packaging waste (%)
+- RecyclePackagePaper: Recycling rate of Paper packaging waste (%)
+- RecyclePackagePlastic: Recycling rate of Plastic packaging waste (%)
+- RecyclePackageWood: Recycling rate of Wood packaging waste (%)
+- RecycleEWaste: Recycling rate of e-waste waste (%)
+- Biowaste: Recycling of biowaste (kg/per capita)
+- RecycleDemolition: Recovery rate of construction and demolition waste (%)
+- Circ_MatUse: Circular material use rate (% material back into economy)
+- Circ_Patent: Patents related to recycling and secondary raw materials
+- RecCapacity: Recovery Capacity (ton/yr) for Recycling, Energy Recovery, Backfilling
+- RecFacility: Recovery facilities for Recycling, Energy Recovery, Backfilling
+- DispI_C: Disposal - Incineration (Capacity tonnes/yr)
+- DispI_F: Disposal - Incineration (Facility number)
+- DispL_C: Disposal - Landfill (Capacity tonnes/yr)
+- DispL_F: Disposal - Landfill (Facility number)
+- RecovB_C: Recovery - Backfilling (Capacity tonnes/yr)
+- RecovE_C: Recovery - Energy Recovery (Capacity tonnes/yr)
+- RecovR_C: Recovery - Recycling (Capacity tonnes/yr)
+- RecovB_F: Recovery - Backfilling (Facility number)
+- RecovE_F: Recovery - Energy Recovery (Facility number)
+- RecovR_F: Recovery - Recycling (Facility number)

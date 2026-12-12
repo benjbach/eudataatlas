@@ -1,0 +1,15 @@
+Source: COFOG_Soc.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- GF10: Gov Exp Social Protection (%GDP)
+- GF1001: Gov Exp Sickness and Disability
+- GF1002: Gov Exp Old Age
+- GF1003: Gov Exp Survivors
+- GF1004: Gov Exp Family and Children
+- GF1005: Gov Exp Unemployment
+- GF1006: Gov Exp Housing
+- GF1007: Gov Exp Social Exclusion n.e.c
+- GF1008: Gov Exp R&D Social Protection
+- GF1009: Gov Exp Social Protection n.e.c

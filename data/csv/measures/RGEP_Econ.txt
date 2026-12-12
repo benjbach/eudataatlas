@@ -1,0 +1,6 @@
+Source: RGEP_Econ.dta
+
+Header descriptions:
+- Year: No description recorded in the Stata file.
+- NUTS_ID: No description recorded in the Stata file.
+- RGEP_Econ: RGEP Economic sphere (Index of green products/service offered, green patents)

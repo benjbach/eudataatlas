@@ -1,0 +1,6 @@
+Source: InfMort.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- InfMort: Infant Mortality (Under-1 deaths/1000 births)

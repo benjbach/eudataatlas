@@ -1,0 +1,6 @@
+Source: RecycleEWaste.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- RecycleEWaste: Recycling rate of e-waste waste (%)

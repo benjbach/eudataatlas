@@ -1,0 +1,38 @@
+Source: EnvExp.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- EnvExpTOTAL: Environmental Expenditure Total
+- EnvExp_PC_TOTAL: Environmental Expenditure Pollution Control Total
+- EnvExp_CT_TOTAL: Environmental Expenditure Cleaner Technology Total
+- EnvExp_PC_B_T: Environmental Expenditure Pollution Control Mining - Total
+- EnvExp_PC_C_T: Environmental Expenditure Pollution Control Manufacturing - Total
+- EnvExp_PC_D_T: Environmental Expenditure Pollution Control Electricity, Gas, Steam, AC - Total
+- EnvExp_CT_B_T: Environmental Expenditure Cleaner Technology Mining - Total (Million Euro)
+- EnvExp_CT_C_T: Environmental Expenditure Cleaner Technology Manufacturing - Total
+- EnvExp_CT_D_T: Environmental Expenditure Cleaner Technology Electricity, Gas, Steam, AC - Total
+- EnvExp_CT_B_A: Environmental Expenditure Cleaner Technology Mining - Ambient Air
+- EnvExp_CT_B_O: Environmental Expenditure Cleaner Technology Mining - Other
+- EnvExp_CT_B_WM: Environmental Expenditure Cleaner Technology Mining - Waste Management
+- EnvExp_CT_B_WW: Environmental Expenditure Cleaner Technology Mining - Wastewater Management
+- EnvExp_CT_C_A: Environmental Expenditure Cleaner Technology Manufacturing - Ambient Air
+- EnvExp_CT_C_O: Environmental Expenditure Cleaner Technology Manufacturing - Other
+- EnvExp_CT_C_WM: Environmental Expenditure Cleaner Technology Manufacturing - Waste Management
+- EnvExp_CT_C_WW: Environmental Expenditure Cleaner Technology Manufacturing - Wastewater Manageme
+- EnvExp_CT_D_A: Environmental Expenditure Cleaner Technology Electricity, Gas, Steam, AC - Ambie
+- EnvExp_CT_D_O: Environmental Expenditure Cleaner Technology Electricity, Gas, Steam, AC - Other
+- EnvExp_CT_D_WM: Environmental Expenditure Cleaner Technology Electricity, Gas, Steam, AC - Waste
+- EnvExp_CT_D_WW: Environmental Expenditure Cleaner Technology Electricity, Gas, Steam, AC - Waste
+- EnvExp_PC_B_A: Environmental Expenditure Pollution Control Mining - Ambient Air
+- EnvExp_PC_B_O: Environmental Expenditure Pollution Control Mining - Other
+- EnvExp_PC_B_WM: Environmental Expenditure Pollution Control Mining - Waste Management
+- EnvExp_PC_B_WW: Environmental Expenditure Pollution Control Mining - Wastewater Management
+- EnvExp_PC_C_A: Environmental Expenditure Pollution Control Manufacturing - Ambient Air
+- EnvExp_PC_C_O: Environmental Expenditure Pollution Control Manufacturing - Other
+- EnvExp_PC_C_WM: Environmental Expenditure Pollution Control Manufacturing - Waste Management
+- EnvExp_PC_C_WW: Environmental Expenditure Pollution Control Manufacturing - Wastewater Managemen
+- EnvExp_PC_D_A: Environmental Expenditure Pollution Control Electricity, Gas, Steam, AC - Ambien
+- EnvExp_PC_D_O: Environmental Expenditure Pollution Control Electricity, Gas, Steam, AC - Other
+- EnvExp_PC_D_WM: Environmental Expenditure Pollution Control Electricity, Gas, Steam, AC - Waste
+- EnvExp_PC_D_WW: Environmental Expenditure Pollution Control Electricity, Gas, Steam, AC - Wastew

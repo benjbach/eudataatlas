@@ -1,0 +1,6 @@
+Source: EmpTech.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- EmpTech: Employment in Technology/Knowledge-Intensive Sectors

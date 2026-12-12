@@ -1,0 +1,6 @@
+Source: RGEP_Ter.dta
+
+Header descriptions:
+- Year: No description recorded in the Stata file.
+- NUTS_ID: No description recorded in the Stata file.
+- RGEP_Ter: RGEP Territorial Sphere (Index of renewable energy production and land take per

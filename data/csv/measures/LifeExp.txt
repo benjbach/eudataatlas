@@ -1,0 +1,9 @@
+Source: LifeExp.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- LifeExpT: Life Expectancy at birth
+- LifeExpF: Female Life Expectancy at birth
+- LifeExpM: Male Life Expectancy at birth
+- LifeExp_Gend: Female - Male Life Expectancy

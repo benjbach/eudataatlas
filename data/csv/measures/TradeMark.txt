@@ -1,0 +1,6 @@
+Source: TradeMark.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- TradeMark: European Union trade mark (EUTM) applications per million population

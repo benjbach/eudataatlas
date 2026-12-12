@@ -1,0 +1,9 @@
+Source: YouthUnemp.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- YouthUnemp_T: Economic Activity rate (% 15-64)
+- YouthUnemp_F: Female Economic Activity rate (% 15-64)
+- YouthUnemp_M: Male Economic Activity rate (% 15-64)
+- YouthUnemp_Gend: Economic Activity rate (% 15-64 Female/Male)

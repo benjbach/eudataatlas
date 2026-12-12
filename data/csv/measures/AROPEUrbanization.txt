@@ -1,0 +1,8 @@
+Source: AROPEUrbanization.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- AROPE_Rural: People at risk of poverty or social exclusion in Rural Area (%)
+- AROPE_Suburban: People at risk of poverty or social exclusion in Suburban Area (%)
+- AROPE_Urban: People at risk of poverty or social exclusion in Urban Area (%)

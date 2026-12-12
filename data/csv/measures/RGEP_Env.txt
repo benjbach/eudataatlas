@@ -1,0 +1,6 @@
+Source: RGEP_Env.dta
+
+Header descriptions:
+- Year: No description recorded in the Stata file.
+- NUTS_ID: No description recorded in the Stata file.
+- RGEP_Env: RGEP Environment Sphere (Index of environmental/natural assets and emission of a

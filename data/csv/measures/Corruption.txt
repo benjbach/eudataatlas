@@ -1,0 +1,6 @@
+Source: Corruption.dta
+
+Header descriptions:
+- NUTS_ID: Code
+- CPI: Corruption Perceptions Index (0 = High, 100 = Low)
+- Year: Year

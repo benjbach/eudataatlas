@@ -1,0 +1,7 @@
+Source: EmissionIntensity.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- PolIntensityA: Manufacturing PM10 emission intensity (PM10 emissions / Gross Value Added)
+- PolIntensityB: Manufacturing PM2.5 emission intensity (PM2.5 emissions / Gross Value Added)

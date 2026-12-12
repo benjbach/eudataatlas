@@ -1,0 +1,6 @@
+Source: CircModelEmp.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: No description recorded in the Stata file.
+- CircModelEmp: Circular Economy Business Model Employment (Number Employed)

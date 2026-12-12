@@ -1,0 +1,12 @@
+Source: COFOG_Env.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- GF05: Gov Exp Environmental Protection (%GDP)
+- GF0501: Gov Exp Waste Management
+- GF0502: Gov Exp Waste Water Management
+- GF0503: Gov Exp Pollution Abatement
+- GF0504: Gov Exp Protection of Biodiversity and Landscape
+- GF0505: Gov Exp R&D Environmental Protection
+- GF0506: Gov Exp Environmental Protection n.e.c.

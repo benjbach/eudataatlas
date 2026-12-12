@@ -1,0 +1,9 @@
+Source: Renewable.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Renewable_Total: Renewable energy in gross total final energy consumption (%)
+- Renewable_Electricity: Renewable energy in gross electricity energy consumption (%)
+- Renewable_HeatCool: Renewable energy in gross heating and cooling energy consumption (%)
+- Renewable_Transport: Renewable energy in gross transport energy consumption (%)

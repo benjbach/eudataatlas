@@ -1,0 +1,15 @@
+Source: COFOG_Econ.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- GF04: Gov Exp Economic Affairs (% GDP)
+- GF0401: Gov Exp General Economic, Commercial and Labour Affairs
+- GF0402: Gov Exp Agriculture, Forestry, Fishing, Hunting
+- GF0403: Gov Exp Fuel and Energy
+- GF0404: Gov Exp Mining, Manufacturing and Construction
+- GF0405: Gov Exp Transport
+- GF0406: Gov Exp Communication
+- GF0407: Gov Exp Other Industries
+- GF0408: Gov Exp R&D Economic Affairs
+- GF0409: Gov Exp Economic Affairs n.e.c.

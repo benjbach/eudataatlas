@@ -1,0 +1,1097 @@
+Source: European_Dataset_rough_II.dta
+
+Header descriptions:
+- NUTS_ID: NUTS Identification Code
+- NUTS_Level: NUTS Level
+- Year: Year
+- GERD_p: Growth domestic expenditure on R&D (% GDP)
+- GERD_c: Growth domestic expenditure on R&D (PPP per capita 2005 prices)
+- BERD: Business enterprise expenditure on R&D (% GDP)
+- CA: Current Account Balance (3yr avg, %GDP)
+- Export: Export Market Shares (% world total 3yr change)
+- Exports: Exports of goods and services (% GDP)
+- Imports: Imports of goods and services (% GDP)
+- ExpImp: Export to import ratio
+- GovDebt: General Government Gross Debt (% GDP)
+- PrivDebt: Private Sector Debt (% GDP)
+- Unemp_T: Total Unemployment (% Labour Force)
+- Unemp_F: Total Female Unemployment (% Labour Force)
+- Unemp_M: Total Male Unemployment (% Labour Force)
+- UnempAvg: Unemployment Rate (3yr avg)
+- GF04: Gov Exp Economic Affairs (% GDP)
+- GF0401: Gov Exp General Economic, Commercial and Labour Affairs
+- GF0402: Gov Exp Agriculture, Forestry, Fishing, Hunting
+- GF0403: Gov Exp Fuel and Energy
+- GF0404: Gov Exp Mining, Manufacturing and Construction
+- GF0405: Gov Exp Transport
+- GF0406: Gov Exp Communication
+- GF0407: Gov Exp Other Industries
+- GF0408: Gov Exp R&D Economic Affairs
+- GF0409: Gov Exp Economic Affairs n.e.c.
+- GDP: GDP (million PPS (EU27 2020)
+- GDPc: GDP (per capita PPS 2020)
+- GDPg: GDP growth rate (%)
+- AvgPop: Average Population used for GDP (000s)
+- GVAg: Real Growth Rate of Regional Gross Value Added (% change yr)
+- GVAc: Total Gross Value Added at basic price (Euro per capita)
+- GVA_TOTAL: Total Gross Value Added at basic prices (Million Euro)
+- GVA_A: Agriculture, Forestry, Fishing Gross Value Added at basic prices (Million Euro)
+- GVA_C: Manufacturing Gross Value Added at basic prices (Million Euro)
+- GVA_F: Construction Gross Value Added at basic prices (Million Euro)
+- GVA_GI: Wholesale/Retail Trade, Transport, Accomodation, Food Services Gross Value Added
+- GVA_J: Information and Communication Gross Value Added at basic prices (Million Euro)
+- GVA_K: Financial and Insurance Gross Value Added at basic prices (Million Euro)
+- GVA_L: Real Estate Gross Value Added at basic prices (Million Euro)
+- GVA_MN: Professional, Scientific, Technical, Administrative Gross Value Added at basic p
+- GVA_OQ: Public Administration, Defence, Education, Human Health and Social Services Gros
+- GVA_RU: Arts, Recreation, Other Gross Value Added at basic prices (Million Euro)
+- GVA_A_pct: Agriculture, Forestry, Fishing Gross Value Added at basic prices (% Total)
+- GVA_C_pct: Manufacturing Gross Value Added at basic prices (% Total)
+- GVA_F_pct: Construction Gross Value Added at basic prices (% Total)
+- GVA_GI_pct: Wholesale/Retail Trade, Transport, Accomodation, Food Services Gross Value Added
+- GVA_J_pct: Information and Communication Gross Value Added at basic prices (% Total)
+- GVA_K_pct: Financial and Insurance Gross Value Added at basic prices (% Total)
+- GVA_L_pct: Real Estate Gross Value Added at basic prices (% Total)
+- GVA_MN_pct: Professional, Scientific, Technical, Administrative Gross Value Added at basic p
+- GVA_OQ_pct: Public Administration, Defence, Education, Human Health and Social Services Gros
+- GVA_RU_pct: Arts, Recreation, Other Gross Value Added at basic prices (% Total)
+- FixedCap_TOTAL: Total Gross Fixed Capital Formation (Million Euro)
+- FixedCap_A: Agriculture, Forestry, Fishing Gross Fixed Capital Formation (Million Euro)
+- FixedCap_C: Manufacturing Gross Fixed Capital Formation (Million Euro)
+- FixedCap_F: Construction Gross Fixed Capital Formation (Million Euro)
+- FixedCap_GI: Wholesale/Retail Trade, Transport, Accomodation, Food Services Gross Fixed Capit
+- FixedCap_J: Information and Communication Gross Fixed Capital Formation (Million Euro)
+- FixedCap_K: Financial and Insurance Gross Fixed Capital Formation (Million Euro)
+- FixedCap_L: Real Estate Gross Fixed Capital Formation (Million Euro)
+- FixedCap_MN: Professional, Scientific, Technical, Administrative Gross Fixed Capital Formatio
+- FixedCap_OQ: Public Administration, Defence, Education, Human Health and Social Services Gros
+- FixedCap_RU: Arts, Recreation, Other Gross Fixed Capital Formation (Million Euro)
+- HHIncM: Household Net Disposable Income (Million PPS, EU27 from 2020)
+- HHIncPc: Household Net Disposable Income (PPS per capita, EU27 from 2020)
+- Y_TOTAL: Output Total (Million Euros, current prices)
+- Y_A: Output Agricultre, Forestry and Fishing (Million Euros, current prices)
+- Y_B: Output Mining and Quarrying (Million Euros, current prices)
+- Y_C: Output Manufacturing (Million Euros, current prices)
+- Y_D: Output Utilities (Million Euros, current prices)
+- Y_E: Output Water, Sewage, Waste (Million Euros, current prices)
+- Y_F: Output Construction (Million Euros, current prices)
+- Y_G: Output Wholesale and Retail Trade, Mechanic (Million Euros, current prices)
+- Y_H: Output Transportation and Storage (Million Euros, current prices)
+- Y_I: Output Accomodation and Food Services (Million Euros, current prices)
+- Y_J: Output Information and Communication (Million Euros, current prices)
+- Y_K: Output Financial Services (Million Euros, current prices)
+- Y_L: Output Real Estate activities (Million Euros, current prices)
+- Y_M: Output Professional, Scientific and Technical activities (Million Euros, current
+- Y_N: Output Administrative services (Million Euros, current prices)
+- Y_O: Output Public services (Million Euros, current prices)
+- Y_P: Output Education (Million Euros, current prices)
+- Y_Q: Output Health and Social work (Million Euros, current prices)
+- Y_R: Output Arts, Entertainment, Recreation (Million Euros, current prices)
+- Y_S: Output Other services (Million Euros, current prices)
+- Y_T: Output Households as employers (Million Euros, current prices)
+- Y_U: Output Extraterritorial organizations (Million Euros, current prices)
+- Y_TOTALpct: Output Total (% Total)
+- Y_Apct: Output Agricultre, Forestry and Fishing (% Total)
+- Y_Bpct: Output Mining and Quarrying (% Total)
+- Y_Cpct: Output Manufacturing (% Total)
+- Y_Dpct: Output Utilities (% Total)
+- Y_Epct: Output Water, Sewage, Waste (% Total)
+- Y_Fpct: Output Construction (% Total)
+- Y_Gpct: Output Wholesale and Retail Trade, Mechanic (% Total)
+- Y_Hpct: Output Transportation and Storage (% Total)
+- Y_Ipct: Output Accomodation and Food Services (% Total)
+- Y_Jpct: Output Information and Communication (% Total)
+- Y_Kpct: Output Financial Services (% Total)
+- Y_Lpct: Output Real Estate activities (% Total)
+- Y_Mpct: Output Professional, Scientific and Technical activities (% Total)
+- Y_Npct: Output Administrative services (% Total)
+- Y_Opct: Output Public services (% Total)
+- Y_Ppct: Output Education (% Total)
+- Y_Qpct: Output Health and Social work (% Total)
+- Y_Rpct: Output Arts, Entertainment, Recreation (% Total)
+- Y_Spct: Output Other services (% Total)
+- Y_Tpct: Output Households as employers (% Total)
+- Y_Upct: Output Extraterritorial organizations (% Total)
+- VA_TOTAL: Gross Value Added Total (Million Euros, current prices)
+- VA_A: Gross Value Added Agricultre, Forestry and Fishing (Million Euros, current price
+- VA_B: Gross Value Added Mining and Quarrying (Million Euros, current prices)
+- VA_C: Gross Value Added Manufacturing (Million Euros, current prices)
+- VA_D: Gross Value Added Utilities (Million Euros, current prices)
+- VA_E: Gross Value Added Water, Sewage, Waste (Million Euros, current prices)
+- VA_F: Gross Value Added Construction (Million Euros, current prices)
+- VA_G: Gross Value Added Wholesale and Retail Trade, Mechanic (Million Euros, current p
+- VA_H: Gross Value Added Transportation and Storage (Million Euros, current prices)
+- VA_I: Gross Value Added Accomodation and Food Services (Million Euros, current prices)
+- VA_J: Gross Value Added Information and Communication (Million Euros, current prices)
+- VA_K: Gross Value Added Financial Services (Million Euros, current prices)
+- VA_L: Gross Value Added Real Estate activities (Million Euros, current prices)
+- VA_M: Gross Value Added Professional, Scientific and Technical activities (Million Eur
+- VA_N: Gross Value Added Administrative services (Million Euros, current prices)
+- VA_O: Gross Value Added Public services (Million Euros, current prices)
+- VA_P: Gross Value Added Education (Million Euros, current prices)
+- VA_Q: Gross Value Added Health and Social work (Million Euros, current prices)
+- VA_R: Gross Value Added Arts, Entertainment, Recreation (Million Euros, current prices
+- VA_S: Gross Value Added Other services (Million Euros, current prices)
+- VA_T: Gross Value Added Households as employers (Million Euros, current prices)
+- VA_U: Gross Value Added Extraterritorial organizations (Million Euros, current prices)
+- VA_TOTALpct: Gross Value Added Total (% Total)
+- VA_Apct: Gross Value Added Agricultre, Forestry and Fishing (% Total)
+- VA_Bpct: Gross Value Added Mining and Quarrying (% Total)
+- VA_Cpct: Gross Value Added Manufacturing (% Total)
+- VA_Dpct: Gross Value Added Utilities (% Total)
+- VA_Epct: Gross Value Added Water, Sewage, Waste (% Total)
+- VA_Fpct: Gross Value Added Construction (% Total)
+- VA_Gpct: Gross Value Added Wholesale and Retail Trade, Mechanic (% Total)
+- VA_Hpct: Gross Value Added Transportation and Storage (% Total)
+- VA_Ipct: Gross Value Added Accomodation and Food Services (% Total)
+- VA_Jpct: Gross Value Added Information and Communication (% Total)
+- VA_Kpct: Gross Value Added Financial Services (% Total)
+- VA_Lpct: Gross Value Added Real Estate activities (% Total)
+- VA_Mpct: Gross Value Added Professional, Scientific and Technical activities (% Total)
+- VA_Npct: Gross Value Added Administrative services (% Total)
+- VA_Opct: Gross Value Added Public services (% Total)
+- VA_Ppct: Gross Value Added Education (% Total)
+- VA_Qpct: Gross Value Added Health and Social work (% Total)
+- VA_Rpct: Gross Value Added Arts, Entertainment, Recreation (% Total)
+- VA_Spct: Gross Value Added Other services (% Total)
+- VA_Tpct: Gross Value Added Households as employers (% Total)
+- VA_Upct: Gross Value Added Extraterritorial organizations (% Total)
+- W_TOTAL: Emplployee Compensation Total (Million Euros, current prices)
+- W_A: Emplployee Compensation Agricultre, Forestry and Fishing (Million Euros, current
+- W_B: Emplployee Compensation Mining and Quarrying (Million Euros, current prices)
+- W_C: Emplployee Compensation Manufacturing (Million Euros, current prices)
+- W_D: Emplployee Compensation Utilities (Million Euros, current prices)
+- W_E: Emplployee Compensation Water, Sewage, Waste (Million Euros, current prices)
+- W_F: Emplployee Compensation Construction (Million Euros, current prices)
+- W_G: Emplployee Compensation Wholesale and Retail Trade, Mechanic (Million Euros, cur
+- W_H: Emplployee Compensation Transportation and Storage (Million Euros, current price
+- W_I: Emplployee Compensation Accomodation and Food Services (Million Euros, current p
+- W_J: Emplployee Compensation Information and Communication (Million Euros, current pr
+- W_K: Emplployee Compensation Financial Services (Million Euros, current prices)
+- W_L: Emplployee Compensation Real Estate activities (Million Euros, current prices)
+- W_M: Emplployee Compensation Professional, Scientific and Technical activities (Milli
+- W_N: Emplployee Compensation Administrative services (Million Euros, current prices)
+- W_O: Emplployee Compensation Public services (Million Euros, current prices)
+- W_P: Emplployee Compensation Education (Million Euros, current prices)
+- W_Q: Emplployee Compensation Health and Social work (Million Euros, current prices)
+- W_R: Emplployee Compensation Arts, Entertainment, Recreation (Million Euros, current
+- W_S: Emplployee Compensation Other services (Million Euros, current prices)
+- W_T: Emplployee Compensation Households as employers (Million Euros, current prices)
+- W_U: Emplployee Compensation Extraterritorial organizations (Million Euros, current p
+- W_TOTALpct: Emplployee Compensation Total (% Total)
+- W_Apct: Emplployee Compensation Agricultre, Forestry and Fishing (% Total)
+- W_Bpct: Emplployee Compensation Mining and Quarrying (% Total)
+- W_Cpct: Emplployee Compensation Manufacturing (% Total)
+- W_Dpct: Emplployee Compensation Utilities (% Total)
+- W_Epct: Emplployee Compensation Water, Sewage, Waste (% Total)
+- W_Fpct: Emplployee Compensation Construction (% Total)
+- W_Gpct: Emplployee Compensation Wholesale and Retail Trade, Mechanic (% Total)
+- W_Hpct: Emplployee Compensation Transportation and Storage (% Total)
+- W_Ipct: Emplployee Compensation Accomodation and Food Services (% Total)
+- W_Jpct: Emplployee Compensation Information and Communication (% Total)
+- W_Kpct: Emplployee Compensation Financial Services (% Total)
+- W_Lpct: Emplployee Compensation Real Estate activities (% Total)
+- W_Mpct: Emplployee Compensation Professional, Scientific and Technical activities (% Tot
+- W_Npct: Emplployee Compensation Administrative services (% Total)
+- W_Opct: Emplployee Compensation Public services (% Total)
+- W_Ppct: Emplployee Compensation Education (% Total)
+- W_Qpct: Emplployee Compensation Health and Social work (% Total)
+- W_Rpct: Emplployee Compensation Arts, Entertainment, Recreation (% Total)
+- W_Spct: Emplployee Compensation Other services (% Total)
+- W_Tpct: Emplployee Compensation Households as employers (% Total)
+- W_Upct: Emplployee Compensation Extraterritorial organizations (% Total)
+- NI_TOTAL: Operating Surplus and Mixed Income, Net Total (Million Euros, current prices)
+- NI_A: Operating Surplus and Mixed Income, Net Agricultre, Forestry and Fishing (Millio
+- NI_B: Operating Surplus and Mixed Income, Net Mining and Quarrying (Million Euros, cur
+- NI_C: Operating Surplus and Mixed Income, Net Manufacturing (Million Euros, current pr
+- NI_D: Operating Surplus and Mixed Income, Net Utilities (Million Euros, current prices
+- NI_E: Operating Surplus and Mixed Income, Net Water, Sewage, Waste (Million Euros, cur
+- NI_F: Operating Surplus and Mixed Income, Net Construction (Million Euros, current pri
+- NI_G: Operating Surplus and Mixed Income, Net Wholesale and Retail Trade, Mechanic (Mi
+- NI_H: Operating Surplus and Mixed Income, Net Transportation and Storage (Million Euro
+- NI_I: Operating Surplus and Mixed Income, Net Accomodation and Food Services (Million
+- NI_J: Operating Surplus and Mixed Income, Net Information and Communication (Million E
+- NI_K: Operating Surplus and Mixed Income, Net Financial Services (Million Euros, curre
+- NI_L: Operating Surplus and Mixed Income, Net Real Estate activities (Million Euros, c
+- NI_M: Operating Surplus and Mixed Income, Net Professional, Scientific and Technical a
+- NI_N: Operating Surplus and Mixed Income, Net Administrative services (Million Euros,
+- NI_O: Operating Surplus and Mixed Income, Net Public services (Million Euros, current
+- NI_P: Operating Surplus and Mixed Income, Net Education (Million Euros, current prices
+- NI_Q: Operating Surplus and Mixed Income, Net Health and Social work (Million Euros, c
+- NI_R: Operating Surplus and Mixed Income, Net Arts, Entertainment, Recreation (Million
+- NI_S: Operating Surplus and Mixed Income, Net Other services (Million Euros, current p
+- NI_T: Operating Surplus and Mixed Income, Net Surplus and Mixed Income, Net Households
+- NI_U: Operating Surplus and Mixed Income, Net Surplus and Mixed Income, Net Extraterri
+- NI_TOTALpct: Operating Surplus and Mixed Income, Net Total (% Total)
+- NI_Apct: Operating Surplus and Mixed Income, Net Agricultre, Forestry and Fishing (% Tota
+- NI_Bpct: Operating Surplus and Mixed Income, Net Mining and Quarrying (% Total)
+- NI_Cpct: Operating Surplus and Mixed Income, Net Manufacturing (% Total)
+- NI_Dpct: Operating Surplus and Mixed Income, Net Utilities (% Total)
+- NI_Epct: Operating Surplus and Mixed Income, Net Water, Sewage, Waste (% Total)
+- NI_Fpct: Operating Surplus and Mixed Income, Net Construction (% Total)
+- NI_Gpct: Operating Surplus and Mixed Income, Net Wholesale and Retail Trade, Mechanic (%
+- NI_Hpct: Operating Surplus and Mixed Income, Net Transportation and Storage (% Total)
+- NI_Ipct: Operating Surplus and Mixed Income, Net Accomodation and Food Services (% Total)
+- NI_Jpct: Operating Surplus and Mixed Income, Net Information and Communication (% Total)
+- NI_Kpct: Operating Surplus and Mixed Income, Net Financial Services (% Total)
+- NI_Lpct: Operating Surplus and Mixed Income, Net Real Estate activities (% Total)
+- NI_Mpct: Operating Surplus and Mixed Income, Net Professional, Scientific and Technical a
+- NI_Npct: Operating Surplus and Mixed Income, Net Administrative services (% Total)
+- NI_Opct: Operating Surplus and Mixed Income, Net Public services (% Total)
+- NI_Ppct: Operating Surplus and Mixed Income, Net Education (% Total)
+- NI_Qpct: Operating Surplus and Mixed Income, Net Health and Social work (% Total)
+- NI_Rpct: Operating Surplus and Mixed Income, Net Arts, Entertainment, Recreation (% Total
+- NI_Spct: Operating Surplus and Mixed Income, Net Other services (% Total)
+- NI_Tpct: Operating Surplus and Mixed Income, Net Households as employers (% Total)
+- NI_Upct: Operating Surplus and Mixed Income, Net Extraterritorial organizations (% Total)
+- NUTS_Label: RegionName
+- Innov0: 0 Summary Innovation Index
+- Innov1a: 1.1 Human resources
+- Innov1a1: 1.1.1 New doctorate graduates
+- Innov1a2_Reg: 1.1.2 Population with tertiary education (Regional)
+- Innov1a3_Reg: 1.1.3 Population involved in lifelong learning (Regional)
+- Innov1b: 1.2 Attractive research systems
+- Innov1b1_Reg: 1.2.1 International scientific co-publications (Regional)
+- Innov1b2_Reg: 1.2.2 Scientific publications among the top 10% most cited (Regional)
+- Innov1b3: 1.2.3 Foreign doctorate students as a % of all doctorate students
+- Innov1c: 1.3 Digitalisation
+- Innov1c1: 1.3.1 Broadband penetration
+- Innov1c2_Reg: 1.3.2 Individuals with above basic overall digital skills (Regional)
+- Innov2a: 2.1 Finance and support
+- Innov2a1_Reg: 2.1.1 R&D expenditure in the public sector (Regional)
+- Innov2a2: 2.1.2 Venture capital expenditures
+- Innov2a3: 2.1.3 Direct and indirect government support of business R&D
+- Innov2b: 2.2 Firm investments
+- Innov2b1_Reg: 2.2.1 R&D expenditure in the business sector (Regional)
+- Innov2b2_Reg: 2.2.2 Non-R&D innovation expenditures (Regional)
+- Innov2b3_Reg: 2.2.3 Innovation expenditures per person employed (Regional)
+- Innov2c: 2.3 Use of information technologies
+- Innov2c1: 2.3.1 Enterprises providing ICT training
+- Innov2c2_Reg: 2.3.2 Employed ICT specialists (Regional)
+- Innov3a: 3.1 Innovators
+- Innov3a1_Reg: 3.1.1 SMEs introducing product innovations (Regional)
+- Innov3a2_Reg: 3.1.2 SMEs introducing business process innovations (Regional)
+- InnovSME: SME Introducing product or business process innovations
+- Innov3b: 3.2 Linkages
+- Innov3b1_Reg: 3.2.1 Innovative SMEs collaborating with others (Regional)
+- Innov3b2_Reg: 3.2.2 Public-private co-publications (Regional)
+- Innov3b3: 3.2.3 Job-to-job mobility of HRST
+- Innov3c: 3.3 Intellectual assets
+- Innov3c1_Reg: 3.3.1 PCT patent applications (Regional)
+- Innov3c2_Reg: 3.3.2 Trademark applications (Regional)
+- Innov3c3_Reg: 3.3.3 Design applications (Regional)
+- Innov4a: 4.1 Employment impacts
+- Innov4a1_Reg: 4.1.1 Employment in knowledge-intensive activities (Regional)
+- Innov4a2_Reg: 4.1.2 Employment in innovative enterprises (Regional)
+- Innov4b: 4.2 Sales impacts
+- Innov4b1: 4.2.1 Exports of medium and high technology products
+- Innov4b2: 4.2.2 Knowledge-intensive services exports
+- Innov4b3_Reg: 4.2.3 Sales of new-to-market and new-to-firm innovations (Regional)
+- Innov4c: 4.3 Environmental sustainability
+- Innov4c1: 4.3.1 Resource productivity
+- Innov4c2_Reg: 4.3.2 Air emissions by fine particulates (Regional)
+- Innov4c3: 4.3.3 Environment-related technologies
+- Patent: Patent Applications to the EPO per million population
+- Patent_N: Patent Applications to the EPO (number)
+- TradeMark: European Union trade mark (EUTM) applications per million population
+- CommDesign: Community design (CD) applications per million population
+- HRST: Human resources in science and technology (thousands)
+- RD_TOTAL: R&D personnel and researchers Total (% Employment)
+- RD_BES: R&D personnel and researchersn in Business Enterprises (% Employment)
+- RD_GOV: R&D personnel and researchers in Government (% Employment)
+- RD_HES: R&D personnel and researchers in Higher Education (% Employment)
+- RD_PNP: R&D personnel and researchers in Private Non-Profit (% Employment)
+- EmpTech: Employment in Technology/Knowledge-Intensive Sectors
+- MWAY_KM2: Motorways (KM per 1,000KM2)
+- RL_KM2: Railway Lines (KM per 1,000KM2)
+- RL_ELC_KM2: Electrified Railway Lines (KM per 1,000KM2)
+- RL_ELC_PCT: Electrified Railway Lines (% Total Railway Lines)
+- CNL_KM: Navigable Canals (KM)
+- MWAY_KM: Motorways (KM)
+- RD_OTH_KM: Other Roads (KM)
+- RIV_KM: Navigable Rivers (KM)
+- RL_KM: Railway Lines (KM)
+- RL_ELC_KM: Electrified Railway Lines (KM)
+- Area: Area NUTS 2021 (KM2)
+- GF10: Gov Exp Social Protection (%GDP)
+- GF1001: Gov Exp Sickness and Disability
+- GF1002: Gov Exp Old Age
+- GF1003: Gov Exp Survivors
+- GF1004: Gov Exp Family and Children
+- GF1005: Gov Exp Unemployment
+- GF1006: Gov Exp Housing
+- GF1007: Gov Exp Social Exclusion n.e.c
+- GF1008: Gov Exp R&D Social Protection
+- GF1009: Gov Exp Social Protection n.e.c
+- GF09: Gov Exp Education (%GDP)
+- GF0901: Gov Exp Pre-Primary and Primary Education
+- GF0902: Gov Exp Secondary Education
+- GF0903: Gov Exp Post-Secondary and Non-Tertiary Education
+- GF0904: Gov Exp Tertiary Education
+- GF0905: Gov Exp Education not Deefinable by Level
+- GF0906: Gov Exp Subsidiary Services to Education
+- GF0907: Gov Exp R&D Education
+- GF0908: Gov Exp Education n.e.c.
+- GF06: Gov Exp Housing and Community Amenities (%GDP)
+- GF0601: Gov Exp Housing Development
+- GF0602: Gov Exp Community Development
+- GF0603: Gov Exp Water Supply
+- GF0604: Gov Exp Street Lighting
+- GF0605: Gov Exp R&D Housing and Community Amenities
+- GF0606: Gov Exp Housing and Community Amenities n.e.c.
+- AROP: At Risk of Poverty Rate (%)
+- GF07: Gov Exp Health (% GDP)
+- GF0701: Gov Exp Medical Products, Appliances and Equiptment
+- GF0702: Gov Exp Outpatient Services
+- GF0703: Gov Exp Hospital Services
+- GF0704: Gov Exp Public Health Services
+- GF0705: Gov Exp R&D Health
+- GF0706: Gov Exp Health n.e.c.
+- AROPE: At Risk of Poverty or Social Exclusion Rate
+- AROPE_Rural: People at risk of poverty or social exclusion in Rural Area (%)
+- AROPE_Suburban: People at risk of poverty or social exclusion in Suburban Area (%)
+- AROPE_Urban: People at risk of poverty or social exclusion in Urban Area (%)
+- PoorInWork: In work at-risk-of-poverty rate (%)
+- MatDepr: Severe Material Deprivation Rate
+- Imp_SocTransf: Reduction in risk of poverty from social transfers(%)
+- MedDoc: Medical Doctors per 100,000 population
+- Nurse: Nurses/Midwives per 100,000 population
+- Dentist: Dentists per 100,000 population
+- Pharmacist: Pharmacists per 100,000 population
+- Physio: Physiotherapists per 100,000 population
+- EarlyLeave_T: Total Early Leavers from Education and Training (% 18-24)
+- EarlyLeave_Gend: Early Leavers from Education and Training Gender Gap (Early Leavers (% 18-24) Fe
+- EarlyLeave_F: Female Early Leavers from Education and Training (% 18-24)
+- EarlyLeave_M: Male Early Leavers from Education and Training (% 18-24)
+- NEET_T: Total Young People Neither in Employment, Education or Training (15-29)
+- NEET_Gend: Gendered NEET Gap (NEET Female/Male)
+- NEET_F: Female Young People Neither in Employment, Education or Training (15-29)
+- NEET_M: Male Young People Neither in Employment, Education or Training (15-29)
+- GendVio_T: Experienced physical or sexual violence against women (% Aged 17-74)
+- GendVio_20s: Experienced physical or sexual violence against women (% Aged 18-29)
+- GendVio_30s: Experienced physical or sexual violence against women (% Aged 30-39)
+- GendVio_40s: Experienced physical or sexual violence against women (% Aged 40-49)
+- GendVio_50s: Experienced physical or sexual violence against women (% Aged 50-59)
+- GendVio_U60: Experienced physical or sexual violence against women (% Aged Over 60)
+- GendPayGap: Gender pay gap in unadjusted form
+- GendEmpGap: OBS_VALUE
+- F_NatGov: Seats in national government held by women (%)
+- F_NatParl: Seats in national parliament held by women (%)
+- F_Board: Female board members (%)
+- F_Exec: Female executives (%)
+- IncIneq: Income Quintile Share Ratio S80/S20
+- IncDist: Income top quintile / Income bottom quintile
+- IncB40: Income share of the bottom 40 % of the population
+- LTUnemp_T: Long-term unemployment rate (% Labour force aged 15-74)
+- LTUnemp_F: Female Long-term unemployment rate (% Labour force aged 15-74)
+- LTUnemp_M: Male Long-term unemployment rate (% Labour force aged 15-74)
+- LTUnemp_Gend: Long-term unemployment rate (% Labour force aged 15-74 Female/Male)
+- AdultLearn_T: Adult participation in learning (% 25-64)
+- AdultLearn_F: Female Adult participation in learning (% 25-64)
+- AdultLearn_M: Male Adult participation in learning (% 25-64)
+- AdultLearn_Gend: Adult participation in learning (% 25-64 Female/Male)
+- Activity_T: Economic Activity rate (% 15-64)
+- Activity_F: Female Economic Activity rate (% 15-64)
+- Activity_M: Male Economic Activity rate (% 15-64)
+- Activity_Gend: Economic Activity rate (% 15-64 Female/Male)
+- YouthUnemp_T: Economic Activity rate (% 15-64)
+- YouthUnemp_F: Female Economic Activity rate (% 15-64)
+- YouthUnemp_M: Male Economic Activity rate (% 15-64)
+- YouthUnemp_Gend: Economic Activity rate (% 15-64 Female/Male)
+- LowIntensity: Persons living in a household with very low work   intensity (% age <60)
+- UnmetHealth: Self-repoted unmet need for medical care (%)
+- Unmet_NO_UNMET: Self-reported unmet need for medical care - No unmet needs (%)
+- Unmet_TOOEFW: Self-reported unmet need for medical care - Too expensive, too far or waiting li
+- Unmet_TOOEXP: Self-reported unmet need for medical care - Too expensive (%)
+- Unmet_TOOFAR: Self-reported unmet need for medical care - Too far (%)
+- Unmet_WAITING: Self-reported unmet need for medical care - Waiting list (%)
+- Unmet_NOTIME: Self-reported unmet need for medical care - No time (%)
+- Unmet_FEAR: Self-reported unmet need for medical care - Fear of doctor, examination or treat
+- Unmet_NOKNOW: Self-reported unmet need for medical care - Didn't know good doctor (%)
+- Unmet_HOPING: Self-reported unmet need for medical care - Hope to get better on own (%)
+- Unmet_OTH: Self-reported unmet need for medical care - Other (%)
+- HLY1_T: Healthy life years at less than 1 year
+- HLY1_F: Female Healthy life years at less than 1 year
+- HLY1_M: Male Healthy life years at less than 1 year
+- HLY65_T: Healthy life years at age 65
+- HLY65_F: Female Healthy life years at age 65
+- HLY65_M: Male Healthy life years at age 65
+- HLY65_Gend: Healthy life years at age 65 (Female/Male)
+- HLY1_Gend: Healthy life years at less than 1 year (Female/Male)
+- Clim_Invest: Contribution to International 100B Climate Commitment
+- GF05: Gov Exp Environmental Protection (%GDP)
+- GF0501: Gov Exp Waste Management
+- GF0502: Gov Exp Waste Water Management
+- GF0503: Gov Exp Pollution Abatement
+- GF0504: Gov Exp Protection of Biodiversity and Landscape
+- GF0505: Gov Exp R&D Environmental Protection
+- GF0506: Gov Exp Environmental Protection n.e.c.
+- EnvExpTOTAL: Environmental Expenditure Total
+- EnvExp_PC_TOTAL: Environmental Expenditure Pollution Control Total
+- EnvExp_CT_TOTAL: Environmental Expenditure Cleaner Technology Total
+- EnvExp_PC_B_T: Environmental Expenditure Pollution Control Mining - Total
+- EnvExp_PC_C_T: Environmental Expenditure Pollution Control Manufacturing - Total
+- EnvExp_PC_D_T: Environmental Expenditure Pollution Control Electricity, Gas, Steam, AC - Total
+- EnvExp_CT_B_T: Environmental Expenditure Cleaner Technology Mining - Total (Million Euro)
+- EnvExp_CT_C_T: Environmental Expenditure Cleaner Technology Manufacturing - Total
+- EnvExp_CT_D_T: Environmental Expenditure Cleaner Technology Electricity, Gas, Steam, AC - Total
+- EnvExp_CT_B_A: Environmental Expenditure Cleaner Technology Mining - Ambient Air
+- EnvExp_CT_B_O: Environmental Expenditure Cleaner Technology Mining - Other
+- EnvExp_CT_B_WM: Environmental Expenditure Cleaner Technology Mining - Waste Management
+- EnvExp_CT_B_WW: Environmental Expenditure Cleaner Technology Mining - Wastewater Management
+- EnvExp_CT_C_A: Environmental Expenditure Cleaner Technology Manufacturing - Ambient Air
+- EnvExp_CT_C_O: Environmental Expenditure Cleaner Technology Manufacturing - Other
+- EnvExp_CT_C_WM: Environmental Expenditure Cleaner Technology Manufacturing - Waste Management
+- EnvExp_CT_C_WW: Environmental Expenditure Cleaner Technology Manufacturing - Wastewater Manageme
+- EnvExp_CT_D_A: Environmental Expenditure Cleaner Technology Electricity, Gas, Steam, AC - Ambie
+- EnvExp_CT_D_O: Environmental Expenditure Cleaner Technology Electricity, Gas, Steam, AC - Other
+- EnvExp_CT_D_WM: Environmental Expenditure Cleaner Technology Electricity, Gas, Steam, AC - Waste
+- EnvExp_CT_D_WW: Environmental Expenditure Cleaner Technology Electricity, Gas, Steam, AC - Waste
+- EnvExp_PC_B_A: Environmental Expenditure Pollution Control Mining - Ambient Air
+- EnvExp_PC_B_O: Environmental Expenditure Pollution Control Mining - Other
+- EnvExp_PC_B_WM: Environmental Expenditure Pollution Control Mining - Waste Management
+- EnvExp_PC_B_WW: Environmental Expenditure Pollution Control Mining - Wastewater Management
+- EnvExp_PC_C_A: Environmental Expenditure Pollution Control Manufacturing - Ambient Air
+- EnvExp_PC_C_O: Environmental Expenditure Pollution Control Manufacturing - Other
+- EnvExp_PC_C_WM: Environmental Expenditure Pollution Control Manufacturing - Waste Management
+- EnvExp_PC_C_WW: Environmental Expenditure Pollution Control Manufacturing - Wastewater Managemen
+- EnvExp_PC_D_A: Environmental Expenditure Pollution Control Electricity, Gas, Steam, AC - Ambien
+- EnvExp_PC_D_O: Environmental Expenditure Pollution Control Electricity, Gas, Steam, AC - Other
+- EnvExp_PC_D_WM: Environmental Expenditure Pollution Control Electricity, Gas, Steam, AC - Waste
+- EnvExp_PC_D_WW: Environmental Expenditure Pollution Control Electricity, Gas, Steam, AC - Wastew
+- EnvTax_TOT_HH_NRES_ENV: Total Enviornmental Taxes (Including Households and Non-residents)
+- EnvTax_TOT_HH_NRES_NRG: Total Energy Taxes (Including Households and Non-residents)
+- EnvTax_TOT_HH_NRES_POL: Total Pollution Taxes (Including Households and Non-residents)
+- EnvTax_TOT_HH_NRES_RES: Total Resource Taxes (Including Households and Non-residents)
+- EnvTax_TOT_HH_NRES_TRA: Total Transport Taxes (Including Households and Non-residents)
+- EnvTax_TOT_ENV: Total Enviornmental Taxes (economic activities only)
+- EnvTax_TOT_NRG: Total Energy Taxes (economic activities only)
+- EnvTax_TOT_POL: Total Pollution Taxes (economic activities only)
+- EnvTax_TOT_RES: Total Resource Taxes (economic activities only)
+- EnvTax_TOT_TRA: Total Transport Taxes (economic activities only)
+- EnvTax_A_ENV: Agriculture, Forestry & Fishing Total Enviornmental Taxes
+- EnvTax_A_NRG: Agriculture, Forestry & Fishing Energy Taxes
+- EnvTax_A_POL: Agriculture, Forestry & Fishing Pollution Taxes
+- EnvTax_A_RES: Agriculture, Forestry & Fishing Resource Taxes
+- EnvTax_A_TRA: Agriculture, Forestry & Fishing Transport Taxes
+- EnvTax_B_ENV: Mining & Quarrying Total Enviornmental Taxes
+- EnvTax_B_NRG: Mining & Quarrying Energy Taxes
+- EnvTax_B_POL: Mining & Quarrying Pollution Taxes
+- EnvTax_B_RES: Mining & Quarrying Resource Taxes
+- EnvTax_B_TRA: Mining & Quarrying Transport Taxes
+- EnvTax_C_ENV: Manufacturing Total Enviornmental Taxes
+- EnvTax_C_NRG: Manufacturing Energy Taxes
+- EnvTax_C_POL: Manufacturing Pollution Taxes
+- EnvTax_C_RES: Manufacturing Resource Taxes
+- EnvTax_C_TRA: Manufacturing Transport Taxes
+- EnvTax_D_ENV: Electricity, Gas, Steam & AC Supply Total Enviornmental Taxes
+- EnvTax_D_NRG: Electricity, Gas, Steam & AC Supply Energy Taxes
+- EnvTax_D_POL: Electricity, Gas, Steam & AC Supply Pollution Taxes
+- EnvTax_D_RES: Electricity, Gas, Steam & AC Supply Resource Taxes
+- EnvTax_D_TRA: Electricity, Gas, Steam & AC Supply Transport Taxes
+- EnvTax_E_ENV: Water Supply, Sewerage, Waste Management Total Enviornmental Taxes
+- EnvTax_E_NRG: Water Supply, Sewerage, Waste Management Energy Taxes
+- EnvTax_E_POL: Water Supply, Sewerage, Waste Management Pollution Taxes
+- EnvTax_E_RES: Water Supply, Sewerage, Waste Management Resource Taxes
+- EnvTax_E_TRA: Water Supply, Sewerage, Waste Management Transport Taxes
+- EnvTax_F_ENV: Construction Total Enviornmental Taxes
+- EnvTax_F_NRG: Construction Energy Taxes
+- EnvTax_F_POL: Construction Pollution Taxes
+- EnvTax_F_RES: Construction Resource Taxes
+- EnvTax_F_TRA: Construction Transport Taxes
+- EnvTax_G_ENV: Wholesale/Retail Trade, Mechanic Total Enviornmental Taxes
+- EnvTax_G_NRG: Wholesale/Retail Trade, Mechanic Energy Taxes
+- EnvTax_G_POL: Wholesale/Retail Trade, Mechanic Pollution Taxes
+- EnvTax_G_RES: Wholesale/Retail Trade, Mechanic Resource Taxes
+- EnvTax_G_TRA: Wholesale/Retail Trade, Mechanic Transport Taxes
+- EnvTax_H_ENV: Transportation & Storage Total Enviornmental Taxes
+- EnvTax_H_NRG: Transportation & Storag Energy Taxes
+- EnvTax_H_POL: Transportation & Storag Pollution Taxes
+- EnvTax_H_RES: Transportation & Storag Resource Taxes
+- EnvTax_H_TRA: Transportation & Storag Transport Taxes
+- EnvTax_I_ENV: Accomodation & Food Services Total Enviornmental Taxes
+- EnvTax_I_NRG: Accomodation & Food Services Energy Taxes
+- EnvTax_I_POL: Accomodation & Food Services Pollution Taxes
+- EnvTax_I_RES: Accomodation & Food Services Resource Taxes
+- EnvTax_I_TRA: Accomodation & Food Services Transport Taxes
+- EnvTax_L_ENV: Real Estate Activities Total Enviornmental Taxes
+- EnvTax_L_NRG: Real Estate Activities Energy Taxes
+- EnvTax_L_POL: Real Estate Activities Pollution Taxes
+- EnvTax_L_RES: Real Estate Activities Resource Taxes
+- EnvTax_L_TRA: Real Estate Activities Transport Taxes
+- EnvTax_O_ENV: Public Administration, Defence, Social Services Total Enviornmental Taxes
+- EnvTax_O_NRG: Public Administration, Defence, Social Services  Energy Taxes
+- EnvTax_O_POL: Public Administration, Defence, Social Services  Pollution Taxes
+- EnvTax_O_RES: Public Administration, Defence, Social Services  Resource Taxes
+- EnvTax_O_TRA: Public Administration, Defence, Social Services  Transport Taxes
+- EnvTax_P_ENV: Education Total Enviornmental Taxes
+- EnvTax_P_NRG: Education Energy Taxes
+- EnvTax_P_POL: Education Pollution Taxes
+- EnvTax_P_RES: Education Resource Taxes
+- EnvTax_P_TRA: Education Transport Taxes
+- EnvTax_T_ENV: Households as Emplpoyers Total Enviornmental Taxes
+- EnvTax_T_NRG: Households as Emplpoyers Energy Taxes
+- EnvTax_T_POL: Households as Emplpoyers Pollution Taxes
+- EnvTax_T_RES: Households as Emplpoyers Resource Taxes
+- EnvTax_T_TRA: Households as Emplpoyers Transport Taxes
+- EnvTax_U_ENV: Extraterritorial Organizations Total Enviornmental Taxes
+- EnvTax_U_NRG: Extraterritorial Organizations Energy Taxes
+- EnvTax_U_POL: Extraterritorial Organizations Pollution Taxes
+- EnvTax_U_RES: Extraterritorial Organizations Resource Taxes
+- EnvTax_U_TRA: Extraterritorial Organizations Transport Taxes
+- EnvTax_HH_ENV: Household Total Enviornmental Taxes
+- EnvTax_HH_NRG: Household Energy Taxes
+- EnvTax_HH_POL: Household Pollution Taxes
+- EnvTax_HH_RES: Household Resource Taxes
+- EnvTax_HH_TRA: Household Transport Taxes
+- EnvTax_NRES_ENV: Non-Resident Total Enviornmental Taxes
+- EnvTax_NRES_NRG: Non-Resident Energy Taxes
+- EnvTax_NRES_POL: Non-Resident Pollution Taxes
+- EnvTax_NRES_RES: Non-Resident Resource Taxes
+- EnvTax_NRES_TRA: Non-Resident Transport Taxes
+- Circ_Inv: Private Investment Related to Circular Economy Sectors (million Euro)
+- Circ_Invpct: Private Investment Related to Circular Economy Sectors (% GDP)
+- Circ_Emp: Employment Related to Circular Economy Sectors (Count)
+- Circ_Emppct: Employment Related to Circular Economy Sectors (% Total Employment)
+- Circ_VA: Gross Value Added Related to Circular Economy Sectors (million Euro)
+- Circ_VApct: Gross Value Added Related to Circular Economy Sectors (% GDP)
+- MunWaste: Generation of municipal waste (kg/per capita)
+- MunWasteGDP: Generation of municipal waste (kg/per 1000 Euro)
+- MunWasteCon: Generation of municipal waste (% Domestic Material Consumption)
+- RecycleMunWaste: Recycling rate of municipal waste (%)
+- RecyclePackageTotal: Recycling rate of Total packaging waste (%)
+- RecyclePackageGlass: Recycling rate of Glass packaging waste (%)
+- RecyclePackageMetallic: Recycling rate of Metallic packaging waste (%)
+- RecyclePackagePaper: Recycling rate of Paper packaging waste (%)
+- RecyclePackagePlastic: Recycling rate of Plastic packaging waste (%)
+- RecyclePackageWood: Recycling rate of Wood packaging waste (%)
+- RecycleEWaste: Recycling rate of e-waste waste (%)
+- Biowaste: Recycling of biowaste (kg/per capita)
+- RecycleDemolition: Recovery rate of construction and demolition waste (%)
+- Circ_MatUse: Circular material use rate (% material back into economy)
+- Circ_Patent: Patents related to recycling and secondary raw materials
+- RecCapacity: Recovery Capacity (ton/yr) for Recycling, Energy Recovery, Backfilling
+- RecFacility: Recovery facilities for Recycling, Energy Recovery, Backfilling
+- DispI_C: Disposal - Incineration (Capacity tonnes/yr)
+- DispI_F: Disposal - Incineration (Facility number)
+- DispL_C: Disposal - Landfill (Capacity tonnes/yr)
+- DispL_F: Disposal - Landfill (Facility number)
+- RecovB_C: Recovery - Backfilling (Capacity tonnes/yr)
+- RecovE_C: Recovery - Energy Recovery (Capacity tonnes/yr)
+- RecovR_C: Recovery - Recycling (Capacity tonnes/yr)
+- RecovB_F: Recovery - Backfilling (Facility number)
+- RecovE_F: Recovery - Energy Recovery (Facility number)
+- RecovR_F: Recovery - Recycling (Facility number)
+- CircInputTurn: No description recorded in the Stata file.
+- CircInputEmp: No description recorded in the Stata file.
+- CircModelTurn: Circular Economy Business Model Turnover (000s Euros)
+- CircModelEmp: Circular Economy Business Model Employment (Number Employed)
+- CircMatTurn: Circular Economy Material Provider Turnover (million Euro)
+- CircMatEmp: Circular Economy Material Provider Employment (Number Employed)
+- CircTechTurn: Circular Economy Technology Provider Turnover (million Euro)
+- CircTechEmp: Circular Economy Technology Provider Employment (Number Employed)
+- AgriFactorIncome: Agricultural factor income per annual work unit (AWU) (Euro per AWU)
+- AgriRD: Government support to agricultural research and development (Million Euro)
+- OrganicFarm: Area under organic farming (% Agricultural Acreage)
+- PesticidesRisk: Harmonised risk indicator for pesticides (HRI1) (Index, Average 2015-2017 = 100)
+- AgriAmmoniaKgH: Ammonia emissions from agriculture (kg/hectare)
+- AgriAmmoniaT: Ammonia emissions from agriculture (tonnes)
+- PreventDeath: Standardised preventable and treatable mortality (Standardized Rate)
+- HLY_T: Healthy life years at birth (Total)
+- HLY_F: Healthy life years at birth (Female)
+- HLY_M: Healthy life years at birth (Male)
+- SubjHealth_T: Share of people with good or very good perceived health (Total)
+- SubjHealth_F: Share of people with good or very good perceived health (Female)
+- SubjHealth_M: Share of people with good or very good perceived health (Male)
+- WorkDeath_T: Total killed in accidents at work (per 100,000 employed)
+- WorkDeath_F: Females killed in accidents at work (per 100,000 employed)
+- WorkDeath_M: Males killed in accidents at work (per 100,000 employed)
+- NoClean_Tot: Population without a bath, shower, indoor flushing toilet (% Total)
+- NoClean_A60: Population without a bath, shower, indoor flushing toilet (% Above 60% Median Eq
+- NoClean_B60: Population without a bath, shower, indoor flushing toilet (% Below 60% Median Eq
+- WaterExploit: Water exploitation index (% Freshwater used )
+- WaterQual: Biochemical oxygen demand in rivers (<1 = low pollution, >2 = high pollution)
+- EnergyUsePrimPC: Primary energy consumption (Tonnes of oil equivalent (TOE) per capita)
+- EnergyUsePrimT: Primary energy consumption (Tonnes of oil equivalent (TOE) million)
+- EnergyUseFinPC: Final energy consumption (Tonnes of oil equivalent (TOE) per capita)
+- EnergyUseFinT: Final energy consumption (Tonnes of oil equivalent (TOE) million)
+- HHEnergy: Electricity and heat used per household (Kg of oil equivalent (KGOE))
+- EnergyProductivity: Purchasing power standard (PPS) of economic output per Kg of oil equivalent (KGO
+- Renewable_Total: Renewable energy in gross total final energy consumption (%)
+- Renewable_Electricity: Renewable energy in gross electricity energy consumption (%)
+- Renewable_HeatCool: Renewable energy in gross heating and cooling energy consumption (%)
+- Renewable_Transport: Renewable energy in gross transport energy consumption (%)
+- EnergyDep_Tot: Total Energy needs met by imports (%)
+- EnergyDep_FF: Solid Fossil Fuel energy needs met by imports (%)
+- EnergyDep_NatGas: Natural Gas energy needs met by imports (%)
+- EnergyDep_Oil: Oil and Petroleum products (excluding biofules) energy needs met by imports (%)
+- NoHeat_Tot: Population unable to keep home adequately home (% Total)
+- NoHeat_A60: Population unable to keep home adequately home (% Above 60% Median Equivalized I
+- NoHeat_B60: Population unable to keep home adequately home (% Below 60% Median Equivalized I
+- ProductivityA: Resource productivity (Index, 2000 = 100)
+- ProductivityB: Resource productivity (Euro (Chain-Linked volumes, 2015) per Kg DMC
+- ProductivityC: Resource productivity (PPS per Kg DMC)
+- DMC: Domestic material consumption (thousand tonnes)
+- BusTrain: Share of Bus and Train use in total passenger transportation (%)
+- Bus: Share of Bus use in total passenger transportation (%)
+- Train: Share of Train use in total passenger transportation (%)
+- PolIntensityA: Manufacturing PM10 emission intensity (PM10 emissions / Gross Value Added)
+- PolIntensityB: Manufacturing PM2.5 emission intensity (PM2.5 emissions / Gross Value Added)
+- CarEmission: Average CO2 emissions per km by new passenger cars
+- CarZero: Zero emission vehicles in newly registered passenger cars (%)
+- TotVehicles_N: Number of Total vehicles
+- Cars_N: Number of passenger cars
+- Cars_P: Passenger cars per 1000 inhabitants
+- HSInternetLSA: Share of low-settled areas with fixed very high capacity network (VHCN) connecti
+- HSInternet: Share of households with fixed very high capacity network (VHCN) connection
+- AirPollutionA: PM10 emission (population weighted annual mean concentration)
+- AirPollutionB: PM2.5 emission (population weighted annual mean concentration)
+- Overcrowding_Tot: Overcrowding rate(% Total)
+- Overcrowding_A60: Overcrowding rate (% Above 60% Median Equivalized Income)
+- Overcrowding_B60: Overcrowding rate (% Below 60% Median Equivalized Income)
+- Recycling: Recycling rate of Municipal Waste (%)
+- GreenInfra: No description recorded in the Stata file.
+- RGEP: No description recorded in the Stata file.
+- RGEP_Econ: RGEP Economic sphere (Index of green products/service offered, green patents)
+- RGEP_Econosphere: RGEP Econosphere Sphere (Index of GDP per CO2-unit and GVA per energy unit)
+- RGEP_Env: RGEP Environment Sphere (Index of environmental/natural assets and emission of a
+- RGEP_Soc: RGEP Social Sphere (Index of life expectance and exposure to air pollution (O3,
+- RGEP_Ter: RGEP Territorial Sphere (Index of renewable energy production and land take per
+- GVAEnvA: GVA from enviornmental goods and services (Million Eur, chain-linked volume 2010
+- GVAEnvB: GVA from enviornmental goods and services (% GDP)
+- GHG_Tot: Total Greenhouse Gas Emissions (000s tonnes)
+- GHG_Agr: Agricultural Greenhouse Gas Emissions (000s tonnes)
+- GHG_Ene: Energy Greenhouse Gas  Emissions (000s tonnes)
+- GHG_Ind: Industrial Greenhouse Gas Emissions (000s tonnes)
+- GHG_Indirect: Indirect Greenhouse Gas Emissions (000s tonnes)
+- GHG_Land: Land Change Greenhouse Gas Emissions (000s tonnes)
+- GHG_Oth: Other Greenhouse Gas Emissions (000s tonnes)
+- GHG_Was: Waste Management Greenhouse Gas Emissions (000s tonnes)
+- Emissions: Greenhouse Gas Emmissions (Tonnes/per capita)
+- LandProtect: (mean) LandProtect
+- LCA_p: Artificial Land Cover (%)
+- LCB_p: Cropland Land Cover (%)
+- LCC_p: Woodland Land Cover (%)
+- LCD_p: Shurbland Land Cover (%)
+- LCE_p: Grassland Land Cover (%)
+- LCF_p: Bareland Land Cover (%)
+- LCG_p: Water Land Cover (%)
+- LCH_p: Wetland Land Cover (%)
+- LCA: Artificial Land Cover (km2)
+- LCB: Cropland Land Cover (km2)
+- LCC: Woodland Land Cover (km2)
+- LCD: Shurbland Land Cover (km2)
+- LCE: Grassland Land Cover (km2)
+- LCF: Bareland Land Cover (km2)
+- LCG: Water Land Cover (km2)
+- LCH: Wetland Land Cover (km2)
+- LU_p: Total Land Use (%)
+- LUA_p: Agricultural Land Use (%)
+- LUB_p: Forestry Land Use (%)
+- LUC_p: Fishing Land Use (%)
+- LUD_p: Heavy Environmental Impact Land Use (%)
+- LUD1_p: Mining Land Use (%)
+- LUD2_p: Energy Production Land Use (%)
+- LUD3_p: Industry/Manufacturing Production Land Use (%)
+- LUD4_p: Water/Waste Treatment Land Use (%)
+- LUD5_p: Construction Land Use (%)
+- LUE_p: Services/Residential Land Use (%)
+- LUE1_p: Commercial Land Use (%)
+- LUE2_p: Community Services Land Use (%)
+- LUE3_p: Arts/Recreation Land Use (%)
+- LUE4_p: Residential Land Use (%)
+- LUE5_p: Nature Reserves Land Use (%)
+- LUF_p: Unused/Abandoned Land Use (%)
+- LUG_p: Other Primary Sector Land Use (%)
+- LU: Total Land Use (km2)
+- LUA: Agricultural Land Use (km2)
+- LUB: Forestry Land Use (km2)
+- LUC: Fishing Land Use (km2)
+- LUD: Heavy Environmental Impact Land Use (km2)
+- LUD1: Mining Land Use (km2)
+- LUD2: Energy Production Land Use (km2)
+- LUD3: Industry/Manufacturing Land Use (km2)
+- LUD4: Water/Waste Treatment Production Land Use (km2)
+- LUD5: Construction Land Use (km2)
+- LUE: Services/Residential Land Use (km2)
+- LUE1: Commercial Land Use (km2)
+- LUE2: Community Services Land Use (km2)
+- LUE3: Arts/Recreation Land Use (km2)
+- LUE4: Residential Land Use (km2)
+- LUE5: Nature Reserves Land Use (km2)
+- LUF: Unused/Abandoned Land Use (km2)
+- LUG: Other Primary Sector Land Use (km2)
+- CDD: Cooling Degree Days (∑ Average Daily temp - 21) if temp ≥21
+- HDD: Heating Degree Days (∑ 18-Average Daily temp) if temp ≤18
+- FPP_Crop: Cropland Footprint
+- FPP_Grazing: Grazing Footprint
+- FPP_Forest: Forest Product Footprint
+- FPP_Carbon: Carbon Footprint
+- FPP_Fish: Fish Footprint
+- FPP_Land: Built up land
+- EcoFP_Prod: Total Ecological Footprint (Production)
+- FPC_Crop: Cropland Footprint
+- FPC_Grazing: Grazing Footprint
+- FPC_Forest: Forest Product Footprint
+- FPC_Fish: Carbon Footprint
+- FPC_Land: Fish Footprint
+- FPC_Carbon: Built up land
+- EcoFP_Cons: Total Ecological Footprint (Consumption)
+- Bio_Crop: Cropland
+- Bio_Grazing: Grazing land
+- Bio_Forest: Forest land
+- Bio_Fishing: Fishing ground
+- Bio_Land: Built up land
+- Biocapacity: Total biocapacity
+- EcoDef: Ecological Deficit or Reserve (EcoFP_Cons-Biocapacity)
+- GHG: Average Annual GHG Substance CH4 (Tons)
+- GHG_km2: Average Annual GHG Substance CH4 (Tons/KM2)
+- pm25: Average Annual PM2.5 (Tons)
+- pm25_km2: Average Annual PM2.5 (Tons/KM2)
+- HHCF: Household Carbon Footprint (kgCO2e/cap)
+- Forms_Comp: Use internet to submit competed forms in last 12 months (% individuals)
+- Pub_Comp: Use internet to interact with public authorities in last 12 months (% individual
+- GF01: Gov Exp General Public Services (% GDP)
+- GF0101: Gov Exp Executive, Legislative, Fiscal and External Affairs
+- GF0102: Gov Exp Foreign Economic Aid
+- GF0103: Gov Exp General Services
+- GF0104: Gov Exp Basic Research
+- GF0105: Gov Exp R&D General Public Services
+- GF0106: Gov Exp General Public Services n.e.c.
+- GF0107: Gov Exp Public Debt Transactions
+- GF0108: Gov Exp Transfers between levels of government
+- GF03: Gov Exp Public Order and Safety (%GDP)
+- GF0301: Gov Exp Police Service
+- GF0302: Gov Exp Fire-Protection Service
+- GF0303: Gov Exp Law Courts
+- GF0304: Gov Exp Prisons
+- GF0305: Gov Exp R&D Public Order and Safety
+- GF0306: Gov Exp Public Order and Safety n.e.c.
+- GF02: Gov Exp Defence (%GDP)
+- GF0201: Gov Exp Military Defence
+- GF0202: Gov Exp Civil Defence
+- GF0203: Gov Exp Foreign Military Aid
+- GF0204: Gov Exp R&D Defence
+- GF0205: Gov Exp Defence n.e.c.
+- GF08: Gov Exp Recreation, Culture and Religion (% GDP)
+- GF0801: Gov Exp Recreation and Sporting Services
+- GF0802: Gov Exp Cultural Services
+- GF0803: Gov Exp Broadcasting and Publishing Services
+- GF0804: Gov Exp Religious and Other Community Services
+- GF0805: Gov Exp R&D Recreation, Culture and Religion
+- GF0806: Gov Exp Recreation, Culture and Religion n.e.c.
+- Votes: Number of valid votes cast in the region
+- Voters: No description recorded in the Stata file.
+- Participation: Electoral participation rate (votes/registered voters)
+- PolRegime: 0 = Closed Autocracy, 1 = Electoral Autocracy, 2 = Electoral Democracy, 3 = Libe
+- Trust: Most people can be trusted (% Agree)
+- tot_core: Democracy Index
+- dec_: Procedure of Decisions
+- int_: Regulation of Intermediate Sphere
+- comm_: Public Communication
+- rights_: Guarantee of Rights
+- rule_: Rules Settlement & Implementation
+- dec_free: Are political offices filled by free and competitive elections?
+- dec_eq: Do all citizens have equal voting rights?
+- dec_cont: Are elections supervised by an autonomous election management body?
+- int_free: Can parties and civil society organizations form and act freely?
+- int_eq: Do all relevant interests of the society have the same opportunities to organize
+- int_cont: Do political parties and civic organizations oversight the government and politi
+- comm_free: Are the freedom of expression and press freedom in place?
+- comm_eq: Do have all relevant interests and citizens have the same opportunity to access
+- comm_cont: Does the media criticize the political representatives and government activity?
+- rights_free: Is there an independent judiciary and the rule of law?
+- rights_eq: Do all citizens have the same access to justice and enjoy equality before the la
+- rights_cont: Do governmental organizations respect legal norms and comply with judicial decis
+- rule_free: Is the rule settlement and implementation realized by an effective and inde- pen
+- rule_eq: Do legislature, executive as well as the administration treat all citizens equal
+- rule_cont: Is government controlled by the legislature (or opposition) and administration?
+- tot_context: Democracy Index - Context
+- Elect_Vio: No description recorded in the Stata file.
+- EduEqual: To what extent is high quality basic education guaranteed to all (0 = Unequal -
+- Media_corrupt: Occurance of media bribes (0 = always - 4 = never)
+- Judicial_corrupt: Occurance of judicial bribes (0 = always - 4 = never)
+- Legisl_Corrupt: No description recorded in the Stata file.
+- Exec_bribe: Occurance of judicial bribes (0 = always - 4 = never)
+- Exec_embez: Occurance of executive embezzlement (0 = constant - 4 = Never)
+- Pub_bribe: Occurance of public sector employees granting favors in exchange for bribes? (0
+- Pub_embez: Occurance of executive embezzlement (0 = constant - 4 = Never)
+- Crimes: Total crimes recorded by police
+- AutoTheft: Thefts of a motorized land vehicle recorded by police
+- Burglary: Burglary of private residential premises recorded by police
+- Homicide: Intentional homicides recorded by police
+- Robbery: Robberies recorded by police
+- CPI: Corruption Perceptions Index (0 = High, 100 = Low)
+- Bribery: Bribary Rates for public services (%)
+- EQI: EQI Index
+- EQI_Qual: Quality pillar, country centered and z-score standardized
+- EQI_Impart: Impartiality pillar, country centered and z-score standardized
+- EQI_Corrupt: Corruption pillar, country centered and z-score standardized
+- EQI_CorruptPer: Corruption perceptions index (corruption sub-pillar) z-score stand. (2017 and 20
+- EQI_CorruptExp: Corruption experiences index (corruption sub-pillar) z-score stand. (2017 and 20
+- Pop_TTot: Total Population
+- Pop_FTot: Total Female Population
+- Pop_MTot: Total Male Population
+- Pop_TU5: Total Population Under 5
+- Pop_FU5: Total Female Population Under 5
+- Pop_MU5: Total Male Population Under 5
+- Pop_T5_9: Total Population 5-9
+- Pop_F5_9: Total Female Population 5-9
+- Pop_M5_9: Total Male Population 5-9
+- Pop_T10_14: Total Population 10-14
+- Pop_F10_14: Total Female Population 10-14
+- Pop_M10_14: Total Male Population 10-14
+- Pop_T15_19: Total Population 15-19
+- Pop_F15_19: Total Female Population 15-19
+- Pop_M15_19: Total Male Population 15-19
+- Pop_T20_24: Total Population 20-24
+- Pop_F20_24: Total Female Population 20-24
+- Pop_M20_24: Total Male Population 20-24
+- Pop_T25_29: Total Population 25-29
+- Pop_F25_29: Total Female Population 25-29
+- Pop_M25_29: Total Male Population 25-29
+- Pop_T30_34: Total Population 30-34
+- Pop_F30_34: Total Female Population 30-34
+- Pop_M30_34: Total Male Population 30-34
+- Pop_T35_39: Total Population 35-39
+- Pop_F35_39: Total Female Population 35-39
+- Pop_M35_39: Total Male Population 35-39
+- Pop_T40_44: Total Population 40-44
+- Pop_F40_44: Total Female Population 40-44
+- Pop_M40_44: Total Male Population 40-44
+- Pop_T45_49: Total Population 45-49
+- Pop_F45_49: Total Female Population 45-49
+- Pop_M45_49: Total Male Population 45-49
+- Pop_T50_54: Total Population 50-54
+- Pop_F50_54: Total Female Population 50-54
+- Pop_M50_54: Total Male Population 50-54
+- Pop_T55_59: Total Population 55-59
+- Pop_F55_59: Total Female Population 55-59
+- Pop_M55_59: Total Male Population 55-59
+- Pop_T60_64: Total Population 60-64
+- Pop_F60_64: Total Female Population 60-64
+- Pop_M60_64: Total Male Population 60-64
+- Pop_T65_69: Total Population 65-69
+- Pop_F65_69: Total Female Population 65-69
+- Pop_M65_69: Total Male Population 65-69
+- Pop_T70_74: Total Population 70-74
+- Pop_F70_74: Total Female Population 70-74
+- Pop_M70_74: Total Male Population 70-74
+- Pop_T75_79: Total Population 75-79
+- Pop_F75_79: Total Female Population 75-79
+- Pop_M75_79: Total Male Population 75-79
+- Pop_T80_84: Total Population 80-84
+- Pop_F80_84: Total Female Population 80-84
+- Pop_M80_84: Total Male Population 80-84
+- Pop_T85U: Total Population Over 85
+- Pop_F85U: Total Female Population Over 85
+- Pop_M85U: Total Male Population Over 85
+- PopDensity: Population Density (Pop/km2)
+- PopChange: PopChange z_
+- PopChangeRT: PopChangeRT z_
+- NetMigrant: NetMigrant z_
+- NetMigrantRT: NetMigrantRT z_
+- NatPopChange: NatPopChange z_
+- NatPopChangeRT: NatPopChangeRT z_
+- Births: Births z_
+- BirthRT: BirthRT z_
+- Deaths: Deaths z_
+- DeathRT: DeathRT z_
+- FertTot: Total Fertility Rate
+- FertU14: Total Fertility Rate Under 14 year
+- Fert15_19: Total Fertility Rate 15-19 years
+- Fert20_24: Total Fertility Rate 20-24 years
+- Fert25_29: Total Fertility Rate 25-29 years
+- Fert30_34: Total Fertility Rate 30-34 years
+- Fert35_39: Total Fertility Rate 35-39 years
+- Fert40_44: Total Fertility Rate 40-44 years
+- Fert45_49: Total Fertility Rate 45-49 years
+- Fert50U: Total Fertility Rate Over 50 years
+- LifeExpT: Life Expectancy at birth
+- LifeExpF: Female Life Expectancy at birth
+- LifeExpM: Male Life Expectancy at birth
+- LifeExp_Gend: Female - Male Life Expectancy
+- InfMort: Infant Mortality (Under-1 deaths/1000 births)
+- PrimT: Percentage of Total Population with Primary Education
+- SecT: Percentage of Total Population with Secondary Education
+- TertT: Percentage of Total Population with Tetiary Education
+- PrimF: Percentage of Female Population with Primary Education
+- SecF: Percentage of Female Population with Secondary Education
+- TertF: Percentage of Female Population with Tetiary Education
+- PrimM: Percentage of Male Population with Primary Education
+- SecM: Percentage of Male Population with Secondary Education
+- TertM: Percentage of Male Population with Tetiary Education
+- Lack_Math: Underachievement in math (% 15 year olds failing level 2 PISA)
+- Lack_Read: Underachievement in reading (% 15 year olds failing level 2 PISA)
+- Lack_Science: Underachievement in science (% 15 year olds failing level 2 PISA)
+- NoComp: Individuals who have never used a computer (% individuals)
+- HHcomp: Households with access to the internet at home (% households)
+- DigH_Total: High digital skills (% Individals)
+- DigB_Total: Basic digital skills (% Individals)
+- DigL_Total: Low digital skills (% Individals)
+- DigN_Total: No digital skills (% Individals)
+- DigNA_Total: No computer use in last 3 months (% Individals)
+- DigH_Emp: High digital skills (% Employed)
+- DigB_Emp: Basic digital skills (% Employed)
+- DigL_Emp: Low digital skills (% Employed)
+- DigN_Emp: No digital skills (% Employed)
+- DigNA_Emp: No computer use in last 3 months (% Employed)
+- DigH_Unemp: High digital skills (% Unemployed)
+- DigB_Unemp: Basic digital skills (% Unemployed)
+- DigL_Unemp: Low digital skills (% Unemployed)
+- DigN_Unemp: No digital skills (% Unemployed)
+- DigNA_Unemp: No computer use in last 3 months (% Unemployed)
+- DigH_Urb: High digital skills (% Urban)
+- DigB_Urb: Basic digital skills (% Urban)
+- DigL_Urb: Low digital skills (% Urban)
+- DigN_Urb: No digital skills (% Urban)
+- DigNA_Urb: No computer use in last 3 months (% Urban)
+- DigH_Sub: High digital skills (% Suburban)
+- DigB_Sub: Basic digital skills (% Suburban)
+- DigL_Sub: Low digital skills (% Suburban)
+- DigN_Sub: No digital skills (% Suburban)
+- DigNA_Sub: No computer use in last 3 months (% Suburban)
+- DigH_Rur: High digital skills (% Rural)
+- DigB_Rur: Basic digital skills (% Rural)
+- DigL_Rur: Low digital skills (% Rural)
+- DigN_Rur: No digital skills (% Rural)
+- DigNA_Rur: No computer use in last 3 months (% Rural)
+- DigH_Prim: High digital skills (% Primary Educated)
+- DigB_Prim: Basic digital skills (% Primary Educated)
+- DigL_Prim: Low digital skills (% Primary Educated)
+- DigN_Prim: No digital skills (% Primary Educated)
+- DigNA_Prim: No computer use in last 3 months (% Primary Educated)
+- DigH_Sec: High digital skills (% Secondary Educated)
+- DigB_Sec: Basic digital skills (% Secondary Educated)
+- DigL_Sec: Low digital skills (% Secondary Educated)
+- DigN_Sec: No digital skills (% Secondary Educated)
+- DigNA_Sec: No computer use in last 3 months (% Secondary Educated)
+- DigH_Tert: High digital skills (% Tertiary Educated)
+- DigB_Tert: Basic digital skills (% Tertiary Educated)
+- DigL_Tert: Low digital skills (% Tertiary Educated)
+- DigN_Tert: No digital skills (% Tertiary Educated)
+- DigNA_Tert: No computer use in last 3 months (% Tertiary Educated)
+- DigH_Inc1: High digital skills (% HH Income First Quartile)
+- DigB_Inc1: Basic digital skills (% HH Income First Quartile)
+- DigL_Inc1: Low digital skills (% HH Income First Quartile)
+- DigN_Inc1: No digital skills (% HH Income First Quartile)
+- DigNA_Inc1: No computer use in last 3 months (% HH Income First Quartile)
+- DigH_Inc2: High digital skills (% HH Income Second Quartile)
+- DigB_Inc2: Basic digital skills (% HH Income Second Quartile)
+- DigL_Inc2: Low digital skills (% HH Income Second Quartile)
+- DigN_Inc2: No digital skills (% HH Income Second Quartile)
+- DigNA_Inc2: No computer use in last 3 months (% HH Income Second Quartile)
+- DigH_Inc3: High digital skills (% HH Income Third Quartile)
+- DigB_Inc3: Basic digital skills (% HH Income Third Quartile)
+- DigL_Inc3: Low digital skills (% HH Income Third Quartile)
+- DigN_Inc3: No digital skills (% HH Income Third Quartile)
+- DigNA_Inc3: No computer use in last 3 months (% HH Income Third Quartile)
+- DigH_Inc4: High digital skills (% HH Income Fourth Quartile)
+- DigB_Inc4: Basic digital skills (% HH Income Fourth Quartile)
+- DigL_Inc4: Low digital skills (% HH Income Fourth Quartile)
+- DigN_Inc4: No digital skills (% HH Income Fourth Quartile)
+- DigNA_Inc4: No computer use in last 3 months (% HH Income Fourth Quartile)
+- Emp_2064_F: Female Employment 20-64 (Thousands)
+- Emp_2064_M: Male Employment 20-64 (Thousands)
+- Emp_2064_T: Total Employment 20-64 (Thousands)
+- Emp_TTot: Total Employment (Thousands)
+- Emp_FTot: Female Employment (Thousands)
+- Emp_MTot: Male Employment (Thousands)
+- Emp_TAgr: Total Employment Agriculture, Forestry, Fishing; Mining (Thousands)
+- Emp_FAgr: Female Employment Agriculture, Forestry, Fishing; Mining (Thousands)
+- Emp_MAgr: Male Employment Agriculture, Forestry, Fishing; Mining (Thousands)
+- Emp_TMan: Total Employment Manufacturing (Thousands)
+- Emp_FMan: Female Employment Manufacturing (Thousands)
+- Emp_MMan: Male Employment Manufacturing (Thousands)
+- Emp_TUtil: Total Employment Electricity, Gas, AC; Water; Construction (Thousands)
+- Emp_FUtil: Female Employment Electricity, Gas, AC; Water; Construction (Thousands)
+- Emp_MUtil: Male Employment Electricity, Gas, AC; Water; Construction (Thousands)
+- Emp_TServ: Total Employment Services (Thousands)
+- Emp_FServ: Female Employment Services (Thousands)
+- Emp_MServ: Male Employment Services (Thousands)
+- Emp_THT: Total Employment High-Technology Sectors (Thousands)
+- Emp_FHT: Female Employment High-Technology Sectors (Thousands)
+- Emp_MHT: Male Employment High-Technology Sectors (Thousands)
+- Emp_THK: Total Employment Knowledge-Intensive Sectors (Thousands)
+- Emp_FHK: Female Employment Knowledge-Intensive Sectors (Thousands)
+- Emp_MHK: Male Employment Knowledge-Intensive Sectors (Thousands)
+- Emp_TLK: Total Employment Low-Knowledge-Intensive Sectors (Thousands)
+- Emp_FLK: Female Employment Low-Knowledge-Intensive Sectors (Thousands)
+- Emp_MLK: Male Employment Low-Knowledge-Intensive Sectors (Thousands)
+- Emp_TLTManu: Total Employment Low-Technology Manufacturing (Thousands
+- Emp_FLTManu: Female Employment Low-Technology Manufacturing (Thousands)
+- Emp_MLTManu: Male Employment Low-Technology Manufacturing (Thousands)
+- Emp_TTot_pct: Total Employment (% Total Employment)
+- Emp_FTot_pct: Female Employment (% Total Employment)
+- Emp_MTot_pct: Male Employment (% Total Employment)
+- Emp_TAgr_pct: Total Employment Agriculture, Forestry, Fishing; Mining (% Total Employment)
+- Emp_FAgr_pct: Female Employment Agriculture, Forestry, Fishing; Mining (% Total Employment)
+- Emp_MAgr_pct: Male Employment Agriculture, Forestry, Fishing; Mining (% Total Employment)
+- Emp_TMan_pct: Total Employment Manufacturing (% Total Employment)
+- Emp_FMan_pct: Female Employment Manufacturing (% Total Employment)
+- Emp_MMan_pct: Male Employment Manufacturing (% Total Employment)
+- Emp_TUtil_pct: Total Employment Electricity, Gas, AC; Water; Construction (% Total Employment)
+- Emp_FUtil_pct: Female Employment Electricity, Gas, AC; Water; Construction (% Total Employment)
+- Emp_MUtil_pct: Male Employment Electricity, Gas, AC; Water; Construction (% Total Employment)
+- Emp_TServ_pct: Total Employment Services (% Total Employment)
+- Emp_FServ_pct: Female Employment Services (% Total Employment)
+- Emp_MServ_pct: Male Employment Services (% Total Employment)
+- Emp_THT_pct: Total Employment High-Technology Sectors (% Total Employment)
+- Emp_FHT_pct: Female Employment High-Technology Sectors (% Total Employment)
+- Emp_MHT_pct: Male Employment High-Technology Sectors (% Total Employment)
+- Emp_THK_pct: Total Employment Knowledge-Intensive Sectors (% Total Employment)
+- Emp_FHK_pct: Female Employment Knowledge-Intensive Sectors (% Total Employment)
+- Emp_MHK_pct: Male Employment Knowledge-Intensive Sectors (% Total Employment)
+- Emp_TLK_pct: Total Employment Low-Knowledge-Intensive Sectors (% Total Employment)
+- Emp_FLK_pct: Female Employment Low-Knowledge-Intensive Sectors (% Total Employment)
+- Emp_MLK_pct: Male Employment Low-Knowledge-Intensive Sectors (% Total Employment)
+- Emp_TLTManu_pct: Total Employment Low-Technology Manufacturing (% Total Employment)
+- Emp_FLTManu_pct: Female Employment Low-Technology Manufacturing (% Total Employment)
+- Emp_MLTManu_pct: Male Employment Low-Technology Manufacturing (% Total Employment)
+- WorkHrsT: Total Weekly average hours of work
+- WorkHrsF: Female Weekly average hours of work
+- WorkHrsM: Male Weekly average hours of work
+- WorkHrs_Gend: Male-Female Weekly average hours of work
+- ForTot: Total Foreign Born Population
+- For_1: Population Foreign Born - Managers
+- For_2: Population Foreign Born - Professionals
+- For_3: Population Foreign Born - Technicians
+- For_4: Population Foreign Born - Clerics
+- For_5: Population Foreign Born - Services/Sales
+- For_6: Population Foreign Born - Skilled Agri/Forestry/Fishery
+- For_7: Population Foreign Born - Crafts/Trades
+- For_8: Population Foreign Born - Assemble Plant
+- For_9: Population Foreign Born - Elementary Occupation
+- For_0: Population Foreign Born - Armed Forces
+- HIEF: Historical Index of Ethic Fractionalization: Pr(Different ethnic groups)
+- AIR_POL: Air Pollution in PM2.5 (average level in µg/m³ experienced by the population)
+- BB_ACC: Share of households with internet broadband access (in % of total households)
+- CO2_CAPITA: CO2 Emissions Rate (in tonnes per capita)
+- DOC_RA: Active Physicians Rate (physicians for 1000 population)
+- HOMIC_RA: Intentional Homicide Rate (homicides for 100 000 population)
+- HOSP_BEDS_RA: Hospital Bed Rate (hospital beds for 1000 population)
+- HOUSE_COST_SH: Share of Housing Cost (in % of household disposable income)
+- LEAVERS_RA_SEXDIF: Rate of Early Leavers from Education and Training - Gender difference (female-ma
+- LEAVERS_T_RA: Rate of Early Leavers from Education and Training (in % of the total population
+- NEET_RA_SEXDIF: Rate of Young People Not in Employment and not in any Education and Training - G
+- NEET_T_RA: Rate of Young People Not in Employment and not in any Education and Training (in
+- NO2_EMISSIONS: NO2 Emissions (in 10^n molecules/cm2)
+- VEH_ELECTRIC_SH: Electric powered road motor vehicles rate (for 1000 vehicles)
+- VEH_HYBRID_SH: Hybrid powered road motor vehicles for 1000 vehicles
+- VEH_THEFT_RA: Motor Vehicle Theft Rate (vehicule theft for 10 000 population)
+- VOTERS_RA: Voters Turnout to General Elections (in % of registered voters who voted)
+- WASTE_RA: Municipal Waste Rate (kilos per capita)
+- WAST_RECYCL: Volume of recycled waste (Ktonnes)
+- WAST_RECYCL_SH: Share of municipal waste recycled
+- PATENT: Patent applications per million inhabitants
+- NUTS1_ID: No description recorded in the Stata file.
+- EU_Payment: Total funding from EU investment programs (euros)
+- CF: Cohesion Fund payments from the EU (euros)
+- EAFRD: European Agricultural Fund for Rural Development payments from the EU (euros)
+- EMFF: European Maritime and Fisheries Fund payments from the EU (euros)
+- ERDF: European Regional Development Fund payments from the EU (euros)
+- ESF: European Social Fund payments from the EU (euros)
+- FEAD: Fund for European Aid to the Most Deprived payments from the EU (euros)
+- YEI: Youth Employment Initiative payments from the EU (euros)
+- EU_Category: No description recorded in the Stata file.
+- Competitiveness: No description recorded in the Stata file.

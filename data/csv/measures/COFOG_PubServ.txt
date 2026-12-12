@@ -1,0 +1,14 @@
+Source: COFOG_PubServ.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- GF01: Gov Exp General Public Services (% GDP)
+- GF0101: Gov Exp Executive, Legislative, Fiscal and External Affairs
+- GF0102: Gov Exp Foreign Economic Aid
+- GF0103: Gov Exp General Services
+- GF0104: Gov Exp Basic Research
+- GF0105: Gov Exp R&D General Public Services
+- GF0106: Gov Exp General Public Services n.e.c.
+- GF0107: Gov Exp Public Debt Transactions
+- GF0108: Gov Exp Transfers between levels of government

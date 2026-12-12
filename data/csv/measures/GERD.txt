@@ -1,0 +1,7 @@
+Source: GERD.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- GERD_p: Growth domestic expenditure on R&D (% GDP)
+- GERD_c: Growth domestic expenditure on R&D (PPP per capita 2005 prices)

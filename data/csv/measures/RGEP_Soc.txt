@@ -1,0 +1,6 @@
+Source: RGEP_Soc.dta
+
+Header descriptions:
+- Year: No description recorded in the Stata file.
+- NUTS_ID: No description recorded in the Stata file.
+- RGEP_Soc: RGEP Social Sphere (Index of life expectance and exposure to air pollution (O3,

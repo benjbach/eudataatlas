@@ -1,0 +1,9 @@
+Source: LTUnemp.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- LTUnemp_T: Long-term unemployment rate (% Labour force aged 15-74)
+- LTUnemp_F: Female Long-term unemployment rate (% Labour force aged 15-74)
+- LTUnemp_M: Male Long-term unemployment rate (% Labour force aged 15-74)
+- LTUnemp_Gend: Long-term unemployment rate (% Labour force aged 15-74 Female/Male)

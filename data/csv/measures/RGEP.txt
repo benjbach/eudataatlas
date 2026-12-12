@@ -1,0 +1,6 @@
+Source: RGEP.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: No description recorded in the Stata file.
+- RGEP: No description recorded in the Stata file.

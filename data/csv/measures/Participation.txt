@@ -1,0 +1,8 @@
+Source: Participation.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: No description recorded in the Stata file.
+- Votes: Number of valid votes cast in the region
+- Voters: No description recorded in the Stata file.
+- Participation: Electoral participation rate (votes/registered voters)

@@ -1,0 +1,6 @@
+Source: AgriFactorIncome.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- AgriFactorIncome: Agricultural factor income per annual work unit (AWU) (Euro per AWU)

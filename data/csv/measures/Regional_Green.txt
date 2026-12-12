@@ -1,0 +1,12 @@
+Source: Regional_Green.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: No description recorded in the Stata file.
+- GreenInfra: No description recorded in the Stata file.
+- RGEP: No description recorded in the Stata file.
+- RGEP_Econ: RGEP Economic sphere (Index of green products/service offered, green patents)
+- RGEP_Econosphere: RGEP Econosphere Sphere (Index of GDP per CO2-unit and GVA per energy unit)
+- RGEP_Env: RGEP Environment Sphere (Index of environmental/natural assets and emission of a
+- RGEP_Soc: RGEP Social Sphere (Index of life expectance and exposure to air pollution (O3,
+- RGEP_Ter: RGEP Territorial Sphere (Index of renewable energy production and land take per

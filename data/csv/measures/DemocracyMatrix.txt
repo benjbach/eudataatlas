@@ -1,0 +1,36 @@
+Source: DemocracyMatrix.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: No description recorded in the Stata file.
+- tot_core: Democracy Index
+- dec_: Procedure of Decisions
+- int_: Regulation of Intermediate Sphere
+- comm_: Public Communication
+- rights_: Guarantee of Rights
+- rule_: Rules Settlement & Implementation
+- dec_free: Are political offices filled by free and competitive elections?
+- dec_eq: Do all citizens have equal voting rights?
+- dec_cont: Are elections supervised by an autonomous election management body?
+- int_free: Can parties and civil society organizations form and act freely?
+- int_eq: Do all relevant interests of the society have the same opportunities to organize
+- int_cont: Do political parties and civic organizations oversight the government and politi
+- comm_free: Are the freedom of expression and press freedom in place?
+- comm_eq: Do have all relevant interests and citizens have the same opportunity to access
+- comm_cont: Does the media criticize the political representatives and government activity?
+- rights_free: Is there an independent judiciary and the rule of law?
+- rights_eq: Do all citizens have the same access to justice and enjoy equality before the la
+- rights_cont: Do governmental organizations respect legal norms and comply with judicial decis
+- rule_free: Is the rule settlement and implementation realized by an effective and inde- pen
+- rule_eq: Do legislature, executive as well as the administration treat all citizens equal
+- rule_cont: Is government controlled by the legislature (or opposition) and administration?
+- tot_context: Democracy Index - Context
+- Elect_Vio: No description recorded in the Stata file.
+- EduEqual: To what extent is high quality basic education guaranteed to all (0 = Unequal -
+- Media_corrupt: Occurance of media bribes (0 = always - 4 = never)
+- Judicial_corrupt: Occurance of judicial bribes (0 = always - 4 = never)
+- Legisl_Corrupt: No description recorded in the Stata file.
+- Exec_bribe: Occurance of judicial bribes (0 = always - 4 = never)
+- Exec_embez: Occurance of executive embezzlement (0 = constant - 4 = Never)
+- Pub_bribe: Occurance of public sector employees granting favors in exchange for bribes? (0
+- Pub_embez: Occurance of executive embezzlement (0 = constant - 4 = Never)

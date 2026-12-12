@@ -1,0 +1,7 @@
+Source: GendCorp.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- F_Board: Female board members (%)
+- F_Exec: Female executives (%)

@@ -1,0 +1,26 @@
+Source: GVA.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- GVA_TOTAL: Total Gross Value Added at basic prices (Million Euro)
+- GVA_A: Agriculture, Forestry, Fishing Gross Value Added at basic prices (Million Euro)
+- GVA_C: Manufacturing Gross Value Added at basic prices (Million Euro)
+- GVA_F: Construction Gross Value Added at basic prices (Million Euro)
+- GVA_GI: Wholesale/Retail Trade, Transport, Accomodation, Food Services Gross Value Added
+- GVA_J: Information and Communication Gross Value Added at basic prices (Million Euro)
+- GVA_K: Financial and Insurance Gross Value Added at basic prices (Million Euro)
+- GVA_L: Real Estate Gross Value Added at basic prices (Million Euro)
+- GVA_MN: Professional, Scientific, Technical, Administrative Gross Value Added at basic p
+- GVA_OQ: Public Administration, Defence, Education, Human Health and Social Services Gros
+- GVA_RU: Arts, Recreation, Other Gross Value Added at basic prices (Million Euro)
+- GVA_A_pct: Agriculture, Forestry, Fishing Gross Value Added at basic prices (% Total)
+- GVA_C_pct: Manufacturing Gross Value Added at basic prices (% Total)
+- GVA_F_pct: Construction Gross Value Added at basic prices (% Total)
+- GVA_GI_pct: Wholesale/Retail Trade, Transport, Accomodation, Food Services Gross Value Added
+- GVA_J_pct: Information and Communication Gross Value Added at basic prices (% Total)
+- GVA_K_pct: Financial and Insurance Gross Value Added at basic prices (% Total)
+- GVA_L_pct: Real Estate Gross Value Added at basic prices (% Total)
+- GVA_MN_pct: Professional, Scientific, Technical, Administrative Gross Value Added at basic p
+- GVA_OQ_pct: Public Administration, Defence, Education, Human Health and Social Services Gros
+- GVA_RU_pct: Arts, Recreation, Other Gross Value Added at basic prices (% Total)

@@ -1,0 +1,11 @@
+Source: QualityGov.dta
+
+Header descriptions:
+- NUTS_ID: NUTS code of region
+- Year: Year
+- EQI: EQI Index
+- EQI_Qual: Quality pillar, country centered and z-score standardized
+- EQI_Impart: Impartiality pillar, country centered and z-score standardized
+- EQI_Corrupt: Corruption pillar, country centered and z-score standardized
+- EQI_CorruptPer: Corruption perceptions index (corruption sub-pillar) z-score stand. (2017 and 20
+- EQI_CorruptExp: Corruption experiences index (corruption sub-pillar) z-score stand. (2017 and 20

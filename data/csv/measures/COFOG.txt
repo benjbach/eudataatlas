@@ -1,0 +1,85 @@
+Source: COFOG.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- TOTAL: Total Gov Exp (% GDP)
+- GF01: Gov Exp General Public Services (% GDP)
+- GF0101: Gov Exp Executive, Legislative, Fiscal and External Affairs
+- GF0102: Gov Exp Foreign Economic Aid
+- GF0103: Gov Exp General Services
+- GF0104: Gov Exp Basic Research
+- GF0105: Gov Exp R&D General Public Services
+- GF0106: Gov Exp General Public Services n.e.c.
+- GF0107: Gov Exp Public Debt Transactions
+- GF0108: Gov Exp Transfers between levels of government
+- GF02: Gov Exp Defence (%GDP)
+- GF0201: Gov Exp Military Defence
+- GF0202: Gov Exp Civil Defence
+- GF0203: Gov Exp Foreign Military Aid
+- GF0204: Gov Exp R&D Defence
+- GF0205: Gov Exp Defence n.e.c.
+- GF03: Gov Exp Public Order and Safety (%GDP)
+- GF0301: Gov Exp Police Service
+- GF0302: Gov Exp Fire-Protection Service
+- GF0303: Gov Exp Law Courts
+- GF0304: Gov Exp Prisons
+- GF0305: Gov Exp R&D Public Order and Safety
+- GF0306: Gov Exp Public Order and Safety n.e.c.
+- GF04: Gov Exp Economic Affairs (% GDP)
+- GF0401: Gov Exp General Economic, Commercial and Labour Affairs
+- GF0402: Gov Exp Agriculture, Forestry, Fishing, Hunting
+- GF0403: Gov Exp Fuel and Energy
+- GF0404: Gov Exp Mining, Manufacturing and Construction
+- GF0405: Gov Exp Transport
+- GF0406: Gov Exp Communication
+- GF0407: Gov Exp Other Industries
+- GF0408: Gov Exp R&D Economic Affairs
+- GF0409: Gov Exp Economic Affairs n.e.c.
+- GF05: Gov Exp Environmental Protection (%GDP)
+- GF0501: Gov Exp Waste Management
+- GF0502: Gov Exp Waste Water Management
+- GF0503: Gov Exp Pollution Abatement
+- GF0504: Gov Exp Protection of Biodiversity and Landscape
+- GF0505: Gov Exp R&D Environmental Protection
+- GF0506: Gov Exp Environmental Protection n.e.c.
+- GF06: Gov Exp Housing and Community Amenities (%GDP)
+- GF0601: Gov Exp Housing Development
+- GF0602: Gov Exp Community Development
+- GF0603: Gov Exp Water Supply
+- GF0604: Gov Exp Street Lighting
+- GF0605: Gov Exp R&D Housing and Community Amenities
+- GF0606: Gov Exp Housing and Community Amenities n.e.c.
+- GF07: Gov Exp Health (% GDP)
+- GF0701: Gov Exp Medical Products, Appliances and Equiptment
+- GF0702: Gov Exp Outpatient Services
+- GF0703: Gov Exp Hospital Services
+- GF0704: Gov Exp Public Health Services
+- GF0705: Gov Exp R&D Health
+- GF0706: Gov Exp Health n.e.c.
+- GF08: Gov Exp Recreation, Culture and Religion (% GDP)
+- GF0801: Gov Exp Recreation and Sporting Services
+- GF0802: Gov Exp Cultural Services
+- GF0803: Gov Exp Broadcasting and Publishing Services
+- GF0804: Gov Exp Religious and Other Community Services
+- GF0805: Gov Exp R&D Recreation, Culture and Religion
+- GF0806: Gov Exp Recreation, Culture and Religion n.e.c.
+- GF09: Gov Exp Education (%GDP)
+- GF0901: Gov Exp Pre-Primary and Primary Education
+- GF0902: Gov Exp Secondary Education
+- GF0903: Gov Exp Post-Secondary and Non-Tertiary Education
+- GF0904: Gov Exp Tertiary Education
+- GF0905: Gov Exp Education not Deefinable by Level
+- GF0906: Gov Exp Subsidiary Services to Education
+- GF0907: Gov Exp R&D Education
+- GF0908: Gov Exp Education n.e.c.
+- GF10: Gov Exp Social Protection (%GDP)
+- GF1001: Gov Exp Sickness and Disability
+- GF1002: Gov Exp Old Age
+- GF1003: Gov Exp Survivors
+- GF1004: Gov Exp Family and Children
+- GF1005: Gov Exp Unemployment
+- GF1006: Gov Exp Housing
+- GF1007: Gov Exp Social Exclusion n.e.c
+- GF1008: Gov Exp R&D Social Protection
+- GF1009: Gov Exp Social Protection n.e.c

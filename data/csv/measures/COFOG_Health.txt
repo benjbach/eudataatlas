@@ -1,0 +1,12 @@
+Source: COFOG_Health.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- GF07: Gov Exp Health (% GDP)
+- GF0701: Gov Exp Medical Products, Appliances and Equiptment
+- GF0702: Gov Exp Outpatient Services
+- GF0703: Gov Exp Hospital Services
+- GF0704: Gov Exp Public Health Services
+- GF0705: Gov Exp R&D Health
+- GF0706: Gov Exp Health n.e.c.

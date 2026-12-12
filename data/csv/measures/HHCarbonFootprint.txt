@@ -1,0 +1,7 @@
+Source: HHCarbonFootprint.dta
+
+Header descriptions:
+- NUTS_ID: rcode
+- Year: syear
+- NUTS_Level: nutslevel
+- HHCF: Household Carbon Footprint (kgCO2e/cap)

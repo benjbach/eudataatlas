@@ -1,0 +1,7 @@
+Source: GVAEnv.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- GVAEnvA: GVA from enviornmental goods and services (Million Eur, chain-linked volume 2010
+- GVAEnvB: GVA from enviornmental goods and services (% GDP)

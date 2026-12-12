@@ -1,0 +1,7 @@
+Source: PrimEnergyUse.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- EnergyUsePrimPC: Primary energy consumption (Tonnes of oil equivalent (TOE) per capita)
+- EnergyUsePrimT: Primary energy consumption (Tonnes of oil equivalent (TOE) million)

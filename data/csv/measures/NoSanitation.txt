@@ -1,0 +1,8 @@
+Source: NoSanitation.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- NoClean_Tot: Population without a bath, shower, indoor flushing toilet (% Total)
+- NoClean_A60: Population without a bath, shower, indoor flushing toilet (% Above 60% Median Eq
+- NoClean_B60: Population without a bath, shower, indoor flushing toilet (% Below 60% Median Eq

@@ -1,0 +1,6 @@
+Source: IncDist.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- IncDist: Income top quintile / Income bottom quintile

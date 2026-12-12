@@ -1,0 +1,6 @@
+Source: CarZeroEmission.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- CarZero: Zero emission vehicles in newly registered passenger cars (%)

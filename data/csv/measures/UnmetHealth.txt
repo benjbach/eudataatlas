@@ -1,0 +1,16 @@
+Source: UnmetHealth.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- UnmetHealth: Self-repoted unmet need for medical care (%)
+- Unmet_NO_UNMET: Self-reported unmet need for medical care - No unmet needs (%)
+- Unmet_TOOEFW: Self-reported unmet need for medical care - Too expensive, too far or waiting li
+- Unmet_TOOEXP: Self-reported unmet need for medical care - Too expensive (%)
+- Unmet_TOOFAR: Self-reported unmet need for medical care - Too far (%)
+- Unmet_WAITING: Self-reported unmet need for medical care - Waiting list (%)
+- Unmet_NOTIME: Self-reported unmet need for medical care - No time (%)
+- Unmet_FEAR: Self-reported unmet need for medical care - Fear of doctor, examination or treat
+- Unmet_NOKNOW: Self-reported unmet need for medical care - Didn't know good doctor (%)
+- Unmet_HOPING: Self-reported unmet need for medical care - Hope to get better on own (%)
+- Unmet_OTH: Self-reported unmet need for medical care - Other (%)

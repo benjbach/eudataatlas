@@ -1,0 +1,13 @@
+Source: HLY65.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- HLY1_T: Healthy life years at less than 1 year
+- HLY1_F: Female Healthy life years at less than 1 year
+- HLY1_M: Male Healthy life years at less than 1 year
+- HLY65_T: Healthy life years at age 65
+- HLY65_F: Female Healthy life years at age 65
+- HLY65_M: Male Healthy life years at age 65
+- HLY65_Gend: Healthy life years at age 65 (Female/Male)
+- HLY1_Gend: Healthy life years at less than 1 year (Female/Male)

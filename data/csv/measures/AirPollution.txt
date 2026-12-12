@@ -1,0 +1,7 @@
+Source: AirPollution.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- AirPollutionA: PM10 emission (population weighted annual mean concentration)
+- AirPollutionB: PM2.5 emission (population weighted annual mean concentration)

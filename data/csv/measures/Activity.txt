@@ -1,0 +1,9 @@
+Source: Activity.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Activity_T: Economic Activity rate (% 15-64)
+- Activity_F: Female Economic Activity rate (% 15-64)
+- Activity_M: Male Economic Activity rate (% 15-64)
+- Activity_Gend: Economic Activity rate (% 15-64 Female/Male)

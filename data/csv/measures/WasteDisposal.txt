@@ -1,0 +1,17 @@
+Source: WasteDisposal.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- RecCapacity: Recovery Capacity (ton/yr) for Recycling, Energy Recovery, Backfilling
+- RecFacility: Recovery facilities for Recycling, Energy Recovery, Backfilling
+- DispI_C: Disposal - Incineration (Capacity tonnes/yr)
+- DispI_F: Disposal - Incineration (Facility number)
+- DispL_C: Disposal - Landfill (Capacity tonnes/yr)
+- DispL_F: Disposal - Landfill (Facility number)
+- RecovB_C: Recovery - Backfilling (Capacity tonnes/yr)
+- RecovE_C: Recovery - Energy Recovery (Capacity tonnes/yr)
+- RecovR_C: Recovery - Recycling (Capacity tonnes/yr)
+- RecovB_F: Recovery - Backfilling (Facility number)
+- RecovE_F: Recovery - Energy Recovery (Facility number)
+- RecovR_F: Recovery - Recycling (Facility number)

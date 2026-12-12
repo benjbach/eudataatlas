@@ -1,0 +1,6 @@
+Source: IncB40.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- IncB40: Income share of the bottom 40 % of the population

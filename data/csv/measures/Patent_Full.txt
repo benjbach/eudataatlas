@@ -1,0 +1,14 @@
+Source: Patent_Full.dta
+
+Header descriptions:
+- Country: No description recorded in the Stata file.
+- NUTS_ID: No description recorded in the Stata file.
+- NUTS_Level: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Patent: No description recorded in the Stata file.
+- Patent_N: Patent Applications to the EPO (number)
+- Patent_EPO: No description recorded in the Stata file.
+- Pat_share: No description recorded in the Stata file.
+- dif: No description recorded in the Stata file.
+- Patent_EPO_N: No description recorded in the Stata file.
+- Pat_country: No description recorded in the Stata file.

@@ -1,0 +1,13 @@
+Source: EU_Cohesion.dta
+
+Header descriptions:
+- NUTS_ID: NUTS2_ID
+- Year: Year
+- EU_Payment: Total funding from EU investment programs (euros)
+- CF: Cohesion Fund payments from the EU (euros)
+- EAFRD: European Agricultural Fund for Rural Development payments from the EU (euros)
+- EMFF: European Maritime and Fisheries Fund payments from the EU (euros)
+- ERDF: European Regional Development Fund payments from the EU (euros)
+- ESF: European Social Fund payments from the EU (euros)
+- FEAD: Fund for European Aid to the Most Deprived payments from the EU (euros)
+- YEI: Youth Employment Initiative payments from the EU (euros)

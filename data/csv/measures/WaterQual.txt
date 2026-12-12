@@ -1,0 +1,6 @@
+Source: WaterQual.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- WaterQual: Biochemical oxygen demand in rivers (<1 = low pollution, >2 = high pollution)

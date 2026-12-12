@@ -1,0 +1,8 @@
+Source: EduLack.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Lack_Math: Underachievement in math (% 15 year olds failing level 2 PISA)
+- Lack_Read: Underachievement in reading (% 15 year olds failing level 2 PISA)
+- Lack_Science: Underachievement in science (% 15 year olds failing level 2 PISA)

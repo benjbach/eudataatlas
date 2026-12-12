@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{MEASURE}} values by NUTS region over time.">
+    <title>{{MEASURE}}</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../measure.css">
+    <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+    <script src="../js/measure.js" defer></script>
+  </head>
+  <body class="measure-page" data-measure="{{MEASURE}}" data-color-low="#333" data-color-high="#9696f4">
+    <main class="page">
+      <section class="measure-map" aria-label="Interactive map">
+        <div id="map-viewport" class="map-viewport" aria-label="Map of Europe. Drag to pan, scroll to zoom.">
+          <div id="map-content" class="map-content" role="img" aria-label="Regional map"></div>
+          <div id="map-tooltip" class="map-tooltip" role="status" aria-live="polite">
+            <strong id="map-tooltip-region"></strong>
+            <span id="map-tooltip-code" class="map-tooltip-code"></span>
+            <span id="map-tooltip-country"></span>
+            <span class="map-tooltip-label" data-measure-label></span>
+            <strong id="map-tooltip-measure" class="map-tooltip-value"></strong>
+          </div>
+        </div>
+        <div class="map-legend" role="img">
+          <div class="map-legend-title"><span data-measure-label></span> value</div>
+          <div class="map-legend-gradient"></div>
+          <div class="map-legend-labels"><span id="legend-below"></span><span id="legend-min"></span><span id="legend-max"></span><span id="legend-above"></span></div>
+          <div>Values outside the data range are black.</div>
+        </div>
+      </section>
+      <div class="measure-info">
+        <header class="page-header">
+          <h1 class="page-title">{{MEASURE}} <span id="current-year" class="current-year">—</span></h1>
+        </header>
+        <section class="measure-data">
+          <p id="load-status" role="status">Loading data…</p>
+          <p id="year-description">Measure values by country.</p>
+          <div id="measure-data"></div>
+        </section>
+        <section class="trend-section">
+          <div id="trend-chart" class="trend-chart"></div>
+          <div class="trend-details">
+            <p class="trend-description">Each line shows <span data-measure-label></span> over time for one NUTS region. Hover over the chart to move the map through the years, or hover over a line to highlight its region. Gaps indicate years without data.</p>
+            <div class="trend-heading" aria-live="polite">
+              <div class="trend-field">
+                <span class="trend-field-label">Region</span>
+                <span id="trend-region" class="trend-field-value">—</span>
+              </div>
+              <div class="trend-field trend-field-country">
+                <span class="trend-field-label">Country</span>
+                <span id="trend-country" class="trend-field-value">—</span>
+              </div>
+              <div class="trend-field trend-field-measure">
+                <span class="trend-field-label" data-measure-label></span>
+                <span id="trend-value" class="trend-field-value">—</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

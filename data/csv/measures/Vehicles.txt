@@ -1,0 +1,8 @@
+Source: Vehicles.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- TotVehicles_N: Number of Total vehicles
+- Cars_N: Number of passenger cars
+- Cars_P: Passenger cars per 1000 inhabitants

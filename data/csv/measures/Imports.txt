@@ -1,0 +1,6 @@
+Source: Imports.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Imports: Imports of goods and services (% GDP)

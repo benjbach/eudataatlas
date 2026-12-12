@@ -1,0 +1,10 @@
+Source: HealthPersonnel.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- MedDoc: Medical Doctors per 100,000 population
+- Nurse: Nurses/Midwives per 100,000 population
+- Dentist: Dentists per 100,000 population
+- Pharmacist: Pharmacists per 100,000 population
+- Physio: Physiotherapists per 100,000 population

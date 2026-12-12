@@ -1,0 +1,6 @@
+Source: CircMatEmp.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: No description recorded in the Stata file.
+- CircMatEmp: Circular Economy Material Provider Employment (Number Employed)

@@ -1,0 +1,6 @@
+Source: Imp_soctransf.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Imp_SocTransf: Reduction in risk of poverty from social transfers(%)

@@ -1,0 +1,6 @@
+Source: Bribery.dta
+
+Header descriptions:
+- NUTS_ID: Code
+- Year: Year
+- Bribery: Bribary Rates for public services (%)

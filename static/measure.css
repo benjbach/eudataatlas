@@ -1,0 +1,58 @@
+.measure-data { margin-top: 1.5rem; }
+      .measure-page .page { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "map info"; gap: 1.5rem; align-items: start; width: 100%; padding: 0 0 2rem; }
+      .measure-map { grid-area: map; width: 100%; margin: 0; }
+      .measure-info { grid-area: info; min-width: 0; padding: 1.5rem 1.25rem 0 0; }
+      .map-viewport { position: relative; width: 100%; aspect-ratio: 1 / 1; overflow: hidden; background: #1a2228; cursor: grab; touch-action: none; }
+      .map-viewport:active { cursor: grabbing; }
+      .map-content { position: absolute; inset: 0; transform-origin: 0 0; }
+      .map-content svg { display: block; width: 100%; height: 100%; }
+      .map-content svg .region-value-label { display: none; fill: #fff; opacity: .1; font: 900 1.5px Helvetica, Arial, sans-serif; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+      .map-content.show-region-values svg .region-value-label { display: block; }
+      .map-tooltip { position: absolute; z-index: 2; display: none; max-width: 16rem; padding: .6rem .75rem; border: 1px solid #536571; border-radius: .25rem; background: #11171c; color: #e6edf2; font-size: .9rem; line-height: 1.4; pointer-events: none; box-shadow: 0 4px 14px #0008; }
+      .map-tooltip strong, .map-tooltip span { display: block; }
+      .map-tooltip span { color: #b7c4cc; }
+      .map-tooltip .map-tooltip-code { color: #9baab4; font-size: .75rem; font-variant-numeric: tabular-nums; }
+      .map-tooltip .map-tooltip-label { margin-top: .65rem; color: #9baab4; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; }
+      .map-tooltip .map-tooltip-value { color: #a4dcfa; font-size: 1.8rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.1; }
+      .map-legend { width: min(22rem, calc(100% - 2rem)); margin: 1rem auto 0; color: #b7c4cc; font-size: .85rem; }
+      .map-legend-title { margin-bottom: .35rem; }
+      .map-legend-gradient { height: .7rem; border-radius: .15rem; }
+      .map-legend-labels { display: flex; justify-content: space-between; margin-top: .25rem; font-variant-numeric: tabular-nums; }
+      .map-legend-labels span { text-align: center; }
+      .bar-chart { display: grid; height: 200px; gap: .2rem; margin-top: 1.25rem; overflow: hidden; align-items: stretch; }
+      .bar-column { display: grid; grid-template-rows: 1.1rem minmax(0, 1fr) .85rem 1rem; gap: .25rem; min-width: 0; align-items: center; font-size: .65rem; line-height: 1; }
+      .bar-country, .bar-value { font-variant-numeric: tabular-nums; }
+      .bar-country { overflow: hidden; font-weight: 600; text-align: center; text-overflow: clip; }
+      .bar-track { display: flex; width: 100%; height: 100%; align-items: flex-end; background: #273139; border-radius: .15rem; overflow: hidden; }
+      .bar-fill { width: 100%; min-height: 1px; border-radius: .15rem; }
+      .bar-flag { display: block; width: 100%; max-width: 1.25rem; height: .8rem; justify-self: center; object-fit: cover; }
+      .bar-value { overflow: hidden; text-align: center; white-space: nowrap; font-size: .58rem; }
+      .measure-info .page-title { display: flex; align-items: baseline; gap: .75rem; }
+      .current-year { opacity: .2; font: inherit; letter-spacing: inherit; }
+      .trend-section { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; align-items: start; margin-top: 2rem; }
+      .trend-chart { grid-column: 1; height: 300px; }
+      .trend-details { grid-column: 2; }
+      .trend-description { margin: 0 0 1.25rem; color: #b7c4cc; font-size: .9rem; }
+      .trend-heading { display: grid; grid-template-columns: 1fr; gap: .7rem; margin: 0; }
+      .trend-field { display: grid; grid-template-columns: 5rem minmax(0, 1fr); gap: .5rem; align-items: baseline; min-width: 0; }
+      .trend-field-label { color: #9baab4; font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; }
+      .trend-field-value { overflow: hidden; color: #e6edf2; font-size: .9rem; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+      .trend-field-country { text-align: right; }
+      .trend-field-measure { text-align: right; }
+      .trend-chart svg { display: block; width: 100%; height: 100%; overflow: visible; }
+      .trend-chart .trend-grid .domain { display: none; }
+      .trend-chart .trend-grid .tick line { stroke: #2a353d; }
+      .trend-chart .trend-axis .domain, .trend-chart .trend-axis .tick line { stroke: #52616b; }
+      .trend-chart .trend-axis text { fill: #aebbc4; font: 10px Helvetica, Arial, sans-serif; }
+      .trend-chart .region-line { fill: none; stroke: #75c4ed; stroke-width: 1; stroke-opacity: .05; pointer-events: stroke; }
+      .trend-chart .region-line.is-highlighted { stroke-width: 3; stroke-opacity: 1; }
+      .trend-chart .year-cursor { pointer-events: none; }
+      .trend-chart .year-cursor line { stroke: #f0f5f8; stroke-width: 1; stroke-dasharray: 3 3; }
+      .trend-chart .year-cursor text { fill: #f0f5f8; font: 11px Helvetica, Arial, sans-serif; text-anchor: middle; }
+      #load-status { color: #9baab4; }
+      @media (max-width: 800px) {
+        .measure-page .page { grid-template-columns: minmax(0, 1fr); grid-template-areas: "map" "info"; gap: 0; }
+        .measure-info { padding: 0 1rem 2rem; }
+        .trend-section { grid-template-columns: minmax(0, 1fr); }
+        .trend-chart, .trend-details { grid-column: 1; }
+      }

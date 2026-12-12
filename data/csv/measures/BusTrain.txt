@@ -1,0 +1,8 @@
+Source: BusTrain.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- BusTrain: Share of Bus and Train use in total passenger transportation (%)
+- Bus: Share of Bus use in total passenger transportation (%)
+- Train: Share of Train use in total passenger transportation (%)

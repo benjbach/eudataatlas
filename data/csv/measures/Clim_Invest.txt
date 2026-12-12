@@ -1,0 +1,6 @@
+Source: Clim_Invest.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Clim_Invest: Contribution to International 100B Climate Commitment

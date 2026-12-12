@@ -1,0 +1,314 @@
+Source: Dim1.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- GERD_p: Growth domestic expenditure on R&D (% GDP)
+- GERD_c: Growth domestic expenditure on R&D (PPP per capita 2005 prices)
+- BERD: Business enterprise expenditure on R&D (% GDP)
+- CA: Current Account Balance (3yr avg, %GDP)
+- Export: Export Market Shares (% world total 3yr change)
+- Exports: Exports of goods and services (% GDP)
+- Imports: Imports of goods and services (% GDP)
+- ExpImp: Export to import ratio
+- GovDebt: General Government Gross Debt (% GDP)
+- PrivDebt: Private Sector Debt (% GDP)
+- NUTS_Level: No description recorded in the Stata file.
+- Unemp_T: Total Unemployment (% Labour Force)
+- Unemp_F: Total Female Unemployment (% Labour Force)
+- Unemp_M: Total Male Unemployment (% Labour Force)
+- UnempAvg: Unemployment Rate (3yr avg)
+- GF04: Gov Exp Economic Affairs (% GDP)
+- GF0401: Gov Exp General Economic, Commercial and Labour Affairs
+- GF0402: Gov Exp Agriculture, Forestry, Fishing, Hunting
+- GF0403: Gov Exp Fuel and Energy
+- GF0404: Gov Exp Mining, Manufacturing and Construction
+- GF0405: Gov Exp Transport
+- GF0406: Gov Exp Communication
+- GF0407: Gov Exp Other Industries
+- GF0408: Gov Exp R&D Economic Affairs
+- GF0409: Gov Exp Economic Affairs n.e.c.
+- GDP: GDP (million PPS (EU27 2020)
+- GDPc: GDP (per capita PPS 2020)
+- GDPg: GDP growth rate (%)
+- AvgPop: Average Population used for GDP (000s)
+- GVAg: Real Growth Rate of Regional Gross Value Added (% change yr)
+- GVA_TOTAL: Total Gross Value Added at basic prices (Million Euro)
+- GVA_A: Agriculture, Forestry, Fishing Gross Value Added at basic prices (Million Euro)
+- GVA_C: Manufacturing Gross Value Added at basic prices (Million Euro)
+- GVA_F: Construction Gross Value Added at basic prices (Million Euro)
+- GVA_GI: Wholesale/Retail Trade, Transport, Accomodation, Food Services Gross Value Added
+- GVA_J: Information and Communication Gross Value Added at basic prices (Million Euro)
+- GVA_K: Financial and Insurance Gross Value Added at basic prices (Million Euro)
+- GVA_L: Real Estate Gross Value Added at basic prices (Million Euro)
+- GVA_MN: Professional, Scientific, Technical, Administrative Gross Value Added at basic p
+- GVA_OQ: Public Administration, Defence, Education, Human Health and Social Services Gros
+- GVA_RU: Arts, Recreation, Other Gross Value Added at basic prices (Million Euro)
+- GVA_A_pct: Agriculture, Forestry, Fishing Gross Value Added at basic prices (% Total)
+- GVA_C_pct: Manufacturing Gross Value Added at basic prices (% Total)
+- GVA_F_pct: Construction Gross Value Added at basic prices (% Total)
+- GVA_GI_pct: Wholesale/Retail Trade, Transport, Accomodation, Food Services Gross Value Added
+- GVA_J_pct: Information and Communication Gross Value Added at basic prices (% Total)
+- GVA_K_pct: Financial and Insurance Gross Value Added at basic prices (% Total)
+- GVA_L_pct: Real Estate Gross Value Added at basic prices (% Total)
+- GVA_MN_pct: Professional, Scientific, Technical, Administrative Gross Value Added at basic p
+- GVA_OQ_pct: Public Administration, Defence, Education, Human Health and Social Services Gros
+- GVA_RU_pct: Arts, Recreation, Other Gross Value Added at basic prices (% Total)
+- FixedCap_TOTAL: Total Gross Fixed Capital Formation (Million Euro)
+- FixedCap_A: Agriculture, Forestry, Fishing Gross Fixed Capital Formation (Million Euro)
+- FixedCap_C: Manufacturing Gross Fixed Capital Formation (Million Euro)
+- FixedCap_F: Construction Gross Fixed Capital Formation (Million Euro)
+- FixedCap_GI: Wholesale/Retail Trade, Transport, Accomodation, Food Services Gross Fixed Capit
+- FixedCap_J: Information and Communication Gross Fixed Capital Formation (Million Euro)
+- FixedCap_K: Financial and Insurance Gross Fixed Capital Formation (Million Euro)
+- FixedCap_L: Real Estate Gross Fixed Capital Formation (Million Euro)
+- FixedCap_MN: Professional, Scientific, Technical, Administrative Gross Fixed Capital Formatio
+- FixedCap_OQ: Public Administration, Defence, Education, Human Health and Social Services Gros
+- FixedCap_RU: Arts, Recreation, Other Gross Fixed Capital Formation (Million Euro)
+- HHIncM: Household Net Disposable Income (Million PPS, EU27 from 2020)
+- HHIncPc: Household Net Disposable Income (PPS per capita, EU27 from 2020)
+- Y_TOTAL: Output Total (Million Euros, current prices)
+- Y_A: Output Agricultre, Forestry and Fishing (Million Euros, current prices)
+- Y_B: Output Mining and Quarrying (Million Euros, current prices)
+- Y_C: Output Manufacturing (Million Euros, current prices)
+- Y_D: Output Utilities (Million Euros, current prices)
+- Y_E: Output Water, Sewage, Waste (Million Euros, current prices)
+- Y_F: Output Construction (Million Euros, current prices)
+- Y_G: Output Wholesale and Retail Trade, Mechanic (Million Euros, current prices)
+- Y_H: Output Transportation and Storage (Million Euros, current prices)
+- Y_I: Output Accomodation and Food Services (Million Euros, current prices)
+- Y_J: Output Information and Communication (Million Euros, current prices)
+- Y_K: Output Financial Services (Million Euros, current prices)
+- Y_L: Output Real Estate activities (Million Euros, current prices)
+- Y_M: Output Professional, Scientific and Technical activities (Million Euros, current
+- Y_N: Output Administrative services (Million Euros, current prices)
+- Y_O: Output Public services (Million Euros, current prices)
+- Y_P: Output Education (Million Euros, current prices)
+- Y_Q: Output Health and Social work (Million Euros, current prices)
+- Y_R: Output Arts, Entertainment, Recreation (Million Euros, current prices)
+- Y_S: Output Other services (Million Euros, current prices)
+- Y_T: Output Households as employers (Million Euros, current prices)
+- Y_U: Output Extraterritorial organizations (Million Euros, current prices)
+- Y_TOTALpct: Output Total (% Total)
+- Y_Apct: Output Agricultre, Forestry and Fishing (% Total)
+- Y_Bpct: Output Mining and Quarrying (% Total)
+- Y_Cpct: Output Manufacturing (% Total)
+- Y_Dpct: Output Utilities (% Total)
+- Y_Epct: Output Water, Sewage, Waste (% Total)
+- Y_Fpct: Output Construction (% Total)
+- Y_Gpct: Output Wholesale and Retail Trade, Mechanic (% Total)
+- Y_Hpct: Output Transportation and Storage (% Total)
+- Y_Ipct: Output Accomodation and Food Services (% Total)
+- Y_Jpct: Output Information and Communication (% Total)
+- Y_Kpct: Output Financial Services (% Total)
+- Y_Lpct: Output Real Estate activities (% Total)
+- Y_Mpct: Output Professional, Scientific and Technical activities (% Total)
+- Y_Npct: Output Administrative services (% Total)
+- Y_Opct: Output Public services (% Total)
+- Y_Ppct: Output Education (% Total)
+- Y_Qpct: Output Health and Social work (% Total)
+- Y_Rpct: Output Arts, Entertainment, Recreation (% Total)
+- Y_Spct: Output Other services (% Total)
+- Y_Tpct: Output Households as employers (% Total)
+- Y_Upct: Output Extraterritorial organizations (% Total)
+- VA_TOTAL: Gross Value Added Total (Million Euros, current prices)
+- VA_A: Gross Value Added Agricultre, Forestry and Fishing (Million Euros, current price
+- VA_B: Gross Value Added Mining and Quarrying (Million Euros, current prices)
+- VA_C: Gross Value Added Manufacturing (Million Euros, current prices)
+- VA_D: Gross Value Added Utilities (Million Euros, current prices)
+- VA_E: Gross Value Added Water, Sewage, Waste (Million Euros, current prices)
+- VA_F: Gross Value Added Construction (Million Euros, current prices)
+- VA_G: Gross Value Added Wholesale and Retail Trade, Mechanic (Million Euros, current p
+- VA_H: Gross Value Added Transportation and Storage (Million Euros, current prices)
+- VA_I: Gross Value Added Accomodation and Food Services (Million Euros, current prices)
+- VA_J: Gross Value Added Information and Communication (Million Euros, current prices)
+- VA_K: Gross Value Added Financial Services (Million Euros, current prices)
+- VA_L: Gross Value Added Real Estate activities (Million Euros, current prices)
+- VA_M: Gross Value Added Professional, Scientific and Technical activities (Million Eur
+- VA_N: Gross Value Added Administrative services (Million Euros, current prices)
+- VA_O: Gross Value Added Public services (Million Euros, current prices)
+- VA_P: Gross Value Added Education (Million Euros, current prices)
+- VA_Q: Gross Value Added Health and Social work (Million Euros, current prices)
+- VA_R: Gross Value Added Arts, Entertainment, Recreation (Million Euros, current prices
+- VA_S: Gross Value Added Other services (Million Euros, current prices)
+- VA_T: Gross Value Added Households as employers (Million Euros, current prices)
+- VA_U: Gross Value Added Extraterritorial organizations (Million Euros, current prices)
+- VA_TOTALpct: Gross Value Added Total (% Total)
+- VA_Apct: Gross Value Added Agricultre, Forestry and Fishing (% Total)
+- VA_Bpct: Gross Value Added Mining and Quarrying (% Total)
+- VA_Cpct: Gross Value Added Manufacturing (% Total)
+- VA_Dpct: Gross Value Added Utilities (% Total)
+- VA_Epct: Gross Value Added Water, Sewage, Waste (% Total)
+- VA_Fpct: Gross Value Added Construction (% Total)
+- VA_Gpct: Gross Value Added Wholesale and Retail Trade, Mechanic (% Total)
+- VA_Hpct: Gross Value Added Transportation and Storage (% Total)
+- VA_Ipct: Gross Value Added Accomodation and Food Services (% Total)
+- VA_Jpct: Gross Value Added Information and Communication (% Total)
+- VA_Kpct: Gross Value Added Financial Services (% Total)
+- VA_Lpct: Gross Value Added Real Estate activities (% Total)
+- VA_Mpct: Gross Value Added Professional, Scientific and Technical activities (% Total)
+- VA_Npct: Gross Value Added Administrative services (% Total)
+- VA_Opct: Gross Value Added Public services (% Total)
+- VA_Ppct: Gross Value Added Education (% Total)
+- VA_Qpct: Gross Value Added Health and Social work (% Total)
+- VA_Rpct: Gross Value Added Arts, Entertainment, Recreation (% Total)
+- VA_Spct: Gross Value Added Other services (% Total)
+- VA_Tpct: Gross Value Added Households as employers (% Total)
+- VA_Upct: Gross Value Added Extraterritorial organizations (% Total)
+- W_TOTAL: Emplployee Compensation Total (Million Euros, current prices)
+- W_A: Emplployee Compensation Agricultre, Forestry and Fishing (Million Euros, current
+- W_B: Emplployee Compensation Mining and Quarrying (Million Euros, current prices)
+- W_C: Emplployee Compensation Manufacturing (Million Euros, current prices)
+- W_D: Emplployee Compensation Utilities (Million Euros, current prices)
+- W_E: Emplployee Compensation Water, Sewage, Waste (Million Euros, current prices)
+- W_F: Emplployee Compensation Construction (Million Euros, current prices)
+- W_G: Emplployee Compensation Wholesale and Retail Trade, Mechanic (Million Euros, cur
+- W_H: Emplployee Compensation Transportation and Storage (Million Euros, current price
+- W_I: Emplployee Compensation Accomodation and Food Services (Million Euros, current p
+- W_J: Emplployee Compensation Information and Communication (Million Euros, current pr
+- W_K: Emplployee Compensation Financial Services (Million Euros, current prices)
+- W_L: Emplployee Compensation Real Estate activities (Million Euros, current prices)
+- W_M: Emplployee Compensation Professional, Scientific and Technical activities (Milli
+- W_N: Emplployee Compensation Administrative services (Million Euros, current prices)
+- W_O: Emplployee Compensation Public services (Million Euros, current prices)
+- W_P: Emplployee Compensation Education (Million Euros, current prices)
+- W_Q: Emplployee Compensation Health and Social work (Million Euros, current prices)
+- W_R: Emplployee Compensation Arts, Entertainment, Recreation (Million Euros, current
+- W_S: Emplployee Compensation Other services (Million Euros, current prices)
+- W_T: Emplployee Compensation Households as employers (Million Euros, current prices)
+- W_U: Emplployee Compensation Extraterritorial organizations (Million Euros, current p
+- W_TOTALpct: Emplployee Compensation Total (% Total)
+- W_Apct: Emplployee Compensation Agricultre, Forestry and Fishing (% Total)
+- W_Bpct: Emplployee Compensation Mining and Quarrying (% Total)
+- W_Cpct: Emplployee Compensation Manufacturing (% Total)
+- W_Dpct: Emplployee Compensation Utilities (% Total)
+- W_Epct: Emplployee Compensation Water, Sewage, Waste (% Total)
+- W_Fpct: Emplployee Compensation Construction (% Total)
+- W_Gpct: Emplployee Compensation Wholesale and Retail Trade, Mechanic (% Total)
+- W_Hpct: Emplployee Compensation Transportation and Storage (% Total)
+- W_Ipct: Emplployee Compensation Accomodation and Food Services (% Total)
+- W_Jpct: Emplployee Compensation Information and Communication (% Total)
+- W_Kpct: Emplployee Compensation Financial Services (% Total)
+- W_Lpct: Emplployee Compensation Real Estate activities (% Total)
+- W_Mpct: Emplployee Compensation Professional, Scientific and Technical activities (% Tot
+- W_Npct: Emplployee Compensation Administrative services (% Total)
+- W_Opct: Emplployee Compensation Public services (% Total)
+- W_Ppct: Emplployee Compensation Education (% Total)
+- W_Qpct: Emplployee Compensation Health and Social work (% Total)
+- W_Rpct: Emplployee Compensation Arts, Entertainment, Recreation (% Total)
+- W_Spct: Emplployee Compensation Other services (% Total)
+- W_Tpct: Emplployee Compensation Households as employers (% Total)
+- W_Upct: Emplployee Compensation Extraterritorial organizations (% Total)
+- NI_TOTAL: Operating Surplus and Mixed Income, Net Total (Million Euros, current prices)
+- NI_A: Operating Surplus and Mixed Income, Net Agricultre, Forestry and Fishing (Millio
+- NI_B: Operating Surplus and Mixed Income, Net Mining and Quarrying (Million Euros, cur
+- NI_C: Operating Surplus and Mixed Income, Net Manufacturing (Million Euros, current pr
+- NI_D: Operating Surplus and Mixed Income, Net Utilities (Million Euros, current prices
+- NI_E: Operating Surplus and Mixed Income, Net Water, Sewage, Waste (Million Euros, cur
+- NI_F: Operating Surplus and Mixed Income, Net Construction (Million Euros, current pri
+- NI_G: Operating Surplus and Mixed Income, Net Wholesale and Retail Trade, Mechanic (Mi
+- NI_H: Operating Surplus and Mixed Income, Net Transportation and Storage (Million Euro
+- NI_I: Operating Surplus and Mixed Income, Net Accomodation and Food Services (Million
+- NI_J: Operating Surplus and Mixed Income, Net Information and Communication (Million E
+- NI_K: Operating Surplus and Mixed Income, Net Financial Services (Million Euros, curre
+- NI_L: Operating Surplus and Mixed Income, Net Real Estate activities (Million Euros, c
+- NI_M: Operating Surplus and Mixed Income, Net Professional, Scientific and Technical a
+- NI_N: Operating Surplus and Mixed Income, Net Administrative services (Million Euros,
+- NI_O: Operating Surplus and Mixed Income, Net Public services (Million Euros, current
+- NI_P: Operating Surplus and Mixed Income, Net Education (Million Euros, current prices
+- NI_Q: Operating Surplus and Mixed Income, Net Health and Social work (Million Euros, c
+- NI_R: Operating Surplus and Mixed Income, Net Arts, Entertainment, Recreation (Million
+- NI_S: Operating Surplus and Mixed Income, Net Other services (Million Euros, current p
+- NI_T: Operating Surplus and Mixed Income, Net Surplus and Mixed Income, Net Households
+- NI_U: Operating Surplus and Mixed Income, Net Surplus and Mixed Income, Net Extraterri
+- NI_TOTALpct: Operating Surplus and Mixed Income, Net Total (% Total)
+- NI_Apct: Operating Surplus and Mixed Income, Net Agricultre, Forestry and Fishing (% Tota
+- NI_Bpct: Operating Surplus and Mixed Income, Net Mining and Quarrying (% Total)
+- NI_Cpct: Operating Surplus and Mixed Income, Net Manufacturing (% Total)
+- NI_Dpct: Operating Surplus and Mixed Income, Net Utilities (% Total)
+- NI_Epct: Operating Surplus and Mixed Income, Net Water, Sewage, Waste (% Total)
+- NI_Fpct: Operating Surplus and Mixed Income, Net Construction (% Total)
+- NI_Gpct: Operating Surplus and Mixed Income, Net Wholesale and Retail Trade, Mechanic (%
+- NI_Hpct: Operating Surplus and Mixed Income, Net Transportation and Storage (% Total)
+- NI_Ipct: Operating Surplus and Mixed Income, Net Accomodation and Food Services (% Total)
+- NI_Jpct: Operating Surplus and Mixed Income, Net Information and Communication (% Total)
+- NI_Kpct: Operating Surplus and Mixed Income, Net Financial Services (% Total)
+- NI_Lpct: Operating Surplus and Mixed Income, Net Real Estate activities (% Total)
+- NI_Mpct: Operating Surplus and Mixed Income, Net Professional, Scientific and Technical a
+- NI_Npct: Operating Surplus and Mixed Income, Net Administrative services (% Total)
+- NI_Opct: Operating Surplus and Mixed Income, Net Public services (% Total)
+- NI_Ppct: Operating Surplus and Mixed Income, Net Education (% Total)
+- NI_Qpct: Operating Surplus and Mixed Income, Net Health and Social work (% Total)
+- NI_Rpct: Operating Surplus and Mixed Income, Net Arts, Entertainment, Recreation (% Total
+- NI_Spct: Operating Surplus and Mixed Income, Net Other services (% Total)
+- NI_Tpct: Operating Surplus and Mixed Income, Net Households as employers (% Total)
+- NI_Upct: Operating Surplus and Mixed Income, Net Extraterritorial organizations (% Total)
+- NUTS_Label: RegionName
+- Innov0: 0 Summary Innovation Index
+- Innov1a: 1.1 Human resources
+- Innov1a1: 1.1.1 New doctorate graduates
+- Innov1a2_Reg: 1.1.2 Population with tertiary education (Regional)
+- Innov1a3_Reg: 1.1.3 Population involved in lifelong learning (Regional)
+- Innov1b: 1.2 Attractive research systems
+- Innov1b1_Reg: 1.2.1 International scientific co-publications (Regional)
+- Innov1b2_Reg: 1.2.2 Scientific publications among the top 10% most cited (Regional)
+- Innov1b3: 1.2.3 Foreign doctorate students as a % of all doctorate students
+- Innov1c: 1.3 Digitalisation
+- Innov1c1: 1.3.1 Broadband penetration
+- Innov1c2_Reg: 1.3.2 Individuals with above basic overall digital skills (Regional)
+- Innov2a: 2.1 Finance and support
+- Innov2a1_Reg: 2.1.1 R&D expenditure in the public sector (Regional)
+- Innov2a2: 2.1.2 Venture capital expenditures
+- Innov2a3: 2.1.3 Direct and indirect government support of business R&D
+- Innov2b: 2.2 Firm investments
+- Innov2b1_Reg: 2.2.1 R&D expenditure in the business sector (Regional)
+- Innov2b2_Reg: 2.2.2 Non-R&D innovation expenditures (Regional)
+- Innov2b3_Reg: 2.2.3 Innovation expenditures per person employed (Regional)
+- Innov2c: 2.3 Use of information technologies
+- Innov2c1: 2.3.1 Enterprises providing ICT training
+- Innov2c2_Reg: 2.3.2 Employed ICT specialists (Regional)
+- Innov3a: 3.1 Innovators
+- Innov3a1_Reg: 3.1.1 SMEs introducing product innovations (Regional)
+- Innov3a2_Reg: 3.1.2 SMEs introducing business process innovations (Regional)
+- InnovSME: SME Introducing product or business process innovations
+- Innov3b: 3.2 Linkages
+- Innov3b1_Reg: 3.2.1 Innovative SMEs collaborating with others (Regional)
+- Innov3b2_Reg: 3.2.2 Public-private co-publications (Regional)
+- Innov3b3: 3.2.3 Job-to-job mobility of HRST
+- Innov3c: 3.3 Intellectual assets
+- Innov3c1_Reg: 3.3.1 PCT patent applications (Regional)
+- Innov3c2_Reg: 3.3.2 Trademark applications (Regional)
+- Innov3c3_Reg: 3.3.3 Design applications (Regional)
+- Innov4a: 4.1 Employment impacts
+- Innov4a1_Reg: 4.1.1 Employment in knowledge-intensive activities (Regional)
+- Innov4a2_Reg: 4.1.2 Employment in innovative enterprises (Regional)
+- Innov4b: 4.2 Sales impacts
+- Innov4b1: 4.2.1 Exports of medium and high technology products
+- Innov4b2: 4.2.2 Knowledge-intensive services exports
+- Innov4b3_Reg: 4.2.3 Sales of new-to-market and new-to-firm innovations (Regional)
+- Innov4c: 4.3 Environmental sustainability
+- Innov4c1: 4.3.1 Resource productivity
+- Innov4c2_Reg: 4.3.2 Air emissions by fine particulates (Regional)
+- Innov4c3: 4.3.3 Environment-related technologies
+- Patent: Patent Applications to the EPO per million population
+- Patent_N: Patent Applications to the EPO (number)
+- TradeMark: European Union trade mark (EUTM) applications per million population
+- CommDesign: Community design (CD) applications per million population
+- HRST: Human resources in science and technology (thousands)
+- RD_TOTAL: R&D personnel and researchers Total (% Employment)
+- RD_BES: R&D personnel and researchersn in Business Enterprises (% Employment)
+- RD_GOV: R&D personnel and researchers in Government (% Employment)
+- RD_HES: R&D personnel and researchers in Higher Education (% Employment)
+- RD_PNP: R&D personnel and researchers in Private Non-Profit (% Employment)
+- EmpTech: Employment in Technology/Knowledge-Intensive Sectors
+- MWAY_KM2: Motorways (KM per 1,000KM2)
+- RL_KM2: Railway Lines (KM per 1,000KM2)
+- RL_ELC_KM2: Electrified Railway Lines (KM per 1,000KM2)
+- RL_ELC_PCT: Electrified Railway Lines (% Total Railway Lines)
+- CNL_KM: Navigable Canals (KM)
+- MWAY_KM: Motorways (KM)
+- RD_OTH_KM: Other Roads (KM)
+- RIV_KM: Navigable Rivers (KM)
+- RL_KM: Railway Lines (KM)
+- RL_ELC_KM: Electrified Railway Lines (KM)
+- Area: Area NUTS 2021 (KM2)

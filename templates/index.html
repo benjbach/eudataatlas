@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore and visualize data from a CSV file.">
+    <title>CSV Explorer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-header">
+          <h1 class="page-title">How are we doing?</h1>
+          <h2 class="page-subtitle">The <span>EU Regional Indicators Atlas</span></h2>
+      </header>
+      <div class="atlas-visual" aria-hidden="true">
+        <svg viewBox="0 0 900 900" role="presentation" focusable="false">
+          {% for spoke in spokes %}
+          <g transform="rotate({{ '%.3f'|format(spoke.angle) }} 450 450)" style="--spoke-color: hsl({{ '%.3f'|format(spoke.hue) }}, 72%, 62%)">
+            <line class="atlas-spoke" x1="450" y1="330" x2="450" y2="155" />
+            <text class="atlas-spoke-label" x="450" y="145" transform="rotate(-90 450 145)">{{ spoke.name }}</text>
+          </g>
+          {% endfor %}
+          <circle cx="450" cy="450" r="55" class="atlas-visual-center" />
+        </svg>
+      </div>
+      <nav aria-label="Measures">
+        <h2>Explore the Measure Pages</h2>
+        <ul>
+          <li><a href="{{ url_for('static', filename='pages/Activity.html') }}">Activity</a></li>
+          <li><a href="{{ url_for('static', filename='pages/AdultLearn.html') }}">AdultLearn</a></li>
+        </ul>
+      </nav>
+    </main>
+  </body>
+</html>

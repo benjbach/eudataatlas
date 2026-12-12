@@ -1,0 +1,11 @@
+Source: CircEcon.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Circ_Inv: Private Investment Related to Circular Economy Sectors (million Euro)
+- Circ_Invpct: Private Investment Related to Circular Economy Sectors (% GDP)
+- Circ_Emp: Employment Related to Circular Economy Sectors (Count)
+- Circ_Emppct: Employment Related to Circular Economy Sectors (% Total Employment)
+- Circ_VA: Gross Value Added Related to Circular Economy Sectors (million Euro)
+- Circ_VApct: Gross Value Added Related to Circular Economy Sectors (% GDP)

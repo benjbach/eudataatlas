@@ -1,0 +1,9 @@
+Source: NEET.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- NEET_T: Total Young People Neither in Employment, Education or Training (15-29)
+- NEET_Gend: Gendered NEET Gap (NEET Female/Male)
+- NEET_F: Female Young People Neither in Employment, Education or Training (15-29)
+- NEET_M: Male Young People Neither in Employment, Education or Training (15-29)

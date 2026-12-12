@@ -1,0 +1,10 @@
+Source: Crimes.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Crimes: Total crimes recorded by police
+- AutoTheft: Thefts of a motorized land vehicle recorded by police
+- Burglary: Burglary of private residential premises recorded by police
+- Homicide: Intentional homicides recorded by police
+- Robbery: Robberies recorded by police

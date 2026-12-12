@@ -1,0 +1,6 @@
+Source: ExpImp.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- ExpImp: Export to import ratio

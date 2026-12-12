@@ -1,0 +1,9 @@
+Source: IntellectualProp.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Patent: Patent Applications to the EPO per million population
+- Patent_N: Patent Applications to the EPO (number)
+- TradeMark: European Union trade mark (EUTM) applications per million population
+- CommDesign: Community design (CD) applications per million population

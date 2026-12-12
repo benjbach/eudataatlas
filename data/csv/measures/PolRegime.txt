@@ -1,0 +1,6 @@
+Source: PolRegime.dta
+
+Header descriptions:
+- NUTS_ID: Code
+- Year: Year
+- PolRegime: 0 = Closed Autocracy, 1 = Electoral Autocracy, 2 = Electoral Democracy, 3 = Libe

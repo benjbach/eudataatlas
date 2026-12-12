@@ -1,0 +1,7 @@
+Source: Patent_EPO.dta
+
+Header descriptions:
+- NUTS_ID: ID
+- NUTS_Level: No description recorded in the Stata file.
+- Year: No description recorded in the Stata file.
+- Patent_EPO: No description recorded in the Stata file.

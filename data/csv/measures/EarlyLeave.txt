@@ -1,0 +1,9 @@
+Source: EarlyLeave.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- EarlyLeave_T: Total Early Leavers from Education and Training (% 18-24)
+- EarlyLeave_Gend: Early Leavers from Education and Training Gender Gap (Early Leavers (% 18-24) Fe
+- EarlyLeave_F: Female Early Leavers from Education and Training (% 18-24)
+- EarlyLeave_M: Male Early Leavers from Education and Training (% 18-24)

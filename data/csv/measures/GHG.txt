@@ -1,0 +1,13 @@
+Source: GHG.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- GHG_Tot: Total Greenhouse Gas Emissions (000s tonnes)
+- GHG_Agr: Agricultural Greenhouse Gas Emissions (000s tonnes)
+- GHG_Ene: Energy Greenhouse Gas  Emissions (000s tonnes)
+- GHG_Ind: Industrial Greenhouse Gas Emissions (000s tonnes)
+- GHG_Indirect: Indirect Greenhouse Gas Emissions (000s tonnes)
+- GHG_Land: Land Change Greenhouse Gas Emissions (000s tonnes)
+- GHG_Oth: Other Greenhouse Gas Emissions (000s tonnes)
+- GHG_Was: Waste Management Greenhouse Gas Emissions (000s tonnes)

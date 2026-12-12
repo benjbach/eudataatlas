@@ -1,0 +1,7 @@
+Source: HighSpeedInternet.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- HSInternetLSA: Share of low-settled areas with fixed very high capacity network (VHCN) connecti
+- HSInternet: Share of households with fixed very high capacity network (VHCN) connection

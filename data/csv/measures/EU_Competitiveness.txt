@@ -1,0 +1,6 @@
+Source: EU_Competitiveness.dta
+
+Header descriptions:
+- NUTS_ID: NUTS CODE 2016
+- Year: Year
+- Competitiveness: No description recorded in the Stata file.

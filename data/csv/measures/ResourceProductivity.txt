@@ -1,0 +1,9 @@
+Source: ResourceProductivity.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- ProductivityA: Resource productivity (Index, 2000 = 100)
+- ProductivityB: Resource productivity (Euro (Chain-Linked volumes, 2015) per Kg DMC
+- ProductivityC: Resource productivity (PPS per Kg DMC)
+- DMC: Domestic material consumption (thousand tonnes)

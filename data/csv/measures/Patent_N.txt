@@ -1,0 +1,7 @@
+Source: Patent_N.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- NUTS_Level: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Patent_N: Patent Applications to the EPO (number)

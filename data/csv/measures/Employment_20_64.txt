@@ -1,0 +1,8 @@
+Source: Employment_20_64.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Emp_2064_F: Female Employment 20-64 (Thousands)
+- Emp_2064_M: Male Employment 20-64 (Thousands)
+- Emp_2064_T: Total Employment 20-64 (Thousands)

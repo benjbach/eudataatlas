@@ -1,0 +1,14 @@
+Source: Education.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- PrimT: Percentage of Total Population with Primary Education
+- SecT: Percentage of Total Population with Secondary Education
+- TertT: Percentage of Total Population with Tetiary Education
+- PrimF: Percentage of Female Population with Primary Education
+- SecF: Percentage of Female Population with Secondary Education
+- TertF: Percentage of Female Population with Tetiary Education
+- PrimM: Percentage of Male Population with Primary Education
+- SecM: Percentage of Male Population with Secondary Education
+- TertM: Percentage of Male Population with Tetiary Education

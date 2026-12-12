@@ -1,0 +1,6 @@
+Source: AgriRD.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- AgriRD: Government support to agricultural research and development (Million Euro)

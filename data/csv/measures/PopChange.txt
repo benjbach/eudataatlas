@@ -1,0 +1,15 @@
+Source: PopChange.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- PopChange: PopChange z_
+- PopChangeRT: PopChangeRT z_
+- NetMigrant: NetMigrant z_
+- NetMigrantRT: NetMigrantRT z_
+- NatPopChange: NatPopChange z_
+- NatPopChangeRT: NatPopChangeRT z_
+- Births: Births z_
+- BirthRT: BirthRT z_
+- Deaths: Deaths z_
+- DeathRT: DeathRT z_

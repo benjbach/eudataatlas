@@ -1,0 +1,7 @@
+Source: TempDays.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- CDD: Cooling Degree Days (∑ Average Daily temp - 21) if temp ≥21
+- HDD: Heating Degree Days (∑ 18-Average Daily temp) if temp ≤18

@@ -1,0 +1,10 @@
+Source: RDPersonnel.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- RD_TOTAL: R&D personnel and researchers Total (% Employment)
+- RD_BES: R&D personnel and researchersn in Business Enterprises (% Employment)
+- RD_GOV: R&D personnel and researchers in Government (% Employment)
+- RD_HES: R&D personnel and researchers in Higher Education (% Employment)
+- RD_PNP: R&D personnel and researchers in Private Non-Profit (% Employment)

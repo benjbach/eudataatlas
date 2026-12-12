@@ -1,0 +1,6 @@
+Source: Circ_Patent.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Circ_Patent: Patents related to recycling and secondary raw materials

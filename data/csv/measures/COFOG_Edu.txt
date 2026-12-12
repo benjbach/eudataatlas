@@ -1,0 +1,14 @@
+Source: COFOG_Edu.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- GF09: Gov Exp Education (%GDP)
+- GF0901: Gov Exp Pre-Primary and Primary Education
+- GF0902: Gov Exp Secondary Education
+- GF0903: Gov Exp Post-Secondary and Non-Tertiary Education
+- GF0904: Gov Exp Tertiary Education
+- GF0905: Gov Exp Education not Deefinable by Level
+- GF0906: Gov Exp Subsidiary Services to Education
+- GF0907: Gov Exp R&D Education
+- GF0908: Gov Exp Education n.e.c.

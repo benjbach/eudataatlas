@@ -1,0 +1,85 @@
+Source: Dim4.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Forms_Comp: Use internet to submit competed forms in last 12 months (% individuals)
+- Pub_Comp: Use internet to interact with public authorities in last 12 months (% individual
+- GF01: Gov Exp General Public Services (% GDP)
+- GF0101: Gov Exp Executive, Legislative, Fiscal and External Affairs
+- GF0102: Gov Exp Foreign Economic Aid
+- GF0103: Gov Exp General Services
+- GF0104: Gov Exp Basic Research
+- GF0105: Gov Exp R&D General Public Services
+- GF0106: Gov Exp General Public Services n.e.c.
+- GF0107: Gov Exp Public Debt Transactions
+- GF0108: Gov Exp Transfers between levels of government
+- GF03: Gov Exp Public Order and Safety (%GDP)
+- GF0301: Gov Exp Police Service
+- GF0302: Gov Exp Fire-Protection Service
+- GF0303: Gov Exp Law Courts
+- GF0304: Gov Exp Prisons
+- GF0305: Gov Exp R&D Public Order and Safety
+- GF0306: Gov Exp Public Order and Safety n.e.c.
+- GF02: Gov Exp Defence (%GDP)
+- GF0201: Gov Exp Military Defence
+- GF0202: Gov Exp Civil Defence
+- GF0203: Gov Exp Foreign Military Aid
+- GF0204: Gov Exp R&D Defence
+- GF0205: Gov Exp Defence n.e.c.
+- GF08: Gov Exp Recreation, Culture and Religion (% GDP)
+- GF0801: Gov Exp Recreation and Sporting Services
+- GF0802: Gov Exp Cultural Services
+- GF0803: Gov Exp Broadcasting and Publishing Services
+- GF0804: Gov Exp Religious and Other Community Services
+- GF0805: Gov Exp R&D Recreation, Culture and Religion
+- GF0806: Gov Exp Recreation, Culture and Religion n.e.c.
+- Votes: Number of valid votes cast in the region
+- Voters: No description recorded in the Stata file.
+- Participation: Electoral participation rate (votes/registered voters)
+- PolRegime: 0 = Closed Autocracy, 1 = Electoral Autocracy, 2 = Electoral Democracy, 3 = Libe
+- Trust: Most people can be trusted (% Agree)
+- tot_core: Democracy Index
+- dec_: Procedure of Decisions
+- int_: Regulation of Intermediate Sphere
+- comm_: Public Communication
+- rights_: Guarantee of Rights
+- rule_: Rules Settlement & Implementation
+- dec_free: Are political offices filled by free and competitive elections?
+- dec_eq: Do all citizens have equal voting rights?
+- dec_cont: Are elections supervised by an autonomous election management body?
+- int_free: Can parties and civil society organizations form and act freely?
+- int_eq: Do all relevant interests of the society have the same opportunities to organize
+- int_cont: Do political parties and civic organizations oversight the government and politi
+- comm_free: Are the freedom of expression and press freedom in place?
+- comm_eq: Do have all relevant interests and citizens have the same opportunity to access
+- comm_cont: Does the media criticize the political representatives and government activity?
+- rights_free: Is there an independent judiciary and the rule of law?
+- rights_eq: Do all citizens have the same access to justice and enjoy equality before the la
+- rights_cont: Do governmental organizations respect legal norms and comply with judicial decis
+- rule_free: Is the rule settlement and implementation realized by an effective and inde- pen
+- rule_eq: Do legislature, executive as well as the administration treat all citizens equal
+- rule_cont: Is government controlled by the legislature (or opposition) and administration?
+- tot_context: Democracy Index - Context
+- Elect_Vio: No description recorded in the Stata file.
+- EduEqual: To what extent is high quality basic education guaranteed to all (0 = Unequal -
+- Media_corrupt: Occurance of media bribes (0 = always - 4 = never)
+- Judicial_corrupt: Occurance of judicial bribes (0 = always - 4 = never)
+- Legisl_Corrupt: No description recorded in the Stata file.
+- Exec_bribe: Occurance of judicial bribes (0 = always - 4 = never)
+- Exec_embez: Occurance of executive embezzlement (0 = constant - 4 = Never)
+- Pub_bribe: Occurance of public sector employees granting favors in exchange for bribes? (0
+- Pub_embez: Occurance of executive embezzlement (0 = constant - 4 = Never)
+- Crimes: Total crimes recorded by police
+- AutoTheft: Thefts of a motorized land vehicle recorded by police
+- Burglary: Burglary of private residential premises recorded by police
+- Homicide: Intentional homicides recorded by police
+- Robbery: Robberies recorded by police
+- CPI: Corruption Perceptions Index (0 = High, 100 = Low)
+- Bribery: Bribary Rates for public services (%)
+- EQI: EQI Index
+- EQI_Qual: Quality pillar, country centered and z-score standardized
+- EQI_Impart: Impartiality pillar, country centered and z-score standardized
+- EQI_Corrupt: Corruption pillar, country centered and z-score standardized
+- EQI_CorruptPer: Corruption perceptions index (corruption sub-pillar) z-score stand. (2017 and 20
+- EQI_CorruptExp: Corruption experiences index (corruption sub-pillar) z-score stand. (2017 and 20

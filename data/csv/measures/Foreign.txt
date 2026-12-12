@@ -1,0 +1,16 @@
+Source: Foreign.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- ForTot: Total Foreign Born Population
+- For_1: Population Foreign Born - Managers
+- For_2: Population Foreign Born - Professionals
+- For_3: Population Foreign Born - Technicians
+- For_4: Population Foreign Born - Clerics
+- For_5: Population Foreign Born - Services/Sales
+- For_6: Population Foreign Born - Skilled Agri/Forestry/Fishery
+- For_7: Population Foreign Born - Crafts/Trades
+- For_8: Population Foreign Born - Assemble Plant
+- For_9: Population Foreign Born - Elementary Occupation
+- For_0: Population Foreign Born - Armed Forces

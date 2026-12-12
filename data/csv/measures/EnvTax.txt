@@ -1,0 +1,95 @@
+Source: EnvTax.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- EnvTax_TOT_HH_NRES_ENV: Total Enviornmental Taxes (Including Households and Non-residents)
+- EnvTax_TOT_HH_NRES_NRG: Total Energy Taxes (Including Households and Non-residents)
+- EnvTax_TOT_HH_NRES_POL: Total Pollution Taxes (Including Households and Non-residents)
+- EnvTax_TOT_HH_NRES_RES: Total Resource Taxes (Including Households and Non-residents)
+- EnvTax_TOT_HH_NRES_TRA: Total Transport Taxes (Including Households and Non-residents)
+- EnvTax_TOT_ENV: Total Enviornmental Taxes (economic activities only)
+- EnvTax_TOT_NRG: Total Energy Taxes (economic activities only)
+- EnvTax_TOT_POL: Total Pollution Taxes (economic activities only)
+- EnvTax_TOT_RES: Total Resource Taxes (economic activities only)
+- EnvTax_TOT_TRA: Total Transport Taxes (economic activities only)
+- EnvTax_A_ENV: Agriculture, Forestry & Fishing Total Enviornmental Taxes
+- EnvTax_A_NRG: Agriculture, Forestry & Fishing Energy Taxes
+- EnvTax_A_POL: Agriculture, Forestry & Fishing Pollution Taxes
+- EnvTax_A_RES: Agriculture, Forestry & Fishing Resource Taxes
+- EnvTax_A_TRA: Agriculture, Forestry & Fishing Transport Taxes
+- EnvTax_B_ENV: Mining & Quarrying Total Enviornmental Taxes
+- EnvTax_B_NRG: Mining & Quarrying Energy Taxes
+- EnvTax_B_POL: Mining & Quarrying Pollution Taxes
+- EnvTax_B_RES: Mining & Quarrying Resource Taxes
+- EnvTax_B_TRA: Mining & Quarrying Transport Taxes
+- EnvTax_C_ENV: Manufacturing Total Enviornmental Taxes
+- EnvTax_C_NRG: Manufacturing Energy Taxes
+- EnvTax_C_POL: Manufacturing Pollution Taxes
+- EnvTax_C_RES: Manufacturing Resource Taxes
+- EnvTax_C_TRA: Manufacturing Transport Taxes
+- EnvTax_D_ENV: Electricity, Gas, Steam & AC Supply Total Enviornmental Taxes
+- EnvTax_D_NRG: Electricity, Gas, Steam & AC Supply Energy Taxes
+- EnvTax_D_POL: Electricity, Gas, Steam & AC Supply Pollution Taxes
+- EnvTax_D_RES: Electricity, Gas, Steam & AC Supply Resource Taxes
+- EnvTax_D_TRA: Electricity, Gas, Steam & AC Supply Transport Taxes
+- EnvTax_E_ENV: Water Supply, Sewerage, Waste Management Total Enviornmental Taxes
+- EnvTax_E_NRG: Water Supply, Sewerage, Waste Management Energy Taxes
+- EnvTax_E_POL: Water Supply, Sewerage, Waste Management Pollution Taxes
+- EnvTax_E_RES: Water Supply, Sewerage, Waste Management Resource Taxes
+- EnvTax_E_TRA: Water Supply, Sewerage, Waste Management Transport Taxes
+- EnvTax_F_ENV: Construction Total Enviornmental Taxes
+- EnvTax_F_NRG: Construction Energy Taxes
+- EnvTax_F_POL: Construction Pollution Taxes
+- EnvTax_F_RES: Construction Resource Taxes
+- EnvTax_F_TRA: Construction Transport Taxes
+- EnvTax_G_ENV: Wholesale/Retail Trade, Mechanic Total Enviornmental Taxes
+- EnvTax_G_NRG: Wholesale/Retail Trade, Mechanic Energy Taxes
+- EnvTax_G_POL: Wholesale/Retail Trade, Mechanic Pollution Taxes
+- EnvTax_G_RES: Wholesale/Retail Trade, Mechanic Resource Taxes
+- EnvTax_G_TRA: Wholesale/Retail Trade, Mechanic Transport Taxes
+- EnvTax_H_ENV: Transportation & Storage Total Enviornmental Taxes
+- EnvTax_H_NRG: Transportation & Storag Energy Taxes
+- EnvTax_H_POL: Transportation & Storag Pollution Taxes
+- EnvTax_H_RES: Transportation & Storag Resource Taxes
+- EnvTax_H_TRA: Transportation & Storag Transport Taxes
+- EnvTax_I_ENV: Accomodation & Food Services Total Enviornmental Taxes
+- EnvTax_I_NRG: Accomodation & Food Services Energy Taxes
+- EnvTax_I_POL: Accomodation & Food Services Pollution Taxes
+- EnvTax_I_RES: Accomodation & Food Services Resource Taxes
+- EnvTax_I_TRA: Accomodation & Food Services Transport Taxes
+- EnvTax_L_ENV: Real Estate Activities Total Enviornmental Taxes
+- EnvTax_L_NRG: Real Estate Activities Energy Taxes
+- EnvTax_L_POL: Real Estate Activities Pollution Taxes
+- EnvTax_L_RES: Real Estate Activities Resource Taxes
+- EnvTax_L_TRA: Real Estate Activities Transport Taxes
+- EnvTax_O_ENV: Public Administration, Defence, Social Services Total Enviornmental Taxes
+- EnvTax_O_NRG: Public Administration, Defence, Social Services  Energy Taxes
+- EnvTax_O_POL: Public Administration, Defence, Social Services  Pollution Taxes
+- EnvTax_O_RES: Public Administration, Defence, Social Services  Resource Taxes
+- EnvTax_O_TRA: Public Administration, Defence, Social Services  Transport Taxes
+- EnvTax_P_ENV: Education Total Enviornmental Taxes
+- EnvTax_P_NRG: Education Energy Taxes
+- EnvTax_P_POL: Education Pollution Taxes
+- EnvTax_P_RES: Education Resource Taxes
+- EnvTax_P_TRA: Education Transport Taxes
+- EnvTax_T_ENV: Households as Emplpoyers Total Enviornmental Taxes
+- EnvTax_T_NRG: Households as Emplpoyers Energy Taxes
+- EnvTax_T_POL: Households as Emplpoyers Pollution Taxes
+- EnvTax_T_RES: Households as Emplpoyers Resource Taxes
+- EnvTax_T_TRA: Households as Emplpoyers Transport Taxes
+- EnvTax_U_ENV: Extraterritorial Organizations Total Enviornmental Taxes
+- EnvTax_U_NRG: Extraterritorial Organizations Energy Taxes
+- EnvTax_U_POL: Extraterritorial Organizations Pollution Taxes
+- EnvTax_U_RES: Extraterritorial Organizations Resource Taxes
+- EnvTax_U_TRA: Extraterritorial Organizations Transport Taxes
+- EnvTax_HH_ENV: Household Total Enviornmental Taxes
+- EnvTax_HH_NRG: Household Energy Taxes
+- EnvTax_HH_POL: Household Pollution Taxes
+- EnvTax_HH_RES: Household Resource Taxes
+- EnvTax_HH_TRA: Household Transport Taxes
+- EnvTax_NRES_ENV: Non-Resident Total Enviornmental Taxes
+- EnvTax_NRES_NRG: Non-Resident Energy Taxes
+- EnvTax_NRES_POL: Non-Resident Pollution Taxes
+- EnvTax_NRES_RES: Non-Resident Resource Taxes
+- EnvTax_NRES_TRA: Non-Resident Transport Taxes

@@ -1,0 +1,6 @@
+Source: GendEmpGap.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- GendEmpGap: OBS_VALUE

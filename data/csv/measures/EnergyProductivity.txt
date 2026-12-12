@@ -1,0 +1,6 @@
+Source: EnergyProductivity.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- EnergyProductivity: Purchasing power standard (PPS) of economic output per Kg of oil equivalent (KGO

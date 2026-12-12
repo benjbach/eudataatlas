@@ -1,0 +1,6 @@
+Source: RGEP_Econosphere.dta
+
+Header descriptions:
+- Year: No description recorded in the Stata file.
+- NUTS_ID: No description recorded in the Stata file.
+- RGEP_Econosphere: RGEP Econosphere Sphere (Index of GDP per CO2-unit and GVA per energy unit)

@@ -1,0 +1,9 @@
+Source: EnergyDependence.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- EnergyDep_Tot: Total Energy needs met by imports (%)
+- EnergyDep_FF: Solid Fossil Fuel energy needs met by imports (%)
+- EnergyDep_NatGas: Natural Gas energy needs met by imports (%)
+- EnergyDep_Oil: Oil and Petroleum products (excluding biofules) energy needs met by imports (%)

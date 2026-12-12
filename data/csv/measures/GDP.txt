@@ -1,0 +1,8 @@
+Source: GDP.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- GDP: GDP (million PPS (EU27 2020)
+- GDPc: GDP (per capita PPS 2020)
+- GDPg: GDP growth rate (%)

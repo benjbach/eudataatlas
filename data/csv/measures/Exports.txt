@@ -1,0 +1,6 @@
+Source: Exports.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Exports: Exports of goods and services (% GDP)

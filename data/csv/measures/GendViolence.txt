@@ -1,0 +1,11 @@
+Source: GendViolence.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- GendVio_T: Experienced physical or sexual violence against women (% Aged 17-74)
+- GendVio_20s: Experienced physical or sexual violence against women (% Aged 18-29)
+- GendVio_30s: Experienced physical or sexual violence against women (% Aged 30-39)
+- GendVio_40s: Experienced physical or sexual violence against women (% Aged 40-49)
+- GendVio_50s: Experienced physical or sexual violence against women (% Aged 50-59)
+- GendVio_U60: Experienced physical or sexual violence against women (% Aged Over 60)

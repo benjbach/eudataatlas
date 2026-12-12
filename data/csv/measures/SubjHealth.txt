@@ -1,0 +1,8 @@
+Source: SubjHealth.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- SubjHealth_T: Share of people with good or very good perceived health (Total)
+- SubjHealth_F: Share of people with good or very good perceived health (Female)
+- SubjHealth_M: Share of people with good or very good perceived health (Male)

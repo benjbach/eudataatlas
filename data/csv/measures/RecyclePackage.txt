@@ -1,0 +1,11 @@
+Source: RecyclePackage.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- RecyclePackageTotal: Recycling rate of Total packaging waste (%)
+- RecyclePackageGlass: Recycling rate of Glass packaging waste (%)
+- RecyclePackageMetallic: Recycling rate of Metallic packaging waste (%)
+- RecyclePackagePaper: Recycling rate of Paper packaging waste (%)
+- RecyclePackagePlastic: Recycling rate of Plastic packaging waste (%)
+- RecyclePackageWood: Recycling rate of Wood packaging waste (%)

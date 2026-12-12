@@ -1,0 +1,6 @@
+Source: LowIntensity.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- LowIntensity: Persons living in a household with very low work   intensity (% age <60)

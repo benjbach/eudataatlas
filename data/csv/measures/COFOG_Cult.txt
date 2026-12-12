@@ -1,0 +1,12 @@
+Source: COFOG_Cult.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- GF08: Gov Exp Recreation, Culture and Religion (% GDP)
+- GF0801: Gov Exp Recreation and Sporting Services
+- GF0802: Gov Exp Cultural Services
+- GF0803: Gov Exp Broadcasting and Publishing Services
+- GF0804: Gov Exp Religious and Other Community Services
+- GF0805: Gov Exp R&D Recreation, Culture and Religion
+- GF0806: Gov Exp Recreation, Culture and Religion n.e.c.

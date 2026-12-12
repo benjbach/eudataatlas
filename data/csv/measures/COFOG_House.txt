@@ -1,0 +1,12 @@
+Source: COFOG_House.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- GF06: Gov Exp Housing and Community Amenities (%GDP)
+- GF0601: Gov Exp Housing Development
+- GF0602: Gov Exp Community Development
+- GF0603: Gov Exp Water Supply
+- GF0604: Gov Exp Street Lighting
+- GF0605: Gov Exp R&D Housing and Community Amenities
+- GF0606: Gov Exp Housing and Community Amenities n.e.c.

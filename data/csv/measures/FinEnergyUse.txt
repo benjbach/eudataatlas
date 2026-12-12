@@ -1,0 +1,7 @@
+Source: FinEnergyUse.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- EnergyUseFinPC: Final energy consumption (Tonnes of oil equivalent (TOE) per capita)
+- EnergyUseFinT: Final energy consumption (Tonnes of oil equivalent (TOE) million)

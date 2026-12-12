@@ -1,0 +1,337 @@
+Source: Dim3.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Clim_Invest: Contribution to International 100B Climate Commitment
+- GF05: Gov Exp Environmental Protection (%GDP)
+- GF0501: Gov Exp Waste Management
+- GF0502: Gov Exp Waste Water Management
+- GF0503: Gov Exp Pollution Abatement
+- GF0504: Gov Exp Protection of Biodiversity and Landscape
+- GF0505: Gov Exp R&D Environmental Protection
+- GF0506: Gov Exp Environmental Protection n.e.c.
+- EnvExpTOTAL: Environmental Expenditure Total
+- EnvExp_PC_TOTAL: Environmental Expenditure Pollution Control Total
+- EnvExp_CT_TOTAL: Environmental Expenditure Cleaner Technology Total
+- EnvExp_PC_B_T: Environmental Expenditure Pollution Control Mining - Total
+- EnvExp_PC_C_T: Environmental Expenditure Pollution Control Manufacturing - Total
+- EnvExp_PC_D_T: Environmental Expenditure Pollution Control Electricity, Gas, Steam, AC - Total
+- EnvExp_CT_B_T: Environmental Expenditure Cleaner Technology Mining - Total (Million Euro)
+- EnvExp_CT_C_T: Environmental Expenditure Cleaner Technology Manufacturing - Total
+- EnvExp_CT_D_T: Environmental Expenditure Cleaner Technology Electricity, Gas, Steam, AC - Total
+- EnvExp_CT_B_A: Environmental Expenditure Cleaner Technology Mining - Ambient Air
+- EnvExp_CT_B_O: Environmental Expenditure Cleaner Technology Mining - Other
+- EnvExp_CT_B_WM: Environmental Expenditure Cleaner Technology Mining - Waste Management
+- EnvExp_CT_B_WW: Environmental Expenditure Cleaner Technology Mining - Wastewater Management
+- EnvExp_CT_C_A: Environmental Expenditure Cleaner Technology Manufacturing - Ambient Air
+- EnvExp_CT_C_O: Environmental Expenditure Cleaner Technology Manufacturing - Other
+- EnvExp_CT_C_WM: Environmental Expenditure Cleaner Technology Manufacturing - Waste Management
+- EnvExp_CT_C_WW: Environmental Expenditure Cleaner Technology Manufacturing - Wastewater Manageme
+- EnvExp_CT_D_A: Environmental Expenditure Cleaner Technology Electricity, Gas, Steam, AC - Ambie
+- EnvExp_CT_D_O: Environmental Expenditure Cleaner Technology Electricity, Gas, Steam, AC - Other
+- EnvExp_CT_D_WM: Environmental Expenditure Cleaner Technology Electricity, Gas, Steam, AC - Waste
+- EnvExp_CT_D_WW: Environmental Expenditure Cleaner Technology Electricity, Gas, Steam, AC - Waste
+- EnvExp_PC_B_A: Environmental Expenditure Pollution Control Mining - Ambient Air
+- EnvExp_PC_B_O: Environmental Expenditure Pollution Control Mining - Other
+- EnvExp_PC_B_WM: Environmental Expenditure Pollution Control Mining - Waste Management
+- EnvExp_PC_B_WW: Environmental Expenditure Pollution Control Mining - Wastewater Management
+- EnvExp_PC_C_A: Environmental Expenditure Pollution Control Manufacturing - Ambient Air
+- EnvExp_PC_C_O: Environmental Expenditure Pollution Control Manufacturing - Other
+- EnvExp_PC_C_WM: Environmental Expenditure Pollution Control Manufacturing - Waste Management
+- EnvExp_PC_C_WW: Environmental Expenditure Pollution Control Manufacturing - Wastewater Managemen
+- EnvExp_PC_D_A: Environmental Expenditure Pollution Control Electricity, Gas, Steam, AC - Ambien
+- EnvExp_PC_D_O: Environmental Expenditure Pollution Control Electricity, Gas, Steam, AC - Other
+- EnvExp_PC_D_WM: Environmental Expenditure Pollution Control Electricity, Gas, Steam, AC - Waste
+- EnvExp_PC_D_WW: Environmental Expenditure Pollution Control Electricity, Gas, Steam, AC - Wastew
+- EnvTax_TOT_HH_NRES_ENV: Total Enviornmental Taxes (Including Households and Non-residents)
+- EnvTax_TOT_HH_NRES_NRG: Total Energy Taxes (Including Households and Non-residents)
+- EnvTax_TOT_HH_NRES_POL: Total Pollution Taxes (Including Households and Non-residents)
+- EnvTax_TOT_HH_NRES_RES: Total Resource Taxes (Including Households and Non-residents)
+- EnvTax_TOT_HH_NRES_TRA: Total Transport Taxes (Including Households and Non-residents)
+- EnvTax_TOT_ENV: Total Enviornmental Taxes (economic activities only)
+- EnvTax_TOT_NRG: Total Energy Taxes (economic activities only)
+- EnvTax_TOT_POL: Total Pollution Taxes (economic activities only)
+- EnvTax_TOT_RES: Total Resource Taxes (economic activities only)
+- EnvTax_TOT_TRA: Total Transport Taxes (economic activities only)
+- EnvTax_A_ENV: Agriculture, Forestry & Fishing Total Enviornmental Taxes
+- EnvTax_A_NRG: Agriculture, Forestry & Fishing Energy Taxes
+- EnvTax_A_POL: Agriculture, Forestry & Fishing Pollution Taxes
+- EnvTax_A_RES: Agriculture, Forestry & Fishing Resource Taxes
+- EnvTax_A_TRA: Agriculture, Forestry & Fishing Transport Taxes
+- EnvTax_B_ENV: Mining & Quarrying Total Enviornmental Taxes
+- EnvTax_B_NRG: Mining & Quarrying Energy Taxes
+- EnvTax_B_POL: Mining & Quarrying Pollution Taxes
+- EnvTax_B_RES: Mining & Quarrying Resource Taxes
+- EnvTax_B_TRA: Mining & Quarrying Transport Taxes
+- EnvTax_C_ENV: Manufacturing Total Enviornmental Taxes
+- EnvTax_C_NRG: Manufacturing Energy Taxes
+- EnvTax_C_POL: Manufacturing Pollution Taxes
+- EnvTax_C_RES: Manufacturing Resource Taxes
+- EnvTax_C_TRA: Manufacturing Transport Taxes
+- EnvTax_D_ENV: Electricity, Gas, Steam & AC Supply Total Enviornmental Taxes
+- EnvTax_D_NRG: Electricity, Gas, Steam & AC Supply Energy Taxes
+- EnvTax_D_POL: Electricity, Gas, Steam & AC Supply Pollution Taxes
+- EnvTax_D_RES: Electricity, Gas, Steam & AC Supply Resource Taxes
+- EnvTax_D_TRA: Electricity, Gas, Steam & AC Supply Transport Taxes
+- EnvTax_E_ENV: Water Supply, Sewerage, Waste Management Total Enviornmental Taxes
+- EnvTax_E_NRG: Water Supply, Sewerage, Waste Management Energy Taxes
+- EnvTax_E_POL: Water Supply, Sewerage, Waste Management Pollution Taxes
+- EnvTax_E_RES: Water Supply, Sewerage, Waste Management Resource Taxes
+- EnvTax_E_TRA: Water Supply, Sewerage, Waste Management Transport Taxes
+- EnvTax_F_ENV: Construction Total Enviornmental Taxes
+- EnvTax_F_NRG: Construction Energy Taxes
+- EnvTax_F_POL: Construction Pollution Taxes
+- EnvTax_F_RES: Construction Resource Taxes
+- EnvTax_F_TRA: Construction Transport Taxes
+- EnvTax_G_ENV: Wholesale/Retail Trade, Mechanic Total Enviornmental Taxes
+- EnvTax_G_NRG: Wholesale/Retail Trade, Mechanic Energy Taxes
+- EnvTax_G_POL: Wholesale/Retail Trade, Mechanic Pollution Taxes
+- EnvTax_G_RES: Wholesale/Retail Trade, Mechanic Resource Taxes
+- EnvTax_G_TRA: Wholesale/Retail Trade, Mechanic Transport Taxes
+- EnvTax_H_ENV: Transportation & Storage Total Enviornmental Taxes
+- EnvTax_H_NRG: Transportation & Storag Energy Taxes
+- EnvTax_H_POL: Transportation & Storag Pollution Taxes
+- EnvTax_H_RES: Transportation & Storag Resource Taxes
+- EnvTax_H_TRA: Transportation & Storag Transport Taxes
+- EnvTax_I_ENV: Accomodation & Food Services Total Enviornmental Taxes
+- EnvTax_I_NRG: Accomodation & Food Services Energy Taxes
+- EnvTax_I_POL: Accomodation & Food Services Pollution Taxes
+- EnvTax_I_RES: Accomodation & Food Services Resource Taxes
+- EnvTax_I_TRA: Accomodation & Food Services Transport Taxes
+- EnvTax_L_ENV: Real Estate Activities Total Enviornmental Taxes
+- EnvTax_L_NRG: Real Estate Activities Energy Taxes
+- EnvTax_L_POL: Real Estate Activities Pollution Taxes
+- EnvTax_L_RES: Real Estate Activities Resource Taxes
+- EnvTax_L_TRA: Real Estate Activities Transport Taxes
+- EnvTax_O_ENV: Public Administration, Defence, Social Services Total Enviornmental Taxes
+- EnvTax_O_NRG: Public Administration, Defence, Social Services  Energy Taxes
+- EnvTax_O_POL: Public Administration, Defence, Social Services  Pollution Taxes
+- EnvTax_O_RES: Public Administration, Defence, Social Services  Resource Taxes
+- EnvTax_O_TRA: Public Administration, Defence, Social Services  Transport Taxes
+- EnvTax_P_ENV: Education Total Enviornmental Taxes
+- EnvTax_P_NRG: Education Energy Taxes
+- EnvTax_P_POL: Education Pollution Taxes
+- EnvTax_P_RES: Education Resource Taxes
+- EnvTax_P_TRA: Education Transport Taxes
+- EnvTax_T_ENV: Households as Emplpoyers Total Enviornmental Taxes
+- EnvTax_T_NRG: Households as Emplpoyers Energy Taxes
+- EnvTax_T_POL: Households as Emplpoyers Pollution Taxes
+- EnvTax_T_RES: Households as Emplpoyers Resource Taxes
+- EnvTax_T_TRA: Households as Emplpoyers Transport Taxes
+- EnvTax_U_ENV: Extraterritorial Organizations Total Enviornmental Taxes
+- EnvTax_U_NRG: Extraterritorial Organizations Energy Taxes
+- EnvTax_U_POL: Extraterritorial Organizations Pollution Taxes
+- EnvTax_U_RES: Extraterritorial Organizations Resource Taxes
+- EnvTax_U_TRA: Extraterritorial Organizations Transport Taxes
+- EnvTax_HH_ENV: Household Total Enviornmental Taxes
+- EnvTax_HH_NRG: Household Energy Taxes
+- EnvTax_HH_POL: Household Pollution Taxes
+- EnvTax_HH_RES: Household Resource Taxes
+- EnvTax_HH_TRA: Household Transport Taxes
+- EnvTax_NRES_ENV: Non-Resident Total Enviornmental Taxes
+- EnvTax_NRES_NRG: Non-Resident Energy Taxes
+- EnvTax_NRES_POL: Non-Resident Pollution Taxes
+- EnvTax_NRES_RES: Non-Resident Resource Taxes
+- EnvTax_NRES_TRA: Non-Resident Transport Taxes
+- Circ_Inv: Private Investment Related to Circular Economy Sectors (million Euro)
+- Circ_Invpct: Private Investment Related to Circular Economy Sectors (% GDP)
+- Circ_Emp: Employment Related to Circular Economy Sectors (Count)
+- Circ_Emppct: Employment Related to Circular Economy Sectors (% Total Employment)
+- Circ_VA: Gross Value Added Related to Circular Economy Sectors (million Euro)
+- Circ_VApct: Gross Value Added Related to Circular Economy Sectors (% GDP)
+- MunWaste: Generation of municipal waste (kg/per capita)
+- MunWasteGDP: Generation of municipal waste (kg/per 1000 Euro)
+- MunWasteCon: Generation of municipal waste (% Domestic Material Consumption)
+- RecycleMunWaste: Recycling rate of municipal waste (%)
+- RecyclePackageTotal: Recycling rate of Total packaging waste (%)
+- RecyclePackageGlass: Recycling rate of Glass packaging waste (%)
+- RecyclePackageMetallic: Recycling rate of Metallic packaging waste (%)
+- RecyclePackagePaper: Recycling rate of Paper packaging waste (%)
+- RecyclePackagePlastic: Recycling rate of Plastic packaging waste (%)
+- RecyclePackageWood: Recycling rate of Wood packaging waste (%)
+- RecycleEWaste: Recycling rate of e-waste waste (%)
+- Biowaste: Recycling of biowaste (kg/per capita)
+- RecycleDemolition: Recovery rate of construction and demolition waste (%)
+- Circ_MatUse: Circular material use rate (% material back into economy)
+- Circ_Patent: Patents related to recycling and secondary raw materials
+- RecCapacity: Recovery Capacity (ton/yr) for Recycling, Energy Recovery, Backfilling
+- RecFacility: Recovery facilities for Recycling, Energy Recovery, Backfilling
+- DispI_C: Disposal - Incineration (Capacity tonnes/yr)
+- DispI_F: Disposal - Incineration (Facility number)
+- DispL_C: Disposal - Landfill (Capacity tonnes/yr)
+- DispL_F: Disposal - Landfill (Facility number)
+- RecovB_C: Recovery - Backfilling (Capacity tonnes/yr)
+- RecovE_C: Recovery - Energy Recovery (Capacity tonnes/yr)
+- RecovR_C: Recovery - Recycling (Capacity tonnes/yr)
+- RecovB_F: Recovery - Backfilling (Facility number)
+- RecovE_F: Recovery - Energy Recovery (Facility number)
+- RecovR_F: Recovery - Recycling (Facility number)
+- CircInputTurn: No description recorded in the Stata file.
+- CircInputEmp: No description recorded in the Stata file.
+- CircModelTurn: Circular Economy Business Model Turnover (000s Euros)
+- CircModelEmp: Circular Economy Business Model Employment (Number Employed)
+- CircMatTurn: Circular Economy Material Provider Turnover (million Euro)
+- CircMatEmp: Circular Economy Material Provider Employment (Number Employed)
+- CircTechTurn: Circular Economy Technology Provider Turnover (million Euro)
+- CircTechEmp: Circular Economy Technology Provider Employment (Number Employed)
+- AgriFactorIncome: Agricultural factor income per annual work unit (AWU) (Euro per AWU)
+- AgriRD: Government support to agricultural research and development (Million Euro)
+- OrganicFarm: Area under organic farming (% Agricultural Acreage)
+- PesticidesRisk: Harmonised risk indicator for pesticides (HRI1) (Index, Average 2015-2017 = 100)
+- AgriAmmoniaKgH: Ammonia emissions from agriculture (kg/hectare)
+- AgriAmmoniaT: Ammonia emissions from agriculture (tonnes)
+- PreventDeath: Standardised preventable and treatable mortality (Standardized Rate)
+- HLY_T: Healthy life years at birth (Total)
+- HLY_F: Healthy life years at birth (Female)
+- HLY_M: Healthy life years at birth (Male)
+- SubjHealth_T: Share of people with good or very good perceived health (Total)
+- SubjHealth_F: Share of people with good or very good perceived health (Female)
+- SubjHealth_M: Share of people with good or very good perceived health (Male)
+- WorkDeath_T: Total killed in accidents at work (per 100,000 employed)
+- WorkDeath_F: Females killed in accidents at work (per 100,000 employed)
+- WorkDeath_M: Males killed in accidents at work (per 100,000 employed)
+- NoClean_Tot: Population without a bath, shower, indoor flushing toilet (% Total)
+- NoClean_A60: Population without a bath, shower, indoor flushing toilet (% Above 60% Median Eq
+- NoClean_B60: Population without a bath, shower, indoor flushing toilet (% Below 60% Median Eq
+- WaterExploit: Water exploitation index (% Freshwater used )
+- WaterQual: Biochemical oxygen demand in rivers (<1 = low pollution, >2 = high pollution)
+- EnergyUsePrimPC: Primary energy consumption (Tonnes of oil equivalent (TOE) per capita)
+- EnergyUsePrimT: Primary energy consumption (Tonnes of oil equivalent (TOE) million)
+- EnergyUseFinPC: Final energy consumption (Tonnes of oil equivalent (TOE) per capita)
+- EnergyUseFinT: Final energy consumption (Tonnes of oil equivalent (TOE) million)
+- HHEnergy: Electricity and heat used per household (Kg of oil equivalent (KGOE))
+- EnergyProductivity: Purchasing power standard (PPS) of economic output per Kg of oil equivalent (KGO
+- Renewable_Total: Renewable energy in gross total final energy consumption (%)
+- Renewable_Electricity: Renewable energy in gross electricity energy consumption (%)
+- Renewable_HeatCool: Renewable energy in gross heating and cooling energy consumption (%)
+- Renewable_Transport: Renewable energy in gross transport energy consumption (%)
+- EnergyDep_Tot: Total Energy needs met by imports (%)
+- EnergyDep_FF: Solid Fossil Fuel energy needs met by imports (%)
+- EnergyDep_NatGas: Natural Gas energy needs met by imports (%)
+- EnergyDep_Oil: Oil and Petroleum products (excluding biofules) energy needs met by imports (%)
+- NoHeat_Tot: Population unable to keep home adequately home (% Total)
+- NoHeat_A60: Population unable to keep home adequately home (% Above 60% Median Equivalized I
+- NoHeat_B60: Population unable to keep home adequately home (% Below 60% Median Equivalized I
+- ProductivityA: Resource productivity (Index, 2000 = 100)
+- ProductivityB: Resource productivity (Euro (Chain-Linked volumes, 2015) per Kg DMC
+- ProductivityC: Resource productivity (PPS per Kg DMC)
+- DMC: Domestic material consumption (thousand tonnes)
+- BusTrain: Share of Bus and Train use in total passenger transportation (%)
+- Bus: Share of Bus use in total passenger transportation (%)
+- Train: Share of Train use in total passenger transportation (%)
+- PolIntensityA: Manufacturing PM10 emission intensity (PM10 emissions / Gross Value Added)
+- PolIntensityB: Manufacturing PM2.5 emission intensity (PM2.5 emissions / Gross Value Added)
+- CarEmission: Average CO2 emissions per km by new passenger cars
+- CarZero: Zero emission vehicles in newly registered passenger cars (%)
+- TotVehicles_N: Number of Total vehicles
+- Cars_N: Number of passenger cars
+- Cars_P: Passenger cars per 1000 inhabitants
+- HSInternetLSA: Share of low-settled areas with fixed very high capacity network (VHCN) connecti
+- HSInternet: Share of households with fixed very high capacity network (VHCN) connection
+- AirPollutionA: PM10 emission (population weighted annual mean concentration)
+- AirPollutionB: PM2.5 emission (population weighted annual mean concentration)
+- Overcrowding_Tot: Overcrowding rate(% Total)
+- Overcrowding_A60: Overcrowding rate (% Above 60% Median Equivalized Income)
+- Overcrowding_B60: Overcrowding rate (% Below 60% Median Equivalized Income)
+- Recycling: Recycling rate of Municipal Waste (%)
+- GreenInfra: No description recorded in the Stata file.
+- RGEP: No description recorded in the Stata file.
+- RGEP_Econ: RGEP Economic sphere (Index of green products/service offered, green patents)
+- RGEP_Econosphere: RGEP Econosphere Sphere (Index of GDP per CO2-unit and GVA per energy unit)
+- RGEP_Env: RGEP Environment Sphere (Index of environmental/natural assets and emission of a
+- RGEP_Soc: RGEP Social Sphere (Index of life expectance and exposure to air pollution (O3,
+- RGEP_Ter: RGEP Territorial Sphere (Index of renewable energy production and land take per
+- GVAEnvA: GVA from enviornmental goods and services (Million Eur, chain-linked volume 2010
+- GVAEnvB: GVA from enviornmental goods and services (% GDP)
+- GHG_Tot: Total Greenhouse Gas Emissions (000s tonnes)
+- GHG_Agr: Agricultural Greenhouse Gas Emissions (000s tonnes)
+- GHG_Ene: Energy Greenhouse Gas  Emissions (000s tonnes)
+- GHG_Ind: Industrial Greenhouse Gas Emissions (000s tonnes)
+- GHG_Indirect: Indirect Greenhouse Gas Emissions (000s tonnes)
+- GHG_Land: Land Change Greenhouse Gas Emissions (000s tonnes)
+- GHG_Oth: Other Greenhouse Gas Emissions (000s tonnes)
+- GHG_Was: Waste Management Greenhouse Gas Emissions (000s tonnes)
+- Emissions: Greenhouse Gas Emmissions (Tonnes/per capita)
+- LandProtect: (mean) LandProtect
+- LCA_p: Artificial Land Cover (%)
+- LCB_p: Cropland Land Cover (%)
+- LCC_p: Woodland Land Cover (%)
+- LCD_p: Shurbland Land Cover (%)
+- LCE_p: Grassland Land Cover (%)
+- LCF_p: Bareland Land Cover (%)
+- LCG_p: Water Land Cover (%)
+- LCH_p: Wetland Land Cover (%)
+- LCA: Artificial Land Cover (km2)
+- LCB: Cropland Land Cover (km2)
+- LCC: Woodland Land Cover (km2)
+- LCD: Shurbland Land Cover (km2)
+- LCE: Grassland Land Cover (km2)
+- LCF: Bareland Land Cover (km2)
+- LCG: Water Land Cover (km2)
+- LCH: Wetland Land Cover (km2)
+- LU_p: Total Land Use (%)
+- LUA_p: Agricultural Land Use (%)
+- LUB_p: Forestry Land Use (%)
+- LUC_p: Fishing Land Use (%)
+- LUD_p: Heavy Environmental Impact Land Use (%)
+- LUD1_p: Mining Land Use (%)
+- LUD2_p: Energy Production Land Use (%)
+- LUD3_p: Industry/Manufacturing Production Land Use (%)
+- LUD4_p: Water/Waste Treatment Land Use (%)
+- LUD5_p: Construction Land Use (%)
+- LUE_p: Services/Residential Land Use (%)
+- LUE1_p: Commercial Land Use (%)
+- LUE2_p: Community Services Land Use (%)
+- LUE3_p: Arts/Recreation Land Use (%)
+- LUE4_p: Residential Land Use (%)
+- LUE5_p: Nature Reserves Land Use (%)
+- LUF_p: Unused/Abandoned Land Use (%)
+- LUG_p: Other Primary Sector Land Use (%)
+- LU: Total Land Use (km2)
+- LUA: Agricultural Land Use (km2)
+- LUB: Forestry Land Use (km2)
+- LUC: Fishing Land Use (km2)
+- LUD: Heavy Environmental Impact Land Use (km2)
+- LUD1: Mining Land Use (km2)
+- LUD2: Energy Production Land Use (km2)
+- LUD3: Industry/Manufacturing Land Use (km2)
+- LUD4: Water/Waste Treatment Production Land Use (km2)
+- LUD5: Construction Land Use (km2)
+- LUE: Services/Residential Land Use (km2)
+- LUE1: Commercial Land Use (km2)
+- LUE2: Community Services Land Use (km2)
+- LUE3: Arts/Recreation Land Use (km2)
+- LUE4: Residential Land Use (km2)
+- LUE5: Nature Reserves Land Use (km2)
+- LUF: Unused/Abandoned Land Use (km2)
+- LUG: Other Primary Sector Land Use (km2)
+- CDD: Cooling Degree Days (∑ Average Daily temp - 21) if temp ≥21
+- HDD: Heating Degree Days (∑ 18-Average Daily temp) if temp ≤18
+- FPP_Crop: Cropland Footprint
+- FPP_Grazing: Grazing Footprint
+- FPP_Forest: Forest Product Footprint
+- FPP_Carbon: Carbon Footprint
+- FPP_Fish: Fish Footprint
+- FPP_Land: Built up land
+- EcoFP_Prod: Total Ecological Footprint (Production)
+- FPC_Crop: Cropland Footprint
+- FPC_Grazing: Grazing Footprint
+- FPC_Forest: Forest Product Footprint
+- FPC_Fish: Carbon Footprint
+- FPC_Land: Fish Footprint
+- FPC_Carbon: Built up land
+- EcoFP_Cons: Total Ecological Footprint (Consumption)
+- Bio_Crop: Cropland
+- Bio_Grazing: Grazing land
+- Bio_Forest: Forest land
+- Bio_Fishing: Fishing ground
+- Bio_Land: Built up land
+- Biocapacity: Total biocapacity
+- EcoDef: Ecological Deficit or Reserve (EcoFP_Cons-Biocapacity)
+- GHG: Average Annual GHG Substance CH4 (Tons)
+- Area: Area NUTS 2021 (KM2)
+- GHG_km2: Average Annual GHG Substance CH4 (Tons/KM2)
+- pm25: Average Annual PM2.5 (Tons)
+- pm25_km2: Average Annual PM2.5 (Tons/KM2)
+- HHCF: Household Carbon Footprint (kgCO2e/cap)

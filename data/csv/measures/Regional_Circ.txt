@@ -1,0 +1,13 @@
+Source: Regional_Circ.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: No description recorded in the Stata file.
+- CircInputTurn: No description recorded in the Stata file.
+- CircInputEmp: No description recorded in the Stata file.
+- CircModelTurn: Circular Economy Business Model Turnover (000s Euros)
+- CircModelEmp: Circular Economy Business Model Employment (Number Employed)
+- CircMatTurn: Circular Economy Material Provider Turnover (million Euro)
+- CircMatEmp: Circular Economy Material Provider Employment (Number Employed)
+- CircTechTurn: Circular Economy Technology Provider Turnover (million Euro)
+- CircTechEmp: Circular Economy Technology Provider Employment (Number Employed)

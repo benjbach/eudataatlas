@@ -1,0 +1,6 @@
+Source: GVAg.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- GVAg: Real Growth Rate of Regional Gross Value Added (% change yr)

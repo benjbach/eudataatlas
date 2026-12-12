@@ -1,0 +1,6 @@
+Source: MunWaste.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- MunWaste: Generation of municipal waste (kg/per capita)

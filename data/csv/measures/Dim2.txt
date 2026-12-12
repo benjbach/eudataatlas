@@ -1,0 +1,110 @@
+Source: Dim2.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- GF10: Gov Exp Social Protection (%GDP)
+- GF1001: Gov Exp Sickness and Disability
+- GF1002: Gov Exp Old Age
+- GF1003: Gov Exp Survivors
+- GF1004: Gov Exp Family and Children
+- GF1005: Gov Exp Unemployment
+- GF1006: Gov Exp Housing
+- GF1007: Gov Exp Social Exclusion n.e.c
+- GF1008: Gov Exp R&D Social Protection
+- GF1009: Gov Exp Social Protection n.e.c
+- GF09: Gov Exp Education (%GDP)
+- GF0901: Gov Exp Pre-Primary and Primary Education
+- GF0902: Gov Exp Secondary Education
+- GF0903: Gov Exp Post-Secondary and Non-Tertiary Education
+- GF0904: Gov Exp Tertiary Education
+- GF0905: Gov Exp Education not Deefinable by Level
+- GF0906: Gov Exp Subsidiary Services to Education
+- GF0907: Gov Exp R&D Education
+- GF0908: Gov Exp Education n.e.c.
+- GF06: Gov Exp Housing and Community Amenities (%GDP)
+- GF0601: Gov Exp Housing Development
+- GF0602: Gov Exp Community Development
+- GF0603: Gov Exp Water Supply
+- GF0604: Gov Exp Street Lighting
+- GF0605: Gov Exp R&D Housing and Community Amenities
+- GF0606: Gov Exp Housing and Community Amenities n.e.c.
+- AROP: At Risk of Poverty Rate (%)
+- GF07: Gov Exp Health (% GDP)
+- GF0701: Gov Exp Medical Products, Appliances and Equiptment
+- GF0702: Gov Exp Outpatient Services
+- GF0703: Gov Exp Hospital Services
+- GF0704: Gov Exp Public Health Services
+- GF0705: Gov Exp R&D Health
+- GF0706: Gov Exp Health n.e.c.
+- AROPE: At Risk of Poverty or Social Exclusion Rate
+- AROPE_Rural: People at risk of poverty or social exclusion in Rural Area (%)
+- AROPE_Suburban: People at risk of poverty or social exclusion in Suburban Area (%)
+- AROPE_Urban: People at risk of poverty or social exclusion in Urban Area (%)
+- PoorInWork: In work at-risk-of-poverty rate (%)
+- MatDepr: Severe Material Deprivation Rate
+- Imp_SocTransf: Reduction in risk of poverty from social transfers(%)
+- MedDoc: Medical Doctors per 100,000 population
+- Nurse: Nurses/Midwives per 100,000 population
+- Dentist: Dentists per 100,000 population
+- Pharmacist: Pharmacists per 100,000 population
+- Physio: Physiotherapists per 100,000 population
+- EarlyLeave_T: Total Early Leavers from Education and Training (% 18-24)
+- EarlyLeave_Gend: Early Leavers from Education and Training Gender Gap (Early Leavers (% 18-24) Fe
+- EarlyLeave_F: Female Early Leavers from Education and Training (% 18-24)
+- EarlyLeave_M: Male Early Leavers from Education and Training (% 18-24)
+- NEET_T: Total Young People Neither in Employment, Education or Training (15-29)
+- NEET_Gend: Gendered NEET Gap (NEET Female/Male)
+- NEET_F: Female Young People Neither in Employment, Education or Training (15-29)
+- NEET_M: Male Young People Neither in Employment, Education or Training (15-29)
+- GendVio_T: Experienced physical or sexual violence against women (% Aged 17-74)
+- GendVio_20s: Experienced physical or sexual violence against women (% Aged 18-29)
+- GendVio_30s: Experienced physical or sexual violence against women (% Aged 30-39)
+- GendVio_40s: Experienced physical or sexual violence against women (% Aged 40-49)
+- GendVio_50s: Experienced physical or sexual violence against women (% Aged 50-59)
+- GendVio_U60: Experienced physical or sexual violence against women (% Aged Over 60)
+- GendPayGap: Gender pay gap in unadjusted form
+- GendEmpGap: OBS_VALUE
+- F_NatGov: Seats in national government held by women (%)
+- F_NatParl: Seats in national parliament held by women (%)
+- F_Board: Female board members (%)
+- F_Exec: Female executives (%)
+- IncIneq: Income Quintile Share Ratio S80/S20
+- IncDist: Income top quintile / Income bottom quintile
+- IncB40: Income share of the bottom 40 % of the population
+- LTUnemp_T: Long-term unemployment rate (% Labour force aged 15-74)
+- LTUnemp_F: Female Long-term unemployment rate (% Labour force aged 15-74)
+- LTUnemp_M: Male Long-term unemployment rate (% Labour force aged 15-74)
+- LTUnemp_Gend: Long-term unemployment rate (% Labour force aged 15-74 Female/Male)
+- AdultLearn_T: Adult participation in learning (% 25-64)
+- AdultLearn_F: Female Adult participation in learning (% 25-64)
+- AdultLearn_M: Male Adult participation in learning (% 25-64)
+- AdultLearn_Gend: Adult participation in learning (% 25-64 Female/Male)
+- Activity_T: Economic Activity rate (% 15-64)
+- Activity_F: Female Economic Activity rate (% 15-64)
+- Activity_M: Male Economic Activity rate (% 15-64)
+- Activity_Gend: Economic Activity rate (% 15-64 Female/Male)
+- YouthUnemp_T: Economic Activity rate (% 15-64)
+- YouthUnemp_F: Female Economic Activity rate (% 15-64)
+- YouthUnemp_M: Male Economic Activity rate (% 15-64)
+- YouthUnemp_Gend: Economic Activity rate (% 15-64 Female/Male)
+- LowIntensity: Persons living in a household with very low work   intensity (% age <60)
+- UnmetHealth: Self-repoted unmet need for medical care (%)
+- Unmet_NO_UNMET: Self-reported unmet need for medical care - No unmet needs (%)
+- Unmet_TOOEFW: Self-reported unmet need for medical care - Too expensive, too far or waiting li
+- Unmet_TOOEXP: Self-reported unmet need for medical care - Too expensive (%)
+- Unmet_TOOFAR: Self-reported unmet need for medical care - Too far (%)
+- Unmet_WAITING: Self-reported unmet need for medical care - Waiting list (%)
+- Unmet_NOTIME: Self-reported unmet need for medical care - No time (%)
+- Unmet_FEAR: Self-reported unmet need for medical care - Fear of doctor, examination or treat
+- Unmet_NOKNOW: Self-reported unmet need for medical care - Didn't know good doctor (%)
+- Unmet_HOPING: Self-reported unmet need for medical care - Hope to get better on own (%)
+- Unmet_OTH: Self-reported unmet need for medical care - Other (%)
+- HLY1_T: Healthy life years at less than 1 year
+- HLY1_F: Female Healthy life years at less than 1 year
+- HLY1_M: Male Healthy life years at less than 1 year
+- HLY65_T: Healthy life years at age 65
+- HLY65_F: Female Healthy life years at age 65
+- HLY65_M: Male Healthy life years at age 65
+- HLY65_Gend: Healthy life years at age 65 (Female/Male)
+- HLY1_Gend: Healthy life years at less than 1 year (Female/Male)

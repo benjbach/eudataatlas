@@ -1,0 +1,8 @@
+Source: NoHeat.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- NoHeat_Tot: Population unable to keep home adequately home (% Total)
+- NoHeat_A60: Population unable to keep home adequately home (% Above 60% Median Equivalized I
+- NoHeat_B60: Population unable to keep home adequately home (% Below 60% Median Equivalized I

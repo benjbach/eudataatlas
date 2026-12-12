@@ -1,0 +1,28 @@
+Source: OECD_Regional.dta
+
+Header descriptions:
+- NUTS_ID: REG_ID
+- NUTS_Label: Region
+- NUTS_Level: TL
+- Year: Year
+- AIR_POL: Air Pollution in PM2.5 (average level in µg/m³ experienced by the population)
+- BB_ACC: Share of households with internet broadband access (in % of total households)
+- CO2_CAPITA: CO2 Emissions Rate (in tonnes per capita)
+- DOC_RA: Active Physicians Rate (physicians for 1000 population)
+- HOMIC_RA: Intentional Homicide Rate (homicides for 100 000 population)
+- HOSP_BEDS_RA: Hospital Bed Rate (hospital beds for 1000 population)
+- HOUSE_COST_SH: Share of Housing Cost (in % of household disposable income)
+- LEAVERS_RA_SEXDIF: Rate of Early Leavers from Education and Training - Gender difference (female-ma
+- LEAVERS_T_RA: Rate of Early Leavers from Education and Training (in % of the total population
+- NEET_RA_SEXDIF: Rate of Young People Not in Employment and not in any Education and Training - G
+- NEET_T_RA: Rate of Young People Not in Employment and not in any Education and Training (in
+- NO2_EMISSIONS: NO2 Emissions (in 10^n molecules/cm2)
+- VEH_ELECTRIC_SH: Electric powered road motor vehicles rate (for 1000 vehicles)
+- VEH_HYBRID_SH: Hybrid powered road motor vehicles for 1000 vehicles
+- VEH_THEFT_RA: Motor Vehicle Theft Rate (vehicule theft for 10 000 population)
+- VOTERS_RA: Voters Turnout to General Elections (in % of registered voters who voted)
+- WASTE_RA: Municipal Waste Rate (kilos per capita)
+- WAST_RECYCL: Volume of recycled waste (Ktonnes)
+- WAST_RECYCL_SH: Share of municipal waste recycled
+- PATENT: Patent applications per million inhabitants
+- NUTS1_ID: No description recorded in the Stata file.

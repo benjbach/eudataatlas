@@ -1,0 +1,6 @@
+Source: EU_Category.dta
+
+Header descriptions:
+- NUTS_ID: ID
+- Year: No description recorded in the Stata file.
+- EU_Category: No description recorded in the Stata file.

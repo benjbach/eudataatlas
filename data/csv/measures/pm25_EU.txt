@@ -1,0 +1,8 @@
+Source: pm25_EU.dta
+
+Header descriptions:
+- NUTS_ID: NUTS_ID
+- Year: No description recorded in the Stata file.
+- pm25: Average Annual PM2.5 (Tons)
+- Area: Area NUTS 2021 (KM2)
+- pm25_km2: Average Annual PM2.5 (Tons/KM2)

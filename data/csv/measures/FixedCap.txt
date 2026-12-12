@@ -1,0 +1,16 @@
+Source: FixedCap.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- FixedCap_TOTAL: Total Gross Fixed Capital Formation (Million Euro)
+- FixedCap_A: Agriculture, Forestry, Fishing Gross Fixed Capital Formation (Million Euro)
+- FixedCap_C: Manufacturing Gross Fixed Capital Formation (Million Euro)
+- FixedCap_F: Construction Gross Fixed Capital Formation (Million Euro)
+- FixedCap_GI: Wholesale/Retail Trade, Transport, Accomodation, Food Services Gross Fixed Capit
+- FixedCap_J: Information and Communication Gross Fixed Capital Formation (Million Euro)
+- FixedCap_K: Financial and Insurance Gross Fixed Capital Formation (Million Euro)
+- FixedCap_L: Real Estate Gross Fixed Capital Formation (Million Euro)
+- FixedCap_MN: Professional, Scientific, Technical, Administrative Gross Fixed Capital Formatio
+- FixedCap_OQ: Public Administration, Defence, Education, Human Health and Social Services Gros
+- FixedCap_RU: Arts, Recreation, Other Gross Fixed Capital Formation (Million Euro)

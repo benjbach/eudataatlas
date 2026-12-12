@@ -1,0 +1,9 @@
+Source: WorkHours.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- WorkHrsT: Total Weekly average hours of work
+- WorkHrsF: Female Weekly average hours of work
+- WorkHrsM: Male Weekly average hours of work
+- WorkHrs_Gend: Male-Female Weekly average hours of work

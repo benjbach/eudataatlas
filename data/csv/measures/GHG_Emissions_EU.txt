@@ -1,0 +1,8 @@
+Source: GHG_Emissions_EU.dta
+
+Header descriptions:
+- NUTS_ID: NUTS_ID
+- Year: No description recorded in the Stata file.
+- GHG: Average Annual GHG Substance CH4 (Tons)
+- Area: Area NUTS 2021 (KM2)
+- GHG_km2: Average Annual GHG Substance CH4 (Tons/KM2)

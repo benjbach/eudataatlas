@@ -1,0 +1,6 @@
+Source: Circ_MatUse.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Circ_MatUse: Circular material use rate (% material back into economy)

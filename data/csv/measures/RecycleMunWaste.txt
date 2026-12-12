@@ -1,0 +1,6 @@
+Source: RecycleMunWaste.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- RecycleMunWaste: Recycling rate of municipal waste (%)

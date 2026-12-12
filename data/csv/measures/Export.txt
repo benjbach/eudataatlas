@@ -1,0 +1,6 @@
+Source: Export.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Export: Export Market Shares (% world total 3yr change)

@@ -1,0 +1,6 @@
+Source: PesticidesRisk.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- PesticidesRisk: Harmonised risk indicator for pesticides (HRI1) (Index, Average 2015-2017 = 100)

@@ -1,0 +1,6 @@
+Source: PoorInWork.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- PoorInWork: In work at-risk-of-poverty rate (%)

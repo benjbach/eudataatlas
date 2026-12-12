@@ -1,0 +1,62 @@
+Source: Pop.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- Pop_TTot: Total Population
+- Pop_FTot: Total Female Population
+- Pop_MTot: Total Male Population
+- Pop_TU5: Total Population Under 5
+- Pop_FU5: Total Female Population Under 5
+- Pop_MU5: Total Male Population Under 5
+- Pop_T5_9: Total Population 5-9
+- Pop_F5_9: Total Female Population 5-9
+- Pop_M5_9: Total Male Population 5-9
+- Pop_T10_14: Total Population 10-14
+- Pop_F10_14: Total Female Population 10-14
+- Pop_M10_14: Total Male Population 10-14
+- Pop_T15_19: Total Population 15-19
+- Pop_F15_19: Total Female Population 15-19
+- Pop_M15_19: Total Male Population 15-19
+- Pop_T20_24: Total Population 20-24
+- Pop_F20_24: Total Female Population 20-24
+- Pop_M20_24: Total Male Population 20-24
+- Pop_T25_29: Total Population 25-29
+- Pop_F25_29: Total Female Population 25-29
+- Pop_M25_29: Total Male Population 25-29
+- Pop_T30_34: Total Population 30-34
+- Pop_F30_34: Total Female Population 30-34
+- Pop_M30_34: Total Male Population 30-34
+- Pop_T35_39: Total Population 35-39
+- Pop_F35_39: Total Female Population 35-39
+- Pop_M35_39: Total Male Population 35-39
+- Pop_T40_44: Total Population 40-44
+- Pop_F40_44: Total Female Population 40-44
+- Pop_M40_44: Total Male Population 40-44
+- Pop_T45_49: Total Population 45-49
+- Pop_F45_49: Total Female Population 45-49
+- Pop_M45_49: Total Male Population 45-49
+- Pop_T50_54: Total Population 50-54
+- Pop_F50_54: Total Female Population 50-54
+- Pop_M50_54: Total Male Population 50-54
+- Pop_T55_59: Total Population 55-59
+- Pop_F55_59: Total Female Population 55-59
+- Pop_M55_59: Total Male Population 55-59
+- Pop_T60_64: Total Population 60-64
+- Pop_F60_64: Total Female Population 60-64
+- Pop_M60_64: Total Male Population 60-64
+- Pop_T65_69: Total Population 65-69
+- Pop_F65_69: Total Female Population 65-69
+- Pop_M65_69: Total Male Population 65-69
+- Pop_T70_74: Total Population 70-74
+- Pop_F70_74: Total Female Population 70-74
+- Pop_M70_74: Total Male Population 70-74
+- Pop_T75_79: Total Population 75-79
+- Pop_F75_79: Total Female Population 75-79
+- Pop_M75_79: Total Male Population 75-79
+- Pop_T80_84: Total Population 80-84
+- Pop_F80_84: Total Female Population 80-84
+- Pop_M80_84: Total Male Population 80-84
+- Pop_T85U: Total Population Over 85
+- Pop_F85U: Total Female Population Over 85
+- Pop_M85U: Total Male Population Over 85

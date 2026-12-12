@@ -1,0 +1,15 @@
+Source: Fertility.dta
+
+Header descriptions:
+- NUTS_ID: No description recorded in the Stata file.
+- Year: TIME_PERIOD
+- FertTot: Total Fertility Rate
+- FertU14: Total Fertility Rate Under 14 year
+- Fert15_19: Total Fertility Rate 15-19 years
+- Fert20_24: Total Fertility Rate 20-24 years
+- Fert25_29: Total Fertility Rate 25-29 years
+- Fert30_34: Total Fertility Rate 30-34 years
+- Fert35_39: Total Fertility Rate 35-39 years
+- Fert40_44: Total Fertility Rate 40-44 years
+- Fert45_49: Total Fertility Rate 45-49 years
+- Fert50U: Total Fertility Rate Over 50 years
