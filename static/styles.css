@@ -3,6 +3,13 @@
 :root {
   --atlas-subtitle-background: #fff;
   --atlas-subtitle-highlight-color: #000;
+  --badge-region-color: #222;
+  --badge-country-color: #222;
+  --badge-eu-color: #000;
+  --badge-border-color: #7a7a7a;
+  --badge-region-text-color: #ccc;
+  --badge-country-text-color: #ccc;
+  --badge-eu-text-color: #ccc;
   color-scheme: dark;
   font-family: "Helvetica Neue", Arial, sans-serif;
   color: #e6edf2;
@@ -24,6 +31,8 @@ body {
   margin: 0 auto;
   padding: clamp(2rem, 6vw, 5rem) 0;
 }
+
+body:not(.measure-page) > .page { width: min(100% - 2rem, 1600px); }
 
 .page-header {
   text-align: center;
@@ -70,6 +79,27 @@ a:focus-visible, button:focus-visible {
   outline-offset: 3px;
 }
 
+.level-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: .2rem .55rem;
+  border: .5px solid var(--badge-border-color);
+  border-radius: 999px;
+  color: var(--badge-region-text-color);
+  font: 300 .68rem/1.2 "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 0;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.level-badge--region { background: var(--badge-region-color); }
+.level-badge--country { background: var(--badge-country-color); color: var(--badge-country-text-color); }
+.level-badge--eu { background: var(--badge-eu-color); color: var(--badge-eu-text-color); }
+.level-badge--small {
+  padding: .13rem .4rem;
+  font-size: .6rem;
+}
+
 @media (max-width: 600px) {
   .page { width: min(100% - 1.25rem, 1100px); }
   .page-header { margin-bottom: 1.25rem; }
@@ -97,8 +127,52 @@ a:focus-visible, button:focus-visible {
   stroke-width: 4;
 }
 
+.atlas-spoke-missing {
+  stroke: #48535b;
+}
+
+.atlas-spoke-difference {
+  display: none;
+  fill: none;
+  stroke-linecap: round;
+  stroke-width: 3;
+  pointer-events: none;
+}
+
+.atlas-spoke-difference.is-active { display: block; }
+.atlas-spoke-difference.is-higher { stroke: #f26b6b; }
+.atlas-spoke-difference.is-lower { stroke: #5ed28a; }
+
 .atlas-spoke-label {
   fill: var(--spoke-color);
   font: 7px Helvetica, Arial, sans-serif;
   dominant-baseline: middle;
+}
+
+.measure-catalog { margin-top: 2rem; }
+.measure-table-scroll { width: 100%; overflow-x: auto; }
+.measure-table { width: 100%; border-collapse: collapse; font-size: .82rem; }
+.measure-table th, .measure-table td { padding: .6rem .5rem; border-bottom: 1px solid #2a353d; text-align: left; vertical-align: middle; }
+.measure-table thead th { color: #9baab4; font-size: .7rem; font-weight: 500; white-space: nowrap; }
+.measure-table tbody th { min-width: 10rem; font-weight: 500; }
+.measure-hue-dot { display: inline-block; width: .62rem; height: .62rem; margin-right: .45rem; border-radius: 50%; background: hsl(var(--measure-hue), 72%, 62%); vertical-align: -.03rem; }
+.measure-table tbody tr:hover { background: #192229; }
+.measure-table .level-badge { font-size: .62rem; }
+.catalog-empty { color: #65747e; }
+.years-cell { display: flex; min-width: 7rem; align-items: center; gap: .4rem; }
+.years-count { flex: 0 0 1.5rem; font-variant-numeric: tabular-nums; }
+.coverage-heatmap { display: flex; flex: 1 1 auto; min-width: 3rem; height: .45rem; gap: 1px; overflow: hidden; border-radius: 2px; }
+.years-heatmap { min-width: 3.5rem; }
+.coverage-heat { flex: 1 1 0; min-width: 2px; }
+.entity-coverage-wrap { display: flex; align-items: center; gap: .45rem; }
+.entity-coverage-percent { flex: 0 0 2.8rem; font-size: .68rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.entity-coverage-grid { display: flex; height: .45rem; gap: 1px; overflow-x: auto; overflow-y: hidden; border-radius: 2px; }
+.country-coverage-grid { width: max-content; min-width: 0; flex: 0 0 auto; }
+.region-coverage-wrap { width: 100%; }
+.region-coverage-grid { width: 100%; min-width: 0; height: auto; min-height: .45rem; flex: 1 1 0; flex-wrap: wrap; align-content: flex-start; overflow: visible; }
+.entity-coverage-cell { flex: 0 0 2px; min-width: 2px; height: 100%; }
+.region-coverage-grid .entity-coverage-cell { flex: 0 0 2px; height: .45rem; }
+
+@media (max-width: 800px) {
+  .measure-table { min-width: 900px; }
 }

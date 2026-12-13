@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{REGION_NAME}} regional profile.">
+    <title>{{REGION_NAME}}</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../measure.css">
+  </head>
+  <body class="region-page" data-region-code="{{REGION_CODE}}">
+    <main class="page region-page-content">
+      <nav class="measure-menu-bar region-menu-bar" aria-label="Region navigation">
+        <div class="measure-menu-controls">
+          <a class="measure-order-button {{PREVIOUS_DISABLED_CLASS}}" href="{{PREVIOUS_URL}}" {{PREVIOUS_DISABLED_ATTR}}>Previous</a>
+          <details class="measure-page-dropdown">
+            <summary>Other regions</summary>
+            <ul class="measure-page-list">{{REGION_MENU_ITEMS}}</ul>
+          </details>
+          <a class="measure-order-button {{NEXT_DISABLED_CLASS}}" href="{{NEXT_URL}}" {{NEXT_DISABLED_ATTR}}>Next</a>
+        </div>
+      </nav>
+      <h1 class="page-title region-title">{{REGION_NAME}}</h1>
+      <div class="region-visuals">
+        <div class="region-map">
+          <object data="map.svg" type="image/svg+xml" aria-label="Map of Europe; select a region to open its page">
+            <a href="{{REGION_CODE}}.html">{{REGION_NAME}}</a>
+          </object>
+          <svg viewBox="413.65 171.9 386.5 386.5" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            {{REGION_MAP_PATH}}
+          </svg>
+          {{REGION_REMOTE_INSET}}
+        </div>
+        <div class="atlas-visual region-atlas-visual">
+          <svg viewBox="0 0 900 900" role="img" aria-label="Measures for {{REGION_NAME}}" focusable="false">
+            {{REGION_SPOKES}}
+            <circle cx="450" cy="450" r="55" class="atlas-visual-center" />
+          </svg>
+          <p class="region-comparison-key">Hover a region: <span class="comparison-higher">red = higher</span> · <span class="comparison-lower">green = lower</span></p>
+        </div>
+      </div>
+    </main>
+    <script src="../js/region.js" defer></script>
+  </body>
+</html>

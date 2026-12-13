@@ -9,14 +9,23 @@
     - why this is interesting...
    
     - what descriptions are of importance?\
-
-
 - what's a good project title
   - EU (Regional) Indicators Atlas 
 - Grouping measures? 
   - there are 173 files / measures
-  - grouped by something? 
-- 
+  - grouped by something
+  - which measures do strongly belong together and should be shown in the same page? 
+  - how to deal with multi-dimensional measures, e.g., Male/Female
+    - [ ] show these in the same map and allow for switch? 
+    - very high-dimensional
+      - data_circular
+      - EcologicalFootprint
+- Many files do not contain regional data but rather country level data. 
+- what about UK? Sometimes there is UK data (and also US data)
+- formatting measures and displaying units
+- comparative projects
+  - better life index
+click
 # Data 
 
 ## NUTS Data

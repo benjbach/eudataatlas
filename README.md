@@ -44,6 +44,18 @@ Each text file lists the source dataset and descriptions recorded for each
 header in the Stata variable labels. Headers without a recorded label are
 identified explicitly. Subfolder structure is preserved under `data/csv/`.
 
+## Download Eurostat NUTS 3 datasets
+
+Run the Eurostat downloader as a one-off Docker Compose job:
+
+```sh
+docker compose --profile download run --rm nuts3-download
+```
+
+CSV files and the download inventories are written to `aux/EUROSTAT_NUTS3/` on
+the host. The downloader image installs its own dependencies and can be rebuilt
+with `docker compose --profile download build nuts3-download`.
+
 ## Run locally
 
 ```sh

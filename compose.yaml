@@ -1,4 +1,16 @@
 services:
+  nuts3-download:
+    build:
+      context: .
+      dockerfile: aux/Dockerfile.downloadnuts3
+    profiles: ["download"]
+    environment:
+      OUTPUT_DIR: /output
+    volumes:
+      - ./aux/EUROSTAT_NUTS3:/output
+    init: true
+    restart: "no"
+
   web:
     build: .
     ports:

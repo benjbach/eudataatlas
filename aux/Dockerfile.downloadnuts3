@@ -1,0 +1,14 @@
+FROM python:3.12-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    OUTPUT_DIR=/output
+
+WORKDIR /app
+
+COPY aux/requirements-downloadNUTS3.txt /app/requirements.txt
+RUN pip install --no-cache-dir -r /app/requirements.txt
+
+COPY aux/downloadNUTS3.py /app/downloadNUTS3.py
+
+CMD ["python", "/app/downloadNUTS3.py"]
