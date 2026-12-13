@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="../styles.css">
     <link rel="stylesheet" href="../measure.css">
     <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+    <script src="../js/site-config.js" defer></script>
     <script src="../js/measure.js" defer></script>
   </head>
   <body class="measure-page" data-measure="{{MEASURE}}" data-color-low="#333" data-color-high="{{COLOR_HIGH}}">
@@ -15,11 +16,10 @@
       <section class="measure-map" aria-label="Interactive map">
         <div id="map-viewport" class="map-viewport" aria-label="Map of Europe. Drag to pan, scroll to zoom.">
           <div id="map-content" class="map-content" role="img" aria-label="Regional map"></div>
-          <a class="page-subtitle measure-atlas-title map-atlas-title" href="../../"><span>EU Regional Indicators Atlas</span></a>
+          <a class="page-subtitle measure-atlas-title map-atlas-title" href="../../"><span data-atlas-name></span></a>
           <h1 id="map-measure-title" class="page-title map-measure-title">{{MEASURE}}</h1>
           <div id="map-current-year" class="page-title map-current-year" aria-live="polite">—</div>
           <div class="map-legend" role="img">
-            <div class="map-legend-title"><span data-measure-label></span> value</div>
             <div class="map-legend-gradient"></div>
             <div class="map-legend-labels"><span id="legend-below"></span><span id="legend-min"></span><span id="legend-max"></span><span id="legend-above"></span></div>
             <div>Values outside the data range are black.</div>

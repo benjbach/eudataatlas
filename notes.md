@@ -26,6 +26,10 @@
 - comparative projects
   - better life index
 click
+- Questions for landing page
+  - How are we doing? 
+  - What  
+
 # Data 
 
 ## NUTS Data

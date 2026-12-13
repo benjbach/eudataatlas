@@ -121,6 +121,35 @@ def measure_data(measure_name):
     return send_from_directory(matches[0].parent, matches[0].name)
 
 
+@app.get("/measure-catalog.json")
+def measure_catalog():
+    project_dir = Path(__file__).parent
+    csv_dir = project_dir / "data/csv"
+    csv_files = sorted(
+        (path for path in csv_dir.rglob("*.csv") if path.stem and not path.name.startswith(".")),
+        key=lambda path: (path.stem.casefold(), path.as_posix().casefold()),
+    )
+    with (project_dir / "data/meta/measures.csv").open(newline="", encoding="utf-8-sig") as source:
+        metadata = {row["measure"]: row for row in csv.DictReader(source)}
+
+    catalog = []
+    for path in csv_files:
+        row = metadata.get(path.stem)
+        if row is None:
+            continue
+        try:
+            hue = float(row["color_hue"])
+        except (KeyError, TypeError, ValueError):
+            hue = 240.0
+        catalog.append({
+            "name": path.stem,
+            "hue": hue,
+            "colorHigh": f"hsl({hue:g}, 72%, 62%)",
+            "hasEu": bool(row.get("EU27", "").strip()),
+        })
+    return jsonify(catalog)
+
+
 @app.get("/measure-map/map.svg")
 def measure_map():
     return send_from_directory(

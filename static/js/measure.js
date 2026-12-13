@@ -1,15 +1,14 @@
 // Set per-measure endpoint colors with any CSS color string (hex, rgb(), or a named color).
-      const measureName = document.body.dataset.measure;
+      let measureName = '';
       const COLOR_LOW = document.body.dataset.colorLow || '#333';
-      const COLOR_HIGH = document.body.dataset.colorHigh || '#9696f4';
-      document.body.style.setProperty('--measure-color-high', COLOR_HIGH);
+      let COLOR_HIGH = '#9696f4';
       let VALUE_MIN;
       let VALUE_MAX;
       let COLOR_SCALE;
       let valueColumnName = '';
       let valueColumnIndex = -1;
-      const csvUrl = `/measure-data/${encodeURIComponent(measureName)}.csv`;
-      const VALUE_SUFFIX = measureName === 'Biowaste' ? ' kg/capita' : ['Activity', 'AdultLearn'].includes(measureName) ? '%' : '';
+      let csvUrl = '';
+      let VALUE_SUFFIX = '';
       const originalRegionNextSiblings = new WeakMap();
       let latestCountryOrder = new Map();
       let allCountryCodes = [];
@@ -625,10 +624,102 @@
       }
 
       document.addEventListener('DOMContentLoaded', async () => {
+        const catalogStatus = document.querySelector('#load-status');
+        let catalog;
+        try {
+          const response = await fetch('/measure-catalog.json');
+          if (!response.ok) throw new Error(`Measure list request failed (${response.status})`);
+          catalog = await response.json();
+        } catch (error) {
+          catalogStatus.textContent = `Could not load the measure list: ${error.message}`;
+          return;
+        }
+
+        const selectedParameter = new URLSearchParams(window.location.search).get('measure');
+        if (!selectedParameter && catalog.length) {
+          measureName = catalog[0].name;
+          window.history.replaceState(null, '', `${window.location.pathname}?measure=${encodeURIComponent(measureName)}`);
+        } else {
+          measureName = selectedParameter || '';
+        }
+        const selectedIndex = catalog.findIndex(measure => measure.name === measureName);
+        const menuList = document.querySelector('.measure-page-list');
+        const pageUrl = name => `/static/measures.html?measure=${encodeURIComponent(name)}`;
+        menuList.replaceChildren(...catalog
+          .filter(measure => measure.name !== measureName)
+          .map(measure => {
+            const item = document.createElement('li');
+            item.className = 'measure-page-item';
+            const summary = document.createElement('span');
+            summary.className = 'measure-page-summary';
+            const link = document.createElement('a');
+            link.className = 'measure-page-name';
+            link.href = pageUrl(measure.name);
+            link.textContent = measure.name;
+            summary.append(link);
+            if (measure.hasEu) {
+              const badge = document.createElement('span');
+              badge.className = 'level-badge level-badge--eu level-badge--small';
+              badge.textContent = 'EU27';
+              summary.append(badge);
+            }
+            const actions = document.createElement('span');
+            actions.className = 'measure-page-actions';
+            for (const [mode, label] of [['same', 'Same tab'], ['new', 'New tab']]) {
+              const button = document.createElement('button');
+              button.type = 'button';
+              button.dataset.pageUrl = pageUrl(measure.name);
+              button.dataset.openMode = mode;
+              button.setAttribute('aria-label', `Open ${measure.name} in the ${label.toLowerCase()}`);
+              button.textContent = label;
+              actions.append(button);
+            }
+            item.append(summary, actions);
+            return item;
+          }));
+
+        const previousButton = document.querySelector('[data-measure-direction="previous"]');
+        const nextButton = document.querySelector('[data-measure-direction="next"]');
+        for (const [button, targetIndex] of [[previousButton, selectedIndex - 1], [nextButton, selectedIndex + 1]]) {
+          const target = catalog[targetIndex];
+          button.disabled = !target;
+          if (target) button.dataset.pageUrl = pageUrl(target.name);
+          else delete button.dataset.pageUrl;
+        }
+        if (selectedIndex < 0) {
+          catalogStatus.textContent = `Unknown measure: ${selectedParameter}. Choose a measure from the menu.`;
+          return;
+        }
+
+        const selectedMeasure = catalog[selectedIndex];
+        document.body.dataset.measure = measureName;
+        document.title = measureName;
+        document.querySelector('meta[name="description"]').content = `Explore ${measureName} values by country or region over time.`;
+        document.querySelector('#map-measure-title').textContent = measureName;
+        COLOR_HIGH = selectedMeasure.colorHigh;
+        document.body.style.setProperty('--measure-color-high', COLOR_HIGH);
+        csvUrl = `/measure-data/${encodeURIComponent(measureName)}.csv`;
+        VALUE_SUFFIX = measureName === 'Biowaste' ? ' kg/capita' : ['Activity', 'AdultLearn'].includes(measureName) ? '%' : '';
+        const badges = document.querySelector('.measure-title-badges');
+        if (badges) badges.replaceChildren();
+        if (badges && selectedMeasure.hasEu) {
+          const badge = document.createElement('span');
+          badge.className = 'level-badge level-badge--eu';
+          badge.textContent = 'EU27';
+          badges.append(badge);
+        }
+
         const viewport = document.querySelector('#map-viewport');
         const mapContent = document.querySelector('#map-content');
         const mapCurrentYear = document.querySelector('#map-current-year');
         const mapMeasureTitle = document.querySelector('#map-measure-title');
+        const measureInfoPanel = document.querySelector('.measure-info');
+        mapMeasureTitle.addEventListener('click', restoreMeasureInfo);
+        mapMeasureTitle.addEventListener('keydown', event => {
+          if (event.key !== 'Enter' && event.key !== ' ') return;
+          event.preventDefault();
+          restoreMeasureInfo();
+        });
         const tooltip = document.querySelector('#map-tooltip');
         const tooltipRegion = document.querySelector('#map-tooltip-region');
         const tooltipCountry = document.querySelector('#map-tooltip-country');
@@ -642,6 +733,8 @@
         let highlightedRegions = [];
         let mapRegionElements = new Map();
         let highlightedCode = null;
+        let selectedRegionCode = null;
+        let hoveredRegionCode = null;
         const trendDescription = document.querySelector('.trend-description');
         document.querySelectorAll('.measure-menu-bar button[data-page-url]').forEach(button => {
           button.addEventListener('click', () => {
@@ -706,16 +799,23 @@
         }
 
         function crossHighlightRegion(code) {
-          highlightedCode = code;
-          highlightChartSeries(code);
+          hoveredRegionCode = code;
+          const activeCode = code || selectedRegionCode;
+          highlightedCode = activeCode;
+          highlightChartSeries(activeCode);
           const region = code ? mapRegionElements.get(code) : null;
           setHighlightedRegions(region ? [region] : []);
           remoteOutlineElements.forEach((outline, remoteCode) => {
-            const matches = countryOnlyPage
+            const matchesSelected = Boolean(selectedRegionCode) && (countryOnlyPage
+              ? remoteRegionCountries.get(remoteCode) === selectedRegionCode
+              : remoteRegionDataCodes.get(remoteCode) === selectedRegionCode);
+            const matchesHovered = Boolean(code) && (countryOnlyPage
               ? remoteRegionCountries.get(remoteCode) === code
-              : remoteRegionDataCodes.get(remoteCode) === code;
-            outline.classList.toggle('is-highlighted', Boolean(code) && matches);
-            outline.setAttribute('stroke-width', String(Number(outline.dataset.baseStrokeWidth) * (code && matches ? 2 : 1)));
+              : remoteRegionDataCodes.get(remoteCode) === code);
+            outline.classList.toggle('is-selected', matchesSelected);
+            outline.classList.toggle('is-highlighted', matchesHovered);
+            const widthScale = matchesSelected ? 3 : matchesHovered ? 2 : 1;
+            outline.setAttribute('stroke-width', String(Number(outline.dataset.baseStrokeWidth) * widthScale));
           });
         }
 
@@ -884,7 +984,53 @@
         }
         function openRegionPage(code) {
           if (!isNutsRegionCode(code)) return;
-          window.location.assign(`../regions/${encodeURIComponent(code)}.html`);
+          const region = mapRegionElements.get(code) || remoteRegionElements.get(code);
+          if (!region) return;
+          selectedRegionCode = mapRegionElements.has(code)
+            ? code
+            : countryOnlyPage
+              ? remoteRegionCountries.get(code) || code
+              : remoteRegionDataCodes.get(code) || code;
+          crossHighlightRegion(selectedRegionCode);
+
+          let panel = document.querySelector('.region-info');
+          if (!panel) {
+            panel = document.createElement('div');
+            panel.className = 'region-info';
+            panel.setAttribute('aria-live', 'polite');
+            const title = document.createElement('h1');
+            title.className = 'region-info-title';
+            const country = document.createElement('p');
+            country.className = 'region-info-country';
+            panel.append(title, country);
+            measureInfoPanel?.replaceWith(panel);
+
+            const alignPanel = () => {
+              const mapTitleBounds = mapMeasureTitle.getBoundingClientRect();
+              const mapYearBounds = mapCurrentYear.getBoundingClientRect();
+              const panelBounds = panel.getBoundingClientRect();
+              panel.style.paddingTop = `${Math.max(0, mapTitleBounds.top - panelBounds.top)}px`;
+              const titleBounds = title.getBoundingClientRect();
+              country.style.marginTop = `${Math.max(0, mapYearBounds.top - titleBounds.bottom)}px`;
+            };
+            window.addEventListener('resize', alignPanel);
+            panel.alignToMapHeadings = alignPanel;
+          }
+
+          mapMeasureTitle.classList.add('is-region-toggle');
+          mapMeasureTitle.tabIndex = 0;
+          mapMeasureTitle.title = 'Click to return to measure information';
+          panel.querySelector('.region-info-title').textContent = region.dataset.regionName || code;
+          panel.querySelector('.region-info-country').textContent = region.dataset.countryName || code.slice(0, 2);
+          requestAnimationFrame(() => panel.alignToMapHeadings?.());
+        }
+        function restoreMeasureInfo() {
+          const regionInfoPanel = document.querySelector('.region-info');
+          if (!regionInfoPanel || !measureInfoPanel) return;
+          regionInfoPanel.replaceWith(measureInfoPanel);
+          mapMeasureTitle.classList.remove('is-region-toggle');
+          mapMeasureTitle.removeAttribute('tabindex');
+          mapMeasureTitle.removeAttribute('title');
         }
         function showTooltip(region, x, y) {
           if (!region) {
@@ -905,8 +1051,12 @@
           tooltip.style.top = `${Math.max(8, top)}px`;
         }
         function setHighlightedRegions(regions) {
-          if (regions.length === highlightedRegions.length && regions.every((region, index) => region === highlightedRegions[index])) return;
+          const selectedRegion = selectedRegionCode ? mapRegionElements.get(selectedRegionCode) : null;
+          const nextRegions = [...new Set([selectedRegion, ...regions].filter(Boolean))];
+          const previousSet = new Set(highlightedRegions);
+          const nextSet = new Set(nextRegions);
           highlightedRegions.slice().reverse().forEach(region => {
+            if (nextSet.has(region)) return;
             region.setAttribute('stroke', '#11171c');
             region.setAttribute('stroke-width', region.dataset.baseStrokeWidth);
             const parent = region.parentNode;
@@ -914,12 +1064,13 @@
             if (nextSibling && nextSibling.parentNode === parent) parent.insertBefore(region, nextSibling);
             else parent.append(region);
           });
-          highlightedRegions = regions;
+          highlightedRegions = nextRegions;
           highlightedRegions.forEach(region => {
-            region.setAttribute('stroke', '#000');
+            const isSelected = region === selectedRegion;
+            region.setAttribute('stroke', isSelected ? '#fff' : '#000');
             const baseWidth = Number.parseFloat(region.dataset.baseStrokeWidth) || 0.05;
-            region.setAttribute('stroke-width', String(baseWidth * 20));
-            region.parentNode.append(region);
+            region.setAttribute('stroke-width', String(baseWidth * (isSelected ? 30 : 20)));
+            if (!previousSet.has(region)) region.parentNode.append(region);
           });
         }
         function zoomAt(nextZoom, x = viewport.clientWidth / 2, y = viewport.clientHeight / 2) {
@@ -931,13 +1082,13 @@
           updateMap();
         }
         viewport.addEventListener('wheel', event => {
-          if (event.target instanceof Element && event.target.closest('.measure-column-selector')) return;
+          if (event.target instanceof Element && event.target.closest('.measure-column-selector, .map-measure-navigation, #map-measure-title')) return;
           event.preventDefault();
           const rect = viewport.getBoundingClientRect();
           zoomAt(zoom * Math.exp(-event.deltaY * 0.001), event.clientX - rect.left, event.clientY - rect.top);
         }, { passive: false });
         viewport.addEventListener('pointerdown', event => {
-          if (event.target instanceof Element && event.target.closest('.measure-column-selector')) return;
+          if (event.target instanceof Element && event.target.closest('.measure-column-selector, .map-measure-navigation, #map-measure-title')) return;
           const hit = event.target instanceof Element ? event.target.closest('path[id]') : null;
           drag = {
             x: event.clientX - panX,

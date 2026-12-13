@@ -6,13 +6,14 @@
     <meta name="description" content="Explore and visualize data from a CSV file.">
     <title>CSV Explorer</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <script src="{{ url_for('static', filename='js/site-config.js') }}" defer></script>
   </head>
   <body>
     <main class="page">
       <header class="page-header">
           <h1 class="page-title">How are we doing?</h1>
           <h2 class="page-subtitle">Explore the data and visualziations in the<br/> 
-          <span>EU Regional Indicators Atlas</span></h2>
+          <span data-atlas-name></span></h2>
       </header>
       <div class="atlas-visual" aria-hidden="true">
         <svg viewBox="0 0 900 900" role="presentation" focusable="false">
@@ -41,7 +42,7 @@
           <tbody>
           {% for measure in measures %}
           <tr>
-            <th scope="row"><span class="measure-hue-dot" style="--measure-hue: {{ measure.hue }}" aria-hidden="true"></span><a href="{{ url_for('static', filename='pages/' ~ measure.name ~ '.html') }}">{{ measure.name }}</a></th>
+            <th scope="row"><span class="measure-hue-dot" style="--measure-hue: {{ measure.hue }}" aria-hidden="true"></span><a href="{{ url_for('static', filename='measures.html') }}?measure={{ measure.name|urlencode }}">{{ measure.name }}</a></th>
             <td>{% if measure.has_eu %}<span class="level-badge level-badge--eu">EU27</span>{% else %}<span class="catalog-empty">—</span>{% endif %}</td>
             <td>
               <div class="years-cell">

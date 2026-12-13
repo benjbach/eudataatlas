@@ -6,7 +6,7 @@ import html
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-TEMPLATE = ROOT / "templates/measures.html"
+TEMPLATE = ROOT / "static/pagetemplates/measure.html"
 DATA_DIR = ROOT / "data/csv"
 OUTPUT_DIR = ROOT / "static/pages"
 METADATA_FILE = ROOT / "data/meta/measures.csv"
