@@ -4,6 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Explore and visualize data from a CSV file.">
+    <script src="{{ url_for('static', filename='js/theme.js') }}"></script>
     <title>CSV Explorer</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
     <script src="{{ url_for('static', filename='js/site-config.js') }}" defer></script>
@@ -48,7 +49,7 @@
               <div class="years-cell">
                 <span class="years-count">{{ measure.years_count }}</span>
                 <div class="coverage-heatmap years-heatmap" role="img" aria-label="Overall missing data fraction by year">
-                  {% for cell in measure.year_heat %}<span class="coverage-heat" style="background: {{ cell.color }}" title="{{ cell.year }}: {{ cell.percent }} missing across available country and regional entries"></span>{% endfor %}
+                  {% for cell in measure.year_heat %}<span class="coverage-heat" style="background: {{ cell.color }}; --missing: {{ cell.percent }}" title="{{ cell.year }}: {{ cell.percent }} missing across available country and regional entries"></span>{% endfor %}
                 </div>
               </div>
             </td>
@@ -57,7 +58,7 @@
               <span class="entity-coverage-percent">{% if measure.country_missing_fraction is not none %}{{ '%.1f'|format(measure.country_missing_fraction * 100) }}%{% else %}—{% endif %}</span>
               <div class="entity-coverage-grid country-coverage-grid" role="group" aria-label="Country missing-year fractions">
                 {% for cell in measure.country_cells %}
-                <span class="coverage-heat entity-coverage-cell" style="background: {{ cell.color }}" title="{{ cell.code }}: {{ cell.percent }} of years missing" aria-label="{{ cell.code }}: {{ cell.percent }} of years missing"></span>
+                <span class="coverage-heat entity-coverage-cell" style="background: {{ cell.color }}; --missing: {{ cell.percent }}" title="{{ cell.code }}: {{ cell.percent }} of years missing" aria-label="{{ cell.code }}: {{ cell.percent }} of years missing"></span>
                 {% else %}<span class="catalog-empty">—</span>{% endfor %}
               </div>
               </div>
@@ -67,7 +68,7 @@
               <span class="entity-coverage-percent">{% if measure.region_missing_fraction is not none %}{{ '%.1f'|format(measure.region_missing_fraction * 100) }}%{% else %}—{% endif %}</span>
               <div class="entity-coverage-grid region-coverage-grid" role="group" aria-label="Region missing-year fractions">
                 {% for cell in measure.region_cells %}
-                <span class="coverage-heat entity-coverage-cell" style="background: {{ cell.color }}" title="{{ cell.code }}: {{ cell.percent }} of years missing" aria-label="{{ cell.code }}: {{ cell.percent }} of years missing"></span>
+                <span class="coverage-heat entity-coverage-cell" style="background: {{ cell.color }}; --missing: {{ cell.percent }}" title="{{ cell.code }}: {{ cell.percent }} of years missing" aria-label="{{ cell.code }}: {{ cell.percent }} of years missing"></span>
                 {% else %}<span class="catalog-empty">—</span>{% endfor %}
                 </div>
               </div>

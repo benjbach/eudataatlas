@@ -1,6 +1,7 @@
+if (document.body.hasAttribute('data-measure')) import('./theme.js');
 // Set per-measure endpoint colors with any CSS color string (hex, rgb(), or a named color).
       let measureName = '';
-      const COLOR_LOW = document.body.dataset.colorLow || '#333';
+      let COLOR_LOW;
       let COLOR_HIGH = '#9696f4';
       let VALUE_MIN;
       let VALUE_MAX;
@@ -84,13 +85,42 @@
         return rows;
       }
 
+      const monochrome = () => document.documentElement.dataset.palette === 'mono';
+      const legendCap = () => monochrome() ? 0 : 0.1;
+
+      function interpolateMeasure(low, high) {
+        // Keep the exact minimum, but don't interpolate through the canvas's blue hue.
+        const neutral = d3.gray(d3.lab(low).l).formatHex();
+        const ramp = d3.interpolateRgb(neutral, high);
+        return t => t === 0 ? low : ramp(t);
+      }
+
       function valueColor(value) {
-        if (value < VALUE_MIN || value > VALUE_MAX) return '#000000';
+        if (!monochrome() && (value < VALUE_MIN || value > VALUE_MAX)) return '#000000';
         return COLOR_SCALE(value);
       }
 
+      const formatNumber = new Intl.NumberFormat('en-US', { maximumSignificantDigits: 21 }).format;
+      const formatReading = new Intl.NumberFormat('en-US', {
+        minimumFractionDigits: 1,
+        maximumFractionDigits: 1,
+      }).format;
+
+      function createTruncationBadge(id, label) {
+        const badge = document.createElement('div');
+        badge.id = id;
+        badge.className = 'truncated-axis-badge';
+        badge.innerHTML = '<span class="truncated-axis-icon" aria-hidden="true">⚠</span>';
+        badge.append(label);
+        return badge;
+      }
+
       function formatMeasureValue(value) {
-        return `${Number(value).toFixed(1)}${VALUE_SUFFIX}`;
+        return `${formatReading(value)}${VALUE_SUFFIX}`;
+      }
+
+      function valueTextColor(value) {
+        return document.documentElement.dataset.theme === 'bright' ? 'var(--text)' : valueColor(value);
       }
 
       function renderCoverageSummary(rows) {
@@ -124,6 +154,7 @@
             const element = document.createElement('span');
             element.className = 'summary-heat-cell';
             element.style.backgroundColor = colorForMissing(cell.fraction);
+            element.style.setProperty('--missing', cell.fraction * 100 + '%');
             element.title = cell.label;
             element.setAttribute('aria-label', cell.label);
             container.append(element);
@@ -172,26 +203,36 @@
           if ((!isCountryCode(code) && !isNutsRegionCode(code)) || year !== selectedYear || !Number.isFinite(value)) return [];
           return [{ code, year, value }];
         }).sort((a, b) => b.value - a.value || a.code.localeCompare(b.code));
+        const start = VALUE_MIN;
+        const end = VALUE_MAX;
         COLOR_SCALE = d3.scaleLinear(
-          [VALUE_MIN, VALUE_MAX],
+          [start, end],
           [COLOR_LOW, COLOR_HIGH],
-        ).clamp(true).interpolate(d3.interpolateHcl);
+        ).clamp(true).interpolate(monochrome() ? d3.interpolateRgb : interpolateMeasure);
 
         const legendGradient = document.querySelector('.map-legend-gradient');
-        const cap = 10;
+        const cap = legendCap() * 100;
         const innerStops = Array.from({ length: 101 }, (_, index) => {
-          const value = VALUE_MIN + ((VALUE_MAX - VALUE_MIN) * index) / 100;
+          const value = start + ((end - start) * index) / 100;
           const position = cap + ((100 - (2 * cap)) * index) / 100;
           return `${COLOR_SCALE(value)} ${position}%`;
         });
-        legendGradient.style.background = `linear-gradient(90deg, #000 0%, #000 ${cap}%, ${innerStops.join(', ')}, #000 ${100 - cap}%, #000 100%)`;
-        document.querySelector('#legend-below').textContent = `< ${VALUE_MIN}`;
-        document.querySelector('#legend-min').textContent = String(VALUE_MIN);
-        document.querySelector('#legend-max').textContent = String(VALUE_MAX);
-        document.querySelector('#legend-above').textContent = `> ${VALUE_MAX}`;
+        legendGradient.style.background = monochrome()
+          ? 'linear-gradient(90deg, var(--scale-low), var(--scale-high))'
+          : `linear-gradient(90deg, #000 0%, #000 ${cap}%, ${innerStops.join(', ')}, #000 ${100 - cap}%, #000 100%)`;
+        const startLabel = formatNumber(start);
+        const endLabel = formatNumber(end);
+        document.querySelector('#legend-below').textContent = `< ${startLabel}`;
+        document.querySelector('#legend-min').textContent = startLabel;
+        document.querySelector('#legend-max').textContent = endLabel;
+        document.querySelector('#legend-above').textContent = `> ${endLabel}`;
+        const rangeNote = monochrome()
+          ? 'Values outside the range use the nearest endpoint shade.'
+          : 'Values outside the legend range are black.';
+        document.querySelector('.map-legend-labels').nextElementSibling.textContent = rangeNote;
         document.querySelector('.map-legend').setAttribute(
           'aria-label',
-          `${valueColumnName} legend for ${selectedYear}. Values below ${VALUE_MIN} and above ${VALUE_MAX} are black.`,
+          `${valueColumnName} legend for ${selectedYear}. ${startLabel} to ${endLabel}. ${rangeNote}`,
         );
 
         const mapData = allData.filter(item => countryOnly ? item.code.length === 2 : item.code.length >= 3);
@@ -248,10 +289,10 @@
         const patternBase = document.createElementNS(svgNamespace, 'rect');
         patternBase.setAttribute('width', '8');
         patternBase.setAttribute('height', '8');
-        patternBase.setAttribute('fill', '#273139');
+        patternBase.setAttribute('fill', 'var(--track)');
         const hatch = document.createElementNS(svgNamespace, 'path');
         hatch.setAttribute('d', 'M-2 2L2 -2M0 8L8 0M6 10L10 6');
-        hatch.setAttribute('stroke', '#91a5b2');
+        hatch.setAttribute('stroke', 'var(--hatch)');
         hatch.setAttribute('stroke-width', '1');
         pattern.append(patternBase, hatch);
         defs.append(pattern);
@@ -264,7 +305,7 @@
           const regionName = regionNames.get(region.id) || region.id;
           const countryName = countryNames.get(countryCode) || countryCode;
           region.setAttribute('fill', item ? valueColor(item.value) : 'url(#no-data-hatch)');
-          region.setAttribute('stroke', '#11171c');
+          region.setAttribute('stroke', 'var(--canvas)');
           region.dataset.baseStrokeWidth = region.getAttribute('stroke-width') || '0.05';
           region.setAttribute('tabindex', '0');
           region.setAttribute('role', 'graphics-symbol');
@@ -279,7 +320,7 @@
         mapContentElement.replaceChildren(svg);
         mapContentElement.classList.toggle('region-links', !countryOnly);
         countryOutlineElements = new Map();
-        if (!countryOnly && bordersSvgText) {
+        if (bordersSvgText) {
           const borderDocument = new DOMParser().parseFromString(bordersSvgText, 'image/svg+xml');
           if (borderDocument.querySelector('parsererror')) throw new Error('The country boundary SVG could not be parsed.');
           const borderSvg = document.importNode(borderDocument.documentElement, true);
@@ -509,10 +550,7 @@
         const y = d3.scaleLinear(yDomain, [innerHeight, 0]);
         let axisBadge = document.querySelector('#trend-axis-badge');
         if (!axisBadge) {
-          axisBadge = document.createElement('div');
-          axisBadge.id = 'trend-axis-badge';
-          axisBadge.className = 'truncated-axis-badge';
-          axisBadge.innerHTML = '<span class="truncated-axis-icon" aria-hidden="true">⚠</span><span>Truncated Axis</span>';
+          axisBadge = createTruncationBadge('trend-axis-badge', 'Truncated Axis');
           document.querySelector('.trend-widget-footer').prepend(axisBadge);
         }
         axisBadge.hidden = !truncatesAxis;
@@ -535,7 +573,7 @@
           summaryCountry.textContent = '--';
           summaryLabel.textContent = '--';
           summaryValue.textContent = '--';
-          summaryValue.style.color = '#a4dcfa';
+          summaryValue.style.color = 'var(--accent)';
         }
         resetLineSummary();
         summary.hidden = false;
@@ -549,10 +587,10 @@
           summaryLabel.textContent = valueColumnName;
           if (point?.value === null || point?.value === undefined) {
             summaryValue.textContent = 'No data';
-            summaryValue.style.color = '#9baab4';
+            summaryValue.style.color = 'var(--muted)';
           } else {
             summaryValue.textContent = formatMeasureValue(point.value);
-            summaryValue.style.color = valueColor(point.value);
+            summaryValue.style.color = valueTextColor(point.value);
           }
           summary.hidden = false;
         }
@@ -560,7 +598,7 @@
 
         plot.append('g')
           .attr('class', 'trend-grid')
-          .call(d3.axisLeft(y).ticks(5).tickSize(-innerWidth).tickFormat(value => `${value}${VALUE_SUFFIX}`));
+          .call(d3.axisLeft(y).ticks(5).tickSize(-innerWidth).tickFormat(value => `${formatNumber(value)}${VALUE_SUFFIX}`));
         plot.append('g')
           .attr('class', 'trend-axis')
           .attr('transform', `translate(0,${innerHeight})`)
@@ -696,10 +734,19 @@
         document.title = measureName;
         document.querySelector('meta[name="description"]').content = `Explore ${measureName} values by country or region over time.`;
         document.querySelector('#map-measure-title').textContent = measureName;
-        COLOR_HIGH = selectedMeasure.colorHigh;
-        document.body.style.setProperty('--measure-color-high', COLOR_HIGH);
+        function updatePalette() {
+          const styles = getComputedStyle(document.documentElement);
+          COLOR_LOW = styles.getPropertyValue('--canvas').trim();
+          COLOR_HIGH = monochrome()
+            ? styles.getPropertyValue('--scale-high').trim()
+            : selectedMeasure.colorHigh;
+          document.body.style.setProperty('--measure-color-high', COLOR_HIGH);
+        }
+        updatePalette();
+        window.addEventListener('themechange', updatePalette);
         csvUrl = `/measure-data/${encodeURIComponent(measureName)}.csv`;
-        VALUE_SUFFIX = measureName === 'Biowaste' ? ' kg/capita' : ['Activity', 'AdultLearn'].includes(measureName) ? '%' : '';
+        const suffixFor = name => name === 'Biowaste' ? ' kg/capita' : ['Activity', 'AdultLearn'].includes(name) ? '%' : '';
+        VALUE_SUFFIX = suffixFor(measureName);
         const badges = document.querySelector('.measure-title-badges');
         if (badges) badges.replaceChildren();
         if (badges && selectedMeasure.hasEu) {
@@ -828,7 +875,7 @@
           const value = region.dataset.measureValue;
           const valueElement = tooltipElement.querySelector('.remote-tooltip-value');
           valueElement.textContent = value === 'No data' ? 'No data' : formatMeasureValue(value);
-          valueElement.style.color = value === 'No data' ? '#9baab4' : valueColor(Number(value));
+          valueElement.style.color = value === 'No data' ? 'var(--muted)' : valueTextColor(Number(value));
           const shell = tooltipElement.parentElement;
           const rect = shell.getBoundingClientRect();
           const x = event.clientX - rect.left;
@@ -892,10 +939,10 @@
             const base = document.createElementNS(namespace, 'rect');
             base.setAttribute('width', '8');
             base.setAttribute('height', '8');
-            base.setAttribute('fill', '#273139');
+            base.setAttribute('fill', 'var(--track)');
             const hatch = document.createElementNS(namespace, 'path');
             hatch.setAttribute('d', 'M-2 2L2 -2M0 8L8 0M6 10L10 6');
-            hatch.setAttribute('stroke', '#91a5b2');
+            hatch.setAttribute('stroke', 'var(--hatch)');
             hatch.setAttribute('stroke-width', '1');
             pattern.append(base, hatch);
             defs.append(pattern);
@@ -912,7 +959,7 @@
             const fillPath = document.importNode(sourceRegion, true);
             fillPath.classList.add('remote-region-fill');
             fillPath.setAttribute('fill', `url(#${patternId})`);
-            fillPath.setAttribute('stroke', '#11171c');
+            fillPath.setAttribute('stroke', 'var(--canvas)');
             fillPath.setAttribute('stroke-width', '.5');
             fillPath.setAttribute('tabindex', '0');
             fillPath.setAttribute('role', 'graphics-symbol');
@@ -982,6 +1029,29 @@
           mapContent.style.transform = `translate(${panX}px, ${panY}px) scale(${zoom})`;
           mapContent.classList.toggle('show-region-values', zoom >= 1.7);
         }
+        let profileRequest;
+        async function loadProfile(panel, code) {
+          profileRequest?.abort();
+          profileRequest = new AbortController();
+          const { signal } = profileRequest;
+          const container = panel.querySelector('.profile-content');
+          container.textContent = 'Loading measures…';
+          const query = new URLSearchParams({ measure: measureName, column: valueColumnIndex });
+          try {
+            const [module, response] = await Promise.all([
+              import('./region-profile.js'),
+              fetch(`/region-profile/${encodeURIComponent(code)}.json?${query}`, { signal }),
+            ]);
+            if (!response.ok) throw new Error('Region profile request failed');
+            const entries = await response.json();
+            if (!signal.aborted) module.renderProfile(container, entries, measureName, pageUrl, suffixFor, signal);
+          } catch (error) {
+            if (signal.aborted) return;
+            container.textContent = 'Could not load measures. Select the region again to retry.';
+            console.error(error);
+          }
+        }
+
         function openRegionPage(code) {
           if (!isNutsRegionCode(code)) return;
           const region = mapRegionElements.get(code) || remoteRegionElements.get(code);
@@ -1002,8 +1072,16 @@
             title.className = 'region-info-title';
             const country = document.createElement('p');
             country.className = 'region-info-country';
-            panel.append(title, country);
-            measureInfoPanel?.replaceWith(panel);
+            const key = document.createElement('p');
+            key.className = 'profile-key';
+            key.textContent = 'Dots show the latest value against peers in the same year.';
+            const container = document.createElement('div');
+            container.className = 'profile-content';
+            container.setAttribute('role', 'region');
+            container.setAttribute('aria-label', 'Measures for the selected region');
+            panel.append(title, country, key, container);
+            measureInfoPanel.hidden = true;
+            measureInfoPanel.after(panel);
 
             const alignPanel = () => {
               const mapTitleBounds = mapMeasureTitle.getBoundingClientRect();
@@ -1022,12 +1100,17 @@
           mapMeasureTitle.title = 'Click to return to measure information';
           panel.querySelector('.region-info-title').textContent = region.dataset.regionName || code;
           panel.querySelector('.region-info-country').textContent = region.dataset.countryName || code.slice(0, 2);
+          loadProfile(panel, remoteRegionDataCodes.get(code) || code);
           requestAnimationFrame(() => panel.alignToMapHeadings?.());
         }
         function restoreMeasureInfo() {
           const regionInfoPanel = document.querySelector('.region-info');
           if (!regionInfoPanel || !measureInfoPanel) return;
-          regionInfoPanel.replaceWith(measureInfoPanel);
+          profileRequest?.abort();
+          window.removeEventListener('resize', regionInfoPanel.alignToMapHeadings);
+          regionInfoPanel.remove();
+          measureInfoPanel.hidden = false;
+          window.dispatchEvent(new Event('resize'));
           mapMeasureTitle.classList.remove('is-region-toggle');
           mapMeasureTitle.removeAttribute('tabindex');
           mapMeasureTitle.removeAttribute('title');
@@ -1057,7 +1140,7 @@
           const nextSet = new Set(nextRegions);
           highlightedRegions.slice().reverse().forEach(region => {
             if (nextSet.has(region)) return;
-            region.setAttribute('stroke', '#11171c');
+            region.setAttribute('stroke', 'var(--canvas)');
             region.setAttribute('stroke-width', region.dataset.baseStrokeWidth);
             const parent = region.parentNode;
             const nextSibling = originalRegionNextSiblings.get(region);
@@ -1067,7 +1150,7 @@
           highlightedRegions = nextRegions;
           highlightedRegions.forEach(region => {
             const isSelected = region === selectedRegion;
-            region.setAttribute('stroke', isSelected ? '#fff' : '#000');
+            region.setAttribute('stroke', countryOnlyPage ? 'var(--country-outline)' : isSelected ? 'var(--contrast)' : '#000');
             const baseWidth = Number.parseFloat(region.dataset.baseStrokeWidth) || 0.05;
             region.setAttribute('stroke-width', String(baseWidth * (isSelected ? 30 : 20)));
             if (!previousSet.has(region)) region.parentNode.append(region);
@@ -1082,13 +1165,13 @@
           updateMap();
         }
         viewport.addEventListener('wheel', event => {
-          if (event.target instanceof Element && event.target.closest('.measure-column-selector, .map-measure-navigation, #map-measure-title')) return;
+          if (event.target instanceof Element && event.target.closest('.map-legend, .measure-column-selector, .map-measure-navigation, #map-measure-title')) return;
           event.preventDefault();
           const rect = viewport.getBoundingClientRect();
           zoomAt(zoom * Math.exp(-event.deltaY * 0.001), event.clientX - rect.left, event.clientY - rect.top);
         }, { passive: false });
         viewport.addEventListener('pointerdown', event => {
-          if (event.target instanceof Element && event.target.closest('.measure-column-selector, .map-measure-navigation, #map-measure-title')) return;
+          if (event.target instanceof Element && event.target.closest('.map-legend, .measure-column-selector, .map-measure-navigation, #map-measure-title')) return;
           const hit = event.target instanceof Element ? event.target.closest('path[id]') : null;
           drag = {
             x: event.clientX - panX,
@@ -1138,8 +1221,8 @@
         legendGradient.addEventListener('pointermove', event => {
           const rect = legendGradient.getBoundingClientRect();
           const position = Math.max(0, Math.min(1, (event.clientX - rect.left) / rect.width));
-          const cap = 0.1;
-          if (position <= cap || position >= 1 - cap) {
+          const cap = legendCap();
+          if (cap && (position <= cap || position >= 1 - cap)) {
             tooltip.style.display = 'none';
             setHighlightedRegions([]);
             return;
@@ -1195,14 +1278,14 @@
             fetch(mapUrl),
             fetch('/measure-map/nuts.csv'),
             countryOnly ? Promise.resolve(null) : fetch('/measure-map/region-codes.json'),
-            countryOnly ? Promise.resolve(null) : fetch('/measure-map/country-borders.svg'),
+            fetch('/measure-map/country-borders.svg'),
             countryOnly ? Promise.resolve(null) : fetch('/measure-map/countries.svg'),
           ]);
           const remoteMapResponses = await Promise.all(REMOTE_REGIONS.map(region => fetch(`/measure-map/remote/${region.code}.json`)));
           if (!mapResponse.ok) throw new Error(`Map request failed (${mapResponse.status})`);
           if (!namesResponse.ok) throw new Error(`NUTS names request failed (${namesResponse.status})`);
           if (regionCodesResponse && !regionCodesResponse.ok) throw new Error(`Region code list request failed (${regionCodesResponse.status})`);
-          if (bordersResponse && !bordersResponse.ok) throw new Error(`Country boundaries request failed (${bordersResponse.status})`);
+          if (!bordersResponse.ok) throw new Error(`Country boundaries request failed (${bordersResponse.status})`);
           if (countryOutlinesResponse && !countryOutlinesResponse.ok) throw new Error(`Country outline request failed (${countryOutlinesResponse.status})`);
           const failedRemoteMap = remoteMapResponses.find(response => !response.ok);
           if (failedRemoteMap) throw new Error(`A regional detail map request failed (${failedRemoteMap.status})`);
@@ -1210,7 +1293,7 @@
             mapResponse.text(),
             namesResponse.text(),
             regionCodesResponse ? regionCodesResponse.json() : Promise.resolve([]),
-            bordersResponse ? bordersResponse.text() : Promise.resolve(''),
+            bordersResponse.text(),
             countryOutlinesResponse ? countryOutlinesResponse.text() : Promise.resolve(''),
           ]);
           const remoteMapAssets = new Map(await Promise.all(remoteMapResponses.map(async response => {
@@ -1250,9 +1333,14 @@
           updateCountryOrder();
           let refreshScatter = () => {};
           let selectedYear = latestYear;
+          const legend = legendGradient.closest('.map-legend');
+          legend.setAttribute('role', 'group');
+          const legendBadge = createTruncationBadge('legend-start-badge', 'Truncated Legend');
+          legend.append(legendBadge);
           const selectYear = year => {
             if (!years.includes(year)) return;
             selectedYear = year;
+            legendBadge.hidden = VALUE_MIN === 0;
             mapCurrentYear.textContent = String(year);
             mapRegionElements = renderCsv(rows, svgText, nutsRows, year, countryOnly, bordersSvgText, countryOutlinesSvgText, highlightCountryOutline, clearCountryOutlineHighlight);
             if (highlightedCode) crossHighlightRegion(highlightedCode);
@@ -1260,6 +1348,12 @@
             refreshScatter();
           };
           selectYear(years[years.length - 1]);
+          const refreshColors = () => {
+            selectYear(selectedYear);
+            alignMapYear();
+          };
+          window.addEventListener('themechange', refreshColors);
+
           const onRegionHover = code => crossHighlightRegion(code);
           const onRegionLeave = () => crossHighlightRegion(null);
           const getRegionDetails = code => {
@@ -1354,6 +1448,8 @@
               .filter(Number.isFinite);
             if (!values.length) return;
             valueColumnIndex = nextIndex;
+            const profile = document.querySelector('.region-info');
+            if (profile && selectedRegionCode) loadProfile(profile, selectedRegionCode);
             valueColumnName = rows[0][valueColumnIndex];
             VALUE_MIN = d3.min(values);
             VALUE_MAX = d3.max(values);

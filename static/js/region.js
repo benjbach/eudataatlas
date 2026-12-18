@@ -1,3 +1,4 @@
+import('./theme.js');
 (() => {
   const regionCode = document.body.dataset.regionCode;
   const mapObject = document.querySelector('.region-map object');

@@ -1,7 +1,9 @@
 import csv
 import json
+import math
 import os
 import re
+from functools import lru_cache
 from pathlib import Path
 
 from flask import Flask, abort, jsonify, render_template, request, send_from_directory
@@ -148,6 +150,82 @@ def measure_catalog():
             "hasEu": bool(row.get("EU27", "").strip()),
         })
     return jsonify(catalog)
+
+
+# Match the measure page's default numeric column, ignoring identifiers.
+PROFILE_METADATA = {
+    "nuts_id", "year", "nuts_level", "nuts_label", "nuts", "nuts_name",
+    "country", "country_code", "cntr_code", "time_period",
+}
+
+
+@lru_cache(maxsize=200)
+def profile_series(path, modified, requested_column):
+    # Cache the numeric series across region clicks. The file timestamp invalidates edits.
+    series = {}
+    with path.open(newline="", encoding="utf-8-sig") as source:
+        reader = csv.reader(source)
+        headers = next(reader)
+        code_index = headers.index("NUTS_ID")
+        year_index = headers.index("Year")
+        indexes = [i for i, name in enumerate(headers)
+                   if name.strip().lower() not in PROFILE_METADATA]
+        if requested_column in indexes:
+            indexes = [requested_column]
+        # Keep the first column with numeric data, even when its first rows are empty.
+        chosen = None
+        for row in reader:
+            if len(row) <= max(code_index, year_index):
+                continue
+            try:
+                year = int(row[year_index])
+            except ValueError:
+                continue
+            for index in indexes:
+                if index >= len(row) or (chosen is not None and index > chosen):
+                    break
+                if not row[index]:
+                    continue
+                try:
+                    value = float(row[index])
+                except ValueError:
+                    continue
+                if not math.isfinite(value):
+                    continue
+                if index != chosen:
+                    chosen = index
+                    series.clear()
+                series.setdefault(row[code_index].strip(), {})[year] = value
+                break
+    return (headers[chosen] if chosen is not None else ""), series
+
+
+@app.get("/region-profile/<code>.json")
+def region_profile(code):
+    root = Path(__file__).parent / "data"
+    regions = set(json.loads((root / "geo/region_codes.json").read_text()))
+    if code not in regions:
+        abort(404)
+    active = request.args.get("measure")
+    column = request.args.get("column", type=int)
+    with (root / "meta/measures.csv").open(newline="", encoding="utf-8-sig") as source:
+        metadata = {row["measure"]: row for row in csv.DictReader(source)}
+    result = []
+    for path in sorted((root / "csv").rglob("*.csv"), key=lambda p: p.stem.casefold()):
+        name = path.stem
+        if name not in metadata or path.name.startswith("."):
+            continue
+        national = not metadata[name]["region"].strip()
+        field, series = profile_series(path, path.stat().st_mtime_ns, column if name == active else None)
+        points = sorted(series.get(code[:2] if national else code, {}).items())
+        entry = dict(name=name, field=field, national=national, points=points)
+        if points:
+            year = points[-1][0]
+            peers = [values[year] for key, values in series.items()
+                     if year in values and ((len(key) == 2 and key.isalpha()) if national else key in regions)]
+            entry.update(low=min(peers), high=max(peers))
+        result.append(entry)
+    return jsonify(result)
 
 
 @app.get("/measure-map/map.svg")
