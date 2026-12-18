@@ -16,17 +16,6 @@
           <h2 class="page-subtitle">Explore the data and visualziations in the<br/> 
           <span data-atlas-name></span></h2>
       </header>
-      <div class="atlas-visual" aria-hidden="true">
-        <svg viewBox="0 0 900 900" role="presentation" focusable="false">
-          {% for spoke in spokes %}
-          <g transform="rotate({{ '%.3f'|format(spoke.angle) }} 450 450)" style="--spoke-color: hsl({{ '%.3f'|format(spoke.hue) }}, 72%, 62%)">
-            <line class="atlas-spoke" x1="450" y1="330" x2="450" y2="155" />
-            <text class="atlas-spoke-label" x="450" y="145" transform="rotate(-90 450 145)">{{ spoke.name }}</text>
-          </g>
-          {% endfor %}
-          <circle cx="450" cy="450" r="55" class="atlas-visual-center" />
-        </svg>
-      </div>
       <section class="measure-catalog" aria-labelledby="measure-catalog-title">
         <h2 id="measure-catalog-title">Explore the measures in the data set.</h2>
         <div class="measure-table-scroll">

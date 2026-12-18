@@ -30,14 +30,6 @@ def index():
     csv_files = sorted(csv_dir.rglob("*.csv"), key=lambda path: (path.stem.casefold(), path.as_posix().casefold()))
     with (project_dir / "data/meta/measures.csv").open(newline="", encoding="utf-8-sig") as source:
         metadata = {row["measure"]: row for row in csv.DictReader(source)}
-    spokes = [
-        {
-            "name": path.stem,
-            "angle": index * 360 / len(csv_files),
-            "hue": float(metadata[path.stem]["color_hue"]),
-        }
-        for index, path in enumerate(csv_files)
-    ]
     measures = []
 
     def parse_coverage(value):
@@ -109,7 +101,7 @@ def index():
             "country_cells": entity_cells(row.get("country_missing_fraction_by_code")),
             "region_cells": entity_cells(row.get("region_missing_fraction_by_code")),
         })
-    return render_template("index.html", spokes=spokes, measures=measures)
+    return render_template("index.html", measures=measures)
 
 
 @app.get("/measure-data/<measure_name>.csv")
