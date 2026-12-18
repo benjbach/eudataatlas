@@ -248,6 +248,7 @@ a:focus-visible, button:focus-visible {
 .measure-table-scroll { width: 100%; overflow-x: auto; }
 .measure-table { width: 100%; border-collapse: collapse; font-size: .82rem; }
 .measure-table th, .measure-table td { padding: .6rem .5rem; border-bottom: 1px solid var(--grid); text-align: left; vertical-align: middle; }
+.measure-table .measure-number { width: 1%; color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
 .measure-table thead th { color: var(--muted); font-size: .7rem; font-weight: 500; white-space: nowrap; }
 .measure-table tbody th { min-width: 10rem; font-weight: 500; }
 .measure-hue-dot { display: inline-block; width: .62rem; height: .62rem; margin-right: .45rem; border-radius: 50%; background: hsl(var(--measure-hue), 72%, 62%); vertical-align: -.03rem; }

@@ -742,7 +742,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         document.body.dataset.measure = measureName;
         document.title = measureName;
         document.querySelector('meta[name="description"]').content = `Explore ${measureName} values by country or region over time.`;
-        document.querySelector('#map-measure-title').textContent = measureName;
+        document.querySelector('#map-measure-title').textContent = `${selectedIndex + 1}. ${measureName}`;
         function updatePalette() {
           const styles = getComputedStyle(document.documentElement);
           COLOR_LOW = styles.getPropertyValue('--canvas').trim();

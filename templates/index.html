@@ -17,11 +17,12 @@
           <span data-atlas-name></span></h2>
       </header>
       <section class="measure-catalog" aria-labelledby="measure-catalog-title">
-        <h2 id="measure-catalog-title">Explore the measures in the data set.</h2>
+        <h2 id="measure-catalog-title">Explore all {{ measures|length }} measures in the data set.</h2>
         <div class="measure-table-scroll">
         <table class="measure-table">
           <thead>
             <tr>
+              <th scope="col" class="measure-number" aria-label="Measure number">#</th>
               <th scope="col">Measure</th>
               <th scope="col">EU27</th>
               <th scope="col">Years covered</th>
@@ -32,6 +33,7 @@
           <tbody>
           {% for measure in measures %}
           <tr>
+            <td class="measure-number">{{ loop.index }}</td>
             <th scope="row"><span class="measure-hue-dot" style="--measure-hue: {{ measure.hue }}" aria-hidden="true"></span><a href="{{ url_for('static', filename='measures.html') }}?measure={{ measure.name|urlencode }}">{{ measure.name }}</a></th>
             <td>{% if measure.has_eu %}<span class="level-badge level-badge--eu">EU27</span>{% else %}<span class="catalog-empty">—</span>{% endif %}</td>
             <td>
