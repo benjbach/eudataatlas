@@ -1,5 +1,8 @@
 if (document.body.hasAttribute('data-measure')) import('./theme.js');
 // Set per-measure endpoint colors with any CSS color string (hex, rgb(), or a named color).
+      const atlasRoot = new URL('../../', document.currentScript.src);
+      const atlasUrl = path => new URL(path, atlasRoot).href;
+      let staticAtlas = false;
       let measureName = '';
       let COLOR_LOW;
       let COLOR_HIGH = '#9696f4';
@@ -396,7 +399,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           const flag = document.createElement('img');
           const flagCode = item.code === 'EL' ? 'gr' : item.code.toLowerCase();
           flag.className = 'bar-flag';
-          flag.src = `/flags/${flagCode}.svg`;
+          flag.src = atlasUrl(`${staticAtlas ? "data/" : ""}flags/${flagCode}.svg`);
           flag.alt = `${countryNames.get(item.code) || item.code} flag`;
           const value = document.createElement('span');
           value.className = 'bar-value';
@@ -665,7 +668,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         const catalogStatus = document.querySelector('#load-status');
         let catalog;
         try {
-          const response = await fetch('/measure-catalog.json');
+          const response = await fetch(atlasUrl('measure-catalog.json'));
           if (!response.ok) throw new Error(`Measure list request failed (${response.status})`);
           catalog = await response.json();
         } catch (error) {
@@ -673,6 +676,12 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           return;
         }
 
+        // The Pages export points directly to CSVs already tracked in the repository.
+        staticAtlas = Boolean(catalog[0]?.csv);
+        const csvFor = name => atlasUrl(staticAtlas
+          ? catalog.find(item => item.name === name).csv
+          : `measure-data/${encodeURIComponent(name)}.csv`);
+        let updateProfileColumn;
         const selectedParameter = new URLSearchParams(window.location.search).get('measure');
         if (!selectedParameter && catalog.length) {
           measureName = catalog[0].name;
@@ -682,7 +691,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         }
         const selectedIndex = catalog.findIndex(measure => measure.name === measureName);
         const menuList = document.querySelector('.measure-page-list');
-        const pageUrl = name => `/static/measures.html?measure=${encodeURIComponent(name)}`;
+        const pageUrl = name => atlasUrl(`static/measures.html?measure=${encodeURIComponent(name)}`);
         menuList.replaceChildren(...catalog
           .filter(measure => measure.name !== measureName)
           .map(measure => {
@@ -744,7 +753,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         }
         updatePalette();
         window.addEventListener('themechange', updatePalette);
-        csvUrl = `/measure-data/${encodeURIComponent(measureName)}.csv`;
+        csvUrl = csvFor(measureName);
         const suffixFor = name => name === 'Biowaste' ? ' kg/capita' : ['Activity', 'AdultLearn'].includes(name) ? '%' : '';
         VALUE_SUFFIX = suffixFor(measureName);
         const badges = document.querySelector('.measure-title-badges');
@@ -1040,11 +1049,13 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           try {
             const [module, response] = await Promise.all([
               import('./region-profile.js'),
-              fetch(`/region-profile/${encodeURIComponent(code)}.json?${query}`, { signal }),
+              fetch(atlasUrl(staticAtlas ? `pages-data/${code}.json` : `region-profile/${code}.json?${query}`), { signal }),
             ]);
             if (!response.ok) throw new Error('Region profile request failed');
             const entries = await response.json();
-            if (!signal.aborted) module.renderProfile(container, entries, measureName, pageUrl, suffixFor, signal);
+            if (signal.aborted) return;
+            updateProfileColumn?.(entries, code);
+            module.renderProfile(container, entries, measureName, pageUrl, suffixFor, signal);
           } catch (error) {
             if (signal.aborted) return;
             container.textContent = 'Could not load measures. Select the region again to retry.';
@@ -1273,15 +1284,18 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           const hasRegionalCodes = sourceCodes.some(isNutsRegionCode);
           const countryOnly = !hasRegionalCodes && sourceCodes.some(isCountryCode);
           countryOnlyPage = countryOnly;
-          const mapUrl = countryOnly ? '/measure-map/countries.svg' : '/measure-map/map.svg';
+          const geo = (endpoint, filename) => atlasUrl(staticAtlas ? `data/geo/${filename}` : `measure-map/${endpoint}`);
+          const countries = geo('countries.svg', 'NUTS_RG_03M_2024_3035_LEVL_0.svg');
+          const mapUrl = countryOnly ? countries : geo('map.svg', 'NUTS_RG_10M_2024_3035_LEVL_2.svg');
           const [mapResponse, namesResponse, regionCodesResponse, bordersResponse, countryOutlinesResponse] = await Promise.all([
             fetch(mapUrl),
-            fetch('/measure-map/nuts.csv'),
-            countryOnly ? Promise.resolve(null) : fetch('/measure-map/region-codes.json'),
-            fetch('/measure-map/country-borders.svg'),
-            countryOnly ? Promise.resolve(null) : fetch('/measure-map/countries.svg'),
+            fetch(geo('nuts.csv', 'NUTS_AT_2024.csv')),
+            countryOnly ? null : fetch(geo('region-codes.json', 'region_codes.json')),
+            fetch(geo('country-borders.svg', 'NUTS_BN_03M_2024_3035_LEVL_0.svg')),
+            countryOnly ? null : fetch(countries),
           ]);
-          const remoteMapResponses = await Promise.all(REMOTE_REGIONS.map(region => fetch(`/measure-map/remote/${region.code}.json`)));
+          const remoteMapResponses = await Promise.all(REMOTE_REGIONS.map(({ code }) =>
+            fetch(atlasUrl(staticAtlas ? `pages-data/${code}-map.json` : `measure-map/remote/${code}.json`))));
           if (!mapResponse.ok) throw new Error(`Map request failed (${mapResponse.status})`);
           if (!namesResponse.ok) throw new Error(`NUTS names request failed (${namesResponse.status})`);
           if (regionCodesResponse && !regionCodesResponse.ok) throw new Error(`Region code list request failed (${regionCodesResponse.status})`);
@@ -1364,6 +1378,28 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
             } : null;
           };
           const mapCodes = countryOnly ? new Set(mapRegionElements.keys()) : new Set(regionCodes);
+          if (staticAtlas) {
+            // Exported profiles use the default column. Recalculate a selected alternative locally.
+            updateProfileColumn = (entries, code) => {
+              if (valueColumnIndex === valueColumnIndexes[0]) return;
+              const entry = entries.find(item => item.name === measureName);
+              const target = entry.national ? code.slice(0, 2) : code;
+              const series = new Map();
+              for (const row of rows.slice(1)) {
+                const raw = row[valueColumnIndex]?.trim();
+                const id = row[codeIndex]?.trim();
+                const year = Number(row[yearIndex]);
+                if (!raw || !Number.isFinite(+raw) || !Number.isFinite(year)) continue;
+                if (entry.national ? !isCountryCode(id) : !mapCodes.has(id)) continue;
+                if (!series.has(id)) series.set(id, new Map());
+                series.get(id).set(year, +raw);
+              }
+              entry.field = rows[0][valueColumnIndex];
+              entry.points = Array.from(series.get(target) || []).sort((a, b) => a[0] - b[0]);
+              const latest = entry.points.at(-1)?.[0];
+              [entry.low, entry.high] = d3.extent(series.values(), values => values.get(latest));
+            };
+          }
           trendDescription.textContent = `Lines show ${valueColumnName} over time for each ${countryOnly ? 'country' : 'region'}. Use the timeline to browse years; axes stay fixed.`;
           const columnSelector = document.querySelector('#measure-column-selector');
           columnSelector.hidden = valueColumnIndexes.length <= 1;
@@ -1420,7 +1456,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
             scatterStatus.textContent = `Loading ${otherMeasure}…`;
             try {
               if (!scatterCache.has(otherMeasure)) {
-                const response = await fetch(`/measure-data/${encodeURIComponent(otherMeasure)}.csv`);
+                const response = await fetch(csvFor(otherMeasure));
                 if (!response.ok) throw new Error(`Request failed (${response.status})`);
                 const comparisonRows = parseCsv(await response.text());
                 const codeIndex = comparisonRows[0].indexOf('NUTS_ID');

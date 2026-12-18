@@ -64,3 +64,16 @@ source .venv/bin/activate
 pip install -r requirements.txt
 CSV_FILE=./data/data.csv flask --app app run --port 8000
 ```
+
+## GitHub Pages
+
+In Settings → Pages, select **Deploy from a branch**, **main**, and **/(root)**.
+The checked-in static site uses the existing CSVs, maps, and flags. Flask is only
+needed for local development and rebuilding the export.
+
+After changing data, the homepage template, or exported API responses, run
+`python build_pages.py` from the repository root with the dependencies in
+`requirements.txt` installed. Include `index.html`, `measure-catalog.json`,
+`pages-data/`, and `.nojekyll` in the commit along with the source changes.
+To preview the export, run `python -m http.server 8080 --bind 127.0.0.1` and
+open [the local site](http://127.0.0.1:8080/).
