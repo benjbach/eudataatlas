@@ -20,6 +20,8 @@
   - Geographical detail
   - 01M highest detail
   - 60M lowest detail
+  -> we're using 03 (1:3 million) for regions
+  -> perhaps use 10 (1:10 million) for countries.
 - 3035, 3857, 4326 – Coordinate reference systems
     - 3035, Designed for European maps; preserves area
     - 3857, Web Mercator, Common web mapping projection

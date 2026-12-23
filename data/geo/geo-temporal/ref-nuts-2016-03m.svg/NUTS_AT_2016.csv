@@ -1,0 +1,2017 @@
+CNTR_CODE,NUTS_ID,NAME_LATN,NUTS_NAME,NAME_ASCI,NAME_HTML,MOUNT_TYPE,URBN_TYPE,COAST_TYPE
+UK,UKL2,East Wales,East Wales,East Wales,East Wales,0,0,0
+UK,UKL18,Swansea,Swansea,Swansea,Swansea,4,1,1
+UK,UKL17,Bridgend and Neath Port Talbot,Bridgend and Neath Port Talbot,Bridgend and Neath Port Talbot,Bridgend and Neath Port Talbot,2,1,1
+UK,UKL16,Gwent Valleys,Gwent Valleys,Gwent Valleys,Gwent Valleys,2,1,2
+UK,UKL15,Central Valleys,Central Valleys,Central Valleys,Central Valleys,3,1,2
+UK,UKL14,South West Wales,South West Wales,South West Wales,South West Wales,4,3,1
+UK,UKL12,Gwynedd,Gwynedd,Gwynedd,Gwynedd,2,3,1
+UK,UKL11,Isle of Anglesey,Isle of Anglesey,Isle of Anglesey,Isle of Anglesey,4,3,1
+UK,UKL1,West Wales and The Valleys,West Wales and The Valleys,West Wales and The Valleys,West Wales and The Valleys,0,0,0
+UK,UKL,WALES,WALES,WALES,WALES,0,0,0
+UK,UKK43,Devon CC,Devon CC,Devon CC,Devon CC,4,2,1
+UK,UKK42,Torbay,Torbay,Torbay,Torbay,4,1,1
+UK,UKK41,Plymouth,Plymouth,Plymouth,Plymouth,4,1,1
+UK,UKK4,Devon,Devon,Devon,Devon,0,0,0
+UK,UKK30,Cornwall and Isles of Scilly,Cornwall and Isles of Scilly,Cornwall and Isles of Scilly,Cornwall and Isles of Scilly,4,2,1
+UK,UKK3,Cornwall and Isles of Scilly,Cornwall and Isles of Scilly,Cornwall and Isles of Scilly,Cornwall and Isles of Scilly,0,0,0
+UK,UKK23,Somerset,Somerset,Somerset,Somerset,4,2,1
+UK,UKK22,Dorset CC,Dorset CC,Dorset CC,Dorset CC,4,1,1
+UK,UKK21,Bournemouth and Poole,Bournemouth and Poole,Bournemouth and Poole,Bournemouth and Poole,4,1,1
+UK,UKK2,Dorset and Somerset,Dorset and Somerset,Dorset and Somerset,Dorset and Somerset,0,0,0
+UK,UKK15,Wiltshire CC,Wiltshire CC,Wiltshire CC,Wiltshire CC,4,2,2
+UK,UKK14,Swindon,Swindon,Swindon,Swindon,4,2,2
+UK,UKK13,Gloucestershire,Gloucestershire,Gloucestershire,Gloucestershire,4,2,1
+UK,UKK11,"Bristol, City of","Bristol, City of","Bristol, City of","Bristol, City of",4,1,1
+UK,UKK1,"Gloucestershire, Wiltshire and Bristol/Bath area","Gloucestershire, Wiltshire and Bristol/Bath area","Gloucestershire, Wiltshire and Bristol/Bath area","Gloucestershire, Wiltshire and Bristol/Bath area",0,0,0
+UK,UKK,SOUTH WEST (ENGLAND),SOUTH WEST (ENGLAND),SOUTH WEST (ENGLAND),SOUTH WEST (ENGLAND),0,0,0
+UK,UKJ46,West Kent,West Kent,West Kent,West Kent,4,2,1
+UK,UKJ45,Mid Kent,Mid Kent,Mid Kent,Mid Kent,4,2,2
+UK,UKJ43,Kent Thames Gateway,Kent Thames Gateway,Kent Thames Gateway,Kent Thames Gateway,4,1,1
+UK,UKJ41,Medway,Medway,Medway,Medway,4,1,1
+UK,UKJ4,Kent,Kent,Kent,Kent,0,0,0
+UK,UKJ37,North Hampshire,North Hampshire,North Hampshire,North Hampshire,4,1,2
+UK,UKJ36,Central Hampshire,Central Hampshire,Central Hampshire,Central Hampshire,4,1,1
+UK,UKJ35,South Hampshire,South Hampshire,South Hampshire,South Hampshire,4,1,1
+UK,UKJ34,Isle of Wight,Isle of Wight,Isle of Wight,Isle of Wight,4,2,1
+UK,UKJ32,Southampton,Southampton,Southampton,Southampton,4,1,1
+UK,UKJ31,Portsmouth,Portsmouth,Portsmouth,Portsmouth,4,1,1
+UK,UKJ3,Hampshire and Isle of Wight,Hampshire and Isle of Wight,Hampshire and Isle of Wight,Hampshire and Isle of Wight,0,0,0
+UK,UKJ28,West Sussex (North East),West Sussex (North East),West Sussex (North East),West Sussex (North East),4,1,2
+UK,UKJ27,West Sussex (South West),West Sussex (South West),West Sussex (South West),West Sussex (South West),4,1,1
+UK,UKJ26,East Surrey,East Surrey,East Surrey,East Surrey,4,1,2
+UK,UKJ25,West Surrey,West Surrey,West Surrey,West Surrey,4,1,2
+UK,UKJ22,East Sussex CC,East Sussex CC,East Sussex CC,East Sussex CC,4,2,1
+UK,UKJ21,Brighton and Hove,Brighton and Hove,Brighton and Hove,Brighton and Hove,4,1,1
+UK,UKJ2,"Surrey, East and West Sussex","Surrey, East and West Sussex","Surrey, East and West Sussex","Surrey, East and West Sussex",0,0,0
+UK,UKJ14,Oxfordshire,Oxfordshire,Oxfordshire,Oxfordshire,4,2,3
+UK,UKJ12,Milton Keynes,Milton Keynes,Milton Keynes,Milton Keynes,4,1,3
+UK,UKJ11,Berkshire,Berkshire,Berkshire,Berkshire,4,1,2
+UK,UKJ1,"Berkshire, Buckinghamshire and Oxfordshire","Berkshire, Buckinghamshire and Oxfordshire","Berkshire, Buckinghamshire and Oxfordshire","Berkshire, Buckinghamshire and Oxfordshire",0,0,0
+UK,UKJ,SOUTH EAST (ENGLAND),SOUTH EAST (ENGLAND),SOUTH EAST (ENGLAND),SOUTH EAST (ENGLAND),0,0,0
+UK,UKI73,Ealing,Ealing,Ealing,Ealing,4,1,2
+UK,UKI72,Brent,Brent,Brent,Brent,4,1,2
+UK,UKI71,Barnet,Barnet,Barnet,Barnet,4,1,2
+UK,UKI7,Outer London - West and North West,Outer London - West and North West,Outer London - West and North West,Outer London - West and North West,0,0,0
+UK,UKI62,Croydon,Croydon,Croydon,Croydon,4,1,2
+UK,UKI61,Bromley,Bromley,Bromley,Bromley,4,1,2
+UK,UKI6,Outer London - South,Outer London - South,Outer London - South,Outer London - South,0,0,0
+UK,UKI54,Enfield,Enfield,Enfield,Enfield,4,1,2
+UK,UKI5,Outer London - East and North East,Outer London - East and North East,Outer London - East and North East,Outer London - East and North East,0,0,0
+UK,UKI45,Lambeth,Lambeth,Lambeth,Lambeth,4,1,1
+UK,UKI42,Tower Hamlets,Tower Hamlets,Tower Hamlets,Tower Hamlets,4,1,1
+UK,UKI34,Wandsworth,Wandsworth,Wandsworth,Wandsworth,4,1,1
+UK,UKI32,Westminster,Westminster,Westminster,Westminster,4,1,1
+UK,UKI3,Inner London - West,Inner London - West,Inner London - West,Inner London - West,0,0,0
+UK,UKI,LONDON,LONDON,LONDON,LONDON,0,0,0
+UK,UKH37,Essex Thames Gateway,Essex Thames Gateway,Essex Thames Gateway,Essex Thames Gateway,4,1,1
+UK,UKH36,Heart of Essex,Heart of Essex,Heart of Essex,Heart of Essex,4,1,1
+UK,UKH34,Essex Haven Gateway,Essex Haven Gateway,Essex Haven Gateway,Essex Haven Gateway,4,2,1
+UK,UKH32,Thurrock,Thurrock,Thurrock,Thurrock,4,1,1
+UK,UKH31,Southend-on-Sea,Southend-on-Sea,Southend-on-Sea,Southend-on-Sea,4,1,1
+UK,UKH3,Essex,Essex,Essex,Essex,0,0,0
+UK,UKH25,Central Bedfordshire,Central Bedfordshire,Central Bedfordshire,Central Bedfordshire,4,1,3
+UK,UKH24,Bedford,Bedford,Bedford,Bedford,4,1,3
+UK,UKH23,Hertfordshire,Hertfordshire,Hertfordshire,Hertfordshire,4,1,2
+UK,UKH21,Luton,Luton,Luton,Luton,4,1,2
+UK,UKH2,Bedfordshire and Hertfordshire,Bedfordshire and Hertfordshire,Bedfordshire and Hertfordshire,Bedfordshire and Hertfordshire,0,0,0
+UK,UKH14,Suffolk,Suffolk,Suffolk,Suffolk,4,2,1
+UK,UKH12,Cambridgeshire CC,Cambridgeshire CC,Cambridgeshire CC,Cambridgeshire CC,4,2,3
+UK,UKH11,Peterborough,Peterborough,Peterborough,Peterborough,4,1,2
+UK,UKH1,East Anglia,East Anglia,East Anglia,East Anglia,0,0,0
+UK,UKH,EAST OF ENGLAND,EAST OF ENGLAND,EAST OF ENGLAND,EAST OF ENGLAND,0,0,0
+UK,UKG39,Wolverhampton,Wolverhampton,Wolverhampton,Wolverhampton,4,1,3
+UK,UKG38,Walsall,Walsall,Walsall,Walsall,4,1,3
+UK,UKG37,Sandwell,Sandwell,Sandwell,Sandwell,4,1,3
+UK,UKG32,Solihull,Solihull,Solihull,Solihull,4,1,3
+UK,UKG31,Birmingham,Birmingham,Birmingham,Birmingham,4,1,3
+DE,DE91C,Göttingen,Göttingen,"G&#x00F6;ttingen","G&#x00F6;ttingen",4,2,3
+DE,DEB1C,Cochem-Zell,Cochem-Zell,Cochem-Zell,Cochem-Zell,3,3,3
+DE,DEB1D,Rhein-Hunsrück-Kreis,Rhein-Hunsrück-Kreis,"Rhein-Hunsr&#x00FC;ck-Kreis","Rhein-Hunsr&#x00FC;ck-Kreis",1,3,3
+FI,FI1D8,Kainuu,Kainuu,Kainuu,Kainuu,4,3,3
+FI,FI1D9,Pohjois-Pohjanmaa,Pohjois-Pohjanmaa,Pohjois-Pohjanmaa,Pohjois-Pohjanmaa,4,3,1
+FR,FRB,CENTRE - VAL DE LOIRE,CENTRE - VAL DE LOIRE,CENTRE - VAL DE LOIRE,CENTRE - VAL DE LOIRE,0,0,0
+FR,FRB0,Centre - Val de Loire,Centre - Val de Loire,Centre - Val de Loire,Centre - Val de Loire,0,0,0
+FR,FRB01,Cher,Cher,Cher,Cher,4,3,3
+FR,FRB03,Indre,Indre,Indre,Indre,4,3,3
+FR,FRB04,Indre-et-Loire,Indre-et-Loire,Indre-et-Loire,Indre-et-Loire,4,2,3
+FR,FRB05,Loir-et-Cher,Loir-et-Cher,Loir-et-Cher,Loir-et-Cher,4,3,3
+FR,FRB06,Loiret,Loiret,Loiret,Loiret,4,2,3
+FR,FRC,BOURGOGNE-FRANCHE-COMTÉ,BOURGOGNE-FRANCHE-COMTÉ,"BOURGOGNE-FRANCHE-COMT&#x00C9;","BOURGOGNE-FRANCHE-COMT&#x00C9;",0,0,0
+FR,FRC1,Bourgogne,Bourgogne,Bourgogne,Bourgogne,0,0,0
+FR,FRC11,Côte-d’Or,Côte-d’Or,"C&#x00F4;te-d’Or","C&#x00F4;te-d’Or",4,2,3
+FR,FRC12,Nièvre,Nièvre,"Ni&#x00E8;vre","Ni&#x00E8;vre",4,3,3
+FR,FRC13,Saône-et-Loire,Saône-et-Loire,"Sa&#x00F4;ne-et-Loire","Sa&#x00F4;ne-et-Loire",4,3,3
+FR,FRC2,Franche-Comté,Franche-Comté,"Franche-Comt&#x00E9;","Franche-Comt&#x00E9;",0,0,0
+FR,FRC21,Doubs,Doubs,Doubs,Doubs,2,2,3
+FR,FRC22,Jura,Jura,Jura,Jura,3,3,3
+FR,FRC23,Haute-Saône,Haute-Saône,"Haute-Sa&#x00F4;ne","Haute-Sa&#x00F4;ne",4,3,3
+FR,FRC24,Territoire de Belfort,Territoire de Belfort,Territoire de Belfort,Territoire de Belfort,4,2,3
+FR,FRD,NORMANDIE,NORMANDIE,NORMANDIE,NORMANDIE,0,0,0
+FR,FRD1,Basse-Normandie,Basse-Normandie,Basse-Normandie,Basse-Normandie,0,0,0
+FR,FRD11,Calvados,Calvados,Calvados,Calvados,4,2,1
+FR,FRD13,Orne,Orne,Orne,Orne,4,3,3
+FR,FRD2,Haute-Normandie,Haute-Normandie,Haute-Normandie,Haute-Normandie,0,0,0
+FR,FRD21,Eure,Eure,Eure,Eure,4,3,1
+FR,FRD22,Seine-Maritime,Seine-Maritime,Seine-Maritime,Seine-Maritime,4,2,1
+FR,FRE,NORD-PAS DE CALAIS-PICARDIE,NORD-PAS DE CALAIS-PICARDIE,NORD-PAS DE CALAIS-PICARDIE,NORD-PAS DE CALAIS-PICARDIE,0,0,0
+FR,FRE1,Nord-Pas de Calais,Nord-Pas de Calais,Nord-Pas de Calais,Nord-Pas de Calais,0,0,0
+FR,FRE11,Nord,Nord,Nord,Nord,4,1,1
+FR,FRE12,Pas-de-Calais,Pas-de-Calais,Pas-de-Calais,Pas-de-Calais,4,2,1
+FR,FRE2,Picardie,Picardie,Picardie,Picardie,0,0,0
+FR,FRE21,Aisne,Aisne,Aisne,Aisne,4,3,3
+FR,FRE22,Oise,Oise,Oise,Oise,4,2,3
+FR,FRF,ALSACE-CHAMPAGNE-ARDENNE-LORRAINE,ALSACE-CHAMPAGNE-ARDENNE-LORRAINE,ALSACE-CHAMPAGNE-ARDENNE-LORRAINE,ALSACE-CHAMPAGNE-ARDENNE-LORRAINE,0,0,0
+FR,FRF1,Alsace,Alsace,Alsace,Alsace,0,0,0
+FR,FRF2,Champagne-Ardenne,Champagne-Ardenne,Champagne-Ardenne,Champagne-Ardenne,0,0,0
+FR,FRF21,Ardennes,Ardennes,Ardennes,Ardennes,4,3,3
+FR,FRF22,Aube,Aube,Aube,Aube,4,2,3
+FR,FRF24,Haute-Marne,Haute-Marne,Haute-Marne,Haute-Marne,4,3,3
+FR,FRF3,Lorraine,Lorraine,Lorraine,Lorraine,0,0,0
+FR,FRF31,Meurthe-et-Moselle,Meurthe-et-Moselle,Meurthe-et-Moselle,Meurthe-et-Moselle,4,2,3
+FR,FRF32,Meuse,Meuse,Meuse,Meuse,4,3,3
+FR,FRF33,Moselle,Moselle,Moselle,Moselle,4,2,3
+FR,FRF34,Vosges,Vosges,Vosges,Vosges,4,3,3
+FR,FRG,PAYS DE LA LOIRE,PAYS DE LA LOIRE,PAYS DE LA LOIRE,PAYS DE LA LOIRE,0,0,0
+FR,FRG0,Pays de la Loire,Pays de la Loire,Pays de la Loire,Pays de la Loire,0,0,0
+FR,FRG01,Loire-Atlantique,Loire-Atlantique,Loire-Atlantique,Loire-Atlantique,4,1,1
+FR,FRG02,Maine-et-Loire,Maine-et-Loire,Maine-et-Loire,Maine-et-Loire,4,2,3
+FR,FRG03,Mayenne,Mayenne,Mayenne,Mayenne,4,3,3
+FR,FRG04,Sarthe,Sarthe,Sarthe,Sarthe,4,3,3
+FR,FRG05,Vendée,Vendée,"Vend&#x00E9;e","Vend&#x00E9;e",4,3,1
+FR,FRH,BRETAGNE,BRETAGNE,BRETAGNE,BRETAGNE,0,0,0
+FR,FRH0,Bretagne,Bretagne,Bretagne,Bretagne,0,0,0
+FR,FRH03,Ille-et-Vilaine,Ille-et-Vilaine,Ille-et-Vilaine,Ille-et-Vilaine,4,2,1
+FR,FRH04,Morbihan,Morbihan,Morbihan,Morbihan,4,3,1
+FR,FRI,AQUITAINE-LIMOUSIN-POITOU-CHARENTES,AQUITAINE-LIMOUSIN-POITOU-CHARENTES,AQUITAINE-LIMOUSIN-POITOU-CHARENTES,AQUITAINE-LIMOUSIN-POITOU-CHARENTES,0,0,0
+FR,FRI11,Dordogne,Dordogne,Dordogne,Dordogne,4,3,3
+FR,FRI12,Gironde,Gironde,Gironde,Gironde,4,1,1
+FR,FRI13,Landes,Landes,Landes,Landes,4,3,1
+FR,FRI14,Lot-et-Garonne,Lot-et-Garonne,Lot-et-Garonne,Lot-et-Garonne,4,3,3
+FR,FRI15,Pyrénées-Atlantiques,Pyrénées-Atlantiques,"Pyr&#x00E9;n&#x00E9;es-Atlantiques","Pyr&#x00E9;n&#x00E9;es-Atlantiques",4,2,1
+FR,FRI21,Corrèze,Corrèze,"Corr&#x00E8;ze","Corr&#x00E8;ze",4,3,3
+FR,FRI22,Creuse,Creuse,Creuse,Creuse,4,3,3
+FR,FRI23,Haute-Vienne,Haute-Vienne,Haute-Vienne,Haute-Vienne,4,3,3
+FR,FRI3,Poitou-Charentes,Poitou-Charentes,Poitou-Charentes,Poitou-Charentes,0,0,0
+FR,FRI31,Charente,Charente,Charente,Charente,4,3,3
+FR,FRI32,Charente-Maritime,Charente-Maritime,Charente-Maritime,Charente-Maritime,4,3,1
+FR,FRI33,Deux-Sèvres,Deux-Sèvres,"Deux-S&#x00E8;vres","Deux-S&#x00E8;vres",4,3,3
+FR,FRI34,Vienne,Vienne,Vienne,Vienne,4,3,3
+FR,FRJ,LANGUEDOC-ROUSSILLON-MIDI-PYRÉNÉES,LANGUEDOC-ROUSSILLON-MIDI-PYRÉNÉES,"LANGUEDOC-ROUSSILLON-MIDI-PYR&#x00C9;N&#x00C9;ES","LANGUEDOC-ROUSSILLON-MIDI-PYR&#x00C9;N&#x00C9;ES",0,0,0
+FR,FRJ1,Languedoc-Roussillon,Languedoc-Roussillon,Languedoc-Roussillon,Languedoc-Roussillon,0,0,0
+FR,FRJ11,Aude,Aude,Aude,Aude,4,3,1
+FR,FRJ13,Hérault,Hérault,"H&#x00E9;rault","H&#x00E9;rault",4,2,1
+FR,FRJ14,Lozère,Lozère,"Loz&#x00E8;re","Loz&#x00E8;re",3,3,3
+FR,FRJ2,Midi-Pyrénées,Midi-Pyrénées,"Midi-Pyr&#x00E9;n&#x00E9;es","Midi-Pyr&#x00E9;n&#x00E9;es",0,0,0
+FR,FRJ21,Ariège,Ariège,"Ari&#x00E8;ge","Ari&#x00E8;ge",3,3,3
+FR,FRJ22,Aveyron,Aveyron,Aveyron,Aveyron,3,3,3
+FR,FRJ25,Lot,Lot,Lot,Lot,4,3,3
+FR,FRJ26,Hautes-Pyrénées,Hautes-Pyrénées,"Hautes-Pyr&#x00E9;n&#x00E9;es","Hautes-Pyr&#x00E9;n&#x00E9;es",2,3,3
+FR,FRJ27,Tarn,Tarn,Tarn,Tarn,4,3,3
+FR,FRK1,Auvergne,Auvergne,Auvergne,Auvergne,0,0,0
+FR,FRK11,Allier,Allier,Allier,Allier,4,3,3
+FR,FRK12,Cantal,Cantal,Cantal,Cantal,3,3,3
+FR,FRK13,Haute-Loire,Haute-Loire,Haute-Loire,Haute-Loire,3,3,3
+FR,FRK14,Puy-de-Dôme,Puy-de-Dôme,"Puy-de-D&#x00F4;me","Puy-de-D&#x00F4;me",3,2,3
+FR,FRK2,Rhône-Alpes,Rhône-Alpes,"Rh&#x00F4;ne-Alpes","Rh&#x00F4;ne-Alpes",0,0,0
+FR,FRK21,Ain,Ain,Ain,Ain,4,3,3
+FR,FRK22,Ardèche,Ardèche,"Ard&#x00E8;che","Ard&#x00E8;che",3,3,3
+FR,FRK24,Isère,Isère,"Is&#x00E8;re","Is&#x00E8;re",2,2,3
+FR,FRK26,Rhône,Rhône,"Rh&#x00F4;ne","Rh&#x00F4;ne",2,1,3
+FR,FRK27,Savoie,Savoie,Savoie,Savoie,3,2,3
+FR,FRK28,Haute-Savoie,Haute-Savoie,Haute-Savoie,Haute-Savoie,3,2,3
+FR,FRL,PROVENCE-ALPES-CÔTE D’AZUR,PROVENCE-ALPES-CÔTE D’AZUR,"PROVENCE-ALPES-C&#x00D4;TE D’AZUR","PROVENCE-ALPES-C&#x00D4;TE D’AZUR",0,0,0
+FR,FRL0,Provence-Alpes-Côte d’Azur,Provence-Alpes-Côte d’Azur,"Provence-Alpes-C&#x00F4;te d’Azur","Provence-Alpes-C&#x00F4;te d’Azur",0,0,0
+FR,FRL01,Alpes-de-Haute-Provence,Alpes-de-Haute-Provence,Alpes-de-Haute-Provence,Alpes-de-Haute-Provence,3,3,3
+FR,FRL02,Hautes-Alpes,Hautes-Alpes,Hautes-Alpes,Hautes-Alpes,3,3,3
+ES,ES52,Comunidad Valenciana,Comunidad Valenciana,Comunidad Valenciana,Comunidad Valenciana,0,0,0
+ES,ES514,Tarragona,Tarragona,Tarragona,Tarragona,2,2,1
+ES,ES513,Lleida,Lleida,Lleida,Lleida,2,2,3
+ES,ES512,Girona,Girona,Girona,Girona,2,2,1
+ES,ES51,Cataluña,Cataluña,"Catalu&#x00F1;a","Catalu&#x00F1;a",0,0,0
+ES,ES5,ESTE,ESTE,ESTE,ESTE,0,0,0
+ES,ES432,Cáceres,Cáceres,"C&#x00E1;ceres","C&#x00E1;ceres",4,2,3
+UK,UKM81,"East Dunbartonshire, West Dunbartonshire and Helensburgh & Lomond","East Dunbartonshire, West Dunbartonshire and Helensburgh & Lomond","East Dunbartonshire, West Dunbartonshire and Helensburgh & Lomond","East Dunbartonshire, West Dunbartonshire and Helensburgh & Lomond",2,1,1
+UK,UKM82,Glasgow City,Glasgow City,Glasgow City,Glasgow City,4,1,1
+UK,UKM84,North Lanarkshire,North Lanarkshire,North Lanarkshire,North Lanarkshire,4,1,2
+UK,UKM9,Southern Scotland,Southern Scotland,Southern Scotland,Southern Scotland,0,0,0
+UK,UKM91,Scottish Borders,Scottish Borders,Scottish Borders,Scottish Borders,4,3,1
+UK,UKM92,Dumfries & Galloway,Dumfries & Galloway,Dumfries & Galloway,Dumfries & Galloway,4,3,1
+UK,UKM93,East Ayrshire and North Ayrshire mainland,East Ayrshire and North Ayrshire mainland,East Ayrshire and North Ayrshire mainland,East Ayrshire and North Ayrshire mainland,4,2,1
+UK,UKM94,South Ayrshire,South Ayrshire,South Ayrshire,South Ayrshire,4,2,1
+UK,UKM95,South Lanarkshire,South Lanarkshire,South Lanarkshire,South Lanarkshire,4,1,2
+UK,UKN06,Belfast,Belfast,Belfast,Belfast,4,1,1
+UK,UKN08,"Newry, Mourne and Down","Newry, Mourne and Down","Newry, Mourne and Down","Newry, Mourne and Down",4,3,1
+UK,UKN09,Ards and North Down,Ards and North Down,Ards and North Down,Ards and North Down,4,1,1
+UK,UKN10,Derry City and Strabane,Derry City and Strabane,Derry City and Strabane,Derry City and Strabane,4,2,1
+UK,UKN11,Mid Ulster,Mid Ulster,Mid Ulster,Mid Ulster,4,3,2
+UK,UKN12,Causeway Coast and Glens,Causeway Coast and Glens,Causeway Coast and Glens,Causeway Coast and Glens,4,3,1
+UK,UKN13,Antrim and Newtownabbey,Antrim and Newtownabbey,Antrim and Newtownabbey,Antrim and Newtownabbey,4,2,1
+UK,UKN14,Lisburn and Castlereagh,Lisburn and Castlereagh,Lisburn and Castlereagh,Lisburn and Castlereagh,4,1,2
+UK,UKN15,Mid and East Antrim,Mid and East Antrim,Mid and East Antrim,Mid and East Antrim,4,2,1
+UK,UKN16,Fermanagh and Omagh,Fermanagh and Omagh,Fermanagh and Omagh,Fermanagh and Omagh,4,3,2
+UK,UKI75,Hounslow and Richmond upon Thames,Hounslow and Richmond upon Thames,Hounslow and Richmond upon Thames,Hounslow and Richmond upon Thames,4,1,1
+UK,UKI74,Harrow and Hillingdon,Harrow and Hillingdon,Harrow and Hillingdon,Harrow and Hillingdon,4,1,2
+UK,UKI63,"Merton, Kingston upon Thames and Sutton","Merton, Kingston upon Thames and Sutton","Merton, Kingston upon Thames and Sutton","Merton, Kingston upon Thames and Sutton",4,1,2
+UK,UKI53,Redbridge and Waltham Forest,Redbridge and Waltham Forest,Redbridge and Waltham Forest,Redbridge and Waltham Forest,4,1,2
+UK,UKI52,Barking & Dagenham and Havering,Barking & Dagenham and Havering,Barking & Dagenham and Havering,Barking & Dagenham and Havering,4,1,1
+UK,UKI51,Bexley and Greenwich,Bexley and Greenwich,Bexley and Greenwich,Bexley and Greenwich,4,1,1
+UK,UKI44,Lewisham and Southwark,Lewisham and Southwark,Lewisham and Southwark,Lewisham and Southwark,4,1,1
+UK,UKI43,Haringey and Islington,Haringey and Islington,Haringey and Islington,Haringey and Islington,4,1,2
+UK,UKI41,Hackney and Newham,Hackney and Newham,Hackney and Newham,Hackney and Newham,4,1,1
+UK,UKI31,Camden and City of London,Camden and City of London,Camden and City of London,Camden and City of London,4,1,1
+UK,UKH17,Breckland and South Norfolk,Breckland and South Norfolk,Breckland and South Norfolk,Breckland and South Norfolk,4,3,2
+UK,UKH16,North and West Norfolk,North and West Norfolk,North and West Norfolk,North and West Norfolk,4,3,1
+UK,UKH15,Norwich and East Norfolk,Norwich and East Norfolk,Norwich and East Norfolk,Norwich and East Norfolk,4,1,1
+UK,UKD47,Chorley and West Lancashire,Chorley and West Lancashire,Chorley and West Lancashire,Chorley and West Lancashire,4,1,1
+UK,UKD44,Lancaster and Wyre,Lancaster and Wyre,Lancaster and Wyre,Lancaster and Wyre,4,1,1
+SK,SK022,Trenčiansky kraj,Trenčiansky kraj,"Tren&#x010D;iansky kraj","Tren&#x010D;iansky kraj",2,2,3
+RO,RO424,Timiş,Timiş,"Timi&#x015F;","Timi&#x015F;",4,2,3
+RO,RO422,Caraş-Severin,Caraş-Severin,"Cara&#x015F;-Severin","Cara&#x015F;-Severin",2,3,3
+RO,RO413,Mehedinţi,Mehedinţi,"Mehedin&#x0163;i","Mehedin&#x0163;i",4,3,3
+RO,RO321,Bucureşti,Bucureşti,"Bucure&#x015F;ti","Bucure&#x015F;ti",4,1,3
+RO,RO32,Bucureşti - Ilfov,Bucureşti - Ilfov,"Bucure&#x015F;ti - Ilfov","Bucure&#x015F;ti - Ilfov",0,0,0
+RO,RO315,Ialomiţa,Ialomiţa,"Ialomi&#x0163;a","Ialomi&#x0163;a",4,3,3
+RO,RO312,Călăraşi,Călăraşi,"C&#x0103;l&#x0103;ra&#x015F;i","C&#x0103;l&#x0103;ra&#x015F;i",4,3,3
+RO,RO311,Argeş,Argeş,"Arge&#x015F;","Arge&#x015F;",4,3,3
+RO,RO224,Galaţi,Galaţi,"Gala&#x0163;i","Gala&#x0163;i",4,2,3
+RO,RO223,Constanţa,Constanţa,"Constan&#x0163;a","Constan&#x0163;a",4,2,1
+RO,RO222,Buzău,Buzău,"Buz&#x0103;u","Buz&#x0103;u",4,3,3
+RO,RO221,Brăila,Brăila,"Br&#x0103;ila","Br&#x0103;ila",4,2,3
+RO,RO214,Neamţ,Neamţ,"Neam&#x0163;","Neam&#x0163;",2,3,3
+RO,RO213,Iaşi,Iaşi,"Ia&#x015F;i","Ia&#x015F;i",4,2,3
+RO,RO211,Bacău,Bacău,"Bac&#x0103;u","Bac&#x0103;u",2,3,3
+RO,RO125,Mureş,Mureş,"Mure&#x015F;","Mure&#x015F;",4,3,3
+RO,RO122,Braşov,Braşov,"Bra&#x015F;ov","Bra&#x015F;ov",3,2,3
+RO,RO116,Sălaj,Sălaj,"S&#x0103;laj","S&#x0103;laj",4,3,3
+RO,RO114,Maramureş,Maramureş,"Maramure&#x015F;","Maramure&#x015F;",3,3,3
+RO,RO112,Bistriţa-Năsăud,Bistriţa-Năsăud,"Bistri&#x0163;a-N&#x0103;s&#x0103;ud","Bistri&#x0163;a-N&#x0103;s&#x0103;ud",3,3,3
+PL,PL636,Słupski,Słupski,"S&#x0142;upski","S&#x0142;upski",4,2,1
+PL,PL623,Ełcki,Ełcki,"E&#x0142;cki","E&#x0142;cki",4,2,3
+PL,PL621,Elbląski,Elbląski,"Elbl&#x0105;ski","Elbl&#x0105;ski",4,2,1
+PL,PL62,Warmińsko-mazurskie,Warmińsko-mazurskie,"Warmi&#x0144;sko-mazurskie","Warmi&#x0144;sko-mazurskie",0,0,0
+PL,PL619,Włocławski,Włocławski,"W&#x0142;oc&#x0142;awski","W&#x0142;oc&#x0142;awski",4,3,3
+PL,PL618,Świecki,Świecki,"&#x015A;wiecki","&#x015A;wiecki",4,3,3
+PL,PL617,Inowrocławski,Inowrocławski,"Inowroc&#x0142;awski","Inowroc&#x0142;awski",4,3,3
+PL,PL616,Grudziądzki,Grudziądzki,"Grudzi&#x0105;dzki","Grudzi&#x0105;dzki",4,3,3
+PL,PL6,MAKROREGION PÓŁNOCNY,MAKROREGION PÓŁNOCNY,"MAKROREGION P&#x00D3;&#x0141;NOCNY","MAKROREGION P&#x00D3;&#x0141;NOCNY",0,0,0
+PL,PL518,Wrocławski,Wrocławski,"Wroc&#x0142;awski","Wroc&#x0142;awski",4,2,3
+PL,PL517,Wałbrzyski,Wałbrzyski,"Wa&#x0142;brzyski","Wa&#x0142;brzyski",3,2,3
+PL,PL516,Legnicko-głogowski,Legnicko-głogowski,"Legnicko-g&#x0142;ogowski","Legnicko-g&#x0142;ogowski",4,2,3
+PL,PL514,Miasto Wrocław,Miasto Wrocław,"Miasto Wroc&#x0142;aw","Miasto Wroc&#x0142;aw",4,1,3
+PL,PL51,Dolnośląskie,Dolnośląskie,"Dolno&#x015B;l&#x0105;skie","Dolno&#x015B;l&#x0105;skie",0,0,0
+PL,PL5,MAKROREGION POŁUDNIOWO-ZACHODNI,MAKROREGION POŁUDNIOWO-ZACHODNI,"MAKROREGION PO&#x0141;UDNIOWO-ZACHODNI","MAKROREGION PO&#x0141;UDNIOWO-ZACHODNI",0,0,0
+PL,PL428,Szczeciński,Szczeciński,"Szczeci&#x0144;ski","Szczeci&#x0144;ski",4,2,1
+PL,PL426,Koszaliński,Koszaliński,"Koszali&#x0144;ski","Koszali&#x0144;ski",4,2,1
+PL,PL418,Poznański,Poznański,"Pozna&#x0144;ski","Pozna&#x0144;ski",4,2,3
+PL,PL417,Leszczyński,Leszczyński,"Leszczy&#x0144;ski","Leszczy&#x0144;ski",4,3,3
+PL,PL415,Miasto Poznań,Miasto Poznań,"Miasto Pozna&#x0144;","Miasto Pozna&#x0144;",4,1,3
+FR,FRL03,Alpes-Maritimes,Alpes-Maritimes,Alpes-Maritimes,Alpes-Maritimes,2,1,1
+FR,FRL04,Bouches-du-Rhône,Bouches-du-Rhône,"Bouches-du-Rh&#x00F4;ne","Bouches-du-Rh&#x00F4;ne",4,1,1
+FR,FRL05,Var,Var,Var,Var,2,2,1
+FR,FRL06,Vaucluse,Vaucluse,Vaucluse,Vaucluse,2,2,3
+FR,FRM0,Corse,Corse,Corse,Corse,0,0,0
+FR,FRM01,Corse-du-Sud,Corse-du-Sud,Corse-du-Sud,Corse-du-Sud,3,3,1
+FR,FRM02,Haute-Corse,Haute-Corse,Haute-Corse,Haute-Corse,3,3,1
+FR,FRY,RUP FR - RÉGIONS ULTRAPÉRIPHÉRIQUES FRANÇAISES,RUP FR - RÉGIONS ULTRAPÉRIPHÉRIQUES FRANÇAISES,"RUP FR - R&#x00C9;GIONS ULTRAP&#x00C9;RIPH&#x00C9;RIQUES FRAN&#x00C7;AISES","RUP FR - R&#x00C9;GIONS ULTRAP&#x00C9;RIPH&#x00C9;RIQUES FRAN&#x00C7;AISES",0,0,0
+FR,FRY1,Guadeloupe,Guadeloupe,Guadeloupe,Guadeloupe,0,0,0
+FR,FRY10,Guadeloupe,Guadeloupe,Guadeloupe,Guadeloupe,4,2,1
+FR,FRY2,Martinique,Martinique,Martinique,Martinique,0,0,0
+FR,FRY20,Martinique,Martinique,Martinique,Martinique,2,2,1
+FR,FRY3,Guyane,Guyane,Guyane,Guyane,0,0,0
+FR,FRY30,Guyane,Guyane,Guyane,Guyane,4,2,1
+FR,FRY40,La Réunion,La Réunion,"La R&#x00E9;union","La R&#x00E9;union",2,1,1
+FR,FRY5,Mayotte,Mayotte,Mayotte,Mayotte,0,0,0
+FR,FRY50,Mayotte,Mayotte,Mayotte,Mayotte,2,2,1
+HU,HU11,Budapest,Budapest,Budapest,Budapest,0,0,0
+HU,HU110,Budapest,Budapest,Budapest,Budapest,4,1,3
+HU,HU12,Pest,Pest,Pest,Pest,0,0,0
+HU,HU120,Pest,Pest,Pest,Pest,4,2,3
+IE,IE04,Northern and Western,Northern and Western,Northern and Western,Northern and Western,0,0,0
+IE,IE041,Border,Border,Border,Border,4,3,1
+IE,IE042,West,West,West,West,4,3,1
+IE,IE05,Southern,Southern,Southern,Southern,0,0,0
+IE,IE051,Mid-West,Mid-West,Mid-West,Mid-West,4,3,1
+IE,IE052,South-East,South-East,South-East,South-East,4,3,1
+IE,IE053,South-West,South-West,South-West,South-West,4,3,1
+IE,IE06,Eastern and Midland,Eastern and Midland,Eastern and Midland,Eastern and Midland,0,0,0
+IE,IE061,Dublin,Dublin,Dublin,Dublin,4,1,1
+IE,IE062,Mid-East,Mid-East,Mid-East,Mid-East,4,2,1
+IE,IE063,Midland,Midland,Midland,Midland,4,3,3
+LT,LT01,Sostinės regionas,Sostinės regionas,"Sostin&#x0117;s regionas","Sostin&#x0117;s regionas",0,0,0
+LT,LT011,Vilniaus apskritis,Vilniaus apskritis,Vilniaus apskritis,Vilniaus apskritis,4,1,3
+LT,LT02,Vidurio ir vakarų Lietuvos regionas,Vidurio ir vakarų Lietuvos regionas,"Vidurio ir vakar&#x0173; Lietuvos regionas","Vidurio ir vakar&#x0173; Lietuvos regionas",0,0,0
+LT,LT021,Alytaus apskritis,Alytaus apskritis,Alytaus apskritis,Alytaus apskritis,4,2,3
+LT,LT022,Kauno apskritis,Kauno apskritis,Kauno apskritis,Kauno apskritis,4,2,3
+LT,LT024,Marijampolės apskritis,Marijampolės apskritis,"Marijampol&#x0117;s apskritis","Marijampol&#x0117;s apskritis",4,3,3
+LT,LT025,Panevėžio apskritis,Panevėžio apskritis,"Panev&#x0117;&#x017E;io apskritis","Panev&#x0117;&#x017E;io apskritis",4,2,3
+LT,LT026,Šiaulių apskritis,Šiaulių apskritis,"&#x0160;iauli&#x0173; apskritis","&#x0160;iauli&#x0173; apskritis",4,2,3
+LT,LT027,Tauragės apskritis,Tauragės apskritis,"Taurag&#x0117;s apskritis","Taurag&#x0117;s apskritis",4,3,3
+LT,LT029,Utenos apskritis,Utenos apskritis,Utenos apskritis,Utenos apskritis,4,2,3
+NL,NL124,Noord-Friesland,Noord-Friesland,Noord-Friesland,Noord-Friesland,4,2,1
+NL,NL125,Zuidwest-Friesland,Zuidwest-Friesland,Zuidwest-Friesland,Zuidwest-Friesland,4,2,1
+NL,NL126,Zuidoost-Friesland,Zuidoost-Friesland,Zuidoost-Friesland,Zuidoost-Friesland,4,2,2
+NL,NL328,Alkmaar en omgeving,Alkmaar en omgeving,Alkmaar en omgeving,Alkmaar en omgeving,4,1,1
+NL,NL329,Groot-Amsterdam,Groot-Amsterdam,Groot-Amsterdam,Groot-Amsterdam,4,1,2
+NL,NL33B,Oost-Zuid-Holland,Oost-Zuid-Holland,Oost-Zuid-Holland,Oost-Zuid-Holland,4,1,2
+PL,PL7,MAKROREGION CENTRALNY,MAKROREGION CENTRALNY,MAKROREGION CENTRALNY,MAKROREGION CENTRALNY,0,0,0
+PL,PL71,Łódzkie,Łódzkie,"&#x0141;&#x00F3;dzkie","&#x0141;&#x00F3;dzkie",0,0,0
+PL,PL711,Miasto Łódź,Miasto Łódź,"Miasto &#x0141;&#x00F3;d&#x017A;","Miasto &#x0141;&#x00F3;d&#x017A;",4,1,3
+PL,PL712,Łódzki,Łódzki,"&#x0141;&#x00F3;dzki","&#x0141;&#x00F3;dzki",4,1,3
+PL,PL713,Piotrkowski,Piotrkowski,Piotrkowski,Piotrkowski,4,3,3
+PL,PL714,Sieradzki,Sieradzki,Sieradzki,Sieradzki,4,3,3
+PL,PL715,Skierniewicki,Skierniewicki,Skierniewicki,Skierniewicki,4,3,3
+PL,PL72,Świętokrzyskie,Świętokrzyskie,"&#x015A;wi&#x0119;tokrzyskie","&#x015A;wi&#x0119;tokrzyskie",0,0,0
+PL,PL721,Kielecki,Kielecki,Kielecki,Kielecki,4,2,3
+PL,PL81,Lubelskie,Lubelskie,Lubelskie,Lubelskie,0,0,0
+PL,PL811,Bialski,Bialski,Bialski,Bialski,4,3,3
+PL,PL812,Chełmsko-zamojski,Chełmsko-zamojski,"Che&#x0142;msko-zamojski","Che&#x0142;msko-zamojski",4,3,3
+PL,PL814,Lubelski,Lubelski,Lubelski,Lubelski,4,2,3
+PL,PL815,Puławski,Puławski,"Pu&#x0142;awski","Pu&#x0142;awski",4,3,3
+PL,PL82,Podkarpackie,Podkarpackie,Podkarpackie,Podkarpackie,0,0,0
+PL,PL821,Krośnieński,Krośnieński,"Kro&#x015B;nie&#x0144;ski","Kro&#x015B;nie&#x0144;ski",2,3,3
+PL,PL823,Rzeszowski,Rzeszowski,Rzeszowski,Rzeszowski,4,3,3
+PL,PL824,Tarnobrzeski,Tarnobrzeski,Tarnobrzeski,Tarnobrzeski,4,3,3
+PL,PL84,Podlaskie,Podlaskie,Podlaskie,Podlaskie,0,0,0
+PL,PL841,Białostocki,Białostocki,"Bia&#x0142;ostocki","Bia&#x0142;ostocki",4,2,3
+PL,PL843,Suwalski,Suwalski,Suwalski,Suwalski,4,3,3
+PL,PL9,MAKROREGION WOJEWÓDZTWO MAZOWIECKIE,MAKROREGION WOJEWÓDZTWO MAZOWIECKIE,"MAKROREGION WOJEW&#x00D3;DZTWO MAZOWIECKIE","MAKROREGION WOJEW&#x00D3;DZTWO MAZOWIECKIE",0,0,0
+PL,PL91,Warszawski stołeczny,Warszawski stołeczny,"Warszawski sto&#x0142;eczny","Warszawski sto&#x0142;eczny",0,0,0
+PL,PL911,Miasto Warszawa,Miasto Warszawa,Miasto Warszawa,Miasto Warszawa,4,1,3
+PL,PL912,Warszawski wschodni,Warszawski wschodni,Warszawski wschodni,Warszawski wschodni,4,2,3
+PL,PL913,Warszawski zachodni,Warszawski zachodni,Warszawski zachodni,Warszawski zachodni,4,2,3
+PL,PL92,Mazowiecki regionalny,Mazowiecki regionalny,Mazowiecki regionalny,Mazowiecki regionalny,0,0,0
+PL,PL921,Radomski,Radomski,Radomski,Radomski,4,2,3
+PL,PL922,Ciechanowski,Ciechanowski,Ciechanowski,Ciechanowski,4,3,3
+PL,PL924,Ostrołęcki,Ostrołęcki,"Ostro&#x0142;&#x0119;cki","Ostro&#x0142;&#x0119;cki",4,3,3
+PL,PL925,Siedlecki,Siedlecki,Siedlecki,Siedlecki,4,3,3
+PL,PL926,Żyrardowski,Żyrardowski,"&#x017B;yrardowski","&#x017B;yrardowski",4,3,3
+UK,UKM7,Eastern Scotland,Eastern Scotland,Eastern Scotland,Eastern Scotland,0,0,0
+UK,UKM71,Angus and Dundee City,Angus and Dundee City,Angus and Dundee City,Angus and Dundee City,4,1,1
+UK,UKM73,East Lothian and Midlothian,East Lothian and Midlothian,East Lothian and Midlothian,East Lothian and Midlothian,4,1,1
+UK,UKM75,"Edinburgh, City of","Edinburgh, City of","Edinburgh, City of","Edinburgh, City of",4,1,1
+UK,UKM77,Perth & Kinross and Stirling,Perth & Kinross and Stirling,Perth & Kinross and Stirling,Perth & Kinross and Stirling,2,2,1
+UK,UKM78,West Lothian,West Lothian,West Lothian,West Lothian,4,1,1
+UK,UKM8,West Central Scotland,West Central Scotland,West Central Scotland,West Central Scotland,0,0,0
+PL,PL414,Koniński,Koniński,"Koni&#x0144;ski","Koni&#x0144;ski",4,3,3
+PL,PL4,MAKROREGION PÓŁNOCNO-ZACHODNI,MAKROREGION PÓŁNOCNO-ZACHODNI,"MAKROREGION P&#x00D3;&#x0141;NOCNO-ZACHODNI","MAKROREGION P&#x00D3;&#x0141;NOCNO-ZACHODNI",0,0,0
+PL,PL224,Częstochowski,Częstochowski,"Cz&#x0119;stochowski","Cz&#x0119;stochowski",4,2,3
+PL,PL218,Nowosądecki,Nowosądecki,"Nowos&#x0105;decki","Nowos&#x0105;decki",3,3,3
+PL,PL21,Małopolskie,Małopolskie,"Ma&#x0142;opolskie","Ma&#x0142;opolskie",0,0,0
+PL,PL2,MAKROREGION POŁUDNIOWY,MAKROREGION POŁUDNIOWY,"MAKROREGION PO&#x0141;UDNIOWY","MAKROREGION PO&#x0141;UDNIOWY",0,0,0
+NL,NL332,Agglomeratie's-Gravenhage,Agglomeratie's-Gravenhage,Agglomeratie's-Gravenhage,Agglomeratie's-Gravenhage,4,1,1
+MT,MT002,Gozo and Comino/Għawdex u Kemmuna,Gozo and Comino/Għawdex u Kemmuna,"Gozo and Comino/G&#x0127;awdex u Kemmuna","Gozo and Comino/G&#x0127;awdex u Kemmuna",4,1,1
+LV,LV006,Rīga,Rīga,"R&#x012B;ga","R&#x012B;ga",4,1,1
+HU,HU221,Győr-Moson-Sopron,Győr-Moson-Sopron,"Gy&#x0151;r-Moson-Sopron","Gy&#x0151;r-Moson-Sopron",4,2,3
+HR,HR04E,Sisačko-moslavačka županija,Sisačko-moslavačka županija,"Sisa&#x010D;ko-moslava&#x010D;ka &#x017E;upanija","Sisa&#x010D;ko-moslava&#x010D;ka &#x017E;upanija",4,3,3
+HR,HR04D,Karlovačka županija,Karlovačka županija,"Karlova&#x010D;ka &#x017E;upanija","Karlova&#x010D;ka &#x017E;upanija",4,3,3
+HR,HR04B,Osječko-baranjska županija,Osječko-baranjska županija,"Osje&#x010D;ko-baranjska &#x017E;upanija","Osje&#x010D;ko-baranjska &#x017E;upanija",4,2,3
+HR,HR046,Međimurska županija,Međimurska županija,"Me&#x0111;imurska &#x017E;upanija","Me&#x0111;imurska &#x017E;upanija",4,3,3
+HR,HR045,Koprivničko-križevačka županija,Koprivničko-križevačka županija,"Koprivni&#x010D;ko-kri&#x017E;eva&#x010D;ka &#x017E;upanija","Koprivni&#x010D;ko-kri&#x017E;eva&#x010D;ka &#x017E;upanija",4,3,3
+HR,HR042,Zagrebačka županija,Zagrebačka županija,"Zagreba&#x010D;ka &#x017E;upanija","Zagreba&#x010D;ka &#x017E;upanija",4,3,3
+HR,HR037,Dubrovačko-neretvanska županija,Dubrovačko-neretvanska županija,"Dubrova&#x010D;ko-neretvanska &#x017E;upanija","Dubrova&#x010D;ko-neretvanska &#x017E;upanija",3,2,1
+HR,HR032,Ličko-senjska županija,Ličko-senjska županija,"Li&#x010D;ko-senjska &#x017E;upanija","Li&#x010D;ko-senjska &#x017E;upanija",3,3,1
+FR,FR106,Seine-Saint-Denis,Seine-Saint-Denis,Seine-Saint-Denis,Seine-Saint-Denis,4,1,3
+FR,FR105,Hauts-de-Seine,Hauts-de-Seine,Hauts-de-Seine,Hauts-de-Seine,4,1,3
+FR,FR103,Yvelines,Yvelines,Yvelines,Yvelines,4,1,3
+FR,FR102,Seine-et-Marne,Seine-et-Marne,Seine-et-Marne,Seine-et-Marne,4,2,3
+FR,FR10,Ile-de-France,Ile-de-France,Ile-de-France,Ile-de-France,0,0,0
+FR,FR1,ILE-DE-FRANCE,ILE-DE-FRANCE,ILE-DE-FRANCE,ILE-DE-FRANCE,0,0,0
+ES,ES,ESPAÑA,ESPAÑA,"ESPA&#x00D1;A","ESPA&#x00D1;A",0,0,0
+EL,EL613,"Magnisia, Sporades","Μαγνησία, Σποράδες","Magnisia, Sporades","Magnisia, Sporades",2,2,1
+EL,EL541,"Arta, Preveza","Άρτα, Πρέβεζα","Arta, Preveza","Arta, Preveza",2,3,1
+EL,EL531,"Grevena, Kozani","Γρεβενά, Κοζάνη","Grevena, Kozani","Grevena, Kozani",3,3,3
+EL,EL422,"Andros, Thira, Kea, Milos, Mykonos, Naxos, Paros,  Syros, Tinos","Άνδρος, Θήρα, Κέα, Μήλος, Μύκονος, Νάξος, Πάρος, Σύρος, Τήνος","Andros, Thira, Kea, Milos, Mykonos, Naxos, Paros,  Syros, Tinos","Andros, Thira, Kea, Milos, Mykonos, Naxos, Paros,  Syros, Tinos",2,3,1
+EL,EL421,"Kalymnos, Karpathos, Kos, Rodos","Κάλυμνος, Κάρπαθος, Κως, Ρόδος","Kalymnos, Karpathos, Kos, Rodos","Kalymnos, Karpathos, Kos, Rodos",2,2,1
+EL,EL413,Chios,Χίος,Chios,Chios,2,2,1
+EL,EL411,"Lesvos, Limnos","Λέσβος, Λήμνος","Lesvos, Limnos","Lesvos, Limnos",3,3,1
+EL,EL301,Voreios Tomeas Athinon,Βόρειος Τομέας Αθηνών,Voreios Tomeas Athinon,Voreios Tomeas Athinon,4,1,2
+DE,DEE08,Burgenlandkreis,Burgenlandkreis,Burgenlandkreis,Burgenlandkreis,4,3,3
+DE,DEA16,"Mülheim an der Ruhr, Kreisfreie Stadt","Mülheim an der Ruhr, Kreisfreie Stadt","M&#x00FC;lheim an der Ruhr, Kreisfreie Stadt","M&#x00FC;lheim an der Ruhr, Kreisfreie Stadt",4,1,3
+CZ,CZ07,Střední Morava,Střední Morava,"St&#x0159;edn&#x00ED; Morava","St&#x0159;edn&#x00ED; Morava",0,0,0
+CZ,CZ063,Kraj Vysočina,Kraj Vysočina,"Kraj Vyso&#x010D;ina","Kraj Vyso&#x010D;ina",4,3,3
+CZ,CZ032,Plzeňský kraj,Plzeňský kraj,"Plze&#x0148;sk&#x00FD; kraj","Plze&#x0148;sk&#x00FD; kraj",4,3,3
+CZ,CZ031,Jihočeský kraj,Jihočeský kraj,"Jiho&#x010D;esk&#x00FD; kraj","Jiho&#x010D;esk&#x00FD; kraj",4,3,3
+CZ,CZ02,Střední Čechy,Střední Čechy,"St&#x0159;edn&#x00ED; &#x010C;echy","St&#x0159;edn&#x00ED; &#x010C;echy",0,0,0
+CZ,CZ010,Hlavní město Praha,Hlavní město Praha,"Hlavn&#x00ED; m&#x011B;sto Praha","Hlavn&#x00ED; m&#x011B;sto Praha",4,1,3
+CZ,CZ0,ČESKÁ REPUBLIKA,ČESKÁ REPUBLIKA,"&#x010C;ESK&#x00C1; REPUBLIKA","&#x010C;ESK&#x00C1; REPUBLIKA",0,0,0
+CZ,CZ,ČESKÁ REPUBLIKA,ČESKÁ REPUBLIKA,"&#x010C;ESK&#x00C1; REPUBLIKA","&#x010C;ESK&#x00C1; REPUBLIKA",0,0,0
+CY,CY00,Kypros,Κύπρος,Kypros,Kypros,0,0,0
+CY,CY0,Kypros,ΚΥΠΡΟΣ,Kypros,Kypros,0,0,0
+CY,CY,KYPROS,ΚΥΠΡΟΣ,KYPROS,KYPROS,0,0,0
+BE,BE100,Arr. de Bruxelles-Capitale/Arr. van Brussel-Hoofdstad,Arr. de Bruxelles-Capitale/Arr. van Brussel-Hoofdstad,Arr. de Bruxelles-Capitale/Arr. van Brussel-Hoofdstad,Arr. de Bruxelles-Capitale/Arr. van Brussel-Hoofdstad,4,1,3
+BE,BE10,Région de Bruxelles-Capitale/ Brussels Hoofdstedelijk Gewest,Région de Bruxelles-Capitale/ Brussels Hoofdstedelijk Gewest,"R&#x00E9;gion de Bruxelles-Capitale/ Brussels Hoofdstedelijk Gewest","R&#x00E9;gion de Bruxelles-Capitale/ Brussels Hoofdstedelijk Gewest",0,0,0
+BE,BE1,RÉGION DE BRUXELLES-CAPITALE/BRUSSELS HOOFDSTEDELIJK GEWEST,RÉGION DE BRUXELLES-CAPITALE/BRUSSELS HOOFDSTEDELIJK GEWEST,"R&#x00C9;GION DE BRUXELLES-CAPITALE/BRUSSELS HOOFDSTEDELIJK GEWEST","R&#x00C9;GION DE BRUXELLES-CAPITALE/BRUSSELS HOOFDSTEDELIJK GEWEST",0,0,0
+BE,BE,BELGIQUE-BELGIË,BELGIQUE-BELGIË,"BELGIQUE-BELGI&#x00CB;","BELGIQUE-BELGI&#x00CB;",0,0,0
+AT,AT11,Burgenland,Burgenland,Burgenland,Burgenland,0,0,0
+UK,UKN0,Northern Ireland,Northern Ireland,Northern Ireland,Northern Ireland,0,0,0
+UK,UKN,NORTHERN IRELAND,NORTHERN IRELAND,NORTHERN IRELAND,NORTHERN IRELAND,0,0,0
+UK,UKM66,Shetland Islands,Shetland Islands,Shetland Islands,Shetland Islands,4,3,1
+UK,UKM65,Orkney Islands,Orkney Islands,Orkney Islands,Orkney Islands,4,3,1
+UK,UKM63,"Lochaber, Skye & Lochalsh, Arran & Cumbrae and Argyll & Bute","Lochaber, Skye & Lochalsh, Arran & Cumbrae and Argyll & Bute","Lochaber, Skye & Lochalsh, Arran & Cumbrae and Argyll & Bute","Lochaber, Skye & Lochalsh, Arran & Cumbrae and Argyll & Bute",3,3,1
+UK,UKM62,"Inverness & Nairn and Moray, Badenoch & Strathspey","Inverness & Nairn and Moray, Badenoch & Strathspey","Inverness & Nairn and Moray, Badenoch & Strathspey","Inverness & Nairn and Moray, Badenoch & Strathspey",2,2,1
+UK,UKM6,Highlands and Islands,Highlands and Islands,Highlands and Islands,Highlands and Islands,0,0,0
+UK,UKM50,Aberdeen City and Aberdeenshire,Aberdeen City and Aberdeenshire,Aberdeen City and Aberdeenshire,Aberdeen City and Aberdeenshire,4,2,1
+UK,UKM5,North Eastern Scotland,North Eastern Scotland,North Eastern Scotland,North Eastern Scotland,0,0,0
+UK,UKM,SCOTLAND,SCOTLAND,SCOTLAND,SCOTLAND,0,0,0
+UK,UKL24,Powys,Powys,Powys,Powys,2,3,2
+UK,UKL23,Flintshire and Wrexham,Flintshire and Wrexham,Flintshire and Wrexham,Flintshire and Wrexham,4,1,1
+UK,UKL22,Cardiff and Vale of Glamorgan,Cardiff and Vale of Glamorgan,Cardiff and Vale of Glamorgan,Cardiff and Vale of Glamorgan,4,1,1
+UK,UKL21,Monmouthshire and Newport,Monmouthshire and Newport,Monmouthshire and Newport,Monmouthshire and Newport,4,1,1
+ES,ES431,Badajoz,Badajoz,Badajoz,Badajoz,4,2,3
+ES,ES425,Toledo,Toledo,Toledo,Toledo,4,2,3
+ES,ES424,Guadalajara,Guadalajara,Guadalajara,Guadalajara,3,2,3
+ES,ES422,Ciudad Real,Ciudad Real,Ciudad Real,Ciudad Real,4,2,3
+ES,ES421,Albacete,Albacete,Albacete,Albacete,4,2,3
+ES,ES42,Castilla-La Mancha,Castilla-La Mancha,Castilla-La Mancha,Castilla-La Mancha,0,0,0
+ES,ES419,Zamora,Zamora,Zamora,Zamora,4,3,3
+ES,ES417,Soria,Soria,Soria,Soria,4,3,3
+ES,ES416,Segovia,Segovia,Segovia,Segovia,4,3,3
+ES,ES415,Salamanca,Salamanca,Salamanca,Salamanca,4,2,3
+ES,ES414,Palencia,Palencia,Palencia,Palencia,4,2,3
+ES,ES412,Burgos,Burgos,Burgos,Burgos,2,2,3
+ES,ES411,Ávila,Ávila,"&#x00C1;vila","&#x00C1;vila",3,3,3
+ES,ES41,Castilla y León,Castilla y León,"Castilla y Le&#x00F3;n","Castilla y Le&#x00F3;n",0,0,0
+ES,ES4,CENTRO (ES),CENTRO (ES),CENTRO (ES),CENTRO (ES),0,0,0
+ES,ES300,Madrid,Madrid,Madrid,Madrid,4,1,3
+ES,ES30,Comunidad de Madrid,Comunidad de Madrid,Comunidad de Madrid,Comunidad de Madrid,0,0,0
+ES,ES3,COMUNIDAD DE MADRID,COMUNIDAD DE MADRID,COMUNIDAD DE MADRID,COMUNIDAD DE MADRID,0,0,0
+ES,ES243,Zaragoza,Zaragoza,Zaragoza,Zaragoza,2,1,3
+ES,ES242,Teruel,Teruel,Teruel,Teruel,3,3,3
+ES,ES241,Huesca,Huesca,Huesca,Huesca,2,2,3
+ES,ES24,Aragón,Aragón,"Arag&#x00F3;n","Arag&#x00F3;n",0,0,0
+ES,ES230,La Rioja,La Rioja,La Rioja,La Rioja,2,2,3
+ES,ES23,La Rioja,La Rioja,La Rioja,La Rioja,0,0,0
+ES,ES220,Navarra,Navarra,Navarra,Navarra,3,2,3
+ES,ES22,Comunidad Foral de Navarra,Comunidad Foral de Navarra,Comunidad Foral de Navarra,Comunidad Foral de Navarra,0,0,0
+ES,ES213,Bizkaia,Bizkaia,Bizkaia,Bizkaia,3,1,1
+ES,ES211,Araba/Álava,Araba/Álava,"Araba/&#x00C1;lava","Araba/&#x00C1;lava",3,1,3
+ES,ES2,NORESTE,NORESTE,NORESTE,NORESTE,0,0,0
+ES,ES130,Cantabria,Cantabria,Cantabria,Cantabria,2,2,1
+ES,ES13,Cantabria,Cantabria,Cantabria,Cantabria,0,0,0
+ES,ES12,Principado de Asturias,Principado de Asturias,Principado de Asturias,Principado de Asturias,0,0,0
+ES,ES114,Pontevedra,Pontevedra,Pontevedra,Pontevedra,2,2,1
+ES,ES113,Ourense,Ourense,Ourense,Ourense,3,3,3
+ES,ES111,A Coruña,A Coruña,"A Coru&#x00F1;a","A Coru&#x00F1;a",2,2,1
+ES,ES11,Galicia,Galicia,Galicia,Galicia,0,0,0
+ES,ES1,NOROESTE,NOROESTE,NOROESTE,NOROESTE,0,0,0
+EL,EL653,"Lakonia, Messinia","Λακωνία, Μεσσηνία","Lakonia, Messinia","Lakonia, Messinia",2,3,1
+EL,EL652,Korinthia,Κορινθία,Korinthia,Korinthia,2,2,1
+EL,EL651,"Argolida, Arkadia","Αργολίδα, Αρκαδία","Argolida, Arkadia","Argolida, Arkadia",3,3,1
+EL,EL65,Peloponnisos,Πελοπόννησος,Peloponnisos,Peloponnisos,0,0,0
+EL,EL645,Fokida,Φωκίδα,Fokida,Fokida,3,3,1
+EL,EL644,Fthiotida,Φθιώτιδα,Fthiotida,Fthiotida,3,3,1
+EL,EL642,Evvoia,Εύβοια,Evvoia,Evvoia,2,3,1
+EL,EL641,Voiotia,Βοιωτία,Voiotia,Voiotia,3,3,1
+EL,EL64,Sterea Ellada,Στερεά Ελλάδα,Sterea Ellada,Sterea Ellada,0,0,0
+EL,EL633,Ileia,Ηλεία,Ileia,Ileia,4,3,1
+EL,EL63,Dytiki Ellada,Δυτική Ελλάδα,Dytiki Ellada,Dytiki Ellada,0,0,0
+EL,EL624,Lefkada,Λευκάδα,Lefkada,Lefkada,3,3,1
+EL,EL623,"Ithaki, Kefallinia","Ιθάκη, Κεφαλληνία","Ithaki, Kefallinia","Ithaki, Kefallinia",3,3,1
+EL,EL622,Kerkyra,Κέρκυρα,Kerkyra,Kerkyra,4,3,1
+EL,EL621,Zakynthos,Ζάκυνθος,Zakynthos,Zakynthos,2,3,1
+EL,EL62,Ionia Nisia,Ιόνια Νησιά,Ionia Nisia,Ionia Nisia,0,0,0
+EL,EL612,Larisa,Λάρισα,Larisa,Larisa,2,2,1
+EL,EL611,"Karditsa, Trikala","Καρδίτσα, Τρίκαλα","Karditsa, Trikala","Karditsa, Trikala",2,3,3
+EL,EL61,Thessalia,Θεσσαλία,Thessalia,Thessalia,0,0,0
+EL,EL6,KENTRIKI ELLADA,ΚΕΝΤΡΙΚΗ ΕΛΛΑΔΑ,KENTRIKI ELLADA,KENTRIKI ELLADA,0,0,0
+EL,EL543,Ioannina,Ιωάννινα,Ioannina,Ioannina,3,2,3
+EL,EL542,Thesprotia,Θεσπρωτία,Thesprotia,Thesprotia,3,3,1
+EL,EL54,Ipeiros,Ήπειρος,Ipeiros,Ipeiros,0,0,0
+EL,EL533,Florina,Φλώρινα,Florina,Florina,3,3,3
+EL,EL532,Kastoria,Καστοριά,Kastoria,Kastoria,3,2,3
+EL,EL53,Dytiki Makedonia,Δυτική Μακεδονία,Dytiki Makedonia,Dytiki Makedonia,0,0,0
+EL,EL526,Serres,Σέρρες,Serres,Serres,2,3,1
+EL,EL525,Pieria,Πιερία,Pieria,Pieria,4,2,1
+EL,EL524,Pella,Πέλλα,Pella,Pella,2,3,2
+EL,EL523,Kilkis,Κιλκίς,Kilkis,Kilkis,4,3,2
+EL,EL521,Imathia,Ημαθία,Imathia,Imathia,2,2,1
+EL,EL52,Kentriki Makedonia,Κεντρική Μακεδονία,Kentriki Makedonia,Kentriki Makedonia,0,0,0
+EL,EL515,"Thasos, Kavala","Θάσος, Καβάλα","Thasos, Kavala","Thasos, Kavala",3,3,1
+EL,EL514,Drama,Δράμα,Drama,Drama,2,2,2
+EL,EL513,Rodopi,Ροδόπη,Rodopi,Rodopi,2,3,1
+EL,EL512,Xanthi,Ξάνθη,Xanthi,Xanthi,2,2,1
+EL,EL511,Evros,Έβρος,Evros,Evros,4,2,1
+EL,EL51,"Anatoliki Makedonia, Thraki","Aνατολική Μακεδονία, Θράκη","Anatoliki Makedonia, Thraki","Anatoliki Makedonia, Thraki",0,0,0
+EL,EL5,VOREIA ELLADA,ΒΟΡΕΙΑ ΕΛΛΑΔΑ,VOREIA ELLADA,VOREIA ELLADA,0,0,0
+EL,EL434,Chania,Χανιά,Chania,Chania,2,2,1
+EL,EL433,Rethymni,Ρεθύμνη,Rethymni,Rethymni,3,3,1
+EL,EL431,Irakleio,Ηράκλειο,Irakleio,Irakleio,2,2,1
+EL,EL43,Kriti,Κρήτη,Kriti,Kriti,0,0,0
+EL,EL42,Notio Aigaio,Νότιο Αιγαίο,Notio Aigaio,Notio Aigaio,0,0,0
+EL,EL412,"Ikaria, Samos","Ικαρία, Σάμος","Ikaria, Samos","Ikaria, Samos",3,3,1
+EL,EL41,Voreio Aigaio,Βόρειο Αιγαίο,Voreio Aigaio,Voreio Aigaio,0,0,0
+EL,EL4,"NISIA AIGAIOU, KRITI","NΗΣΙΑ ΑΙΓΑΙΟΥ, KΡΗΤΗ","NISIA AIGAIOU, KRITI","NISIA AIGAIOU, KRITI",0,0,0
+EL,EL307,"Peiraias, Nisoi","Πειραιάς, Νήσοι","Peiraias, Nisoi","Peiraias, Nisoi",2,1,1
+EL,EL305,Anatoliki Attiki,Ανατολική Αττική,Anatoliki Attiki,Anatoliki Attiki,2,1,1
+EL,EL303,Kentrikos Tomeas Athinon,Κεντρικός Τομέας Αθηνών,Kentrikos Tomeas Athinon,Kentrikos Tomeas Athinon,4,1,2
+EL,EL30,Attiki,Aττική,Attiki,Attiki,0,0,0
+EL,EL3,ATTIKI,ATTIKΗ,ATTIKI,ATTIKI,0,0,0
+EL,EL,ELLADA,ΕΛΛΑΔΑ,ELLADA,ELLADA,0,0,0
+EE,EE008,Lõuna-Eesti,Lõuna-Eesti,"L&#x00F5;una-Eesti","L&#x00F5;una-Eesti",4,3,3
+EE,EE007,Kirde-Eesti,Kirde-Eesti,Kirde-Eesti,Kirde-Eesti,4,2,1
+EE,EE006,Kesk-Eesti,Kesk-Eesti,Kesk-Eesti,Kesk-Eesti,4,3,1
+EE,EE001,Põhja-Eesti,Põhja-Eesti,"P&#x00F5;hja-Eesti","P&#x00F5;hja-Eesti",4,1,1
+EE,EE00,Eesti,Eesti,Eesti,Eesti,0,0,0
+EE,EE0,EESTI,EESTI,EESTI,EESTI,0,0,0
+EE,EE,EESTI,EESTI,EESTI,EESTI,0,0,0
+DK,DK05,Nordjylland,Nordjylland,Nordjylland,Nordjylland,0,0,0
+DK,DK042,Østjylland,Østjylland,"&#x00D8;stjylland","&#x00D8;stjylland",4,2,1
+DK,DK041,Vestjylland,Vestjylland,Vestjylland,Vestjylland,4,3,1
+DK,DK04,Midtjylland,Midtjylland,Midtjylland,Midtjylland,0,0,0
+DK,DK032,Sydjylland,Sydjylland,Sydjylland,Sydjylland,4,2,1
+DK,DK031,Fyn,Fyn,Fyn,Fyn,4,2,1
+DK,DK03,Syddanmark,Syddanmark,Syddanmark,Syddanmark,0,0,0
+DK,DK022,Vest- og Sydsjælland,Vest- og Sydsjælland,"Vest- og Sydsj&#x00E6;lland","Vest- og Sydsj&#x00E6;lland",4,3,1
+DK,DK021,Østsjælland,Østsjælland,"&#x00D8;stsj&#x00E6;lland","&#x00D8;stsj&#x00E6;lland",4,2,1
+DK,DK02,Sjælland,Sjælland,"Sj&#x00E6;lland","Sj&#x00E6;lland",0,0,0
+DK,DK014,Bornholm,Bornholm,Bornholm,Bornholm,4,3,1
+DK,DK013,Nordsjælland,Nordsjælland,"Nordsj&#x00E6;lland","Nordsj&#x00E6;lland",4,2,1
+DK,DK012,Københavns omegn,Københavns omegn,"K&#x00F8;benhavns omegn","K&#x00F8;benhavns omegn",4,1,1
+DK,DK011,Byen København,Byen København,"Byen K&#x00F8;benhavn","Byen K&#x00F8;benhavn",4,1,1
+DK,DK01,Hovedstaden,Hovedstaden,Hovedstaden,Hovedstaden,0,0,0
+DK,DK0,DANMARK,DANMARK,DANMARK,DANMARK,0,0,0
+DK,DK,DANMARK,DANMARK,DANMARK,DANMARK,0,0,0
+DE,DEG0P,Wartburgkreis,Wartburgkreis,Wartburgkreis,Wartburgkreis,4,3,3
+DE,DEG0M,Altenburger Land,Altenburger Land,Altenburger Land,Altenburger Land,4,2,3
+DE,DEG0L,Greiz,Greiz,Greiz,Greiz,4,2,3
+DE,DEG0K,Saale-Orla-Kreis,Saale-Orla-Kreis,Saale-Orla-Kreis,Saale-Orla-Kreis,4,3,3
+DE,DEG0J,Saale-Holzland-Kreis,Saale-Holzland-Kreis,Saale-Holzland-Kreis,Saale-Holzland-Kreis,4,2,3
+DE,DEG0I,Saalfeld-Rudolstadt,Saalfeld-Rudolstadt,Saalfeld-Rudolstadt,Saalfeld-Rudolstadt,3,2,3
+DE,DEG0H,Sonneberg,Sonneberg,Sonneberg,Sonneberg,3,3,3
+DE,DEG0F,Ilm-Kreis,Ilm-Kreis,Ilm-Kreis,Ilm-Kreis,3,3,3
+DE,DEG0E,Hildburghausen,Hildburghausen,Hildburghausen,Hildburghausen,2,3,3
+DE,DEG0D,Sömmerda,Sömmerda,"S&#x00F6;mmerda","S&#x00F6;mmerda",4,2,3
+DE,DEG0C,Gotha,Gotha,Gotha,Gotha,4,3,3
+DE,DEG0B,Schmalkalden-Meiningen,Schmalkalden-Meiningen,Schmalkalden-Meiningen,Schmalkalden-Meiningen,3,2,3
+DE,DEG0A,Kyffhäuserkreis,Kyffhäuserkreis,"Kyffh&#x00E4;userkreis","Kyffh&#x00E4;userkreis",4,3,3
+DE,DEG06,Eichsfeld,Eichsfeld,Eichsfeld,Eichsfeld,4,3,3
+DE,DEG05,"Weimar, Kreisfreie Stadt","Weimar, Kreisfreie Stadt","Weimar, Kreisfreie Stadt","Weimar, Kreisfreie Stadt",4,2,3
+DE,DEG04,"Suhl, Kreisfreie Stadt","Suhl, Kreisfreie Stadt","Suhl, Kreisfreie Stadt","Suhl, Kreisfreie Stadt",3,2,3
+DE,DEG03,"Jena, Kreisfreie Stadt","Jena, Kreisfreie Stadt","Jena, Kreisfreie Stadt","Jena, Kreisfreie Stadt",1,2,3
+DE,DEG02,"Gera, Kreisfreie Stadt","Gera, Kreisfreie Stadt","Gera, Kreisfreie Stadt","Gera, Kreisfreie Stadt",4,2,3
+DE,DEG01,"Erfurt, Kreisfreie Stadt","Erfurt, Kreisfreie Stadt","Erfurt, Kreisfreie Stadt","Erfurt, Kreisfreie Stadt",4,2,3
+DE,DEG0,Thüringen,Thüringen,"Th&#x00FC;ringen","Th&#x00FC;ringen",0,0,0
+DE,DEF0F,Stormarn,Stormarn,Stormarn,Stormarn,4,2,3
+DE,DEF0E,Steinburg,Steinburg,Steinburg,Steinburg,4,2,2
+DE,DEF0D,Segeberg,Segeberg,Segeberg,Segeberg,4,2,3
+DE,DEF0C,Schleswig-Flensburg,Schleswig-Flensburg,Schleswig-Flensburg,Schleswig-Flensburg,4,2,1
+DE,DEF0B,Rendsburg-Eckernförde,Rendsburg-Eckernförde,"Rendsburg-Eckernf&#x00F6;rde","Rendsburg-Eckernf&#x00F6;rde",4,2,1
+DE,DEF0A,Plön,Plön,"Pl&#x00F6;n","Pl&#x00F6;n",4,1,1
+DE,DEF09,Pinneberg,Pinneberg,Pinneberg,Pinneberg,4,1,1
+DE,DEF07,Nordfriesland,Nordfriesland,Nordfriesland,Nordfriesland,4,3,1
+DE,DEF06,Herzogtum Lauenburg,Herzogtum Lauenburg,Herzogtum Lauenburg,Herzogtum Lauenburg,4,2,3
+DE,DEF05,Dithmarschen,Dithmarschen,Dithmarschen,Dithmarschen,4,3,1
+DE,DEF04,"Neumünster, Kreisfreie Stadt","Neumünster, Kreisfreie Stadt","Neum&#x00FC;nster, Kreisfreie Stadt","Neum&#x00FC;nster, Kreisfreie Stadt",4,2,2
+DE,DEF03,"Lübeck, Kreisfreie Stadt","Lübeck, Kreisfreie Stadt","L&#x00FC;beck, Kreisfreie Stadt","L&#x00FC;beck, Kreisfreie Stadt",4,2,1
+DE,DEF02,"Kiel, Kreisfreie Stadt","Kiel, Kreisfreie Stadt","Kiel, Kreisfreie Stadt","Kiel, Kreisfreie Stadt",4,1,1
+DE,DEF01,"Flensburg, Kreisfreie Stadt","Flensburg, Kreisfreie Stadt","Flensburg, Kreisfreie Stadt","Flensburg, Kreisfreie Stadt",4,2,1
+DE,DEF0,Schleswig-Holstein,Schleswig-Holstein,Schleswig-Holstein,Schleswig-Holstein,0,0,0
+DE,DEF,SCHLESWIG-HOLSTEIN,SCHLESWIG-HOLSTEIN,SCHLESWIG-HOLSTEIN,SCHLESWIG-HOLSTEIN,0,0,0
+DE,DEE0E,Wittenberg,Wittenberg,Wittenberg,Wittenberg,4,3,3
+DE,DEE0D,Stendal,Stendal,Stendal,Stendal,4,3,3
+DE,DEE0C,Salzlandkreis,Salzlandkreis,Salzlandkreis,Salzlandkreis,4,2,3
+DE,DEE0B,Saalekreis,Saalekreis,Saalekreis,Saalekreis,4,2,3
+DE,DEE0A,Mansfeld-Südharz,Mansfeld-Südharz,"Mansfeld-S&#x00FC;dharz","Mansfeld-S&#x00FC;dharz",4,3,3
+DE,DEE09,Harz,Harz,Harz,Harz,4,2,3
+DE,DEE07,Börde,Börde,"B&#x00F6;rde","B&#x00F6;rde",4,2,3
+DE,DEE06,Jerichower Land,Jerichower Land,Jerichower Land,Jerichower Land,4,3,3
+DE,DEE05,Anhalt-Bitterfeld,Anhalt-Bitterfeld,Anhalt-Bitterfeld,Anhalt-Bitterfeld,4,2,3
+DE,DEE03,"Magdeburg, Kreisfreie Stadt","Magdeburg, Kreisfreie Stadt","Magdeburg, Kreisfreie Stadt","Magdeburg, Kreisfreie Stadt",4,2,3
+DE,DEE01,"Dessau-Roßlau, Kreisfreie Stadt","Dessau-Roßlau, Kreisfreie Stadt","Dessau-Ro&#x00DF;lau, Kreisfreie Stadt","Dessau-Ro&#x00DF;lau, Kreisfreie Stadt",4,2,3
+DE,DEE0,Sachsen-Anhalt,Sachsen-Anhalt,Sachsen-Anhalt,Sachsen-Anhalt,0,0,0
+DE,DEE,SACHSEN-ANHALT,SACHSEN-ANHALT,SACHSEN-ANHALT,SACHSEN-ANHALT,0,0,0
+DE,DED53,Nordsachsen,Nordsachsen,Nordsachsen,Nordsachsen,4,3,3
+DE,DED52,Leipzig,Leipzig,Leipzig,Leipzig,4,1,3
+DE,DED51,"Leipzig, Kreisfreie Stadt","Leipzig, Kreisfreie Stadt","Leipzig, Kreisfreie Stadt","Leipzig, Kreisfreie Stadt",4,1,3
+DE,DED5,Leipzig,Leipzig,Leipzig,Leipzig,0,0,0
+DE,DED45,Zwickau,Zwickau,Zwickau,Zwickau,4,2,3
+DE,DED44,Vogtlandkreis,Vogtlandkreis,Vogtlandkreis,Vogtlandkreis,4,2,3
+DE,DED43,Mittelsachsen,Mittelsachsen,Mittelsachsen,Mittelsachsen,4,2,3
+DE,DED41,"Chemnitz, Kreisfreie Stadt","Chemnitz, Kreisfreie Stadt","Chemnitz, Kreisfreie Stadt","Chemnitz, Kreisfreie Stadt",4,2,3
+DE,DED4,Chemnitz,Chemnitz,Chemnitz,Chemnitz,0,0,0
+DE,DED2F,Sächsische Schweiz-Osterzgebirge,Sächsische Schweiz-Osterzgebirge,"S&#x00E4;chsische Schweiz-Osterzgebirge","S&#x00E4;chsische Schweiz-Osterzgebirge",4,1,3
+DE,DED2E,Meißen,Meißen,"Mei&#x00DF;en","Mei&#x00DF;en",4,2,3
+DE,DED2D,Görlitz,Görlitz,"G&#x00F6;rlitz","G&#x00F6;rlitz",4,2,3
+DE,DED2C,Bautzen,Bautzen,Bautzen,Bautzen,4,3,3
+DE,DED21,"Dresden, Kreisfreie Stadt","Dresden, Kreisfreie Stadt","Dresden, Kreisfreie Stadt","Dresden, Kreisfreie Stadt",4,1,3
+DE,DED2,Dresden,Dresden,Dresden,Dresden,0,0,0
+DE,DED,SACHSEN,SACHSEN,SACHSEN,SACHSEN,0,0,0
+DE,DEC,SAARLAND,SAARLAND,SAARLAND,SAARLAND,0,0,0
+DE,DEB3J,Mainz-Bingen,Mainz-Bingen,Mainz-Bingen,Mainz-Bingen,4,2,3
+DE,DEB3I,Rhein-Pfalz-Kreis,Rhein-Pfalz-Kreis,Rhein-Pfalz-Kreis,Rhein-Pfalz-Kreis,4,1,3
+DE,DEB3H,Südliche Weinstraße,Südliche Weinstraße,"S&#x00FC;dliche Weinstra&#x00DF;e","S&#x00FC;dliche Weinstra&#x00DF;e",4,2,3
+DE,DEB3G,Kusel,Kusel,Kusel,Kusel,4,3,3
+DE,DEB3F,"Kaiserslautern, Landkreis","Kaiserslautern, Landkreis","Kaiserslautern, Landkreis","Kaiserslautern, Landkreis",4,2,3
+UK,UKG3,West Midlands,West Midlands,West Midlands,West Midlands,0,0,0
+UK,UKG24,Staffordshire CC,Staffordshire CC,Staffordshire CC,Staffordshire CC,4,1,3
+UK,UKG23,Stoke-on-Trent,Stoke-on-Trent,Stoke-on-Trent,Stoke-on-Trent,4,1,3
+UK,UKG21,Telford and Wrekin,Telford and Wrekin,Telford and Wrekin,Telford and Wrekin,4,2,3
+UK,UKG13,Warwickshire,Warwickshire,Warwickshire,Warwickshire,4,1,3
+UK,UKG12,Worcestershire,Worcestershire,Worcestershire,Worcestershire,4,2,3
+UK,UKG11,"Herefordshire, County of","Herefordshire, County of","Herefordshire, County of","Herefordshire, County of",4,3,2
+DE,DEB34,"Ludwigshafen am Rhein, Kreisfreie Stadt","Ludwigshafen am Rhein, Kreisfreie Stadt","Ludwigshafen am Rhein, Kreisfreie Stadt","Ludwigshafen am Rhein, Kreisfreie Stadt",4,1,3
+DE,DEB33,"Landau in der Pfalz, Kreisfreie Stadt","Landau in der Pfalz, Kreisfreie Stadt","Landau in der Pfalz, Kreisfreie Stadt","Landau in der Pfalz, Kreisfreie Stadt",4,1,3
+DE,DEB32,"Kaiserslautern, Kreisfreie Stadt","Kaiserslautern, Kreisfreie Stadt","Kaiserslautern, Kreisfreie Stadt","Kaiserslautern, Kreisfreie Stadt",4,2,3
+DE,DEB31,"Frankenthal (Pfalz), Kreisfreie Stadt","Frankenthal (Pfalz), Kreisfreie Stadt","Frankenthal (Pfalz), Kreisfreie Stadt","Frankenthal (Pfalz), Kreisfreie Stadt",4,1,3
+DE,DEB3,Rheinhessen-Pfalz,Rheinhessen-Pfalz,Rheinhessen-Pfalz,Rheinhessen-Pfalz,0,0,0
+DE,DEB25,Trier-Saarburg,Trier-Saarburg,Trier-Saarburg,Trier-Saarburg,3,2,3
+DE,DEB24,Vulkaneifel,Vulkaneifel,Vulkaneifel,Vulkaneifel,4,3,3
+DE,DEB23,Eifelkreis Bitburg-Prüm,Eifelkreis Bitburg-Prüm,"Eifelkreis Bitburg-Pr&#x00FC;m","Eifelkreis Bitburg-Pr&#x00FC;m",4,3,3
+DE,DEB21,"Trier, Kreisfreie Stadt","Trier, Kreisfreie Stadt","Trier, Kreisfreie Stadt","Trier, Kreisfreie Stadt",4,2,3
+DE,DEB2,Trier,Trier,Trier,Trier,0,0,0
+DE,DEB1B,Westerwaldkreis,Westerwaldkreis,Westerwaldkreis,Westerwaldkreis,4,3,3
+DE,DEB1A,Rhein-Lahn-Kreis,Rhein-Lahn-Kreis,Rhein-Lahn-Kreis,Rhein-Lahn-Kreis,3,2,3
+DE,DEB18,Neuwied,Neuwied,Neuwied,Neuwied,4,2,3
+DE,DEB17,Mayen-Koblenz,Mayen-Koblenz,Mayen-Koblenz,Mayen-Koblenz,4,2,3
+DE,DEB15,Birkenfeld,Birkenfeld,Birkenfeld,Birkenfeld,3,3,3
+DE,DEB14,Bad Kreuznach,Bad Kreuznach,Bad Kreuznach,Bad Kreuznach,4,2,3
+DE,DEB12,Ahrweiler,Ahrweiler,Ahrweiler,Ahrweiler,2,2,3
+DE,DEB11,"Koblenz, Kreisfreie Stadt","Koblenz, Kreisfreie Stadt","Koblenz, Kreisfreie Stadt","Koblenz, Kreisfreie Stadt",4,2,3
+DE,DEB1,Koblenz,Koblenz,Koblenz,Koblenz,0,0,0
+DE,DEB,RHEINLAND-PFALZ,RHEINLAND-PFALZ,RHEINLAND-PFALZ,RHEINLAND-PFALZ,0,0,0
+DE,DEA5C,Unna,Unna,Unna,Unna,4,1,3
+DE,DEA5B,Soest,Soest,Soest,Soest,4,2,3
+DE,DEA5A,Siegen-Wittgenstein,Siegen-Wittgenstein,Siegen-Wittgenstein,Siegen-Wittgenstein,2,2,3
+DE,DEA59,Olpe,Olpe,Olpe,Olpe,2,2,3
+DE,DEA58,Märkischer Kreis,Märkischer Kreis,"M&#x00E4;rkischer Kreis","M&#x00E4;rkischer Kreis",4,1,3
+DE,DEA57,Hochsauerlandkreis,Hochsauerlandkreis,Hochsauerlandkreis,Hochsauerlandkreis,2,2,3
+DE,DEA56,Ennepe-Ruhr-Kreis,Ennepe-Ruhr-Kreis,Ennepe-Ruhr-Kreis,Ennepe-Ruhr-Kreis,4,1,3
+DE,DEA55,"Herne, Kreisfreie Stadt","Herne, Kreisfreie Stadt","Herne, Kreisfreie Stadt","Herne, Kreisfreie Stadt",4,1,3
+DE,DEA54,"Hamm, Kreisfreie Stadt","Hamm, Kreisfreie Stadt","Hamm, Kreisfreie Stadt","Hamm, Kreisfreie Stadt",4,1,3
+DE,DEA53,"Hagen, Kreisfreie Stadt","Hagen, Kreisfreie Stadt","Hagen, Kreisfreie Stadt","Hagen, Kreisfreie Stadt",4,1,3
+DE,DEA52,"Dortmund, Kreisfreie Stadt","Dortmund, Kreisfreie Stadt","Dortmund, Kreisfreie Stadt","Dortmund, Kreisfreie Stadt",4,1,3
+DE,DEA51,"Bochum, Kreisfreie Stadt","Bochum, Kreisfreie Stadt","Bochum, Kreisfreie Stadt","Bochum, Kreisfreie Stadt",4,1,3
+DE,DEA5,Arnsberg,Arnsberg,Arnsberg,Arnsberg,0,0,0
+DE,DEA47,Paderborn,Paderborn,Paderborn,Paderborn,4,2,3
+DE,DEA46,Minden-Lübbecke,Minden-Lübbecke,"Minden-L&#x00FC;bbecke","Minden-L&#x00FC;bbecke",4,2,3
+DE,DEA45,Lippe,Lippe,Lippe,Lippe,4,2,3
+DE,DEA44,Höxter,Höxter,"H&#x00F6;xter","H&#x00F6;xter",4,3,3
+DE,DEA43,Herford,Herford,Herford,Herford,4,1,3
+DE,DEA42,Gütersloh,Gütersloh,"G&#x00FC;tersloh","G&#x00FC;tersloh",4,1,3
+DE,DEA41,"Bielefeld, Kreisfreie Stadt","Bielefeld, Kreisfreie Stadt","Bielefeld, Kreisfreie Stadt","Bielefeld, Kreisfreie Stadt",4,1,3
+DE,DEA4,Detmold,Detmold,Detmold,Detmold,0,0,0
+DE,DEA37,Steinfurt,Steinfurt,Steinfurt,Steinfurt,4,2,3
+DE,DEA35,Coesfeld,Coesfeld,Coesfeld,Coesfeld,4,1,3
+DE,DEA34,Borken,Borken,Borken,Borken,4,2,3
+DE,DEA32,"Gelsenkirchen, Kreisfreie Stadt","Gelsenkirchen, Kreisfreie Stadt","Gelsenkirchen, Kreisfreie Stadt","Gelsenkirchen, Kreisfreie Stadt",4,1,3
+DE,DEA31,"Bottrop, Kreisfreie Stadt","Bottrop, Kreisfreie Stadt","Bottrop, Kreisfreie Stadt","Bottrop, Kreisfreie Stadt",4,1,3
+DE,DEA3,Münster,Münster,"M&#x00FC;nster","M&#x00FC;nster",0,0,0
+DE,DEA2D,Städteregion Aachen,Städteregion Aachen,"St&#x00E4;dteregion Aachen","St&#x00E4;dteregion Aachen",4,1,3
+DE,DEA2C,Rhein-Sieg-Kreis,Rhein-Sieg-Kreis,Rhein-Sieg-Kreis,Rhein-Sieg-Kreis,4,1,3
+DE,DEA2B,Rheinisch-Bergischer Kreis,Rheinisch-Bergischer Kreis,Rheinisch-Bergischer Kreis,Rheinisch-Bergischer Kreis,4,1,3
+DE,DEA2A,Oberbergischer Kreis,Oberbergischer Kreis,Oberbergischer Kreis,Oberbergischer Kreis,4,2,3
+DE,DEA29,Heinsberg,Heinsberg,Heinsberg,Heinsberg,4,2,3
+DE,DEA28,Euskirchen,Euskirchen,Euskirchen,Euskirchen,4,2,3
+DE,DEA27,Rhein-Erft-Kreis,Rhein-Erft-Kreis,Rhein-Erft-Kreis,Rhein-Erft-Kreis,4,1,3
+DE,DEA24,"Leverkusen, Kreisfreie Stadt","Leverkusen, Kreisfreie Stadt","Leverkusen, Kreisfreie Stadt","Leverkusen, Kreisfreie Stadt",4,1,3
+DE,DEA2,Köln,Köln,"K&#x00F6;ln","K&#x00F6;ln",0,0,0
+DE,DEA1F,Wesel,Wesel,Wesel,Wesel,4,1,3
+DE,DEA1E,Viersen,Viersen,Viersen,Viersen,4,1,3
+DE,DEA1D,Rhein-Kreis Neuss,Rhein-Kreis Neuss,Rhein-Kreis Neuss,Rhein-Kreis Neuss,4,1,3
+DE,DEA1C,Mettmann,Mettmann,Mettmann,Mettmann,4,1,3
+DE,DEA1B,Kleve,Kleve,Kleve,Kleve,4,2,3
+DE,DEA1A,"Wuppertal, Kreisfreie Stadt","Wuppertal, Kreisfreie Stadt","Wuppertal, Kreisfreie Stadt","Wuppertal, Kreisfreie Stadt",4,1,3
+DE,DEA19,"Solingen, Kreisfreie Stadt","Solingen, Kreisfreie Stadt","Solingen, Kreisfreie Stadt","Solingen, Kreisfreie Stadt",4,1,3
+DE,DEA18,"Remscheid, Kreisfreie Stadt","Remscheid, Kreisfreie Stadt","Remscheid, Kreisfreie Stadt","Remscheid, Kreisfreie Stadt",4,1,3
+DE,DEA17,"Oberhausen, Kreisfreie Stadt","Oberhausen, Kreisfreie Stadt","Oberhausen, Kreisfreie Stadt","Oberhausen, Kreisfreie Stadt",4,1,3
+DE,DEA15,"Mönchengladbach, Kreisfreie Stadt","Mönchengladbach, Kreisfreie Stadt","M&#x00F6;nchengladbach, Kreisfreie Stadt","M&#x00F6;nchengladbach, Kreisfreie Stadt",4,1,3
+DE,DEA14,"Krefeld, Kreisfreie Stadt","Krefeld, Kreisfreie Stadt","Krefeld, Kreisfreie Stadt","Krefeld, Kreisfreie Stadt",4,1,3
+DE,DEA13,"Essen, Kreisfreie Stadt","Essen, Kreisfreie Stadt","Essen, Kreisfreie Stadt","Essen, Kreisfreie Stadt",4,1,3
+TR,TRC3,"Mardin, Batman, Sirnak, Siirt","Mardin, Batman, Sirnak, Siirt","Mardin, Batman, Sirnak, Siirt","Mardin, Batman, Sirnak, Siirt",0,0,0
+MK,MK0,Severna Makedonija,Severna Makedonija,Severna Makedonija,Severna Makedonija,0,0,0
+TR,TR8,BATI KARADENIZ,BATI KARADENIZ,BATI KARADENIZ,BATI KARADENIZ,0,0,0
+NO,NO,NORGE,NORGE,NORGE,NORGE,0,0,0
+TR,TR,TÜRKIYE,TÜRKIYE,"T&#x00DC;RKIYE","T&#x00DC;RKIYE",0,0,0
+ME,ME000,Crna Gora,Црна Гора,Crna Gora,Crna Gora,4,2,1
+CH,CH011,Vaud,Vaud,Vaud,Vaud,3,2,0
+CH,CH022,Freiburg,Freiburg,Freiburg,Freiburg,3,2,0
+CH,CH066,Zug,Zug,Zug,Zug,3,1,0
+IS,IS001,Höfuðborgarsvæði,Höfuðborgarsvæði,"H&#x00F6;fu&#x00F0;borgarsv&#x00E6;&#x00F0;i","H&#x00F6;fu&#x00F0;borgarsv&#x00E6;&#x00F0;i",2,1,1
+MK,MK007,Severoistočen,Североисточен,Severoistocen,Severoistocen,4,1,0
+NO,NO032,Buskerud,Buskerud,Buskerud,Buskerud,3,2,1
+RS,RS212,Kolubarska oblast,Колубарска област,Kolubarska oblast,Kolubarska oblast,4,3,0
+RS,RS224,Jablanička oblast,Јабланичка област,"Jablani&#x010D;ka oblast","Jablani&#x010D;ka oblast",4,2,0
+UK,UKG1,"Herefordshire, Worcestershire and Warwickshire","Herefordshire, Worcestershire and Warwickshire","Herefordshire, Worcestershire and Warwickshire","Herefordshire, Worcestershire and Warwickshire",0,0,0
+UK,UKG,WEST MIDLANDS (ENGLAND),WEST MIDLANDS (ENGLAND),WEST MIDLANDS (ENGLAND),WEST MIDLANDS (ENGLAND),0,0,0
+UK,UKF30,Lincolnshire,Lincolnshire,Lincolnshire,Lincolnshire,4,2,1
+UK,UKF3,Lincolnshire,Lincolnshire,Lincolnshire,Lincolnshire,0,0,0
+UK,UKF25,North Northamptonshire,North Northamptonshire,North Northamptonshire,North Northamptonshire,4,1,3
+UK,UKF24,West Northamptonshire,West Northamptonshire,West Northamptonshire,West Northamptonshire,4,2,3
+UK,UKF22,Leicestershire CC and Rutland,Leicestershire CC and Rutland,Leicestershire CC and Rutland,Leicestershire CC and Rutland,4,1,3
+UK,UKF21,Leicester,Leicester,Leicester,Leicester,4,1,3
+UK,UKF2,"Leicestershire, Rutland and Northamptonshire","Leicestershire, Rutland and Northamptonshire","Leicestershire, Rutland and Northamptonshire","Leicestershire, Rutland and Northamptonshire",0,0,0
+UK,UKF16,South Nottinghamshire,South Nottinghamshire,South Nottinghamshire,South Nottinghamshire,4,1,3
+UK,UKF15,North Nottinghamshire,North Nottinghamshire,North Nottinghamshire,North Nottinghamshire,4,1,2
+UK,UKF14,Nottingham,Nottingham,Nottingham,Nottingham,4,1,3
+UK,UKF13,South and West Derbyshire,South and West Derbyshire,South and West Derbyshire,South and West Derbyshire,4,1,3
+UK,UKF12,East Derbyshire,East Derbyshire,East Derbyshire,East Derbyshire,4,1,3
+UK,UKF11,Derby,Derby,Derby,Derby,4,1,3
+UK,UKF1,Derbyshire and Nottinghamshire,Derbyshire and Nottinghamshire,Derbyshire and Nottinghamshire,Derbyshire and Nottinghamshire,0,0,0
+UK,UKF,EAST MIDLANDS (ENGLAND),EAST MIDLANDS (ENGLAND),EAST MIDLANDS (ENGLAND),EAST MIDLANDS (ENGLAND),0,0,0
+UK,UKE45,Wakefield,Wakefield,Wakefield,Wakefield,4,1,2
+UK,UKE44,Calderdale and Kirklees,Calderdale and Kirklees,Calderdale and Kirklees,Calderdale and Kirklees,4,1,3
+UK,UKE41,Bradford,Bradford,Bradford,Bradford,4,1,3
+UK,UKE4,West Yorkshire,West Yorkshire,West Yorkshire,West Yorkshire,0,0,0
+UK,UKE32,Sheffield,Sheffield,Sheffield,Sheffield,4,1,2
+UK,UKE31,"Barnsley, Doncaster and Rotherham","Barnsley, Doncaster and Rotherham","Barnsley, Doncaster and Rotherham","Barnsley, Doncaster and Rotherham",4,1,2
+UK,UKE21,York,York,York,York,4,2,2
+UK,UKE2,North Yorkshire,North Yorkshire,North Yorkshire,North Yorkshire,0,0,0
+UK,UKE13,North and North East Lincolnshire,North and North East Lincolnshire,North and North East Lincolnshire,North and North East Lincolnshire,4,2,1
+UK,UKE12,East Riding of Yorkshire,East Riding of Yorkshire,East Riding of Yorkshire,East Riding of Yorkshire,4,1,1
+UK,UKE11,"Kingston upon Hull, City of","Kingston upon Hull, City of","Kingston upon Hull, City of","Kingston upon Hull, City of",4,1,1
+UK,UKE1,East Yorkshire and Northern Lincolnshire,East Yorkshire and Northern Lincolnshire,East Yorkshire and Northern Lincolnshire,East Yorkshire and Northern Lincolnshire,0,0,0
+UK,UKE,YORKSHIRE AND THE HUMBER,YORKSHIRE AND THE HUMBER,YORKSHIRE AND THE HUMBER,YORKSHIRE AND THE HUMBER,0,0,0
+UK,UKD74,Wirral,Wirral,Wirral,Wirral,4,1,1
+UK,UKD73,Sefton,Sefton,Sefton,Sefton,4,1,1
+UK,UKD72,Liverpool,Liverpool,Liverpool,Liverpool,4,1,1
+UK,UKD71,East Merseyside,East Merseyside,East Merseyside,East Merseyside,4,1,1
+UK,UKD7,Merseyside,Merseyside,Merseyside,Merseyside,0,0,0
+UK,UKD63,Cheshire West and Chester,Cheshire West and Chester,Cheshire West and Chester,Cheshire West and Chester,4,1,1
+UK,UKD62,Cheshire East,Cheshire East,Cheshire East,Cheshire East,4,1,2
+UK,UKD61,Warrington,Warrington,Warrington,Warrington,4,1,1
+UK,UKD6,Cheshire,Cheshire,Cheshire,Cheshire,0,0,0
+UK,UKD46,East Lancashire,East Lancashire,East Lancashire,East Lancashire,4,1,2
+UK,UKD45,Mid Lancashire,Mid Lancashire,Mid Lancashire,Mid Lancashire,4,1,1
+UK,UKD42,Blackpool,Blackpool,Blackpool,Blackpool,4,1,1
+UK,UKD4,Lancashire,Lancashire,Lancashire,Lancashire,0,0,0
+UK,UKD37,Greater Manchester North East,Greater Manchester North East,Greater Manchester North East,Greater Manchester North East,4,1,2
+UK,UKD36,Greater Manchester North West,Greater Manchester North West,Greater Manchester North West,Greater Manchester North West,4,1,2
+UK,UKD35,Greater Manchester South East,Greater Manchester South East,Greater Manchester South East,Greater Manchester South East,4,1,2
+UK,UKD34,Greater Manchester South West,Greater Manchester South West,Greater Manchester South West,Greater Manchester South West,4,1,2
+UK,UKD33,Manchester,Manchester,Manchester,Manchester,4,1,2
+UK,UKD3,Greater Manchester,Greater Manchester,Greater Manchester,Greater Manchester,0,0,0
+UK,UKD12,East Cumbria,East Cumbria,East Cumbria,East Cumbria,4,2,1
+UK,UKD11,West Cumbria,West Cumbria,West Cumbria,West Cumbria,4,2,1
+UK,UKD1,Cumbria,Cumbria,Cumbria,Cumbria,0,0,0
+UK,UKD,NORTH WEST (ENGLAND),NORTH WEST (ENGLAND),NORTH WEST (ENGLAND),NORTH WEST (ENGLAND),0,0,0
+UK,UKC23,Sunderland,Sunderland,Sunderland,Sunderland,4,1,1
+UK,UKC22,Tyneside,Tyneside,Tyneside,Tyneside,4,1,1
+UK,UKC21,Northumberland,Northumberland,Northumberland,Northumberland,4,2,1
+UK,UKC2,Northumberland and Tyne and Wear,Northumberland and Tyne and Wear,Northumberland and Tyne and Wear,Northumberland and Tyne and Wear,0,0,0
+UK,UKC14,Durham CC,Durham CC,Durham CC,Durham CC,4,1,1
+UK,UKC12,South Teesside,South Teesside,South Teesside,South Teesside,4,1,1
+UK,UKC1,Tees Valley and Durham,Tees Valley and Durham,Tees Valley and Durham,Tees Valley and Durham,0,0,0
+UK,UKC,NORTH EAST (ENGLAND),NORTH EAST (ENGLAND),NORTH EAST (ENGLAND),NORTH EAST (ENGLAND),0,0,0
+UK,UK,UNITED KINGDOM,UNITED KINGDOM,UNITED KINGDOM,UNITED KINGDOM,0,0,0
+SK,SK042,Košický kraj,Košický kraj,"Ko&#x0161;ick&#x00FD; kraj","Ko&#x0161;ick&#x00FD; kraj",2,2,3
+SK,SK041,Prešovský kraj,Prešovský kraj,"Pre&#x0161;ovsk&#x00FD; kraj","Pre&#x0161;ovsk&#x00FD; kraj",3,3,3
+SK,SK04,Východné Slovensko,Východné Slovensko,"V&#x00FD;chodn&#x00E9; Slovensko","V&#x00FD;chodn&#x00E9; Slovensko",0,0,0
+SK,SK032,Banskobystrický kraj,Banskobystrický kraj,"Banskobystrick&#x00FD; kraj","Banskobystrick&#x00FD; kraj",3,3,3
+SK,SK03,Stredné Slovensko,Stredné Slovensko,"Stredn&#x00E9; Slovensko","Stredn&#x00E9; Slovensko",0,0,0
+SK,SK023,Nitriansky kraj,Nitriansky kraj,Nitriansky kraj,Nitriansky kraj,4,2,3
+SK,SK021,Trnavský kraj,Trnavský kraj,"Trnavsk&#x00FD; kraj","Trnavsk&#x00FD; kraj",4,3,3
+SK,SK02,Západné Slovensko,Západné Slovensko,"Z&#x00E1;padn&#x00E9; Slovensko","Z&#x00E1;padn&#x00E9; Slovensko",0,0,0
+SK,SK010,Bratislavský kraj,Bratislavský kraj,"Bratislavsk&#x00FD; kraj","Bratislavsk&#x00FD; kraj",4,1,3
+SK,SK01,Bratislavský kraj,Bratislavský kraj,"Bratislavsk&#x00FD; kraj","Bratislavsk&#x00FD; kraj",0,0,0
+SK,SK,SLOVENSKO,SLOVENSKO,SLOVENSKO,SLOVENSKO,0,0,0
+SI,SI043,Goriška,Goriška,"Gori&#x0161;ka","Gori&#x0161;ka",3,3,2
+SI,SI042,Gorenjska,Gorenjska,Gorenjska,Gorenjska,3,2,3
+SI,SI041,Osrednjeslovenska,Osrednjeslovenska,Osrednjeslovenska,Osrednjeslovenska,2,2,3
+SI,SI04,Zahodna Slovenija,Zahodna Slovenija,Zahodna Slovenija,Zahodna Slovenija,0,0,0
+SI,SI038,Primorsko-notranjska,Primorsko-notranjska,Primorsko-notranjska,Primorsko-notranjska,3,3,2
+SI,SI037,Jugovzhodna Slovenija,Jugovzhodna Slovenija,Jugovzhodna Slovenija,Jugovzhodna Slovenija,2,3,3
+SI,SI036,Posavska,Posavska,Posavska,Posavska,2,3,3
+SI,SI035,Zasavska,Zasavska,Zasavska,Zasavska,3,3,3
+SI,SI034,Savinjska,Savinjska,Savinjska,Savinjska,3,3,3
+SI,SI033,Koroška,Koroška,"Koro&#x0161;ka","Koro&#x0161;ka",3,3,3
+SI,SI032,Podravska,Podravska,Podravska,Podravska,4,3,3
+SI,SI031,Pomurska,Pomurska,Pomurska,Pomurska,4,3,3
+SI,SI03,Vzhodna Slovenija,Vzhodna Slovenija,Vzhodna Slovenija,Vzhodna Slovenija,0,0,0
+SI,SI0,SLOVENIJA,SLOVENIJA,SLOVENIJA,SLOVENIJA,0,0,0
+SI,SI,SLOVENIJA,SLOVENIJA,SLOVENIJA,SLOVENIJA,0,0,0
+SE,SE332,Norrbottens län,Norrbottens län,"Norrbottens l&#x00E4;n","Norrbottens l&#x00E4;n",4,2,1
+SE,SE331,Västerbottens län,Västerbottens län,"V&#x00E4;sterbottens l&#x00E4;n","V&#x00E4;sterbottens l&#x00E4;n",4,2,1
+SE,SE33,Övre Norrland,Övre Norrland,"&#x00D6;vre Norrland","&#x00D6;vre Norrland",0,0,0
+SE,SE322,Jämtlands län,Jämtlands län,"J&#x00E4;mtlands l&#x00E4;n","J&#x00E4;mtlands l&#x00E4;n",4,3,3
+SE,SE321,Västernorrlands län,Västernorrlands län,"V&#x00E4;sternorrlands l&#x00E4;n","V&#x00E4;sternorrlands l&#x00E4;n",4,2,1
+SE,SE32,Mellersta Norrland,Mellersta Norrland,Mellersta Norrland,Mellersta Norrland,0,0,0
+SE,SE313,Gävleborgs län,Gävleborgs län,"G&#x00E4;vleborgs l&#x00E4;n","G&#x00E4;vleborgs l&#x00E4;n",4,2,1
+SE,SE311,Värmlands län,Värmlands län,"V&#x00E4;rmlands l&#x00E4;n","V&#x00E4;rmlands l&#x00E4;n",4,2,3
+SE,SE31,Norra Mellansverige,Norra Mellansverige,Norra Mellansverige,Norra Mellansverige,0,0,0
+SE,SE3,NORRA SVERIGE,NORRA SVERIGE,NORRA SVERIGE,NORRA SVERIGE,0,0,0
+SE,SE232,Västra Götalands län,Västra Götalands län,"V&#x00E4;stra G&#x00F6;talands l&#x00E4;n","V&#x00E4;stra G&#x00F6;talands l&#x00E4;n",4,1,1
+SE,SE231,Hallands län,Hallands län,"Hallands l&#x00E4;n","Hallands l&#x00E4;n",4,2,1
+SE,SE23,Västsverige,Västsverige,"V&#x00E4;stsverige","V&#x00E4;stsverige",0,0,0
+SE,SE224,Skåne län,Skåne län,"Sk&#x00E5;ne l&#x00E4;n","Sk&#x00E5;ne l&#x00E4;n",4,2,1
+SE,SE221,Blekinge län,Blekinge län,"Blekinge l&#x00E4;n","Blekinge l&#x00E4;n",4,2,1
+SE,SE214,Gotlands län,Gotlands län,"Gotlands l&#x00E4;n","Gotlands l&#x00E4;n",4,3,1
+SE,SE211,Jönköpings län,Jönköpings län,"J&#x00F6;nk&#x00F6;pings l&#x00E4;n","J&#x00F6;nk&#x00F6;pings l&#x00E4;n",4,2,3
+SE,SE21,Småland med öarna,Småland med öarna,"Sm&#x00E5;land med &#x00F6;arna","Sm&#x00E5;land med &#x00F6;arna",0,0,0
+SE,SE2,SÖDRA SVERIGE,SÖDRA SVERIGE,"S&#x00D6;DRA SVERIGE","S&#x00D6;DRA SVERIGE",0,0,0
+SE,SE125,Västmanlands län,Västmanlands län,"V&#x00E4;stmanlands l&#x00E4;n","V&#x00E4;stmanlands l&#x00E4;n",4,2,3
+SE,SE124,Örebro län,Örebro län,"&#x00D6;rebro l&#x00E4;n","&#x00D6;rebro l&#x00E4;n",4,2,3
+SE,SE122,Södermanlands län,Södermanlands län,"S&#x00F6;dermanlands l&#x00E4;n","S&#x00F6;dermanlands l&#x00E4;n",4,2,1
+SE,SE121,Uppsala län,Uppsala län,"Uppsala l&#x00E4;n","Uppsala l&#x00E4;n",4,2,1
+SE,SE12,Östra Mellansverige,Östra Mellansverige,"&#x00D6;stra Mellansverige","&#x00D6;stra Mellansverige",0,0,0
+SE,SE110,Stockholms län,Stockholms län,"Stockholms l&#x00E4;n","Stockholms l&#x00E4;n",4,1,1
+SE,SE11,Stockholm,Stockholm,Stockholm,Stockholm,0,0,0
+SE,SE1,ÖSTRA SVERIGE,ÖSTRA SVERIGE,"&#x00D6;STRA SVERIGE","&#x00D6;STRA SVERIGE",0,0,0
+SE,SE,SVERIGE,SVERIGE,SVERIGE,SVERIGE,0,0,0
+RO,RO421,Arad,Arad,Arad,Arad,4,2,3
+RO,RO42,Vest,Vest,Vest,Vest,0,0,0
+RO,RO415,Vâlcea,Vâlcea,"V&#x00E2;lcea","V&#x00E2;lcea",2,3,3
+RO,RO414,Olt,Olt,Olt,Olt,4,3,3
+RO,RO412,Gorj,Gorj,Gorj,Gorj,4,3,3
+RO,RO411,Dolj,Dolj,Dolj,Dolj,4,2,3
+RO,RO41,Sud-Vest Oltenia,Sud-Vest Oltenia,Sud-Vest Oltenia,Sud-Vest Oltenia,0,0,0
+RO,RO4,MACROREGIUNEA PATRU,MACROREGIUNEA PATRU,MACROREGIUNEA PATRU,MACROREGIUNEA PATRU,0,0,0
+RO,RO322,Ilfov,Ilfov,Ilfov,Ilfov,4,1,3
+RO,RO317,Teleorman,Teleorman,Teleorman,Teleorman,4,3,3
+RO,RO314,Giurgiu,Giurgiu,Giurgiu,Giurgiu,4,3,3
+RO,RO31,Sud - Muntenia,Sud - Muntenia,Sud - Muntenia,Sud - Muntenia,0,0,0
+RO,RO3,MACROREGIUNEA TREI,MACROREGIUNEA TREI,MACROREGIUNEA TREI,MACROREGIUNEA TREI,0,0,0
+RO,RO226,Vrancea,Vrancea,Vrancea,Vrancea,2,3,3
+RO,RO225,Tulcea,Tulcea,Tulcea,Tulcea,4,3,1
+RO,RO22,Sud-Est,Sud-Est,Sud-Est,Sud-Est,0,0,0
+RO,RO216,Vaslui,Vaslui,Vaslui,Vaslui,4,3,3
+RO,RO215,Suceava,Suceava,Suceava,Suceava,2,3,3
+RO,RO21,Nord-Est,Nord-Est,Nord-Est,Nord-Est,0,0,0
+RO,RO2,MACROREGIUNEA DOI,MACROREGIUNEA DOI,MACROREGIUNEA DOI,MACROREGIUNEA DOI,0,0,0
+RO,RO126,Sibiu,Sibiu,Sibiu,Sibiu,4,2,3
+RO,RO124,Harghita,Harghita,Harghita,Harghita,3,3,3
+RO,RO123,Covasna,Covasna,Covasna,Covasna,3,3,3
+RO,RO121,Alba,Alba,Alba,Alba,2,3,3
+RO,RO113,Cluj,Cluj,Cluj,Cluj,3,2,3
+RO,RO111,Bihor,Bihor,Bihor,Bihor,4,3,3
+RO,RO11,Nord-Vest,Nord-Vest,Nord-Vest,Nord-Vest,0,0,0
+RO,RO1,MACROREGIUNEA UNU,MACROREGIUNEA UNU,MACROREGIUNEA UNU,MACROREGIUNEA UNU,0,0,0
+RO,RO,ROMÂNIA,ROMÂNIA,"ROM&#x00C2;NIA","ROM&#x00C2;NIA",0,0,0
+PT,PT300,Região Autónoma da Madeira,Região Autónoma da Madeira,"Regi&#x00E3;o Aut&#x00F3;noma da Madeira","Regi&#x00E3;o Aut&#x00F3;noma da Madeira",3,1,1
+PT,PT200,Região Autónoma dos Açores,Região Autónoma dos Açores,"Regi&#x00E3;o Aut&#x00F3;noma dos A&#x00E7;ores","Regi&#x00E3;o Aut&#x00F3;noma dos A&#x00E7;ores",2,2,1
+PT,PT20,Região Autónoma dos Açores,Região Autónoma dos Açores,"Regi&#x00E3;o Aut&#x00F3;noma dos A&#x00E7;ores","Regi&#x00E3;o Aut&#x00F3;noma dos A&#x00E7;ores",0,0,0
+PT,PT187,Alentejo Central,Alentejo Central,Alentejo Central,Alentejo Central,4,3,3
+PT,PT186,Alto Alentejo,Alto Alentejo,Alto Alentejo,Alto Alentejo,4,3,3
+PT,PT185,Lezíria do Tejo,Lezíria do Tejo,"Lez&#x00ED;ria do Tejo","Lez&#x00ED;ria do Tejo",4,3,1
+PT,PT184,Baixo Alentejo,Baixo Alentejo,Baixo Alentejo,Baixo Alentejo,4,3,3
+PT,PT18,Alentejo,Alentejo,Alentejo,Alentejo,0,0,0
+PT,PT170,Área Metropolitana de Lisboa,Área Metropolitana de Lisboa,"&#x00C1;rea Metropolitana de Lisboa","&#x00C1;rea Metropolitana de Lisboa",4,1,1
+PT,PT17,Área Metropolitana de Lisboa,Área Metropolitana de Lisboa,"&#x00C1;rea Metropolitana de Lisboa","&#x00C1;rea Metropolitana de Lisboa",0,0,0
+PT,PT16J,Beiras e Serra da Estrela,Beiras e Serra da Estrela,Beiras e Serra da Estrela,Beiras e Serra da Estrela,3,3,3
+PT,PT16I,Médio Tejo,Médio Tejo,"M&#x00E9;dio Tejo","M&#x00E9;dio Tejo",4,3,3
+DE,DE600,Hamburg,Hamburg,Hamburg,Hamburg,4,1,1
+PT,PT16H,Beira Baixa,Beira Baixa,Beira Baixa,Beira Baixa,4,3,3
+PT,PT16G,Viseu Dão Lafões,Viseu Dão Lafões,"Viseu D&#x00E3;o Laf&#x00F5;es","Viseu D&#x00E3;o Laf&#x00F5;es",3,3,3
+PT,PT16F,Região de Leiria,Região de Leiria,"Regi&#x00E3;o de Leiria","Regi&#x00E3;o de Leiria",4,3,1
+PT,PT16E,Região de Coimbra,Região de Coimbra,"Regi&#x00E3;o de Coimbra","Regi&#x00E3;o de Coimbra",4,3,1
+PT,PT16D,Região de Aveiro,Região de Aveiro,"Regi&#x00E3;o de Aveiro","Regi&#x00E3;o de Aveiro",4,2,1
+PT,PT16B,Oeste,Oeste,Oeste,Oeste,4,3,1
+PT,PT16,Centro (PT),Centro (PT),Centro (PT),Centro (PT),0,0,0
+PT,PT150,Algarve,Algarve,Algarve,Algarve,4,2,1
+PT,PT15,Algarve,Algarve,Algarve,Algarve,0,0,0
+PT,PT11E,Terras de Trás-os-Montes,Terras de Trás-os-Montes,"Terras de Tr&#x00E1;s-os-Montes","Terras de Tr&#x00E1;s-os-Montes",3,3,3
+PT,PT11D,Douro,Douro,Douro,Douro,3,3,3
+PT,PT11C,Tâmega e Sousa,Tâmega e Sousa,"T&#x00E2;mega e Sousa","T&#x00E2;mega e Sousa",3,2,2
+PT,PT119,Ave,Ave,Ave,Ave,2,2,2
+PT,PT112,Cávado,Cávado,"C&#x00E1;vado","C&#x00E1;vado",2,2,1
+PT,PT111,Alto Minho,Alto Minho,Alto Minho,Alto Minho,2,3,1
+PT,PT11,Norte,Norte,Norte,Norte,0,0,0
+PT,PT1,CONTINENTE,CONTINENTE,CONTINENTE,CONTINENTE,0,0,0
+PT,PT,PORTUGAL,PORTUGAL,PORTUGAL,PORTUGAL,0,0,0
+PL,PL638,Starogardzki,Starogardzki,Starogardzki,Starogardzki,4,2,2
+PL,PL637,Chojnicki,Chojnicki,Chojnicki,Chojnicki,4,3,3
+PL,PL63,Pomorskie,Pomorskie,Pomorskie,Pomorskie,0,0,0
+PL,PL61,Kujawsko-pomorskie,Kujawsko-pomorskie,Kujawsko-pomorskie,Kujawsko-pomorskie,0,0,0
+PL,PL524,Opolski,Opolski,Opolski,Opolski,4,2,3
+PL,PL523,Nyski,Nyski,Nyski,Nyski,4,3,3
+PL,PL52,Opolskie,Opolskie,Opolskie,Opolskie,0,0,0
+PL,PL432,Zielonogórski,Zielonogórski,"Zielonog&#x00F3;rski","Zielonog&#x00F3;rski",4,2,3
+PL,PL43,Lubuskie,Lubuskie,Lubuskie,Lubuskie,0,0,0
+PL,PL427,Szczecinecko-pyrzycki,Szczecinecko-pyrzycki,Szczecinecko-pyrzycki,Szczecinecko-pyrzycki,4,3,3
+PL,PL424,Miasto Szczecin,Miasto Szczecin,Miasto Szczecin,Miasto Szczecin,4,2,2
+PL,PL42,Zachodniopomorskie,Zachodniopomorskie,Zachodniopomorskie,Zachodniopomorskie,0,0,0
+PL,PL416,Kaliski,Kaliski,Kaliski,Kaliski,4,3,3
+PL,PL411,Pilski,Pilski,Pilski,Pilski,4,3,3
+PL,PL41,Wielkopolskie,Wielkopolskie,Wielkopolskie,Wielkopolskie,0,0,0
+PL,PL22C,Tyski,Tyski,Tyski,Tyski,4,1,3
+PL,PL22B,Sosnowiecki,Sosnowiecki,Sosnowiecki,Sosnowiecki,4,1,3
+PL,PL22A,Katowicki,Katowicki,Katowicki,Katowicki,4,1,3
+PL,PL229,Gliwicki,Gliwicki,Gliwicki,Gliwicki,4,1,3
+PL,PL228,Bytomski,Bytomski,Bytomski,Bytomski,4,1,3
+PL,PL225,Bielski,Bielski,Bielski,Bielski,3,2,3
+PL,PL219,Nowotarski,Nowotarski,Nowotarski,Nowotarski,3,3,3
+PL,PL217,Tarnowski,Tarnowski,Tarnowski,Tarnowski,4,3,3
+PL,PL214,Krakowski,Krakowski,Krakowski,Krakowski,4,2,3
+PL,PL213,Miasto Kraków,Miasto Kraków,"Miasto Krak&#x00F3;w","Miasto Krak&#x00F3;w",4,1,3
+PL,PL,POLSKA,POLSKA,POLSKA,POLSKA,0,0,0
+NL,NL423,Zuid-Limburg,Zuid-Limburg,Zuid-Limburg,Zuid-Limburg,4,1,3
+NL,NL422,Midden-Limburg,Midden-Limburg,Midden-Limburg,Midden-Limburg,4,2,3
+NL,NL421,Noord-Limburg,Noord-Limburg,Noord-Limburg,Noord-Limburg,4,2,3
+NL,NL42,Limburg (NL),Limburg (NL),Limburg (NL),Limburg (NL),0,0,0
+NL,NL414,Zuidoost-Noord-Brabant,Zuidoost-Noord-Brabant,Zuidoost-Noord-Brabant,Zuidoost-Noord-Brabant,4,1,3
+NL,NL413,Noordoost-Noord-Brabant,Noordoost-Noord-Brabant,Noordoost-Noord-Brabant,Noordoost-Noord-Brabant,4,2,3
+NL,NL412,Midden-Noord-Brabant,Midden-Noord-Brabant,Midden-Noord-Brabant,Midden-Noord-Brabant,4,1,3
+NL,NL41,Noord-Brabant,Noord-Brabant,Noord-Brabant,Noord-Brabant,0,0,0
+NL,NL4,ZUID-NEDERLAND,ZUID-NEDERLAND,ZUID-NEDERLAND,ZUID-NEDERLAND,0,0,0
+NL,NL342,Overig Zeeland,Overig Zeeland,Overig Zeeland,Overig Zeeland,4,2,1
+NL,NL341,Zeeuwsch-Vlaanderen,Zeeuwsch-Vlaanderen,Zeeuwsch-Vlaanderen,Zeeuwsch-Vlaanderen,4,3,1
+NL,NL34,Zeeland,Zeeland,Zeeland,Zeeland,0,0,0
+NL,NL33A,Zuidoost-Zuid-Holland,Zuidoost-Zuid-Holland,Zuidoost-Zuid-Holland,Zuidoost-Zuid-Holland,4,1,2
+NL,NL333,Delft en Westland,Delft en Westland,Delft en Westland,Delft en Westland,4,1,1
+NL,NL33,Zuid-Holland,Zuid-Holland,Zuid-Holland,Zuid-Holland,0,0,0
+NL,NL327,Het Gooi en Vechtstreek,Het Gooi en Vechtstreek,Het Gooi en Vechtstreek,Het Gooi en Vechtstreek,4,1,2
+NL,NL325,Zaanstreek,Zaanstreek,Zaanstreek,Zaanstreek,4,1,2
+NL,NL324,Agglomeratie Haarlem,Agglomeratie Haarlem,Agglomeratie Haarlem,Agglomeratie Haarlem,4,1,1
+NL,NL323,IJmond,IJmond,IJmond,IJmond,4,1,1
+NL,NL321,Kop van Noord-Holland,Kop van Noord-Holland,Kop van Noord-Holland,Kop van Noord-Holland,4,1,1
+NL,NL32,Noord-Holland,Noord-Holland,Noord-Holland,Noord-Holland,0,0,0
+NL,NL310,Utrecht,Utrecht,Utrecht,Utrecht,4,1,3
+NL,NL31,Utrecht,Utrecht,Utrecht,Utrecht,0,0,0
+NL,NL3,WEST-NEDERLAND,WEST-NEDERLAND,WEST-NEDERLAND,WEST-NEDERLAND,0,0,0
+NL,NL23,Flevoland,Flevoland,Flevoland,Flevoland,0,0,0
+NL,NL226,Arnhem/Nijmegen,Arnhem/Nijmegen,Arnhem/Nijmegen,Arnhem/Nijmegen,4,1,3
+NL,NL225,Achterhoek,Achterhoek,Achterhoek,Achterhoek,4,2,3
+NL,NL224,Zuidwest-Gelderland,Zuidwest-Gelderland,Zuidwest-Gelderland,Zuidwest-Gelderland,4,2,3
+NL,NL221,Veluwe,Veluwe,Veluwe,Veluwe,4,1,3
+NL,NL22,Gelderland,Gelderland,Gelderland,Gelderland,0,0,0
+NL,NL213,Twente,Twente,Twente,Twente,4,1,3
+NL,NL212,Zuidwest-Overijssel,Zuidwest-Overijssel,Zuidwest-Overijssel,Zuidwest-Overijssel,4,2,3
+NL,NL211,Noord-Overijssel,Noord-Overijssel,Noord-Overijssel,Noord-Overijssel,4,2,3
+NL,NL21,Overijssel,Overijssel,Overijssel,Overijssel,0,0,0
+NL,NL2,OOST-NEDERLAND,OOST-NEDERLAND,OOST-NEDERLAND,OOST-NEDERLAND,0,0,0
+NL,NL133,Zuidwest-Drenthe,Zuidwest-Drenthe,Zuidwest-Drenthe,Zuidwest-Drenthe,4,2,3
+NL,NL132,Zuidoost-Drenthe,Zuidoost-Drenthe,Zuidoost-Drenthe,Zuidoost-Drenthe,4,2,3
+NL,NL131,Noord-Drenthe,Noord-Drenthe,Noord-Drenthe,Noord-Drenthe,4,2,2
+NL,NL12,Friesland (NL),Friesland (NL),Friesland (NL),Friesland (NL),0,0,0
+NL,NL113,Overig Groningen,Overig Groningen,Overig Groningen,Overig Groningen,4,2,1
+NL,NL111,Oost-Groningen,Oost-Groningen,Oost-Groningen,Oost-Groningen,4,2,1
+NL,NL11,Groningen,Groningen,Groningen,Groningen,0,0,0
+NL,NL1,NOORD-NEDERLAND,NOORD-NEDERLAND,NOORD-NEDERLAND,NOORD-NEDERLAND,0,0,0
+NL,NL,NEDERLAND,NEDERLAND,NEDERLAND,NEDERLAND,0,0,0
+MT,MT001,Malta,Malta,Malta,Malta,4,1,1
+MT,MT00,Malta,Malta,Malta,Malta,0,0,0
+MT,MT0,MALTA,MALTA,MALTA,MALTA,0,0,0
+MT,MT,MALTA,MALTA,MALTA,MALTA,0,0,0
+LV,LV008,Vidzeme,Vidzeme,Vidzeme,Vidzeme,4,3,3
+LV,LV005,Latgale,Latgale,Latgale,Latgale,4,2,3
+LV,LV003,Kurzeme,Kurzeme,Kurzeme,Kurzeme,4,2,1
+LV,LV00,Latvija,Latvija,Latvija,Latvija,0,0,0
+LV,LV0,LATVIJA,LATVIJA,LATVIJA,LATVIJA,0,0,0
+LV,LV,LATVIJA,LATVIJA,LATVIJA,LATVIJA,0,0,0
+LU,LU000,Luxembourg,Luxembourg,Luxembourg,Luxembourg,4,2,3
+LU,LU00,Luxembourg,Luxembourg,Luxembourg,Luxembourg,0,0,0
+LU,LU0,LUXEMBOURG,LUXEMBOURG,LUXEMBOURG,LUXEMBOURG,0,0,0
+LU,LU,LUXEMBOURG,LUXEMBOURG,LUXEMBOURG,LUXEMBOURG,0,0,0
+LT,LT0,LIETUVA,LIETUVA,LIETUVA,LIETUVA,0,0,0
+LT,LT,LIETUVA,LIETUVA,LIETUVA,LIETUVA,0,0,0
+IT,ITI45,Frosinone,Frosinone,Frosinone,Frosinone,2,2,2
+IT,ITI43,Roma,Roma,Roma,Roma,4,1,1
+IT,ITI42,Rieti,Rieti,Rieti,Rieti,3,3,3
+IT,ITI41,Viterbo,Viterbo,Viterbo,Viterbo,1,3,1
+IT,ITI4,Lazio,Lazio,Lazio,Lazio,0,0,0
+IT,ITI34,Ascoli Piceno,Ascoli Piceno,Ascoli Piceno,Ascoli Piceno,2,2,1
+IT,ITI33,Macerata,Macerata,Macerata,Macerata,2,2,1
+IT,ITI32,Ancona,Ancona,Ancona,Ancona,4,2,1
+IT,ITI31,Pesaro e Urbino,Pesaro e Urbino,Pesaro e Urbino,Pesaro e Urbino,2,2,1
+IT,ITI3,Marche,Marche,Marche,Marche,0,0,0
+IT,ITI22,Terni,Terni,Terni,Terni,2,2,3
+IT,ITI21,Perugia,Perugia,Perugia,Perugia,2,2,3
+IT,ITI1A,Grosseto,Grosseto,Grosseto,Grosseto,4,3,1
+IT,ITI19,Siena,Siena,Siena,Siena,2,3,3
+IT,ITI18,Arezzo,Arezzo,Arezzo,Arezzo,2,2,3
+IT,ITI17,Pisa,Pisa,Pisa,Pisa,4,2,1
+IT,ITI16,Livorno,Livorno,Livorno,Livorno,4,2,1
+IT,ITI13,Pistoia,Pistoia,Pistoia,Pistoia,2,1,3
+IT,ITI12,Lucca,Lucca,Lucca,Lucca,2,2,1
+IT,ITI11,Massa-Carrara,Massa-Carrara,Massa-Carrara,Massa-Carrara,2,2,1
+IT,ITI1,Toscana,Toscana,Toscana,Toscana,0,0,0
+IT,ITI,CENTRO (IT),CENTRO (IT),CENTRO (IT),CENTRO (IT),0,0,0
+IT,ITH59,Rimini,Rimini,Rimini,Rimini,4,1,1
+IT,ITH58,Forlì-Cesena,Forlì-Cesena,"Forl&#x00EC;-Cesena","Forl&#x00EC;-Cesena",2,2,1
+IT,ITH56,Ferrara,Ferrara,Ferrara,Ferrara,4,2,1
+IT,ITH55,Bologna,Bologna,Bologna,Bologna,4,2,3
+IT,ITH54,Modena,Modena,Modena,Modena,4,2,3
+IT,ITH52,Parma,Parma,Parma,Parma,2,2,3
+IT,ITH51,Piacenza,Piacenza,Piacenza,Piacenza,2,2,3
+IT,ITH5,Emilia-Romagna,Emilia-Romagna,Emilia-Romagna,Emilia-Romagna,0,0,0
+IT,ITH44,Trieste,Trieste,Trieste,Trieste,2,1,1
+IT,ITH43,Gorizia,Gorizia,Gorizia,Gorizia,4,1,1
+IT,ITH42,Udine,Udine,Udine,Udine,2,2,1
+IT,ITH41,Pordenone,Pordenone,Pordenone,Pordenone,4,2,2
+IT,ITH4,Friuli-Venezia Giulia,Friuli-Venezia Giulia,Friuli-Venezia Giulia,Friuli-Venezia Giulia,0,0,0
+IT,ITH37,Rovigo,Rovigo,Rovigo,Rovigo,4,3,1
+IT,ITH36,Padova,Padova,Padova,Padova,4,2,1
+IT,ITH34,Treviso,Treviso,Treviso,Treviso,4,2,2
+IT,ITH33,Belluno,Belluno,Belluno,Belluno,3,3,3
+IT,ITH32,Vicenza,Vicenza,Vicenza,Vicenza,2,2,3
+IT,ITH31,Verona,Verona,Verona,Verona,4,2,3
+IT,ITH3,Veneto,Veneto,Veneto,Veneto,0,0,0
+IT,ITH20,Trento,Trento,Trento,Trento,3,2,3
+IT,ITH2,Provincia Autonoma di Trento,Provincia Autonoma di Trento,Provincia Autonoma di Trento,Provincia Autonoma di Trento,0,0,0
+IT,ITH10,Bolzano-Bozen,Bolzano-Bozen,Bolzano-Bozen,Bolzano-Bozen,3,3,3
+IT,ITH1,Provincia Autonoma di Bolzano/Bozen,Provincia Autonoma di Bolzano/Bozen,Provincia Autonoma di Bolzano/Bozen,Provincia Autonoma di Bolzano/Bozen,0,0,0
+IT,ITH,NORD-EST,NORD-EST,NORD-EST,NORD-EST,0,0,0
+IT,ITG2C,Carbonia-Iglesias,Carbonia-Iglesias,Carbonia-Iglesias,Carbonia-Iglesias,2,2,1
+IT,ITG2B,Medio Campidano,Medio Campidano,Medio Campidano,Medio Campidano,4,2,1
+IT,ITG2A,Ogliastra,Ogliastra,Ogliastra,Ogliastra,3,3,1
+IT,ITG29,Olbia-Tempio,Olbia-Tempio,Olbia-Tempio,Olbia-Tempio,2,2,1
+IT,ITG28,Oristano,Oristano,Oristano,Oristano,4,3,1
+IT,ITG27,Cagliari,Cagliari,Cagliari,Cagliari,2,2,1
+IT,ITG26,Nuoro,Nuoro,Nuoro,Nuoro,3,3,1
+IT,ITG25,Sassari,Sassari,Sassari,Sassari,2,2,1
+IT,ITG2,Sardegna,Sardegna,Sardegna,Sardegna,0,0,0
+IT,ITG15,Caltanissetta,Caltanissetta,Caltanissetta,Caltanissetta,3,1,1
+IT,ITG13,Messina,Messina,Messina,Messina,3,2,1
+IT,ITG12,Palermo,Palermo,Palermo,Palermo,3,1,1
+IT,ITG11,Trapani,Trapani,Trapani,Trapani,4,2,1
+IT,ITG1,Sicilia,Sicilia,Sicilia,Sicilia,0,0,0
+IT,ITG,ISOLE,ISOLE,ISOLE,ISOLE,0,0,0
+IT,ITF65,Reggio di Calabria,Reggio di Calabria,Reggio di Calabria,Reggio di Calabria,2,2,1
+IT,ITF63,Catanzaro,Catanzaro,Catanzaro,Catanzaro,3,2,1
+IT,ITF62,Crotone,Crotone,Crotone,Crotone,4,2,1
+IT,ITF61,Cosenza,Cosenza,Cosenza,Cosenza,3,2,1
+IT,ITF6,Calabria,Calabria,Calabria,Calabria,0,0,0
+IT,ITF52,Matera,Matera,Matera,Matera,3,2,1
+IT,ITF51,Potenza,Potenza,Potenza,Potenza,3,3,1
+IT,ITF5,Basilicata,Basilicata,Basilicata,Basilicata,0,0,0
+IT,ITF48,Barletta-Andria-Trani,Barletta-Andria-Trani,Barletta-Andria-Trani,Barletta-Andria-Trani,4,1,1
+IT,ITF47,Bari,Bari,Bari,Bari,4,1,1
+IT,ITF46,Foggia,Foggia,Foggia,Foggia,4,3,1
+IT,ITF45,Lecce,Lecce,Lecce,Lecce,4,1,1
+IT,ITF44,Brindisi,Brindisi,Brindisi,Brindisi,4,1,1
+IT,ITF35,Salerno,Salerno,Salerno,Salerno,3,2,1
+IT,ITF33,Napoli,Napoli,Napoli,Napoli,4,1,1
+IT,ITF32,Benevento,Benevento,Benevento,Benevento,3,3,2
+IT,ITF31,Caserta,Caserta,Caserta,Caserta,4,1,1
+IT,ITF3,Campania,Campania,Campania,Campania,0,0,0
+IT,ITF22,Campobasso,Campobasso,Campobasso,Campobasso,3,3,1
+IT,ITF21,Isernia,Isernia,Isernia,Isernia,3,3,3
+IT,ITF2,Molise,Molise,Molise,Molise,0,0,0
+IT,ITF14,Chieti,Chieti,Chieti,Chieti,2,2,1
+IT,ITF13,Pescara,Pescara,Pescara,Pescara,2,2,1
+IT,ITF12,Teramo,Teramo,Teramo,Teramo,2,2,1
+IT,ITF11,L'Aquila,L'Aquila,L'Aquila,L'Aquila,3,3,3
+IT,ITF1,Abruzzo,Abruzzo,Abruzzo,Abruzzo,0,0,0
+IT,ITF,SUD,SUD,SUD,SUD,0,0,0
+IT,ITC4D,Monza e della Brianza,Monza e della Brianza,Monza e della Brianza,Monza e della Brianza,4,1,3
+IT,ITC4C,Milano,Milano,Milano,Milano,4,1,3
+IT,ITC4A,Cremona,Cremona,Cremona,Cremona,4,2,3
+IT,ITC48,Pavia,Pavia,Pavia,Pavia,4,2,3
+IT,ITC47,Brescia,Brescia,Brescia,Brescia,2,2,3
+IT,ITC46,Bergamo,Bergamo,Bergamo,Bergamo,2,1,3
+IT,ITC44,Sondrio,Sondrio,Sondrio,Sondrio,3,2,3
+IT,ITC43,Lecco,Lecco,Lecco,Lecco,3,1,3
+IT,ITC42,Como,Como,Como,Como,2,1,3
+IT,ITC41,Varese,Varese,Varese,Varese,4,1,3
+IT,ITC4,Lombardia,Lombardia,Lombardia,Lombardia,0,0,0
+IT,ITC34,La Spezia,La Spezia,La Spezia,La Spezia,2,1,1
+IT,ITC33,Genova,Genova,Genova,Genova,2,1,1
+IT,ITC32,Savona,Savona,Savona,Savona,3,2,1
+IT,ITC31,Imperia,Imperia,Imperia,Imperia,3,1,1
+IT,ITC2,Valle d'Aosta/Vallée d'Aoste,Valle d'Aosta/Vallée d'Aoste,"Valle d'Aosta/Vall&#x00E9;e d'Aoste","Valle d'Aosta/Vall&#x00E9;e d'Aoste",0,0,0
+IT,ITC18,Alessandria,Alessandria,Alessandria,Alessandria,4,3,3
+IT,ITC16,Cuneo,Cuneo,Cuneo,Cuneo,2,3,3
+IT,ITC15,Novara,Novara,Novara,Novara,4,2,3
+IT,ITC14,Verbano-Cusio-Ossola,Verbano-Cusio-Ossola,Verbano-Cusio-Ossola,Verbano-Cusio-Ossola,3,2,3
+IT,ITC13,Biella,Biella,Biella,Biella,3,2,3
+IT,ITC11,Torino,Torino,Torino,Torino,2,1,3
+IT,ITC1,Piemonte,Piemonte,Piemonte,Piemonte,0,0,0
+IT,ITC,NORD-OVEST,NORD-OVEST,NORD-OVEST,NORD-OVEST,0,0,0
+IT,IT,ITALIA,ITALIA,ITALIA,ITALIA,0,0,0
+IE,IE0,IRELAND,IRELAND,IRELAND,IRELAND,0,0,0
+IE,IE,IRELAND,IRELAND,IRELAND,IRELAND,0,0,0
+HU,HU333,Csongrád,Csongrád,"Csongr&#x00E1;d","Csongr&#x00E1;d",4,2,3
+HU,HU331,Bács-Kiskun,Bács-Kiskun,"B&#x00E1;cs-Kiskun","B&#x00E1;cs-Kiskun",4,2,3
+HU,HU33,Dél-Alföld,Dél-Alföld,"D&#x00E9;l-Alf&#x00F6;ld","D&#x00E9;l-Alf&#x00F6;ld",0,0,0
+HU,HU323,Szabolcs-Szatmár-Bereg,Szabolcs-Szatmár-Bereg,"Szabolcs-Szatm&#x00E1;r-Bereg","Szabolcs-Szatm&#x00E1;r-Bereg",4,3,3
+HU,HU321,Hajdú-Bihar,Hajdú-Bihar,"Hajd&#x00FA;-Bihar","Hajd&#x00FA;-Bihar",4,2,3
+HU,HU313,Nógrád,Nógrád,"N&#x00F3;gr&#x00E1;d","N&#x00F3;gr&#x00E1;d",4,3,3
+HU,HU312,Heves,Heves,Heves,Heves,4,3,3
+HU,HU31,Észak-Magyarország,Észak-Magyarország,"&#x00C9;szak-Magyarorsz&#x00E1;g","&#x00C9;szak-Magyarorsz&#x00E1;g",0,0,0
+HU,HU3,ALFÖLD ÉS ÉSZAK,ALFÖLD ÉS ÉSZAK,"ALF&#x00D6;LD &#x00C9;S &#x00C9;SZAK","ALF&#x00D6;LD &#x00C9;S &#x00C9;SZAK",0,0,0
+HU,HU233,Tolna,Tolna,Tolna,Tolna,4,3,3
+HU,HU232,Somogy,Somogy,Somogy,Somogy,4,3,3
+HU,HU231,Baranya,Baranya,Baranya,Baranya,4,2,3
+HU,HU23,Dél-Dunántúl,Dél-Dunántúl,"D&#x00E9;l-Dun&#x00E1;nt&#x00FA;l","D&#x00E9;l-Dun&#x00E1;nt&#x00FA;l",0,0,0
+HU,HU223,Zala,Zala,Zala,Zala,4,3,3
+HU,HU222,Vas,Vas,Vas,Vas,4,2,3
+HU,HU22,Nyugat-Dunántúl,Nyugat-Dunántúl,"Nyugat-Dun&#x00E1;nt&#x00FA;l","Nyugat-Dun&#x00E1;nt&#x00FA;l",0,0,0
+HU,HU213,Veszprém,Veszprém,"Veszpr&#x00E9;m","Veszpr&#x00E9;m",4,2,3
+HU,HU212,Komárom-Esztergom,Komárom-Esztergom,"Kom&#x00E1;rom-Esztergom","Kom&#x00E1;rom-Esztergom",4,2,3
+HU,HU211,Fejér,Fejér,"Fej&#x00E9;r","Fej&#x00E9;r",4,2,3
+HU,HU21,Közép-Dunántúl,Közép-Dunántúl,"K&#x00F6;z&#x00E9;p-Dun&#x00E1;nt&#x00FA;l","K&#x00F6;z&#x00E9;p-Dun&#x00E1;nt&#x00FA;l",0,0,0
+HU,HU2,DUNÁNTÚL,DUNÁNTÚL,"DUN&#x00C1;NT&#x00DA;L","DUN&#x00C1;NT&#x00DA;L",0,0,0
+HU,HU1,KÖZÉP-MAGYARORSZÁG,KÖZÉP-MAGYARORSZÁG,"K&#x00D6;Z&#x00C9;P-MAGYARORSZ&#x00C1;G","K&#x00D6;Z&#x00C9;P-MAGYARORSZ&#x00C1;G",0,0,0
+HR,HR04C,Vukovarsko-srijemska županija,Vukovarsko-srijemska županija,"Vukovarsko-srijemska &#x017E;upanija","Vukovarsko-srijemska &#x017E;upanija",4,3,3
+HR,HR04A,Brodsko-posavska županija,Brodsko-posavska županija,"Brodsko-posavska &#x017E;upanija","Brodsko-posavska &#x017E;upanija",4,2,3
+HR,HR049,Požeško-slavonska županija,Požeško-slavonska županija,"Po&#x017E;e&#x0161;ko-slavonska &#x017E;upanija","Po&#x017E;e&#x0161;ko-slavonska &#x017E;upanija",4,3,3
+HR,HR044,Varaždinska županija,Varaždinska županija,"Vara&#x017E;dinska &#x017E;upanija","Vara&#x017E;dinska &#x017E;upanija",4,2,3
+HR,HR043,Krapinsko-zagorska županija,Krapinsko-zagorska županija,"Krapinsko-zagorska &#x017E;upanija","Krapinsko-zagorska &#x017E;upanija",4,3,3
+HR,HR041,Grad Zagreb,Grad Zagreb,Grad Zagreb,Grad Zagreb,4,1,3
+HR,HR04,Kontinentalna Hrvatska,Kontinentalna Hrvatska,Kontinentalna Hrvatska,Kontinentalna Hrvatska,0,0,0
+HR,HR035,Splitsko-dalmatinska županija,Splitsko-dalmatinska županija,"Splitsko-dalmatinska &#x017E;upanija","Splitsko-dalmatinska &#x017E;upanija",3,2,1
+HR,HR034,Šibensko-kninska županija,Šibensko-kninska županija,"&#x0160;ibensko-kninska &#x017E;upanija","&#x0160;ibensko-kninska &#x017E;upanija",2,2,1
+HR,HR033,Zadarska županija,Zadarska županija,"Zadarska &#x017E;upanija","Zadarska &#x017E;upanija",4,3,1
+HR,HR031,Primorsko-goranska županija,Primorsko-goranska županija,"Primorsko-goranska &#x017E;upanija","Primorsko-goranska &#x017E;upanija",3,2,1
+HR,HR03,Jadranska Hrvatska,Jadranska Hrvatska,Jadranska Hrvatska,Jadranska Hrvatska,0,0,0
+HR,HR0,HRVATSKA,HRVATSKA,HRVATSKA,HRVATSKA,0,0,0
+HR,HR,HRVATSKA,HRVATSKA,HRVATSKA,HRVATSKA,0,0,0
+FR,FR108,Val-d'Oise,Val-d'Oise,Val-d'Oise,Val-d'Oise,4,1,3
+FR,FR107,Val-de-Marne,Val-de-Marne,Val-de-Marne,Val-de-Marne,4,1,3
+FR,FR104,Essonne,Essonne,Essonne,Essonne,4,1,3
+FR,FR101,Paris,Paris,Paris,Paris,4,1,3
+FR,FR,FRANCE,FRANCE,FRANCE,FRANCE,0,0,0
+FI,FI200,Åland,Åland,"&#x00C5;land","&#x00C5;land",4,3,1
+FI,FI2,ÅLAND,ÅLAND,"&#x00C5;LAND","&#x00C5;LAND",0,0,0
+FI,FI1D7,Lappi,Lappi,Lappi,Lappi,4,3,1
+FI,FI1D5,Keski-Pohjanmaa,Keski-Pohjanmaa,Keski-Pohjanmaa,Keski-Pohjanmaa,4,3,1
+FI,FI1D3,Pohjois-Karjala,Pohjois-Karjala,Pohjois-Karjala,Pohjois-Karjala,4,3,3
+FI,FI1D2,Pohjois-Savo,Pohjois-Savo,Pohjois-Savo,Pohjois-Savo,4,3,3
+FI,FI1D1,Etelä-Savo,Etelä-Savo,"Etel&#x00E4;-Savo","Etel&#x00E4;-Savo",4,3,3
+FI,FI1D,Pohjois- ja Itä-Suomi,Pohjois- ja Itä-Suomi,"Pohjois- ja It&#x00E4;-Suomi","Pohjois- ja It&#x00E4;-Suomi",0,0,0
+FI,FI1C5,Etelä-Karjala,Etelä-Karjala,"Etel&#x00E4;-Karjala","Etel&#x00E4;-Karjala",4,2,2
+FI,FI1C4,Kymenlaakso,Kymenlaakso,Kymenlaakso,Kymenlaakso,4,2,1
+FI,FI1C3,Päijät-Häme,Päijät-Häme,"P&#x00E4;ij&#x00E4;t-H&#x00E4;me","P&#x00E4;ij&#x00E4;t-H&#x00E4;me",4,2,3
+FI,FI1C2,Kanta-Häme,Kanta-Häme,"Kanta-H&#x00E4;me","Kanta-H&#x00E4;me",4,2,3
+FI,FI1C1,Varsinais-Suomi,Varsinais-Suomi,Varsinais-Suomi,Varsinais-Suomi,4,2,1
+FI,FI1C,Etelä-Suomi,Etelä-Suomi,"Etel&#x00E4;-Suomi","Etel&#x00E4;-Suomi",0,0,0
+FI,FI1B1,Helsinki-Uusimaa,Helsinki-Uusimaa,Helsinki-Uusimaa,Helsinki-Uusimaa,4,1,1
+FI,FI1B,Helsinki-Uusimaa,Helsinki-Uusimaa,Helsinki-Uusimaa,Helsinki-Uusimaa,0,0,0
+FI,FI197,Pirkanmaa,Pirkanmaa,Pirkanmaa,Pirkanmaa,4,2,3
+FI,FI196,Satakunta,Satakunta,Satakunta,Satakunta,4,3,1
+FI,FI195,Pohjanmaa,Pohjanmaa,Pohjanmaa,Pohjanmaa,4,3,1
+FI,FI194,Etelä-Pohjanmaa,Etelä-Pohjanmaa,"Etel&#x00E4;-Pohjanmaa","Etel&#x00E4;-Pohjanmaa",4,3,3
+FI,FI193,Keski-Suomi,Keski-Suomi,Keski-Suomi,Keski-Suomi,4,3,3
+FI,FI19,Länsi-Suomi,Länsi-Suomi,"L&#x00E4;nsi-Suomi","L&#x00E4;nsi-Suomi",0,0,0
+FI,FI,SUOMI / FINLAND,SUOMI / FINLAND,SUOMI / FINLAND,SUOMI / FINLAND,0,0,0
+ES,ES709,Tenerife,Tenerife,Tenerife,Tenerife,3,1,1
+ES,ES708,Lanzarote,Lanzarote,Lanzarote,Lanzarote,4,2,1
+ES,ES707,La Palma,La Palma,La Palma,La Palma,3,2,1
+ES,ES706,La Gomera,La Gomera,La Gomera,La Gomera,3,3,1
+ES,ES704,Fuerteventura,Fuerteventura,Fuerteventura,Fuerteventura,4,2,1
+ES,ES70,Canarias,Canarias,Canarias,Canarias,0,0,0
+ES,ES7,CANARIAS,CANARIAS,CANARIAS,CANARIAS,0,0,0
+ES,ES640,Melilla,Melilla,Melilla,Melilla,4,2,1
+ES,ES64,Ciudad Autónoma de Melilla,Ciudad Autónoma de Melilla,"Ciudad Aut&#x00F3;noma de Melilla","Ciudad Aut&#x00F3;noma de Melilla",0,0,0
+ES,ES630,Ceuta,Ceuta,Ceuta,Ceuta,4,1,1
+ES,ES63,Ciudad Autónoma de Ceuta,Ciudad Autónoma de Ceuta,"Ciudad Aut&#x00F3;noma de Ceuta","Ciudad Aut&#x00F3;noma de Ceuta",0,0,0
+ES,ES620,Murcia,Murcia,Murcia,Murcia,2,1,1
+ES,ES618,Sevilla,Sevilla,Sevilla,Sevilla,4,1,3
+ES,ES616,Jaén,Jaén,"Ja&#x00E9;n","Ja&#x00E9;n",3,2,3
+ES,ES615,Huelva,Huelva,Huelva,Huelva,4,2,1
+ES,ES614,Granada,Granada,Granada,Granada,3,2,1
+ES,ES612,Cádiz,Cádiz,"C&#x00E1;diz","C&#x00E1;diz",4,1,1
+ES,ES611,Almería,Almería,"Almer&#x00ED;a","Almer&#x00ED;a",2,2,1
+ES,ES61,Andalucía,Andalucía,"Andaluc&#x00ED;a","Andaluc&#x00ED;a",0,0,0
+ES,ES6,SUR,SUR,SUR,SUR,0,0,0
+ES,ES533,Menorca,Menorca,Menorca,Menorca,4,2,1
+ES,ES532,Mallorca,Mallorca,Mallorca,Mallorca,4,1,1
+ES,ES531,Eivissa y Formentera,Eivissa y Formentera,Eivissa y Formentera,Eivissa y Formentera,4,2,1
+ES,ES53,Illes Balears,Illes Balears,Illes Balears,Illes Balears,0,0,0
+ES,ES522,Castellón / Castelló,Castellón / Castelló,"Castell&#x00F3;n / Castell&#x00F3;","Castell&#x00F3;n / Castell&#x00F3;",2,2,1
+ES,ES521,Alicante / Alacant,Alicante / Alacant,Alicante / Alacant,Alicante / Alacant,2,1,1
+DE,DEB3E,Germersheim,Germersheim,Germersheim,Germersheim,4,1,3
+DE,DEB3C,Bad Dürkheim,Bad Dürkheim,"Bad D&#x00FC;rkheim","Bad D&#x00FC;rkheim",4,2,3
+DE,DEB3B,Alzey-Worms,Alzey-Worms,Alzey-Worms,Alzey-Worms,4,3,3
+DE,DEB3A,"Zweibrücken, Kreisfreie Stadt","Zweibrücken, Kreisfreie Stadt","Zweibr&#x00FC;cken, Kreisfreie Stadt","Zweibr&#x00FC;cken, Kreisfreie Stadt",4,2,3
+DE,DEB39,"Worms, Kreisfreie Stadt","Worms, Kreisfreie Stadt","Worms, Kreisfreie Stadt","Worms, Kreisfreie Stadt",4,1,3
+DE,DEB38,"Speyer, Kreisfreie Stadt","Speyer, Kreisfreie Stadt","Speyer, Kreisfreie Stadt","Speyer, Kreisfreie Stadt",4,1,3
+DE,DEB37,"Pirmasens, Kreisfreie Stadt","Pirmasens, Kreisfreie Stadt","Pirmasens, Kreisfreie Stadt","Pirmasens, Kreisfreie Stadt",4,3,3
+DE,DEB36,"Neustadt an der Weinstraße, Kreisfreie Stadt","Neustadt an der Weinstraße, Kreisfreie Stadt","Neustadt an der Weinstra&#x00DF;e, Kreisfreie Stadt","Neustadt an der Weinstra&#x00DF;e, Kreisfreie Stadt",4,2,3
+DE,DEB35,"Mainz, Kreisfreie Stadt","Mainz, Kreisfreie Stadt","Mainz, Kreisfreie Stadt","Mainz, Kreisfreie Stadt",4,1,3
+CH,CH054,Appenzell Innerrhoden,Appenzell Innerrhoden,Appenzell Innerrhoden,Appenzell Innerrhoden,3,2,0
+MK,MK003,Jugozapaden,Југозападен,Jugozapaden,Jugozapaden,4,2,0
+MK,MK006,Pološki,Полошки,"Polo&#x0161;ki","Polo&#x0161;ki",4,1,0
+NO,NO042,Vest-Agder,Vest-Agder,Vest-Agder,Vest-Agder,2,2,1
+NO,NO060,Trøndelag,Trøndelag,"Tr&#x00F8;ndelag","Tr&#x00F8;ndelag",2,2,1
+RS,RS226,Pirotska oblast,Пиротска област,Pirotska oblast,Pirotska oblast,4,2,0
+RS,RS227,Podunavska oblast,Подунавска област,Podunavska oblast,Podunavska oblast,4,2,0
+TR,TR211,Tekirdag,Tekirdag,Tekirdag,Tekirdag,4,2,1
+TR,TR612,Isparta,Isparta,Isparta,Isparta,3,2,3
+TR,TR632,Kahramanmaras,Kahramanmaras,Kahramanmaras,Kahramanmaras,3,2,3
+TR,TR711,Kirikkale,Kirikkale,Kirikkale,Kirikkale,3,1,3
+TR,TR831,Samsun,Samsun,Samsun,Samsun,2,2,1
+TR,TR832,Tokat,Tokat,Tokat,Tokat,3,2,3
+TR,TR903,Giresun,Giresun,Giresun,Giresun,3,2,1
+TR,TRA22,Kars,Kars,Kars,Kars,3,2,3
+TR,TRC21,Sanliurfa,Sanliurfa,Sanliurfa,Sanliurfa,4,2,3
+TR,TRC32,Batman,Batman,Batman,Batman,2,2,3
+CH,CH04,Zürich,Zürich,"Z&#x00FC;rich","Z&#x00FC;rich",0,0,0
+TR,TR22,"Balikesir, Çanakkale","Balikesir, Çanakkale","Balikesir, &#x00C7;anakkale","Balikesir, &#x00C7;anakkale",0,0,0
+TR,TR82,"Kastamonu, Çankiri, Sinop","Kastamonu, Çankiri, Sinop","Kastamonu, &#x00C7;ankiri, Sinop","Kastamonu, &#x00C7;ankiri, Sinop",0,0,0
+TR,TRA2,"Agri, Kars, Igdir, Ardahan","Agri, Kars, Igdir, Ardahan","Agri, Kars, Igdir, Ardahan","Agri, Kars, Igdir, Ardahan",0,0,0
+TR,TRB1,"Malatya, Elazig, Bingöl, Tunceli","Malatya, Elazig, Bingöl, Tunceli","Malatya, Elazig, Bing&#x00F6;l, Tunceli","Malatya, Elazig, Bing&#x00F6;l, Tunceli",0,0,0
+TR,TR3,EGE,EGE,EGE,EGE,0,0,0
+LI,LI,LIECHTENSTEIN,LIECHTENSTEIN,LIECHTENSTEIN,LIECHTENSTEIN,0,0,0
+ME,ME00,Crna Gora,Црна Гора,Crna Gora,Crna Gora,0,0,0
+CH,CH023,Solothurn,Solothurn,Solothurn,Solothurn,3,1,0
+CH,CH031,Basel-Stadt,Basel-Stadt,Basel-Stadt,Basel-Stadt,4,1,0
+CH,CH051,Glarus,Glarus,Glarus,Glarus,3,2,0
+CH,CH052,Schaffhausen,Schaffhausen,Schaffhausen,Schaffhausen,3,2,0
+RS,RS214,Moravička oblast,Моравичка област,"Moravi&#x010D;ka oblast","Moravi&#x010D;ka oblast",4,2,0
+RS,RS216,Rasinska oblast,Расинска област,Rasinska oblast,Rasinska oblast,4,3,0
+RS,RS217,Raška oblast,Рашка област,"Ra&#x0161;ka oblast","Ra&#x0161;ka oblast",4,2,0
+TR,TR221,Balikesir,Balikesir,Balikesir,Balikesir,2,2,1
+TR,TR321,Aydin,Aydin,Aydin,Aydin,3,2,1
+TR,TR422,Sakarya,Sakarya,Sakarya,Sakarya,2,1,1
+TR,TR613,Burdur,Burdur,Burdur,Burdur,3,2,3
+TR,TR812,Karabük,Karabük,"Karab&#x00FC;k","Karab&#x00FC;k",3,2,3
+TR,TR902,Ordu,Ordu,Ordu,Ordu,3,2,1
+DE,DEA12,"Duisburg, Kreisfreie Stadt","Duisburg, Kreisfreie Stadt","Duisburg, Kreisfreie Stadt","Duisburg, Kreisfreie Stadt",4,1,3
+DE,DEA11,"Düsseldorf, Kreisfreie Stadt","Düsseldorf, Kreisfreie Stadt","D&#x00FC;sseldorf, Kreisfreie Stadt","D&#x00FC;sseldorf, Kreisfreie Stadt",4,1,3
+DE,DEA,NORDRHEIN-WESTFALEN,NORDRHEIN-WESTFALEN,NORDRHEIN-WESTFALEN,NORDRHEIN-WESTFALEN,0,0,0
+DE,DE94H,Wittmund,Wittmund,Wittmund,Wittmund,4,3,1
+DE,DE94G,Wesermarsch,Wesermarsch,Wesermarsch,Wesermarsch,4,2,1
+DE,DE94F,Vechta,Vechta,Vechta,Vechta,4,2,3
+DE,DE94E,"Osnabrück, Landkreis","Osnabrück, Landkreis","Osnabr&#x00FC;ck, Landkreis","Osnabr&#x00FC;ck, Landkreis",4,2,3
+DE,DE94C,Leer,Leer,Leer,Leer,4,2,1
+DE,DE94B,Grafschaft Bentheim,Grafschaft Bentheim,Grafschaft Bentheim,Grafschaft Bentheim,4,2,3
+DE,DE94A,Friesland (DE),Friesland (DE),Friesland (DE),Friesland (DE),4,2,1
+DE,DE947,Aurich,Aurich,Aurich,Aurich,4,2,1
+DE,DE946,Ammerland,Ammerland,Ammerland,Ammerland,4,2,2
+DE,DE945,"Wilhelmshaven, Kreisfreie Stadt","Wilhelmshaven, Kreisfreie Stadt","Wilhelmshaven, Kreisfreie Stadt","Wilhelmshaven, Kreisfreie Stadt",4,2,1
+DE,DE944,"Osnabrück, Kreisfreie Stadt","Osnabrück, Kreisfreie Stadt","Osnabr&#x00FC;ck, Kreisfreie Stadt","Osnabr&#x00FC;ck, Kreisfreie Stadt",4,2,3
+DE,DE60,Hamburg,Hamburg,Hamburg,Hamburg,0,0,0
+DE,DE6,HAMBURG,HAMBURG,HAMBURG,HAMBURG,0,0,0
+DE,DE502,"Bremerhaven, Kreisfreie Stadt","Bremerhaven, Kreisfreie Stadt","Bremerhaven, Kreisfreie Stadt","Bremerhaven, Kreisfreie Stadt",4,2,1
+DE,DE501,"Bremen, Kreisfreie Stadt","Bremen, Kreisfreie Stadt","Bremen, Kreisfreie Stadt","Bremen, Kreisfreie Stadt",4,1,3
+DE,DE50,Bremen,Bremen,Bremen,Bremen,0,0,0
+DE,DE5,BREMEN,BREMEN,BREMEN,BREMEN,0,0,0
+DE,DE40I,Uckermark,Uckermark,Uckermark,Uckermark,4,3,3
+DE,DE40H,Teltow-Fläming,Teltow-Fläming,"Teltow-Fl&#x00E4;ming","Teltow-Fl&#x00E4;ming",4,2,3
+DE,DE40F,Prignitz,Prignitz,Prignitz,Prignitz,4,3,3
+DE,DE40E,Potsdam-Mittelmark,Potsdam-Mittelmark,Potsdam-Mittelmark,Potsdam-Mittelmark,4,2,3
+DE,DE40D,Ostprignitz-Ruppin,Ostprignitz-Ruppin,Ostprignitz-Ruppin,Ostprignitz-Ruppin,4,3,3
+DE,DE40C,Oder-Spree,Oder-Spree,Oder-Spree,Oder-Spree,4,2,3
+DE,DE40B,Oberspreewald-Lausitz,Oberspreewald-Lausitz,Oberspreewald-Lausitz,Oberspreewald-Lausitz,4,2,3
+DE,DE40A,Oberhavel,Oberhavel,Oberhavel,Oberhavel,4,2,3
+DE,DE409,Märkisch-Oderland,Märkisch-Oderland,"M&#x00E4;rkisch-Oderland","M&#x00E4;rkisch-Oderland",4,2,3
+DE,DE407,Elbe-Elster,Elbe-Elster,Elbe-Elster,Elbe-Elster,4,3,3
+DE,DE406,Dahme-Spreewald,Dahme-Spreewald,Dahme-Spreewald,Dahme-Spreewald,4,2,3
+DE,DE405,Barnim,Barnim,Barnim,Barnim,4,2,3
+DE,DE404,"Potsdam, Kreisfreie Stadt","Potsdam, Kreisfreie Stadt","Potsdam, Kreisfreie Stadt","Potsdam, Kreisfreie Stadt",4,2,3
+DE,DE402,"Cottbus, Kreisfreie Stadt","Cottbus, Kreisfreie Stadt","Cottbus, Kreisfreie Stadt","Cottbus, Kreisfreie Stadt",4,2,3
+DE,DE401,"Brandenburg an der Havel, Kreisfreie Stadt","Brandenburg an der Havel, Kreisfreie Stadt","Brandenburg an der Havel, Kreisfreie Stadt","Brandenburg an der Havel, Kreisfreie Stadt",4,2,3
+DE,DE40,Brandenburg,Brandenburg,Brandenburg,Brandenburg,0,0,0
+DE,DE4,BRANDENBURG,BRANDENBURG,BRANDENBURG,BRANDENBURG,0,0,0
+DE,DE300,Berlin,Berlin,Berlin,Berlin,4,1,3
+DE,DE30,Berlin,Berlin,Berlin,Berlin,0,0,0
+DE,DE3,BERLIN,BERLIN,BERLIN,BERLIN,0,0,0
+DE,DE27E,Oberallgäu,Oberallgäu,"Oberallg&#x00E4;u","Oberallg&#x00E4;u",3,2,3
+DE,DE27D,Donau-Ries,Donau-Ries,Donau-Ries,Donau-Ries,4,3,3
+DE,DE27C,Unterallgäu,Unterallgäu,"Unterallg&#x00E4;u","Unterallg&#x00E4;u",4,3,3
+DE,DE27B,Ostallgäu,Ostallgäu,"Ostallg&#x00E4;u","Ostallg&#x00E4;u",4,2,3
+DE,DE27A,Lindau (Bodensee),Lindau (Bodensee),Lindau (Bodensee),Lindau (Bodensee),3,2,3
+DE,DE279,Neu-Ulm,Neu-Ulm,Neu-Ulm,Neu-Ulm,4,2,3
+DE,DE278,Günzburg,Günzburg,"G&#x00FC;nzburg","G&#x00FC;nzburg",4,3,3
+DE,DE277,Dillingen a.d. Donau,Dillingen a.d. Donau,Dillingen a.d. Donau,Dillingen a.d. Donau,4,3,3
+DE,DE276,"Augsburg, Landkreis","Augsburg, Landkreis","Augsburg, Landkreis","Augsburg, Landkreis",4,1,3
+DE,DE275,Aichach-Friedberg,Aichach-Friedberg,Aichach-Friedberg,Aichach-Friedberg,4,2,3
+DE,DE273,"Kempten (Allgäu), Kreisfreie Stadt","Kempten (Allgäu), Kreisfreie Stadt","Kempten (Allg&#x00E4;u), Kreisfreie Stadt","Kempten (Allg&#x00E4;u), Kreisfreie Stadt",2,2,3
+DE,DE272,"Kaufbeuren, Kreisfreie Stadt","Kaufbeuren, Kreisfreie Stadt","Kaufbeuren, Kreisfreie Stadt","Kaufbeuren, Kreisfreie Stadt",4,2,3
+DE,DE271,"Augsburg, Kreisfreie Stadt","Augsburg, Kreisfreie Stadt","Augsburg, Kreisfreie Stadt","Augsburg, Kreisfreie Stadt",4,1,3
+DE,DE26C,"Würzburg, Landkreis","Würzburg, Landkreis","W&#x00FC;rzburg, Landkreis","W&#x00FC;rzburg, Landkreis",4,2,3
+DE,DE26B,"Schweinfurt, Landkreis","Schweinfurt, Landkreis","Schweinfurt, Landkreis","Schweinfurt, Landkreis",4,2,3
+DE,DE26A,Main-Spessart,Main-Spessart,Main-Spessart,Main-Spessart,4,3,3
+DE,DE269,Miltenberg,Miltenberg,Miltenberg,Miltenberg,2,2,3
+DE,DE268,Kitzingen,Kitzingen,Kitzingen,Kitzingen,4,3,3
+DE,DE266,Rhön-Grabfeld,Rhön-Grabfeld,"Rh&#x00F6;n-Grabfeld","Rh&#x00F6;n-Grabfeld",4,3,3
+DE,DE265,Bad Kissingen,Bad Kissingen,Bad Kissingen,Bad Kissingen,4,3,3
+DE,DE264,"Aschaffenburg, Landkreis","Aschaffenburg, Landkreis","Aschaffenburg, Landkreis","Aschaffenburg, Landkreis",4,1,3
+DE,DE263,"Würzburg, Kreisfreie Stadt","Würzburg, Kreisfreie Stadt","W&#x00FC;rzburg, Kreisfreie Stadt","W&#x00FC;rzburg, Kreisfreie Stadt",4,2,3
+DE,DE262,"Schweinfurt, Kreisfreie Stadt","Schweinfurt, Kreisfreie Stadt","Schweinfurt, Kreisfreie Stadt","Schweinfurt, Kreisfreie Stadt",4,2,3
+DE,DE261,"Aschaffenburg, Kreisfreie Stadt","Aschaffenburg, Kreisfreie Stadt","Aschaffenburg, Kreisfreie Stadt","Aschaffenburg, Kreisfreie Stadt",4,1,3
+DE,DE26,Unterfranken,Unterfranken,Unterfranken,Unterfranken,0,0,0
+DE,DE25C,Weißenburg-Gunzenhausen,Weißenburg-Gunzenhausen,"Wei&#x00DF;enburg-Gunzenhausen","Wei&#x00DF;enburg-Gunzenhausen",4,3,3
+DE,DE25B,Roth,Roth,Roth,Roth,4,2,3
+DE,DE25A,Neustadt a. d. Aisch-Bad Windsheim,Neustadt a. d. Aisch-Bad Windsheim,Neustadt a. d. Aisch-Bad Windsheim,Neustadt a. d. Aisch-Bad Windsheim,4,3,3
+DE,DE259,Nürnberger Land,Nürnberger Land,"N&#x00FC;rnberger Land","N&#x00FC;rnberger Land",4,2,3
+DE,DE258,"Fürth, Landkreis","Fürth, Landkreis","F&#x00FC;rth, Landkreis","F&#x00FC;rth, Landkreis",4,1,3
+DE,DE256,"Ansbach, Landkreis","Ansbach, Landkreis","Ansbach, Landkreis","Ansbach, Landkreis",4,3,3
+DE,DE255,"Schwabach, Kreisfreie Stadt","Schwabach, Kreisfreie Stadt","Schwabach, Kreisfreie Stadt","Schwabach, Kreisfreie Stadt",4,1,3
+DE,DE254,"Nürnberg, Kreisfreie Stadt","Nürnberg, Kreisfreie Stadt","N&#x00FC;rnberg, Kreisfreie Stadt","N&#x00FC;rnberg, Kreisfreie Stadt",4,1,3
+DE,DE252,"Erlangen, Kreisfreie Stadt","Erlangen, Kreisfreie Stadt","Erlangen, Kreisfreie Stadt","Erlangen, Kreisfreie Stadt",4,1,3
+DE,DE251,"Ansbach, Kreisfreie Stadt","Ansbach, Kreisfreie Stadt","Ansbach, Kreisfreie Stadt","Ansbach, Kreisfreie Stadt",4,3,3
+DE,DE25,Mittelfranken,Mittelfranken,Mittelfranken,Mittelfranken,0,0,0
+DE,DE24D,Wunsiedel i. Fichtelgebirge,Wunsiedel i. Fichtelgebirge,Wunsiedel i. Fichtelgebirge,Wunsiedel i. Fichtelgebirge,4,3,3
+DE,DE24C,Lichtenfels,Lichtenfels,Lichtenfels,Lichtenfels,4,3,3
+DE,DE24B,Kulmbach,Kulmbach,Kulmbach,Kulmbach,4,3,3
+DE,DE24A,Kronach,Kronach,Kronach,Kronach,3,3,3
+DE,DE249,"Hof, Landkreis","Hof, Landkreis","Hof, Landkreis","Hof, Landkreis",4,2,3
+DE,DE248,Forchheim,Forchheim,Forchheim,Forchheim,4,2,3
+DE,DE247,"Coburg, Landkreis","Coburg, Landkreis","Coburg, Landkreis","Coburg, Landkreis",4,2,3
+DE,DE246,"Bayreuth, Landkreis","Bayreuth, Landkreis","Bayreuth, Landkreis","Bayreuth, Landkreis",4,2,3
+DE,DE245,"Bamberg, Landkreis","Bamberg, Landkreis","Bamberg, Landkreis","Bamberg, Landkreis",4,2,3
+DE,DE244,"Hof, Kreisfreie Stadt","Hof, Kreisfreie Stadt","Hof, Kreisfreie Stadt","Hof, Kreisfreie Stadt",4,2,3
+DE,DE243,"Coburg, Kreisfreie Stadt","Coburg, Kreisfreie Stadt","Coburg, Kreisfreie Stadt","Coburg, Kreisfreie Stadt",4,2,3
+DE,DE242,"Bayreuth, Kreisfreie Stadt","Bayreuth, Kreisfreie Stadt","Bayreuth, Kreisfreie Stadt","Bayreuth, Kreisfreie Stadt",4,2,3
+DE,DE241,"Bamberg, Kreisfreie Stadt","Bamberg, Kreisfreie Stadt","Bamberg, Kreisfreie Stadt","Bamberg, Kreisfreie Stadt",4,2,3
+DE,DE24,Oberfranken,Oberfranken,Oberfranken,Oberfranken,0,0,0
+DE,DE239,Schwandorf,Schwandorf,Schwandorf,Schwandorf,4,3,3
+DE,DE238,"Regensburg, Landkreis","Regensburg, Landkreis","Regensburg, Landkreis","Regensburg, Landkreis",4,2,3
+TR,TR904,Rize,Rize,Rize,Rize,3,2,1
+TR,TRA11,Erzurum,Erzurum,Erzurum,Erzurum,3,2,3
+TR,TRA13,Bayburt,Bayburt,Bayburt,Bayburt,3,3,3
+TR,TRC22,Diyarbakir,Diyarbakir,Diyarbakir,Diyarbakir,4,2,3
+TR,TRC33,Sirnak,Sirnak,Sirnak,Sirnak,3,2,3
+CH,CH06,Zentralschweiz,Zentralschweiz,Zentralschweiz,Zentralschweiz,0,0,0
+CH,CH07,Ticino,Ticino,Ticino,Ticino,0,0,0
+IS,IS00,Ísland,Ísland,"&#x00CD;sland","&#x00CD;sland",0,0,0
+LI,LI00,Liechtenstein,Liechtenstein,Liechtenstein,Liechtenstein,0,0,0
+NO,NO01,Oslo og Akershus,Oslo og Akershus,Oslo og Akershus,Oslo og Akershus,0,0,0
+TR,TR33,"Manisa, Afyonkarahisar, Kütahya, Usak","Manisa, Afyonkarahisar, Kütahya, Usak","Manisa, Afyonkarahisar, K&#x00FC;tahya, Usak","Manisa, Afyonkarahisar, K&#x00FC;tahya, Usak",0,0,0
+TR,TR62,"Adana, Mersin","Adana, Mersin","Adana, Mersin","Adana, Mersin",0,0,0
+TR,TRB2,"Van, Mus, Bitlis, Hakkari","Van, Mus, Bitlis, Hakkari","Van, Mus, Bitlis, Hakkari","Van, Mus, Bitlis, Hakkari",0,0,0
+UK,UKM64,Na h-Eileanan Siar (Western Isles),Na h-Eileanan Siar (Western Isles),Na h-Eileanan Siar (Western Isles),Na h-Eileanan Siar (Western Isles),4,3,1
+UK,UKM76,Falkirk,Falkirk,Falkirk,Falkirk,4,1,1
+UK,UKM61,Caithness & Sutherland and Ross & Cromarty,Caithness & Sutherland and Ross & Cromarty,Caithness & Sutherland and Ross & Cromarty,Caithness & Sutherland and Ross & Cromarty,2,3,1
+UK,UKH35,West Essex,West Essex,West Essex,West Essex,4,2,2
+FR,FRF12,Haut-Rhin,Haut-Rhin,Haut-Rhin,Haut-Rhin,4,2,3
+FR,FRJ23,Haute-Garonne,Haute-Garonne,Haute-Garonne,Haute-Garonne,4,1,3
+ES,ES511,Barcelona,Barcelona,Barcelona,Barcelona,2,1,1
+EL,EL432,Lasithi,Λασίθι,Lasithi,Lasithi,2,3,1
+DE,DEG09,Unstrut-Hainich-Kreis,Unstrut-Hainich-Kreis,Unstrut-Hainich-Kreis,Unstrut-Hainich-Kreis,4,3,3
+UK,UKE42,Leeds,Leeds,Leeds,Leeds,4,1,2
+UK,UKD41,Blackburn with Darwen,Blackburn with Darwen,Blackburn with Darwen,Blackburn with Darwen,4,1,2
+PT,PT181,Alentejo Litoral,Alentejo Litoral,Alentejo Litoral,Alentejo Litoral,4,3,1
+PT,PT11A,Área Metropolitana do Porto,Área Metropolitana do Porto,"&#x00C1;rea Metropolitana do Porto","&#x00C1;rea Metropolitana do Porto",4,1,1
+IT,ITI44,Latina,Latina,Latina,Latina,4,2,1
+IT,ITH57,Ravenna,Ravenna,Ravenna,Ravenna,4,2,1
+IT,ITG18,Ragusa,Ragusa,Ragusa,Ragusa,4,2,1
+IT,ITF34,Avellino,Avellino,Avellino,Avellino,3,2,2
+IT,ITC12,Vercelli,Vercelli,Vercelli,Vercelli,4,2,3
+DE,DEB3D,Donnersbergkreis,Donnersbergkreis,Donnersbergkreis,Donnersbergkreis,4,3,3
+DE,DEA26,Düren,Düren,"D&#x00FC;ren","D&#x00FC;ren",4,2,3
+UK,UKN07,"Armagh City, Banbridge and Craigavon","Armagh City, Banbridge and Craigavon","Armagh City, Banbridge and Craigavon","Armagh City, Banbridge and Craigavon",4,2,2
+NL,NL33C,Groot-Rijnmond,Groot-Rijnmond,Groot-Rijnmond,Groot-Rijnmond,4,1,1
+UK,UKL13,Conwy and Denbighshire,Conwy and Denbighshire,Conwy and Denbighshire,Conwy and Denbighshire,2,2,1
+DE,DE148,Ravensburg,Ravensburg,Ravensburg,Ravensburg,4,2,3
+CZ,CZ080,Moravskoslezský kraj,Moravskoslezský kraj,"Moravskoslezsk&#x00FD; kraj","Moravskoslezsk&#x00FD; kraj",4,2,3
+BE,BE326,Arr. Thuin,Arr. Thuin,Arr. Thuin,Arr. Thuin,4,2,3
+TR,TR421,Kocaeli,Kocaeli,Kocaeli,Kocaeli,4,1,1
+TR,TR521,Konya,Konya,Konya,Konya,4,2,3
+TR,TR621,Adana,Adana,Adana,Adana,2,1,1
+TR,TR834,Amasya,Amasya,Amasya,Amasya,3,2,3
+TR,TR905,Artvin,Artvin,Artvin,Artvin,3,3,1
+TR,TRA12,Erzincan,Erzincan,Erzincan,Erzincan,3,2,3
+TR,TRB11,Malatya,Malatya,Malatya,Malatya,3,2,3
+TR,TRB13,Bingöl,Bingöl,"Bing&#x00F6;l","Bing&#x00F6;l",3,3,3
+TR,TRB22,Mus,Mus,Mus,Mus,3,2,3
+TR,TRC31,Mardin,Mardin,Mardin,Mardin,4,2,3
+TR,TR21,"Tekirdag, Edirne, Kirklareli","Tekirdag, Edirne, Kirklareli","Tekirdag, Edirne, Kirklareli","Tekirdag, Edirne, Kirklareli",0,0,0
+TR,TR31,Izmir,Izmir,Izmir,Izmir,0,0,0
+TR,TR41,"Bursa, Eskisehir, Bilecik","Bursa, Eskisehir, Bilecik","Bursa, Eskisehir, Bilecik","Bursa, Eskisehir, Bilecik",0,0,0
+TR,TR52,"Konya, Karaman","Konya, Karaman","Konya, Karaman","Konya, Karaman",0,0,0
+IS,IS0,ÍSLAND,ÍSLAND,"&#x00CD;SLAND","&#x00CD;SLAND",0,0,0
+NO,NO0,NORGE,NORGE,NORGE,NORGE,0,0,0
+CH,CH032,Basel-Landschaft,Basel-Landschaft,Basel-Landschaft,Basel-Landschaft,3,1,0
+CH,CH040,Zürich,Zürich,"Z&#x00FC;rich","Z&#x00FC;rich",3,1,0
+NO,NO021,Hedmark,Hedmark,Hedmark,Hedmark,2,3,3
+NO,NO034,Telemark,Telemark,Telemark,Telemark,2,2,1
+NO,NO041,Aust-Agder,Aust-Agder,Aust-Agder,Aust-Agder,2,3,1
+NO,NO043,Rogaland,Rogaland,Rogaland,Rogaland,2,2,1
+NO,NO051,Hordaland,Hordaland,Hordaland,Hordaland,3,2,1
+NO,NO071,Nordland,Nordland,Nordland,Nordland,3,3,1
+NO,NO072,Troms,Troms,Troms,Troms,3,3,1
+RS,RS122,Južnobanatska oblast,Јужнобанатска област,"Ju&#x017E;nobanatska oblast","Ju&#x017E;nobanatska oblast",4,2,0
+RS,RS123,Južnobačka oblast,Јужнобачка област,"Ju&#x017E;noba&#x010D;ka oblast","Ju&#x017E;noba&#x010D;ka oblast",4,2,0
+RS,RS125,Severnobačka oblast,Севернобачка област,"Severnoba&#x010D;ka oblast","Severnoba&#x010D;ka oblast",4,2,0
+TR,TR310,Izmir,Izmir,Izmir,Izmir,3,1,1
+TR,TR322,Denizli,Denizli,Denizli,Denizli,3,2,3
+TR,TR412,Eskisehir,Eskisehir,Eskisehir,Eskisehir,4,2,3
+TR,TR413,Bilecik,Bilecik,Bilecik,Bilecik,3,2,3
+TR,TR631,Hatay,Hatay,Hatay,Hatay,3,1,1
+TR,TR712,Aksaray,Aksaray,Aksaray,Aksaray,4,2,3
+TR,TR715,Kirsehir,Kirsehir,Kirsehir,Kirsehir,4,2,3
+TR,TR721,Kayseri,Kayseri,Kayseri,Kayseri,2,1,3
+TR,TR813,Bartin,Bartin,Bartin,Bartin,3,2,1
+TR,TRA21,Agri,Agri,Agri,Agri,3,2,3
+TR,TRB21,Van,Van,Van,Van,3,2,3
+TR,TRC12,Adiyaman,Adiyaman,Adiyaman,Adiyaman,3,2,3
+CH,CH05,Ostschweiz,Ostschweiz,Ostschweiz,Ostschweiz,0,0,0
+NO,NO04,Agder og Rogaland,Agder og Rogaland,Agder og Rogaland,Agder og Rogaland,0,0,0
+RS,RS12,Region Vojvodine,Регион Војводине,Region Vojvodine,Region Vojvodine,0,0,0
+TR,TR61,"Antalya, Isparta, Burdur","Antalya, Isparta, Burdur","Antalya, Isparta, Burdur","Antalya, Isparta, Burdur",0,0,0
+TR,TRC1,"Gaziantep, Adiyaman, Kilis","Gaziantep, Adiyaman, Kilis","Gaziantep, Adiyaman, Kilis","Gaziantep, Adiyaman, Kilis",0,0,0
+TR,TRC2,"Sanliurfa, Diyarbakir","Sanliurfa, Diyarbakir","Sanliurfa, Diyarbakir","Sanliurfa, Diyarbakir",0,0,0
+RS,RS1,Srbija - sever,Србија - север,Srbija - sever,Srbija - sever,0,0,0
+TR,TR1,ISTANBUL,ISTANBUL,ISTANBUL,ISTANBUL,0,0,0
+TR,TR9,DOGU KARADENIZ,DOGU KARADENIZ,DOGU KARADENIZ,DOGU KARADENIZ,0,0,0
+TR,TRB,ORTADOGU ANADOLU,ORTADOGU ANADOLU,ORTADOGU ANADOLU,ORTADOGU ANADOLU,0,0,0
+CH,CH056,Graubünden,Graubünden,"Graub&#x00FC;nden","Graub&#x00FC;nden",3,3,0
+IS,IS002,Landsbyggð,Landsbyggð,"Landsbygg&#x00F0;","Landsbygg&#x00F0;",2,3,1
+LI,LI000,Liechtenstein,Liechtenstein,Liechtenstein,Liechtenstein,3,1,3
+MK,MK001,Vardarski,Вардарски,Vardarski,Vardarski,4,2,0
+NO,NO012,Akershus,Akershus,Akershus,Akershus,4,1,1
+NO,NO052,Sogn og Fjordane,Sogn og Fjordane,Sogn og Fjordane,Sogn og Fjordane,3,3,1
+RS,RS126,Srednjobanatska oblast,Средњобанатска област,Srednjobanatska oblast,Srednjobanatska oblast,4,2,0
+RS,RS223,Zaječarska oblast,Зајечарска област,"Zaje&#x010D;arska oblast","Zaje&#x010D;arska oblast",4,2,0
+RS,RS228,Pčinjska oblast,Пчињска област,"P&#x010D;injska oblast","P&#x010D;injska oblast",4,2,0
+TR,TR100,Istanbul,Istanbul,Istanbul,Istanbul,4,1,1
+TR,TR332,Afyon,Afyon,Afyon,Afyon,3,2,3
+TR,TR334,Usak,Usak,Usak,Usak,4,2,3
+TR,TR522,Karaman,Karaman,Karaman,Karaman,2,2,3
+TR,TR822,Çankiri,Çankiri,"&#x00C7;ankiri","&#x00C7;ankiri",3,3,3
+TR,TRA24,Ardahan,Ardahan,Ardahan,Ardahan,3,2,3
+CH,CH02,Espace Mittelland,Espace Mittelland,Espace Mittelland,Espace Mittelland,0,0,0
+MK,MK00,Severna Makedonija,Severna Makedonija,Severna Makedonija,Severna Makedonija,0,0,0
+RS,RS22,Region Južne i Istočne Srbije,Регион Јужне и Источне Србије,"Region Ju&#x017E;ne i Isto&#x010D;ne Srbije","Region Ju&#x017E;ne i Isto&#x010D;ne Srbije",0,0,0
+TR,TR32,"Aydin, Denizli, Mugla","Aydin, Denizli, Mugla","Aydin, Denizli, Mugla","Aydin, Denizli, Mugla",0,0,0
+TR,TR51,Ankara,Ankara,Ankara,Ankara,0,0,0
+TR,TR63,"Hatay, Kahramanmaras, Osmaniye","Hatay, Kahramanmaras, Osmaniye","Hatay, Kahramanmaras, Osmaniye","Hatay, Kahramanmaras, Osmaniye",0,0,0
+TR,TR71,"Kirikkale, Aksaray, Nigde, Nevsehir, Kirsehir","Kirikkale, Aksaray, Nigde, Nevsehir, Kirsehir","Kirikkale, Aksaray, Nigde, Nevsehir, Kirsehir","Kirikkale, Aksaray, Nigde, Nevsehir, Kirsehir",0,0,0
+TR,TR90,Trabzon,Trabzon,Trabzon,Trabzon,0,0,0
+TR,TR5,BATI ANADOLU,BATI ANADOLU,BATI ANADOLU,BATI ANADOLU,0,0,0
+MK,MK,North Macedonia,North Macedonia,North Macedonia,North Macedonia,0,0,3
+CH,CH024,Neuchâtel,Neuchâtel,"Neuch&#x00E2;tel","Neuch&#x00E2;tel",3,2,0
+CH,CH064,Obwalden,Obwalden,Obwalden,Obwalden,3,2,0
+CH,CH065,Nidwalden,Nidwalden,Nidwalden,Nidwalden,3,2,0
+MK,MK002,Istočen,Источен,Istocen,Istocen,4,1,0
+MK,MK004,Jugoistočen,Југоисточен,Jugoistocen,Jugoistocen,4,2,0
+NO,NO011,Oslo,Oslo,Oslo,Oslo,2,1,1
+NO,NO031,Østfold,Østfold,"&#x00D8;stfold","&#x00D8;stfold",4,2,1
+NO,NO053,Møre og Romsdal,Møre og Romsdal,"M&#x00F8;re og Romsdal","M&#x00F8;re og Romsdal",3,3,1
+RS,RS127,Sremska oblast,Сремска област,Sremska oblast,Sremska oblast,4,2,0
+RS,RS211,Zlatiborska oblast,Златиборска област,Zlatiborska oblast,Zlatiborska oblast,4,2,0
+RS,RS229,Toplička oblast,Топличка област,"Topli&#x010D;ka oblast","Topli&#x010D;ka oblast",4,2,0
+TR,TR213,Kirklareli,Kirklareli,Kirklareli,Kirklareli,4,2,1
+TR,TR333,Kütahya,Kütahya,"K&#x00FC;tahya","K&#x00FC;tahya",3,2,3
+TR,TR713,Nigde,Nigde,Nigde,Nigde,3,2,3
+TR,TR714,Nevsehir,Nevsehir,Nevsehir,Nevsehir,1,2,3
+TR,TR723,Yozgat,Yozgat,Yozgat,Yozgat,4,2,3
+TR,TR833,Çorum,Çorum,"&#x00C7;orum","&#x00C7;orum",2,2,3
+TR,TR901,Trabzon,Trabzon,Trabzon,Trabzon,3,1,1
+CH,CH03,Nordwestschweiz,Nordwestschweiz,Nordwestschweiz,Nordwestschweiz,0,0,0
+NO,NO05,Vestlandet,Vestlandet,Vestlandet,Vestlandet,0,0,0
+NO,NO07,Nord-Norge,Nord-Norge,Nord-Norge,Nord-Norge,0,0,0
+LI,LI0,LIECHTENSTEIN,LIECHTENSTEIN,LIECHTENSTEIN,LIECHTENSTEIN,0,0,0
+TR,TR2,BATI MARMARA,BATI MARMARA,BATI MARMARA,BATI MARMARA,0,0,0
+TR,TR7,ORTA ANADOLU,ORTA ANADOLU,ORTA ANADOLU,ORTA ANADOLU,0,0,0
+IS,IS,ÍSLAND,ÍSLAND,"&#x00CD;SLAND","&#x00CD;SLAND",0,0,0
+ME,ME,CRNA GORA,ЦРНА ГОРА,CRNA GORA,CRNA GORA,0,0,0
+ME,ME0,CRNA GORA,ЦРНА ГОРА,CRNA GORA,CRNA GORA,0,0,0
+CH,CH012,Valais,Valais,Valais,Valais,3,2,0
+CH,CH025,Jura,Jura,Jura,Jura,3,3,0
+CH,CH055,St. Gallen,St. Gallen,St. Gallen,St. Gallen,3,2,0
+MK,MK005,Пелагониски,Пелагониски,Pelagoniski,Pelagoniski,4,2,0
+MK,MK008,Skopski,Скопски,Skopski,Skopski,4,1,0
+NO,NO073,Finnmark,Finnmark,Finnmark,Finnmark,4,3,1
+RS,RS222,Braničevska oblast,Браничевска област,"Brani&#x010D;evska oblast","Brani&#x010D;evska oblast",4,3,0
+TR,TR212,Edirne,Edirne,Edirne,Edirne,4,2,1
+TR,TR222,Çanakkale,Çanakkale,"&#x00C7;anakkale","&#x00C7;anakkale",2,2,1
+TR,TR411,Bursa,Bursa,Bursa,Bursa,3,1,1
+TR,TR423,Düzce,Düzce,"D&#x00FC;zce","D&#x00FC;zce",2,1,1
+TR,TR811,Zonguldak,Zonguldak,Zonguldak,Zonguldak,3,1,1
+TR,TRA23,Igdir,Igdir,Igdir,Igdir,2,2,3
+TR,TRB24,Hakkari,Hakkari,Hakkari,Hakkari,3,2,3
+TR,TRC13,Kilis,Kilis,Kilis,Kilis,3,2,3
+NO,NO03,Sør-Østlandet,Sør-Østlandet,"S&#x00F8;r-&#x00D8;stlandet","S&#x00F8;r-&#x00D8;stlandet",0,0,0
+NO,NO06,Trøndelag,Trøndelag,"Tr&#x00F8;ndelag","Tr&#x00F8;ndelag",0,0,0
+RS,RS21,Region Šumadije i Zapadne Srbije,Регион Шумадије и Западне Србије,"Region &#x0160;umadije i Zapadne Srbije","Region &#x0160;umadije i Zapadne Srbije",0,0,0
+TR,TR10,Istanbul,Istanbul,Istanbul,Istanbul,0,0,0
+TR,TR72,"Kayseri, Sivas, Yozgat","Kayseri, Sivas, Yozgat","Kayseri, Sivas, Yozgat","Kayseri, Sivas, Yozgat",0,0,0
+RS,RS2,Srbija - jug,Србија - југ,Srbija - jug,Srbija - jug,0,0,0
+TR,TR4,DOGU MARMARA,DOGU MARMARA,DOGU MARMARA,DOGU MARMARA,0,0,0
+TR,TR6,AKDENIZ,AKDENIZ,AKDENIZ,AKDENIZ,0,0,0
+CH,CH021,Bern,Bern,Bern,Bern,3,2,0
+CH,CH033,Aargau,Aargau,Aargau,Aargau,3,1,0
+CH,CH053,Appenzell Ausserrhoden,Appenzell Ausserrhoden,Appenzell Ausserrhoden,Appenzell Ausserrhoden,3,2,0
+CH,CH057,Thurgau,Thurgau,Thurgau,Thurgau,4,2,0
+CH,CH061,Luzern,Luzern,Luzern,Luzern,3,2,0
+RS,RS213,Mačvanska oblast,Мачванска област,"Ma&#x010D;vanska oblast","Ma&#x010D;vanska oblast",4,3,0
+RS,RS215,Pomoravska oblast,Поморавска област,Pomoravska oblast,Pomoravska oblast,4,3,0
+RS,RS221,Borska oblast,Борска област,Borska oblast,Borska oblast,4,2,0
+RS,RS225,Nišavska oblast,Нишавска област,"Ni&#x0161;avska oblast","Ni&#x0161;avska oblast",4,2,0
+TR,TR425,Yalova,Yalova,Yalova,Yalova,2,1,1
+TR,TR633,Osmaniye,Osmaniye,Osmaniye,Osmaniye,3,1,2
+TR,TR906,Gümüshane,Gümüshane,"G&#x00FC;m&#x00FC;shane","G&#x00FC;m&#x00FC;shane",3,3,3
+TR,TRB23,Bitlis,Bitlis,Bitlis,Bitlis,3,2,3
+TR,TRC11,Gaziantep,Gaziantep,Gaziantep,Gaziantep,2,1,3
+NO,NO02,Hedmark og Oppland,Hedmark og Oppland,Hedmark og Oppland,Hedmark og Oppland,0,0,0
+TR,TR42,"Kocaeli, Sakarya, Düzce, Bolu, Yalova","Kocaeli, Sakarya, Düzce, Bolu, Yalova","Kocaeli, Sakarya, D&#x00FC;zce, Bolu, Yalova","Kocaeli, Sakarya, D&#x00FC;zce, Bolu, Yalova",0,0,0
+TR,TR81,"Zonguldak, Karabük, Bartin","Zonguldak, Karabük, Bartin","Zonguldak, Karab&#x00FC;k, Bartin","Zonguldak, Karab&#x00FC;k, Bartin",0,0,0
+TR,TRA1,"Erzurum, Erzincan, Bayburt","Erzurum, Erzincan, Bayburt","Erzurum, Erzincan, Bayburt","Erzurum, Erzincan, Bayburt",0,0,0
+CH,CH0,SCHWEIZ/SUISSE/SVIZZERA,SCHWEIZ/SUISSE/SVIZZERA,SCHWEIZ/SUISSE/SVIZZERA,SCHWEIZ/SUISSE/SVIZZERA,0,0,0
+TR,TRA,KUZEYDOGU ANADOLU,KUZEYDOGU ANADOLU,KUZEYDOGU ANADOLU,KUZEYDOGU ANADOLU,0,0,0
+CH,CH,SCHWEIZ/SUISSE/SVIZZERA,SCHWEIZ/SUISSE/SVIZZERA,SCHWEIZ/SUISSE/SVIZZERA,SCHWEIZ/SUISSE/SVIZZERA,0,0,3
+DE,DE237,Neustadt a. d. Waldnaab,Neustadt a. d. Waldnaab,Neustadt a. d. Waldnaab,Neustadt a. d. Waldnaab,4,3,3
+DE,DE236,Neumarkt i. d. OPf.,Neumarkt i. d. OPf.,Neumarkt i. d. OPf.,Neumarkt i. d. OPf.,4,3,3
+DE,DE235,Cham,Cham,Cham,Cham,4,3,3
+DE,DE234,Amberg-Sulzbach,Amberg-Sulzbach,Amberg-Sulzbach,Amberg-Sulzbach,4,2,3
+DE,DE233,"Weiden i. d. Opf, Kreisfreie Stadt","Weiden i. d. Opf, Kreisfreie Stadt","Weiden i. d. Opf, Kreisfreie Stadt","Weiden i. d. Opf, Kreisfreie Stadt",4,3,3
+DE,DE232,"Regensburg, Kreisfreie Stadt","Regensburg, Kreisfreie Stadt","Regensburg, Kreisfreie Stadt","Regensburg, Kreisfreie Stadt",4,2,3
+DE,DE231,"Amberg, Kreisfreie Stadt","Amberg, Kreisfreie Stadt","Amberg, Kreisfreie Stadt","Amberg, Kreisfreie Stadt",4,2,3
+DE,DE23,Oberpfalz,Oberpfalz,Oberpfalz,Oberpfalz,0,0,0
+DE,DE22C,Dingolfing-Landau,Dingolfing-Landau,Dingolfing-Landau,Dingolfing-Landau,4,3,3
+DE,DE22B,Straubing-Bogen,Straubing-Bogen,Straubing-Bogen,Straubing-Bogen,4,3,3
+DE,DE22A,Rottal-Inn,Rottal-Inn,Rottal-Inn,Rottal-Inn,4,3,3
+DE,DE229,Regen,Regen,Regen,Regen,3,3,3
+DE,DE227,"Landshut, Landkreis","Landshut, Landkreis","Landshut, Landkreis","Landshut, Landkreis",4,3,3
+DE,DE226,Kelheim,Kelheim,Kelheim,Kelheim,4,3,3
+DE,DE225,Freyung-Grafenau,Freyung-Grafenau,Freyung-Grafenau,Freyung-Grafenau,3,3,3
+DE,DE224,Deggendorf,Deggendorf,Deggendorf,Deggendorf,4,3,3
+DE,DE223,"Straubing, Kreisfreie Stadt","Straubing, Kreisfreie Stadt","Straubing, Kreisfreie Stadt","Straubing, Kreisfreie Stadt",4,3,3
+PL,PL622,Olsztyński,Olsztyński,"Olszty&#x0144;ski","Olszty&#x0144;ski",4,2,3
+PL,PL923,Płocki,Płocki,"P&#x0142;ocki","P&#x0142;ocki",4,3,3
+UK,UKJ13,Buckinghamshire CC,Buckinghamshire CC,Buckinghamshire CC,Buckinghamshire CC,4,2,2
+UK,UKG36,Dudley,Dudley,Dudley,Dudley,4,1,3
+FR,FRD12,Manche,Manche,Manche,Manche,4,3,1
+FR,FRF23,Marne,Marne,Marne,Marne,4,2,3
+DE,DE222,"Passau, Kreisfreie Stadt","Passau, Kreisfreie Stadt","Passau, Kreisfreie Stadt","Passau, Kreisfreie Stadt",4,3,3
+DE,DE221,"Landshut, Kreisfreie Stadt","Landshut, Kreisfreie Stadt","Landshut, Kreisfreie Stadt","Landshut, Kreisfreie Stadt",4,3,3
+DE,DE22,Niederbayern,Niederbayern,Niederbayern,Niederbayern,0,0,0
+DE,DE21N,Weilheim-Schongau,Weilheim-Schongau,Weilheim-Schongau,Weilheim-Schongau,4,2,3
+DE,DE21M,Traunstein,Traunstein,Traunstein,Traunstein,4,3,3
+DE,DE21L,Starnberg,Starnberg,Starnberg,Starnberg,4,2,3
+DE,DE21K,"Rosenheim, Landkreis","Rosenheim, Landkreis","Rosenheim, Landkreis","Rosenheim, Landkreis",4,2,3
+DE,DE21J,Pfaffenhofen a. d. Ilm,Pfaffenhofen a. d. Ilm,Pfaffenhofen a. d. Ilm,Pfaffenhofen a. d. Ilm,4,2,3
+DE,DE21I,Neuburg-Schrobenhausen,Neuburg-Schrobenhausen,Neuburg-Schrobenhausen,Neuburg-Schrobenhausen,4,3,3
+DE,DE21H,"München, Landkreis","München, Landkreis","M&#x00FC;nchen, Landkreis","M&#x00FC;nchen, Landkreis",4,1,3
+DE,DE21G,Mühldorf a. Inn,Mühldorf a. Inn,"M&#x00FC;hldorf a. Inn","M&#x00FC;hldorf a. Inn",4,3,3
+DE,DE21F,Miesbach,Miesbach,Miesbach,Miesbach,3,2,3
+DE,DE21D,Garmisch-Partenkirchen,Garmisch-Partenkirchen,Garmisch-Partenkirchen,Garmisch-Partenkirchen,3,2,3
+DE,DE21A,Erding,Erding,Erding,Erding,4,3,3
+DE,DE219,Eichstätt,Eichstätt,"Eichst&#x00E4;tt","Eichst&#x00E4;tt",4,2,3
+DE,DE218,Ebersberg,Ebersberg,Ebersberg,Ebersberg,4,2,3
+DE,DE217,Dachau,Dachau,Dachau,Dachau,4,2,3
+DE,DE216,Bad Tölz-Wolfratshausen,Bad Tölz-Wolfratshausen,"Bad T&#x00F6;lz-Wolfratshausen","Bad T&#x00F6;lz-Wolfratshausen",2,2,3
+DE,DE215,Berchtesgadener Land,Berchtesgadener Land,Berchtesgadener Land,Berchtesgadener Land,3,2,3
+DE,DE214,Altötting,Altötting,"Alt&#x00F6;tting","Alt&#x00F6;tting",4,2,3
+DE,DE213,"Rosenheim, Kreisfreie Stadt","Rosenheim, Kreisfreie Stadt","Rosenheim, Kreisfreie Stadt","Rosenheim, Kreisfreie Stadt",4,2,3
+DE,DE212,"München, Kreisfreie Stadt","München, Kreisfreie Stadt","M&#x00FC;nchen, Kreisfreie Stadt","M&#x00FC;nchen, Kreisfreie Stadt",4,1,3
+DE,DE211,"Ingolstadt, Kreisfreie Stadt","Ingolstadt, Kreisfreie Stadt","Ingolstadt, Kreisfreie Stadt","Ingolstadt, Kreisfreie Stadt",4,2,3
+DE,DE21,Oberbayern,Oberbayern,Oberbayern,Oberbayern,0,0,0
+DE,DE2,BAYERN,BAYERN,BAYERN,BAYERN,0,0,0
+DE,DE149,Sigmaringen,Sigmaringen,Sigmaringen,Sigmaringen,4,3,3
+DE,DE147,Bodenseekreis,Bodenseekreis,Bodenseekreis,Bodenseekreis,4,2,3
+DE,DE146,Biberach,Biberach,Biberach,Biberach,4,3,3
+DE,DE145,Alb-Donau-Kreis,Alb-Donau-Kreis,Alb-Donau-Kreis,Alb-Donau-Kreis,4,2,3
+DE,DE144,"Ulm, Stadtkreis","Ulm, Stadtkreis","Ulm, Stadtkreis","Ulm, Stadtkreis",4,2,3
+DE,DE143,Zollernalbkreis,Zollernalbkreis,Zollernalbkreis,Zollernalbkreis,3,2,3
+DE,DE142,"Tübingen, Landkreis","Tübingen, Landkreis","T&#x00FC;bingen, Landkreis","T&#x00FC;bingen, Landkreis",4,2,3
+DE,DE141,Reutlingen,Reutlingen,Reutlingen,Reutlingen,1,2,3
+DE,DE14,Tübingen,Tübingen,"T&#x00FC;bingen","T&#x00FC;bingen",0,0,0
+DE,DE13A,Waldshut,Waldshut,Waldshut,Waldshut,3,2,3
+DE,DE138,Konstanz,Konstanz,Konstanz,Konstanz,4,2,3
+DE,DE137,Tuttlingen,Tuttlingen,Tuttlingen,Tuttlingen,3,2,3
+DE,DE135,Rottweil,Rottweil,Rottweil,Rottweil,4,3,3
+DE,DE134,Ortenaukreis,Ortenaukreis,Ortenaukreis,Ortenaukreis,2,2,3
+DE,DE133,Emmendingen,Emmendingen,Emmendingen,Emmendingen,2,2,3
+DE,DE132,Breisgau-Hochschwarzwald,Breisgau-Hochschwarzwald,Breisgau-Hochschwarzwald,Breisgau-Hochschwarzwald,2,2,3
+DE,DE131,"Freiburg im Breisgau, Stadtkreis","Freiburg im Breisgau, Stadtkreis","Freiburg im Breisgau, Stadtkreis","Freiburg im Breisgau, Stadtkreis",4,2,3
+DE,DE13,Freiburg,Freiburg,Freiburg,Freiburg,0,0,0
+DE,DE12C,Freudenstadt,Freudenstadt,Freudenstadt,Freudenstadt,3,3,3
+DE,DE12B,Enzkreis,Enzkreis,Enzkreis,Enzkreis,4,2,3
+DE,DE12A,Calw,Calw,Calw,Calw,2,3,3
+DE,DE129,"Pforzheim, Stadtkreis","Pforzheim, Stadtkreis","Pforzheim, Stadtkreis","Pforzheim, Stadtkreis",2,2,3
+DE,DE128,Rhein-Neckar-Kreis,Rhein-Neckar-Kreis,Rhein-Neckar-Kreis,Rhein-Neckar-Kreis,4,1,3
+DE,DE127,Neckar-Odenwald-Kreis,Neckar-Odenwald-Kreis,Neckar-Odenwald-Kreis,Neckar-Odenwald-Kreis,4,3,3
+DE,DE126,"Mannheim, Stadtkreis","Mannheim, Stadtkreis","Mannheim, Stadtkreis","Mannheim, Stadtkreis",4,1,3
+DE,DE124,Rastatt,Rastatt,Rastatt,Rastatt,4,1,3
+DE,DE123,"Karlsruhe, Landkreis","Karlsruhe, Landkreis","Karlsruhe, Landkreis","Karlsruhe, Landkreis",4,1,3
+DE,DE122,"Karlsruhe, Stadtkreis","Karlsruhe, Stadtkreis","Karlsruhe, Stadtkreis","Karlsruhe, Stadtkreis",4,1,3
+DE,DE121,"Baden-Baden, Stadtkreis","Baden-Baden, Stadtkreis","Baden-Baden, Stadtkreis","Baden-Baden, Stadtkreis",3,1,3
+DE,DE12,Karlsruhe,Karlsruhe,Karlsruhe,Karlsruhe,0,0,0
+DE,DE11D,Ostalbkreis,Ostalbkreis,Ostalbkreis,Ostalbkreis,4,2,3
+DE,DE11C,Heidenheim,Heidenheim,Heidenheim,Heidenheim,4,2,3
+DE,DE11B,Main-Tauber-Kreis,Main-Tauber-Kreis,Main-Tauber-Kreis,Main-Tauber-Kreis,4,3,3
+DE,DE11A,Schwäbisch Hall,Schwäbisch Hall,"Schw&#x00E4;bisch Hall","Schw&#x00E4;bisch Hall",4,3,3
+DE,DE119,Hohenlohekreis,Hohenlohekreis,Hohenlohekreis,Hohenlohekreis,4,3,3
+DE,DE117,"Heilbronn, Stadtkreis","Heilbronn, Stadtkreis","Heilbronn, Stadtkreis","Heilbronn, Stadtkreis",4,2,3
+DE,DE116,Rems-Murr-Kreis,Rems-Murr-Kreis,Rems-Murr-Kreis,Rems-Murr-Kreis,4,1,3
+DE,DE115,Ludwigsburg,Ludwigsburg,Ludwigsburg,Ludwigsburg,4,1,3
+DE,DE114,Göppingen,Göppingen,"G&#x00F6;ppingen","G&#x00F6;ppingen",3,1,3
+DE,DE113,Esslingen,Esslingen,Esslingen,Esslingen,4,1,3
+DE,DE112,Böblingen,Böblingen,"B&#x00F6;blingen","B&#x00F6;blingen",4,1,3
+DE,DE111,"Stuttgart, Stadtkreis","Stuttgart, Stadtkreis","Stuttgart, Stadtkreis","Stuttgart, Stadtkreis",4,1,3
+DE,DE11,Stuttgart,Stuttgart,Stuttgart,Stuttgart,0,0,0
+DE,DE1,BADEN-WÜRTTEMBERG,BADEN-WÜRTTEMBERG,"BADEN-W&#x00DC;RTTEMBERG","BADEN-W&#x00DC;RTTEMBERG",0,0,0
+DE,DE,DEUTSCHLAND,DEUTSCHLAND,DEUTSCHLAND,DEUTSCHLAND,0,0,0
+CZ,CZ08,Moravskoslezsko,Moravskoslezsko,Moravskoslezsko,Moravskoslezsko,0,0,0
+CZ,CZ072,Zlínský kraj,Zlínský kraj,"Zl&#x00ED;nsk&#x00FD; kraj","Zl&#x00ED;nsk&#x00FD; kraj",2,2,3
+CZ,CZ071,Olomoucký kraj,Olomoucký kraj,"Olomouck&#x00FD; kraj","Olomouck&#x00FD; kraj",2,2,3
+CZ,CZ06,Jihovýchod,Jihovýchod,"Jihov&#x00FD;chod","Jihov&#x00FD;chod",0,0,0
+CZ,CZ053,Pardubický kraj,Pardubický kraj,"Pardubick&#x00FD; kraj","Pardubick&#x00FD; kraj",4,3,3
+CZ,CZ051,Liberecký kraj,Liberecký kraj,"Libereck&#x00FD; kraj","Libereck&#x00FD; kraj",3,2,3
+CZ,CZ05,Severovýchod,Severovýchod,"Severov&#x00FD;chod","Severov&#x00FD;chod",0,0,0
+CZ,CZ042,Ústecký kraj,Ústecký kraj,"&#x00DA;steck&#x00FD; kraj","&#x00DA;steck&#x00FD; kraj",4,2,3
+CZ,CZ041,Karlovarský kraj,Karlovarský kraj,"Karlovarsk&#x00FD; kraj","Karlovarsk&#x00FD; kraj",3,2,3
+CZ,CZ04,Severozápad,Severozápad,"Severoz&#x00E1;pad","Severoz&#x00E1;pad",0,0,0
+CZ,CZ03,Jihozápad,Jihozápad,"Jihoz&#x00E1;pad","Jihoz&#x00E1;pad",0,0,0
+CZ,CZ01,Praha,Praha,Praha,Praha,0,0,0
+BG,BG425,Kardzhali,Кърджали,Kardzhali,Kardzhali,3,3,3
+BG,BG424,Smolyan,Смолян,Smolyan,Smolyan,3,3,3
+BG,BG423,Pazardzhik,Пазарджик,Pazardzhik,Pazardzhik,3,2,3
+BG,BG422,Haskovo,Хасково,Haskovo,Haskovo,4,2,3
+BG,BG421,Plovdiv,Пловдив,Plovdiv,Plovdiv,2,2,3
+BG,BG42,Yuzhen tsentralen,Южен централен,Yuzhen tsentralen,Yuzhen tsentralen,0,0,0
+BG,BG415,Kyustendil,Кюстендил,Kyustendil,Kyustendil,3,2,3
+BG,BG413,Blagoevgrad,Благоевград,Blagoevgrad,Blagoevgrad,3,2,3
+BG,BG412,Sofia,София,Sofia,Sofia,3,3,3
+BG,BG411,Sofia (stolitsa),София (столица),Sofia (stolitsa),Sofia (stolitsa),3,1,3
+BG,BG41,Yugozapaden,Югозападен,Yugozapaden,Yugozapaden,0,0,0
+BG,BG4,YUGOZAPADNA I YUZHNA TSENTRALNA BULGARIA,ЮГОЗАПАДНА И ЮЖНА ЦЕНТРАЛНА БЪЛГАРИЯ,YUGOZAPADNA I YUZHNA TSENTRALNA BULGARIA,YUGOZAPADNA I YUZHNA TSENTRALNA BULGARIA,0,0,0
+BG,BG343,Yambol,Ямбол,Yambol,Yambol,4,2,3
+BG,BG341,Burgas,Бургас,Burgas,Burgas,4,2,1
+BG,BG34,Yugoiztochen,Югоизточен,Yugoiztochen,Yugoiztochen,0,0,0
+BG,BG334,Targovishte,Търговище,Targovishte,Targovishte,4,3,3
+BG,BG333,Shumen,Шумен,Shumen,Shumen,4,2,3
+BG,BG332,Dobrich,Добрич,Dobrich,Dobrich,4,2,1
+BG,BG331,Varna,Варна,Varna,Varna,4,2,1
+BG,BG325,Silistra,Силистра,Silistra,Silistra,4,3,3
+BG,BG323,Ruse,Русе,Ruse,Ruse,4,2,3
+BG,BG322,Gabrovo,Габрово,Gabrovo,Gabrovo,3,2,3
+BG,BG321,Veliko Tarnovo,Велико Търново,Veliko Tarnovo,Veliko Tarnovo,4,2,3
+BG,BG32,Severen tsentralen,Северен централен,Severen tsentralen,Severen tsentralen,0,0,0
+BG,BG315,Lovech,Ловеч,Lovech,Lovech,3,2,3
+BG,BG314,Pleven,Плевен,Pleven,Pleven,4,2,3
+BG,BG313,Vratsa,Враца,Vratsa,Vratsa,4,2,3
+BG,BG312,Montana,Монтана,Montana,Montana,4,2,3
+BG,BG311,Vidin,Видин,Vidin,Vidin,4,3,3
+BG,BG31,Severozapaden,Северозападен,Severozapaden,Severozapaden,0,0,0
+BG,BG3,SEVERNA I YUGOIZTOCHNA BULGARIA,СЕВЕРНА И ЮГОИЗТОЧНА БЪЛГАРИЯ,SEVERNA I YUGOIZTOCHNA BULGARIA,SEVERNA I YUGOIZTOCHNA BULGARIA,0,0,0
+BG,BG,BULGARIA,БЪЛГАРИЯ,BULGARIA,BULGARIA,0,0,0
+BE,BE353,Arr. Philippeville,Arr. Philippeville,Arr. Philippeville,Arr. Philippeville,4,3,3
+BE,BE351,Arr. Dinant,Arr. Dinant,Arr. Dinant,Arr. Dinant,4,3,3
+BE,BE35,Prov. Namur,Prov. Namur,Prov. Namur,Prov. Namur,0,0,0
+BE,BE345,Arr. Virton,Arr. Virton,Arr. Virton,Arr. Virton,4,3,3
+BE,BE344,Arr. Neufchâteau,Arr. Neufchâteau,"Arr. Neufch&#x00E2;teau","Arr. Neufch&#x00E2;teau",4,3,3
+BE,BE343,Arr. Marche-en-Famenne,Arr. Marche-en-Famenne,Arr. Marche-en-Famenne,Arr. Marche-en-Famenne,4,3,3
+BE,BE342,Arr. Bastogne,Arr. Bastogne,Arr. Bastogne,Arr. Bastogne,4,3,3
+BE,BE34,Prov. Luxembourg (BE),Prov. Luxembourg (BE),Prov. Luxembourg (BE),Prov. Luxembourg (BE),0,0,0
+BE,BE336,Bezirk Verviers - Deutschsprachige Gemeinschaft,Bezirk Verviers - Deutschsprachige Gemeinschaft,Bezirk Verviers - Deutschsprachige Gemeinschaft,Bezirk Verviers - Deutschsprachige Gemeinschaft,4,3,3
+BE,BE335,Arr. Verviers - communes francophones,Arr. Verviers - communes francophones,Arr. Verviers - communes francophones,Arr. Verviers - communes francophones,2,2,3
+BE,BE334,Arr. Waremme,Arr. Waremme,Arr. Waremme,Arr. Waremme,4,3,3
+BE,BE332,Arr. Liège,Arr. Liège,"Arr. Li&#x00E8;ge","Arr. Li&#x00E8;ge",4,1,3
+BE,BE331,Arr. Huy,Arr. Huy,Arr. Huy,Arr. Huy,4,3,3
+BE,BE33,Prov. Liège,Prov. Liège,"Prov. Li&#x00E8;ge","Prov. Li&#x00E8;ge",0,0,0
+BE,BE327,Arr. Tournai,Arr. Tournai,Arr. Tournai,Arr. Tournai,4,3,3
+BE,BE325,Arr. Soignies,Arr. Soignies,Arr. Soignies,Arr. Soignies,4,2,3
+BE,BE324,Arr. Mouscron,Arr. Mouscron,Arr. Mouscron,Arr. Mouscron,4,1,3
+BE,BE323,Arr. Mons,Arr. Mons,Arr. Mons,Arr. Mons,4,1,3
+BE,BE322,Arr. Charleroi,Arr. Charleroi,Arr. Charleroi,Arr. Charleroi,4,1,3
+BE,BE321,Arr. Ath,Arr. Ath,Arr. Ath,Arr. Ath,4,3,3
+BE,BE32,Prov. Hainaut,Prov. Hainaut,Prov. Hainaut,Prov. Hainaut,0,0,0
+BE,BE310,Arr. Nivelles,Arr. Nivelles,Arr. Nivelles,Arr. Nivelles,4,2,3
+BE,BE31,Prov. Brabant Wallon,Prov. Brabant Wallon,Prov. Brabant Wallon,Prov. Brabant Wallon,0,0,0
+BE,BE3,RÉGION WALLONNE,RÉGION WALLONNE,"R&#x00C9;GION WALLONNE","R&#x00C9;GION WALLONNE",0,0,0
+BE,BE258,Arr. Veurne,Arr. Veurne,Arr. Veurne,Arr. Veurne,4,2,1
+BE,BE257,Arr. Tielt,Arr. Tielt,Arr. Tielt,Arr. Tielt,4,2,2
+BE,BE256,Arr. Roeselare,Arr. Roeselare,Arr. Roeselare,Arr. Roeselare,4,2,2
+BE,BE253,Arr. Ieper,Arr. Ieper,Arr. Ieper,Arr. Ieper,4,2,2
+BE,BE252,Arr. Diksmuide,Arr. Diksmuide,Arr. Diksmuide,Arr. Diksmuide,4,2,2
+BE,BE251,Arr. Brugge,Arr. Brugge,Arr. Brugge,Arr. Brugge,4,2,1
+BE,BE25,Prov. West-Vlaanderen,Prov. West-Vlaanderen,Prov. West-Vlaanderen,Prov. West-Vlaanderen,0,0,0
+BE,BE242,Arr. Leuven,Arr. Leuven,Arr. Leuven,Arr. Leuven,4,2,3
+BE,BE241,Arr. Halle-Vilvoorde,Arr. Halle-Vilvoorde,Arr. Halle-Vilvoorde,Arr. Halle-Vilvoorde,4,1,3
+BE,BE24,Prov. Vlaams-Brabant,Prov. Vlaams-Brabant,Prov. Vlaams-Brabant,Prov. Vlaams-Brabant,0,0,0
+BE,BE236,Arr. Sint-Niklaas,Arr. Sint-Niklaas,Arr. Sint-Niklaas,Arr. Sint-Niklaas,4,1,1
+BE,BE235,Arr. Oudenaarde,Arr. Oudenaarde,Arr. Oudenaarde,Arr. Oudenaarde,4,2,3
+BE,BE234,Arr. Gent,Arr. Gent,Arr. Gent,Arr. Gent,4,2,2
+BE,BE233,Arr. Eeklo,Arr. Eeklo,Arr. Eeklo,Arr. Eeklo,4,2,2
+BE,BE232,Arr. Dendermonde,Arr. Dendermonde,Arr. Dendermonde,Arr. Dendermonde,4,1,2
+BE,BE231,Arr. Aalst,Arr. Aalst,Arr. Aalst,Arr. Aalst,4,1,2
+BE,BE23,Prov. Oost-Vlaanderen,Prov. Oost-Vlaanderen,Prov. Oost-Vlaanderen,Prov. Oost-Vlaanderen,0,0,0
+BE,BE223,Arr. Tongeren,Arr. Tongeren,Arr. Tongeren,Arr. Tongeren,4,2,3
+BE,BE222,Arr. Maaseik,Arr. Maaseik,Arr. Maaseik,Arr. Maaseik,4,2,3
+BE,BE221,Arr. Hasselt,Arr. Hasselt,Arr. Hasselt,Arr. Hasselt,4,1,3
+BE,BE22,Prov. Limburg (BE),Prov. Limburg (BE),Prov. Limburg (BE),Prov. Limburg (BE),0,0,0
+BE,BE213,Arr. Turnhout,Arr. Turnhout,Arr. Turnhout,Arr. Turnhout,4,2,3
+BE,BE212,Arr. Mechelen,Arr. Mechelen,Arr. Mechelen,Arr. Mechelen,4,1,2
+BE,BE21,Prov. Antwerpen,Prov. Antwerpen,Prov. Antwerpen,Prov. Antwerpen,0,0,0
+BE,BE2,VLAAMS GEWEST,VLAAMS GEWEST,VLAAMS GEWEST,VLAAMS GEWEST,0,0,0
+AT,AT342,Rheintal-Bodenseegebiet,Rheintal-Bodenseegebiet,Rheintal-Bodenseegebiet,Rheintal-Bodenseegebiet,3,1,3
+AT,AT341,Bludenz-Bregenzer Wald,Bludenz-Bregenzer Wald,Bludenz-Bregenzer Wald,Bludenz-Bregenzer Wald,3,3,3
+AT,AT34,Vorarlberg,Vorarlberg,Vorarlberg,Vorarlberg,0,0,0
+AT,AT335,Tiroler Unterland,Tiroler Unterland,Tiroler Unterland,Tiroler Unterland,3,3,3
+AT,AT334,Tiroler Oberland,Tiroler Oberland,Tiroler Oberland,Tiroler Oberland,3,3,3
+AT,AT331,Außerfern,Außerfern,"Au&#x00DF;erfern","Au&#x00DF;erfern",3,3,3
+AT,AT33,Tirol,Tirol,Tirol,Tirol,0,0,0
+AT,AT323,Salzburg und Umgebung,Salzburg und Umgebung,Salzburg und Umgebung,Salzburg und Umgebung,3,2,3
+AT,AT322,Pinzgau-Pongau,Pinzgau-Pongau,Pinzgau-Pongau,Pinzgau-Pongau,3,3,3
+AT,AT321,Lungau,Lungau,Lungau,Lungau,3,3,3
+AT,AT315,Traunviertel,Traunviertel,Traunviertel,Traunviertel,3,3,3
+AT,AT314,Steyr-Kirchdorf,Steyr-Kirchdorf,Steyr-Kirchdorf,Steyr-Kirchdorf,3,3,3
+AT,AT313,Mühlviertel,Mühlviertel,"M&#x00FC;hlviertel","M&#x00FC;hlviertel",3,3,3
+AT,AT312,Linz-Wels,Linz-Wels,Linz-Wels,Linz-Wels,4,2,3
+DE,DE943,"Oldenburg (Oldenburg), Kreisfreie Stadt","Oldenburg (Oldenburg), Kreisfreie Stadt","Oldenburg (Oldenburg), Kreisfreie Stadt","Oldenburg (Oldenburg), Kreisfreie Stadt",4,2,2
+DE,DE941,"Delmenhorst, Kreisfreie Stadt","Delmenhorst, Kreisfreie Stadt","Delmenhorst, Kreisfreie Stadt","Delmenhorst, Kreisfreie Stadt",4,1,2
+DE,DE94,Weser-Ems,Weser-Ems,Weser-Ems,Weser-Ems,0,0,0
+DE,DE93B,Verden,Verden,Verden,Verden,4,2,3
+DE,DE93A,Uelzen,Uelzen,Uelzen,Uelzen,4,3,3
+DE,DE939,Stade,Stade,Stade,Stade,4,2,2
+DE,DE938,Heidekreis,Heidekreis,Heidekreis,Heidekreis,4,2,3
+DE,DE936,Osterholz,Osterholz,Osterholz,Osterholz,4,2,2
+DE,DE935,"Lüneburg, Landkreis","Lüneburg, Landkreis","L&#x00FC;neburg, Landkreis","L&#x00FC;neburg, Landkreis",4,2,3
+DE,DE934,Lüchow-Dannenberg,Lüchow-Dannenberg,"L&#x00FC;chow-Dannenberg","L&#x00FC;chow-Dannenberg",4,3,3
+DE,DE933,Harburg,Harburg,Harburg,Harburg,4,2,3
+DE,DE932,Cuxhaven,Cuxhaven,Cuxhaven,Cuxhaven,4,2,1
+DE,DE93,Lüneburg,Lüneburg,"L&#x00FC;neburg","L&#x00FC;neburg",0,0,0
+DE,DE929,Region Hannover,Region Hannover,Region Hannover,Region Hannover,4,1,3
+DE,DE928,Schaumburg,Schaumburg,Schaumburg,Schaumburg,4,2,3
+DE,DE927,Nienburg (Weser),Nienburg (Weser),Nienburg (Weser),Nienburg (Weser),4,3,3
+DE,DE926,Holzminden,Holzminden,Holzminden,Holzminden,4,3,3
+DE,DE925,Hildesheim,Hildesheim,Hildesheim,Hildesheim,4,2,3
+DE,DE922,Diepholz,Diepholz,Diepholz,Diepholz,4,2,3
+DE,DE92,Hannover,Hannover,Hannover,Hannover,0,0,0
+DE,DE91B,Wolfenbüttel,Wolfenbüttel,"Wolfenb&#x00FC;ttel","Wolfenb&#x00FC;ttel",4,2,3
+DE,DE91A,Peine,Peine,Peine,Peine,4,2,3
+DE,DE918,Northeim,Northeim,Northeim,Northeim,4,3,3
+DE,DE917,Helmstedt,Helmstedt,Helmstedt,Helmstedt,4,3,3
+DE,DE916,Goslar,Goslar,Goslar,Goslar,3,2,3
+DE,DE914,Gifhorn,Gifhorn,Gifhorn,Gifhorn,4,2,3
+DE,DE913,"Wolfsburg, Kreisfreie Stadt","Wolfsburg, Kreisfreie Stadt","Wolfsburg, Kreisfreie Stadt","Wolfsburg, Kreisfreie Stadt",4,2,3
+DE,DE912,"Salzgitter, Kreisfreie Stadt","Salzgitter, Kreisfreie Stadt","Salzgitter, Kreisfreie Stadt","Salzgitter, Kreisfreie Stadt",4,2,3
+DE,DE911,"Braunschweig, Kreisfreie Stadt","Braunschweig, Kreisfreie Stadt","Braunschweig, Kreisfreie Stadt","Braunschweig, Kreisfreie Stadt",4,2,3
+DE,DE91,Braunschweig,Braunschweig,Braunschweig,Braunschweig,0,0,0
+DE,DE9,NIEDERSACHSEN,NIEDERSACHSEN,NIEDERSACHSEN,NIEDERSACHSEN,0,0,0
+DE,DE80O,Ludwigslust-Parchim,Ludwigslust-Parchim,Ludwigslust-Parchim,Ludwigslust-Parchim,4,3,3
+DE,DE80N,Vorpommern-Greifswald,Vorpommern-Greifswald,Vorpommern-Greifswald,Vorpommern-Greifswald,4,3,1
+DE,DE80M,Nordwestmecklenburg,Nordwestmecklenburg,Nordwestmecklenburg,Nordwestmecklenburg,4,3,1
+DE,DE80L,Vorpommern-Rügen,Vorpommern-Rügen,"Vorpommern-R&#x00FC;gen","Vorpommern-R&#x00FC;gen",4,3,1
+DE,DE80K,Landkreis Rostock,Landkreis Rostock,Landkreis Rostock,Landkreis Rostock,4,2,1
+DE,DE80J,Mecklenburgische Seenplatte,Mecklenburgische Seenplatte,Mecklenburgische Seenplatte,Mecklenburgische Seenplatte,4,3,3
+DE,DE803,"Rostock, Kreisfreie Stadt","Rostock, Kreisfreie Stadt","Rostock, Kreisfreie Stadt","Rostock, Kreisfreie Stadt",4,2,1
+DE,DE80,Mecklenburg-Vorpommern,Mecklenburg-Vorpommern,Mecklenburg-Vorpommern,Mecklenburg-Vorpommern,0,0,0
+DE,DE8,MECKLENBURG-VORPOMMERN,MECKLENBURG-VORPOMMERN,MECKLENBURG-VORPOMMERN,MECKLENBURG-VORPOMMERN,0,0,0
+DE,DE737,Werra-Meißner-Kreis,Werra-Meißner-Kreis,"Werra-Mei&#x00DF;ner-Kreis","Werra-Mei&#x00DF;ner-Kreis",2,3,3
+DE,DE736,Waldeck-Frankenberg,Waldeck-Frankenberg,Waldeck-Frankenberg,Waldeck-Frankenberg,4,3,3
+DE,DE735,Schwalm-Eder-Kreis,Schwalm-Eder-Kreis,Schwalm-Eder-Kreis,Schwalm-Eder-Kreis,4,3,3
+DE,DE733,Hersfeld-Rotenburg,Hersfeld-Rotenburg,Hersfeld-Rotenburg,Hersfeld-Rotenburg,4,3,3
+DE,DE732,Fulda,Fulda,Fulda,Fulda,4,2,3
+DE,DE731,"Kassel, Kreisfreie Stadt","Kassel, Kreisfreie Stadt","Kassel, Kreisfreie Stadt","Kassel, Kreisfreie Stadt",4,2,3
+DE,DE73,Kassel,Kassel,Kassel,Kassel,0,0,0
+DE,DE725,Vogelsbergkreis,Vogelsbergkreis,Vogelsbergkreis,Vogelsbergkreis,4,3,3
+DE,DE724,Marburg-Biedenkopf,Marburg-Biedenkopf,Marburg-Biedenkopf,Marburg-Biedenkopf,4,2,3
+DE,DE723,Limburg-Weilburg,Limburg-Weilburg,Limburg-Weilburg,Limburg-Weilburg,4,2,3
+DE,DE721,"Gießen, Landkreis","Gießen, Landkreis","Gie&#x00DF;en, Landkreis","Gie&#x00DF;en, Landkreis",4,2,3
+DE,DE71D,Rheingau-Taunus-Kreis,Rheingau-Taunus-Kreis,Rheingau-Taunus-Kreis,Rheingau-Taunus-Kreis,2,2,3
+DE,DE71C,"Offenbach, Landkreis","Offenbach, Landkreis","Offenbach, Landkreis","Offenbach, Landkreis",4,1,3
+DE,DE71B,Odenwaldkreis,Odenwaldkreis,Odenwaldkreis,Odenwaldkreis,3,3,3
+DE,DE71A,Main-Taunus-Kreis,Main-Taunus-Kreis,Main-Taunus-Kreis,Main-Taunus-Kreis,4,1,3
+DE,DE719,Main-Kinzig-Kreis,Main-Kinzig-Kreis,Main-Kinzig-Kreis,Main-Kinzig-Kreis,4,2,3
+DE,DE718,Hochtaunuskreis,Hochtaunuskreis,Hochtaunuskreis,Hochtaunuskreis,2,1,3
+DE,DE716,Darmstadt-Dieburg,Darmstadt-Dieburg,Darmstadt-Dieburg,Darmstadt-Dieburg,4,1,3
+DE,DE714,"Wiesbaden, Kreisfreie Stadt","Wiesbaden, Kreisfreie Stadt","Wiesbaden, Kreisfreie Stadt","Wiesbaden, Kreisfreie Stadt",4,1,3
+DE,DE713,"Offenbach am Main, Kreisfreie Stadt","Offenbach am Main, Kreisfreie Stadt","Offenbach am Main, Kreisfreie Stadt","Offenbach am Main, Kreisfreie Stadt",4,1,3
+DE,DE712,"Frankfurt am Main, Kreisfreie Stadt","Frankfurt am Main, Kreisfreie Stadt","Frankfurt am Main, Kreisfreie Stadt","Frankfurt am Main, Kreisfreie Stadt",4,1,3
+DE,DE711,"Darmstadt, Kreisfreie Stadt","Darmstadt, Kreisfreie Stadt","Darmstadt, Kreisfreie Stadt","Darmstadt, Kreisfreie Stadt",4,1,3
+DE,DE71,Darmstadt,Darmstadt,Darmstadt,Darmstadt,0,0,0
+DE,DE7,HESSEN,HESSEN,HESSEN,HESSEN,0,0,0
+AL,AL,SHQIPËRIA,SHQIPËRIA,"SHQIP&#x00CB;RIA","SHQIP&#x00CB;RIA",0,0,0
+AL,AL0,SHQIPËRIA,SHQIPËRIA,"SHQIP&#x00CB;RIA","SHQIP&#x00CB;RIA",0,0,0
+AL,AL01,Veri,Veri,Veri,Veri,0,0,0
+AL,AL012,Durrës,Durrës,"Durr&#x00EB;s","Durr&#x00EB;s",4,2,1
+AL,AL013,Kukës,Kukës,"Kuk&#x00EB;s","Kuk&#x00EB;s",4,3,1
+AL,AL014,Lezhë,Lezhë,"Lezh&#x00EB;","Lezh&#x00EB;",4,3,3
+AL,AL015,Shkodër,Shkodër,"Shkod&#x00EB;r","Shkod&#x00EB;r",4,2,1
+AL,AL021,Elbasan,Elbasan,Elbasan,Elbasan,4,3,2
+AL,AL022,Tiranë,Tiranë,"Tiran&#x00EB;","Tiran&#x00EB;",4,1,1
+AL,AL03,Jug,Jug,Jug,Jug,0,0,0
+AL,AL031,Berat,Berat,Berat,Berat,4,3,3
+AL,AL032,Fier,Fier,Fier,Fier,4,3,2
+AL,AL033,Gjirokastër,Gjirokastër,"Gjirokast&#x00EB;r","Gjirokast&#x00EB;r",4,3,1
+AL,AL034,Korcë,Korcë,"Korc&#x00EB;","Korc&#x00EB;",4,2,1
+AT,AT311,Innviertel,Innviertel,Innviertel,Innviertel,4,3,3
+AT,AT31,Oberösterreich,Oberösterreich,"Ober&#x00F6;sterreich","Ober&#x00F6;sterreich",0,0,0
+AT,AT3,WESTÖSTERREICH,WESTÖSTERREICH,"WEST&#x00D6;STERREICH","WEST&#x00D6;STERREICH",0,0,0
+AT,AT226,Westliche Obersteiermark,Westliche Obersteiermark,Westliche Obersteiermark,Westliche Obersteiermark,3,3,3
+AT,AT224,Oststeiermark,Oststeiermark,Oststeiermark,Oststeiermark,2,3,3
+AT,AT223,Östliche Obersteiermark,Östliche Obersteiermark,"&#x00D6;stliche Obersteiermark","&#x00D6;stliche Obersteiermark",3,2,3
+AT,AT222,Liezen,Liezen,Liezen,Liezen,3,3,3
+AT,AT221,Graz,Graz,Graz,Graz,3,2,3
+AT,AT22,Steiermark,Steiermark,Steiermark,Steiermark,0,0,0
+AT,AT212,Oberkärnten,Oberkärnten,"Oberk&#x00E4;rnten","Oberk&#x00E4;rnten",3,3,3
+AT,AT211,Klagenfurt-Villach,Klagenfurt-Villach,Klagenfurt-Villach,Klagenfurt-Villach,3,2,3
+AT,AT21,Kärnten,Kärnten,"K&#x00E4;rnten","K&#x00E4;rnten",0,0,0
+AT,AT2,SÜDÖSTERREICH,SÜDÖSTERREICH,"S&#x00DC;D&#x00D6;STERREICH","S&#x00DC;D&#x00D6;STERREICH",0,0,0
+AT,AT130,Wien,Wien,Wien,Wien,4,1,3
+AT,AT13,Wien,Wien,Wien,Wien,0,0,0
+AT,AT127,Wiener Umland/Südteil,Wiener Umland/Südteil,"Wiener Umland/S&#x00FC;dteil","Wiener Umland/S&#x00FC;dteil",4,2,3
+AT,AT126,Wiener Umland/Nordteil,Wiener Umland/Nordteil,Wiener Umland/Nordteil,Wiener Umland/Nordteil,4,1,3
+AT,AT125,Weinviertel,Weinviertel,Weinviertel,Weinviertel,4,3,3
+AT,AT124,Waldviertel,Waldviertel,Waldviertel,Waldviertel,4,3,3
+AT,AT123,Sankt Pölten,Sankt Pölten,"Sankt P&#x00F6;lten","Sankt P&#x00F6;lten",2,3,3
+AT,AT122,Niederösterreich-Süd,Niederösterreich-Süd,"Nieder&#x00F6;sterreich-S&#x00FC;d","Nieder&#x00F6;sterreich-S&#x00FC;d",3,2,3
+AT,AT121,Mostviertel-Eisenwurzen,Mostviertel-Eisenwurzen,Mostviertel-Eisenwurzen,Mostviertel-Eisenwurzen,2,3,3
+AT,AT112,Nordburgenland,Nordburgenland,Nordburgenland,Nordburgenland,4,3,3
+AT,AT111,Mittelburgenland,Mittelburgenland,Mittelburgenland,Mittelburgenland,4,3,3
+AT,AT1,OSTÖSTERREICH,OSTÖSTERREICH,"OST&#x00D6;STERREICH","OST&#x00D6;STERREICH",0,0,0
+AT,AT,ÖSTERREICH,ÖSTERREICH,"&#x00D6;STERREICH","&#x00D6;STERREICH",0,0,0
+DE,DEC06,St. Wendel,St. Wendel,St. Wendel,St. Wendel,4,2,3
+DE,DEC05,Saarpfalz-Kreis,Saarpfalz-Kreis,Saarpfalz-Kreis,Saarpfalz-Kreis,4,1,3
+DE,DEC04,Saarlouis,Saarlouis,Saarlouis,Saarlouis,4,1,3
+DE,DEC03,Neunkirchen,Neunkirchen,Neunkirchen,Neunkirchen,4,2,3
+DE,DEC02,Merzig-Wadern,Merzig-Wadern,Merzig-Wadern,Merzig-Wadern,4,2,3
+DE,DEC01,Regionalverband Saarbrücken,Regionalverband Saarbrücken,"Regionalverband Saarbr&#x00FC;cken","Regionalverband Saarbr&#x00FC;cken",4,1,3
+DE,DEC0,Saarland,Saarland,Saarland,Saarland,0,0,0
+BE,BE211,Arr. Antwerpen,Arr. Antwerpen,Arr. Antwerpen,Arr. Antwerpen,4,1,1
+DE,DE931,Celle,Celle,Celle,Celle,4,2,3
+DE,DE734,"Kassel, Landkreis","Kassel, Landkreis","Kassel, Landkreis","Kassel, Landkreis",4,2,3
+TR,TR510,Ankara,Ankara,Ankara,Ankara,2,1,3
+DE,DE948,Cloppenburg,Cloppenburg,Cloppenburg,Cloppenburg,4,3,3
+TR,TRC34,Siirt,Siirt,Siirt,Siirt,3,2,3
+DE,DEA22,"Bonn, Kreisfreie Stadt","Bonn, Kreisfreie Stadt","Bonn, Kreisfreie Stadt","Bonn, Kreisfreie Stadt",4,1,3
+DE,DEG07,Nordhausen,Nordhausen,Nordhausen,Nordhausen,4,2,3
+PL,PL22,Śląskie,Śląskie,"&#x015A;l&#x0105;skie","&#x015A;l&#x0105;skie",0,0,0
+UK,UKI4,Inner London - East,Inner London - East,Inner London - East,Inner London - East,0,0,0
+FR,FRI2,Limousin,Limousin,Limousin,Limousin,0,0,0
+FR,FRM,CORSE,CORSE,CORSE,CORSE,0,0,0
+PL,PL8,MAKROREGION WSCHODNI,MAKROREGION WSCHODNI,MAKROREGION WSCHODNI,MAKROREGION WSCHODNI,0,0,0
+NL,NL13,Drenthe,Drenthe,Drenthe,Drenthe,0,0,0
+IT,ITI2,Umbria,Umbria,Umbria,Umbria,0,0,0
+IT,ITC3,Liguria,Liguria,Liguria,Liguria,0,0,0
+ES,ES21,País Vasco,País Vasco,"Pa&#x00ED;s Vasco","Pa&#x00ED;s Vasco",0,0,0
+DE,DEG,THÜRINGEN,THÜRINGEN,"TH&#x00DC;RINGEN","TH&#x00DC;RINGEN",0,0,0
+UK,UKG2,Shropshire and Staffordshire,Shropshire and Staffordshire,Shropshire and Staffordshire,Shropshire and Staffordshire,0,0,0
+SK,SK0,SLOVENSKO,SLOVENSKO,SLOVENSKO,SLOVENSKO,0,0,0
+RO,RO12,Centru,Centru,Centru,Centru,0,0,0
+ES,ES418,Valladolid,Valladolid,Valladolid,Valladolid,4,2,3
+ES,ES120,Asturias,Asturias,Asturias,Asturias,2,2,1
+EL,EL631,Aitoloakarnania,Αιτωλοακαρνανία,Aitoloakarnania,Aitoloakarnania,2,3,1
+EL,EL304,Notios Tomeas Athinon,Νότιος Τομέας Αθηνών,Notios Tomeas Athinon,Notios Tomeas Athinon,4,1,1
+DK,DK050,Nordjylland,Nordjylland,Nordjylland,Nordjylland,4,3,1
+DE,DEG0G,Weimarer Land,Weimarer Land,Weimarer Land,Weimarer Land,4,2,3
+DE,DEF08,Ostholstein,Ostholstein,Ostholstein,Ostholstein,4,2,1
+DE,DEE02,"Halle (Saale), Kreisfreie Stadt","Halle (Saale), Kreisfreie Stadt","Halle (Saale), Kreisfreie Stadt","Halle (Saale), Kreisfreie Stadt",4,2,3
+UK,UKG22,Shropshire CC,Shropshire CC,Shropshire CC,Shropshire CC,4,2,3
+UK,UKE22,North Yorkshire CC,North Yorkshire CC,North Yorkshire CC,North Yorkshire CC,4,2,1
+UK,UKC11,Hartlepool and Stockton-on-Tees,Hartlepool and Stockton-on-Tees,Hartlepool and Stockton-on-Tees,Hartlepool and Stockton-on-Tees,4,1,1
+SI,SI044,Obalno-kraška,Obalno-kraška,"Obalno-kra&#x0161;ka","Obalno-kra&#x0161;ka",3,2,1
+SE,SE212,Kronobergs län,Kronobergs län,"Kronobergs l&#x00E4;n","Kronobergs l&#x00E4;n",4,3,3
+RO,RO115,Satu Mare,Satu Mare,Satu Mare,Satu Mare,4,3,3
+PT,PT11B,Alto Tâmega,Alto Tâmega,"Alto T&#x00E2;mega","Alto T&#x00E2;mega",3,3,3
+PL,PL227,Rybnicki,Rybnicki,Rybnicki,Rybnicki,4,1,3
+NL,NL337,Agglomeratie Leiden en Bollenstreek,Agglomeratie Leiden en Bollenstreek,Agglomeratie Leiden en Bollenstreek,Agglomeratie Leiden en Bollenstreek,4,1,1
+IT,ITI35,Fermo,Fermo,Fermo,Fermo,4,2,1
+IT,ITI15,Prato,Prato,Prato,Prato,2,1,3
+IT,ITH53,Reggio nell'Emilia,Reggio nell'Emilia,Reggio nell'Emilia,Reggio nell'Emilia,4,2,3
+IT,ITG14,Agrigento,Agrigento,Agrigento,Agrigento,2,2,1
+IT,ITF43,Taranto,Taranto,Taranto,Taranto,4,1,1
+IT,ITC4B,Mantova,Mantova,Mantova,Mantova,4,3,3
+IT,ITC20,Valle d'Aosta/Vallée d'Aoste,Valle d'Aosta/Vallée d'Aoste,"Valle d'Aosta/Vall&#x00E9;e d'Aoste","Valle d'Aosta/Vall&#x00E9;e d'Aoste",3,2,3
+HR,HR036,Istarska županija,Istarska županija,"Istarska &#x017E;upanija","Istarska &#x017E;upanija",4,3,1
+ES,ES705,Gran Canaria,Gran Canaria,Gran Canaria,Gran Canaria,2,1,1
+DE,DEB22,Bernkastel-Wittlich,Bernkastel-Wittlich,Bernkastel-Wittlich,Bernkastel-Wittlich,3,3,3
+DE,DEA38,Warendorf,Warendorf,Warendorf,Warendorf,4,2,3
+DE,DEA23,"Köln, Kreisfreie Stadt","Köln, Kreisfreie Stadt","K&#x00F6;ln, Kreisfreie Stadt","K&#x00F6;ln, Kreisfreie Stadt",4,1,3
+RS,RS124,Severnobanatska oblast,Севернобанатска област,Severnobanatska oblast,Severnobanatska oblast,4,2,0
+CH,CH013,Genève,Genève,"Gen&#x00E8;ve","Gen&#x00E8;ve",1,1,0
+TR,TR823,Sinop,Sinop,Sinop,Sinop,3,2,1
+RS,RS110,Beogradska oblast,Београдска област,Beogradska oblast,Beogradska oblast,4,1,0
+TR,TR821,Kastamonu,Kastamonu,Kastamonu,Kastamonu,3,2,1
+TR,TRB14,Tunceli,Tunceli,Tunceli,Tunceli,3,3,3
+DE,DE228,"Passau, Landkreis","Passau, Landkreis","Passau, Landkreis","Passau, Landkreis",4,3,3
+DE,DE21E,Landsberg am Lech,Landsberg am Lech,Landsberg am Lech,Landsberg am Lech,4,3,3
+DE,DE136,Schwarzwald-Baar-Kreis,Schwarzwald-Baar-Kreis,Schwarzwald-Baar-Kreis,Schwarzwald-Baar-Kreis,4,2,3
+CZ,CZ064,Jihomoravský kraj,Jihomoravský kraj,"Jihomoravsk&#x00FD; kraj","Jihomoravsk&#x00FD; kraj",4,2,3
+BG,BG344,Stara Zagora,Стара Загора,Stara Zagora,Stara Zagora,2,2,3
+BE,BE341,Arr. Arlon,Arr. Arlon,Arr. Arlon,Arr. Arlon,4,3,3
+BE,BE254,Arr. Kortrijk,Arr. Kortrijk,Arr. Kortrijk,Arr. Kortrijk,4,1,3
+AT,AT333,Osttirol,Osttirol,Osttirol,Osttirol,3,3,3
+DE,DE942,"Emden, Kreisfreie Stadt","Emden, Kreisfreie Stadt","Emden, Kreisfreie Stadt","Emden, Kreisfreie Stadt",4,2,1
+DE,DE804,"Schwerin, Kreisfreie Stadt","Schwerin, Kreisfreie Stadt","Schwerin, Kreisfreie Stadt","Schwerin, Kreisfreie Stadt",4,3,2
+AL,AL035,Vlorë,Vlorë,"Vlor&#x00EB;","Vlor&#x00EB;",4,3,2
+AT,AT213,Unterkärnten,Unterkärnten,"Unterk&#x00E4;rnten","Unterk&#x00E4;rnten",3,3,3
+TR,TR611,Antalya,Antalya,Antalya,Antalya,2,1,1
+CH,CH062,Uri,Uri,Uri,Uri,3,2,0
+TR,TR424,Bolu,Bolu,Bolu,Bolu,3,2,3
+DE,DE94D,"Oldenburg, Landkreis","Oldenburg, Landkreis","Oldenburg, Landkreis","Oldenburg, Landkreis",4,2,2
+DE,DE274,"Memmingen, Kreisfreie Stadt","Memmingen, Kreisfreie Stadt","Memmingen, Kreisfreie Stadt","Memmingen, Kreisfreie Stadt",4,3,3
+DE,DE23A,Tirschenreuth,Tirschenreuth,Tirschenreuth,Tirschenreuth,4,3,3
+PT,PT30,Região Autónoma da Madeira,Região Autónoma da Madeira,"Regi&#x00E3;o Aut&#x00F3;noma da Madeira","Regi&#x00E3;o Aut&#x00F3;noma da Madeira",0,0,0
+HU,HU,MAGYARORSZÁG,MAGYARORSZÁG,"MAGYARORSZ&#x00C1;G","MAGYARORSZ&#x00C1;G",0,0,0
+PL,PL722,Sandomiersko-jędrzejowski,Sandomiersko-jędrzejowski,"Sandomiersko-j&#x0119;drzejowski","Sandomiersko-j&#x0119;drzejowski",4,3,3
+CY,CY000,Kypros,Κύπρος,Kypros,Kypros,4,2,1
+AT,AT332,Innsbruck,Innsbruck,Innsbruck,Innsbruck,3,1,3
+UK,UKK12,"Bath and North East Somerset, North Somerset and South Gloucestershire","Bath and North East Somerset, North Somerset and South Gloucestershire","Bath and North East Somerset, North Somerset and South Gloucestershire","Bath and North East Somerset, North Somerset and South Gloucestershire",4,1,1
+FR,FRE23,Somme,Somme,Somme,Somme,4,3,1
+NL,NL230,Flevoland,Flevoland,Flevoland,Flevoland,4,1,2
+DE,DE717,Groß-Gerau,Groß-Gerau,"Gro&#x00DF;-Gerau","Gro&#x00DF;-Gerau",4,1,3
+AT,AT113,Südburgenland,Südburgenland,"S&#x00FC;dburgenland","S&#x00FC;dburgenland",4,3,3
+CH,CH070,Ticino,Ticino,Ticino,Ticino,3,1,0
+RS,RS11,Beogradski region,Београдски регион,Beogradski region,Beogradski region,0,0,0
+BG,BG33,Severoiztochen,Североизточен,Severoiztochen,Severoiztochen,0,0,0
+CH,CH063,Schwyz,Schwyz,Schwyz,Schwyz,3,2,0
+DE,DEA1,Düsseldorf,Düsseldorf,"D&#x00FC;sseldorf","D&#x00FC;sseldorf",0,0,0
+UK,UKI33,Kensington & Chelsea and Hammersmith & Fulham,Kensington & Chelsea and Hammersmith & Fulham,Kensington & Chelsea and Hammersmith & Fulham,Kensington & Chelsea and Hammersmith & Fulham,4,1,1
+EL,EL306,Dytiki Attiki,Δυτική Αττική,Dytiki Attiki,Dytiki Attiki,2,1,1
+FR,FRJ12,Gard,Gard,Gard,Gard,4,2,1
+ES,ES112,Lugo,Lugo,Lugo,Lugo,2,3,1
+DE,DEE04,Altmarkkreis Salzwedel,Altmarkkreis Salzwedel,Altmarkkreis Salzwedel,Altmarkkreis Salzwedel,4,3,3
+RO,RO423,Hunedoara,Hunedoara,Hunedoara,Hunedoara,3,2,3
+PL,PL431,Gorzowski,Gorzowski,Gorzowski,Gorzowski,4,2,3
+IT,ITG19,Siracusa,Siracusa,Siracusa,Siracusa,4,1,1
+HU,HU322,Jász-Nagykun-Szolnok,Jász-Nagykun-Szolnok,"J&#x00E1;sz-Nagykun-Szolnok","J&#x00E1;sz-Nagykun-Szolnok",4,2,3
+CZ,CZ052,Královéhradecký kraj,Královéhradecký kraj,"Kr&#x00E1;lov&#x00E9;hradeck&#x00FD; kraj","Kr&#x00E1;lov&#x00E9;hradeck&#x00FD; kraj",4,2,3
+DE,DE722,Lahn-Dill-Kreis,Lahn-Dill-Kreis,Lahn-Dill-Kreis,Lahn-Dill-Kreis,4,2,3
+DE,DE403,"Frankfurt (Oder), Kreisfreie Stadt","Frankfurt (Oder), Kreisfreie Stadt","Frankfurt (Oder), Kreisfreie Stadt","Frankfurt (Oder), Kreisfreie Stadt",4,2,3
+FR,FRJ28,Tarn-et-Garonne,Tarn-et-Garonne,Tarn-et-Garonne,Tarn-et-Garonne,4,3,3
+ES,ES423,Cuenca,Cuenca,Cuenca,Cuenca,4,3,3
+IT,ITG16,Enna,Enna,Enna,Enna,3,2,2
+BG,BG414,Pernik,Перник,Pernik,Pernik,3,2,3
+TR,TR331,Manisa,Manisa,Manisa,Manisa,3,2,3
+EL,EL643,Evrytania,Ευρυτανία,Evrytania,Evrytania,3,3,2
+TR,TR622,Içel,Içel,"I&#x00E7;el","I&#x00E7;el",2,1,1
+DE,DE267,Haßberge,Haßberge,"Ha&#x00DF;berge","Ha&#x00DF;berge",4,3,3
+PL,PL822,Przemyski,Przemyski,Przemyski,Przemyski,4,3,3
+UK,UKJ44,East Kent,East Kent,East Kent,East Kent,4,1,1
+UK,UKG33,Coventry,Coventry,Coventry,Coventry,4,1,3
+EL,EL527,Chalkidiki,Χαλκιδική,Chalkidiki,Chalkidiki,2,3,1
+NL,NL112,Delfzijl en omgeving,Delfzijl en omgeving,Delfzijl en omgeving,Delfzijl en omgeving,4,2,1
+IT,ITF64,Vibo Valentia,Vibo Valentia,Vibo Valentia,Vibo Valentia,3,3,1
+ES,ES703,El Hierro,El Hierro,El Hierro,El Hierro,3,3,1
+DE,DEA36,Recklinghausen,Recklinghausen,Recklinghausen,Recklinghausen,4,1,3
+NO,NO033,Vestfold,Vestfold,Vestfold,Vestfold,4,2,1
+DE,DE71E,Wetteraukreis,Wetteraukreis,Wetteraukreis,Wetteraukreis,4,2,3
+DE,DE40G,Spree-Neiße,Spree-Neiße,"Spree-Nei&#x00DF;e","Spree-Nei&#x00DF;e",4,2,3
+FR,FRC14,Yonne,Yonne,Yonne,Yonne,4,3,3
+FR,FRK23,Drôme,Drôme,"Dr&#x00F4;me","Dr&#x00F4;me",2,3,3
+ES,ES613,Córdoba,Córdoba,"C&#x00F3;rdoba","C&#x00F3;rdoba",4,1,3
+TR,TRB12,Elazig,Elazig,Elazig,Elazig,3,2,3
+DE,DE125,"Heidelberg, Stadtkreis","Heidelberg, Stadtkreis","Heidelberg, Stadtkreis","Heidelberg, Stadtkreis",3,1,3
+BG,BG324,Razgrad,Разград,Razgrad,Razgrad,4,3,3
+DE,DE715,Bergstraße,Bergstraße,"Bergstra&#x00DF;e","Bergstra&#x00DF;e",4,1,3
+LV,LV007,Pierīga,Pierīga,"Pier&#x012B;ga","Pier&#x012B;ga",4,2,1
+EL,EL302,Dytikos Tomeas Athinon,Δυτικός Τομέας Αθηνών,Dytikos Tomeas Athinon,Dytikos Tomeas Athinon,4,1,1
+FR,FRB02,Eure-et-Loir,Eure-et-Loir,Eure-et-Loir,Eure-et-Loir,4,3,3
+FR,FRF11,Bas-Rhin,Bas-Rhin,Bas-Rhin,Bas-Rhin,4,2,3
+FR,FRI1,Aquitaine,Aquitaine,Aquitaine,Aquitaine,0,0,0
+FR,FRJ24,Gers,Gers,Gers,Gers,4,3,3
+FR,FRK25,Loire,Loire,Loire,Loire,3,2,3
+LT,LT023,Klaipėdos apskritis,Klaipėdos apskritis,"Klaip&#x0117;dos apskritis","Klaip&#x0117;dos apskritis",4,2,1
+UK,UKM72,Clackmannanshire and Fife,Clackmannanshire and Fife,Clackmannanshire and Fife,Clackmannanshire and Fife,4,1,1
+UK,UKM83,"Inverclyde, East Renfrewshire and Renfrewshire","Inverclyde, East Renfrewshire and Renfrewshire","Inverclyde, East Renfrewshire and Renfrewshire","Inverclyde, East Renfrewshire and Renfrewshire",4,1,1
+PL,PL633,Trójmiejski,Trójmiejski,"Tr&#x00F3;jmiejski","Tr&#x00F3;jmiejski",4,1,1
+NL,NL411,West-Noord-Brabant,West-Noord-Brabant,West-Noord-Brabant,West-Noord-Brabant,4,1,2
+LV,LV009,Zemgale,Zemgale,Zemgale,Zemgale,4,3,3
+IT,ITI14,Firenze,Firenze,Firenze,Firenze,2,1,3
+ES,ES43,Extremadura,Extremadura,Extremadura,Extremadura,0,0,0
+ES,ES212,Gipuzkoa,Gipuzkoa,Gipuzkoa,Gipuzkoa,2,1,1
+EL,EL632,Achaia,Αχαΐα,Achaia,Achaia,2,2,1
+EL,EL522,Thessaloniki,Θεσσαλονίκη,Thessaloniki,Thessaloniki,2,1,1
+DE,DEG0N,"Eisenach, Kreisfreie Stadt","Eisenach, Kreisfreie Stadt","Eisenach, Kreisfreie Stadt","Eisenach, Kreisfreie Stadt",4,3,3
+DE,DED42,Erzgebirgskreis,Erzgebirgskreis,Erzgebirgskreis,Erzgebirgskreis,3,2,3
+UK,UKE3,South Yorkshire,South Yorkshire,South Yorkshire,South Yorkshire,0,0,0
+UK,UKC13,Darlington,Darlington,Darlington,Darlington,4,1,2
+SE,SE22,Sydsverige,Sydsverige,Sydsverige,Sydsverige,0,0,0
+RO,RO316,Prahova,Prahova,Prahova,Prahova,2,2,3
+PT,PT3,REGIÃO AUTÓNOMA DA MADEIRA,REGIÃO AUTÓNOMA DA MADEIRA,"REGI&#x00C3;O AUT&#x00D3;NOMA DA MADEIRA","REGI&#x00C3;O AUT&#x00D3;NOMA DA MADEIRA",0,0,0
+FR,FRH02,Finistère,Finistère,"Finist&#x00E8;re","Finist&#x00E8;re",4,3,1
+IT,ITH35,Venezia,Venezia,Venezia,Venezia,4,1,1
+IT,ITG17,Catania,Catania,Catania,Catania,3,1,1
+IT,ITF4,Puglia,Puglia,Puglia,Puglia,0,0,0
+IT,ITC49,Lodi,Lodi,Lodi,Lodi,4,2,3
+IT,ITC17,Asti,Asti,Asti,Asti,4,3,3
+HU,HU32,Észak-Alföld,Észak-Alföld,"&#x00C9;szak-Alf&#x00F6;ld","&#x00C9;szak-Alf&#x00F6;ld",0,0,0
+FI,FI20,Åland,Åland,"&#x00C5;land","&#x00C5;land",0,0,0
+FI,FI1,MANNER-SUOMI,MANNER-SUOMI,MANNER-SUOMI,MANNER-SUOMI,0,0,0
+ES,ES523,Valencia / València,Valencia / València,"Valencia / Val&#x00E8;ncia","Valencia / Val&#x00E8;ncia",2,1,1
+DE,DEB13,Altenkirchen (Westerwald),Altenkirchen (Westerwald),Altenkirchen (Westerwald),Altenkirchen (Westerwald),4,3,3
+DE,DE408,Havelland,Havelland,Havelland,Havelland,4,2,3
+DE,DE27,Schwaben,Schwaben,Schwaben,Schwaben,0,0,0
+DE,DE253,"Fürth, Kreisfreie Stadt","Fürth, Kreisfreie Stadt","F&#x00FC;rth, Kreisfreie Stadt","F&#x00FC;rth, Kreisfreie Stadt",4,1,3
+TR,TR323,Mugla,Mugla,Mugla,Mugla,3,2,1
+TR,TRC,GÜNEYDOGU ANADOLU,GÜNEYDOGU ANADOLU,"G&#x00DC;NEYDOGU ANADOLU","G&#x00DC;NEYDOGU ANADOLU",0,0,0
+RS,RS218,Šumadijska oblast,Шумадијска област,"&#x0160;umadijska oblast","&#x0160;umadijska oblast",4,2,0
+TR,TR722,Sivas,Sivas,Sivas,Sivas,3,2,3
+RS,RS121,Zapadnobačka oblast,Западнобачка област,"Zapadnoba&#x010D;ka oblast","Zapadnoba&#x010D;ka oblast",4,2,0
+DE,DE21B,Freising,Freising,Freising,Freising,4,2,3
+DE,DE139,Lörrach,Lörrach,"L&#x00F6;rrach","L&#x00F6;rrach",3,2,3
+DE,DE118,"Heilbronn, Landkreis","Heilbronn, Landkreis","Heilbronn, Landkreis","Heilbronn, Landkreis",4,2,3
+BG,BG342,Sliven,Сливен,Sliven,Sliven,2,2,3
+BE,BE352,Arr. Namur,Arr. Namur,Arr. Namur,Arr. Namur,4,2,3
+BE,BE255,Arr. Oostende,Arr. Oostende,Arr. Oostende,Arr. Oostende,4,2,1
+AT,AT32,Salzburg,Salzburg,Salzburg,Salzburg,0,0,0
+AT,AT12,Niederösterreich,Niederösterreich,"Nieder&#x00F6;sterreich","Nieder&#x00F6;sterreich",0,0,0
+NO,NO022,Oppland,Oppland,Oppland,Oppland,3,3,3
+DE,DE949,Emsland,Emsland,Emsland,Emsland,4,3,3
+DE,DE923,Hameln-Pyrmont,Hameln-Pyrmont,Hameln-Pyrmont,Hameln-Pyrmont,4,2,3
+DE,DE72,Gießen,Gießen,"Gie&#x00DF;en","Gie&#x00DF;en",0,0,0
+AL,AL02,Qender,Qender,Qender,Qender,0,0,0
+PL,PL21A,Oświęcimski,Oświęcimski,"O&#x015B;wi&#x0119;cimski","O&#x015B;wi&#x0119;cimski",4,2,3
+HR,HR048,Virovitičko-podravska županija,Virovitičko-podravska županija,"Viroviti&#x010D;ko-podravska &#x017E;upanija","Viroviti&#x010D;ko-podravska &#x017E;upanija",4,3,3
+CZ,CZ020,Středočeský kraj,Středočeský kraj,"St&#x0159;edo&#x010D;esk&#x00FD; kraj","St&#x0159;edo&#x010D;esk&#x00FD; kraj",4,1,3
+FR,FRH01,Côtes-d’Armor,Côtes-d’Armor,"C&#x00F4;tes-d’Armor","C&#x00F4;tes-d’Armor",4,3,1
+FR,FRK,AUVERGNE-RHÔNE-ALPES,AUVERGNE-RHÔNE-ALPES,"AUVERGNE-RH&#x00D4;NE-ALPES","AUVERGNE-RH&#x00D4;NE-ALPES",0,0,0
+FR,FRY4,La Réunion,La Réunion,"La R&#x00E9;union","La R&#x00E9;union",0,0,0
+LT,LT028,Telšių apskritis,Telšių apskritis,"Tel&#x0161;i&#x0173; apskritis","Tel&#x0161;i&#x0173; apskritis",4,2,3
+PL,PL842,Łomżyński,Łomżyński,"&#x0141;om&#x017C;y&#x0144;ski","&#x0141;om&#x017C;y&#x0144;ski",4,3,3
+RO,RO313,Dâmboviţa,Dâmboviţa,"D&#x00E2;mbovi&#x0163;a","D&#x00E2;mbovi&#x0163;a",4,3,3
+RO,RO212,Botoşani,Botoşani,"Boto&#x015F;ani","Boto&#x015F;ani",4,3,3
+PL,PL634,Gdański,Gdański,"Gda&#x0144;ski","Gda&#x0144;ski",4,2,1
+PL,PL613,Bydgosko-toruński,Bydgosko-toruński,"Bydgosko-toru&#x0144;ski","Bydgosko-toru&#x0144;ski",4,1,3
+PL,PL515,Jeleniogórski,Jeleniogórski,"Jeleniog&#x00F3;rski","Jeleniog&#x00F3;rski",4,2,3
+DE,DEA33,"Münster, Kreisfreie Stadt","Münster, Kreisfreie Stadt","M&#x00FC;nster, Kreisfreie Stadt","M&#x00FC;nster, Kreisfreie Stadt",4,1,3
+ES,ES413,León,León,"Le&#x00F3;n","Le&#x00F3;n",2,2,3
+EE,EE004,Lääne-Eesti,Lääne-Eesti,"L&#x00E4;&#x00E4;ne-Eesti","L&#x00E4;&#x00E4;ne-Eesti",4,3,1
+DE,DEB3K,Südwestpfalz,Südwestpfalz,"S&#x00FC;dwestpfalz","S&#x00FC;dwestpfalz",4,3,3
+SK,SK031,Žilinský kraj,Žilinský kraj,"&#x017D;ilinsk&#x00FD; kraj","&#x017D;ilinsk&#x00FD; kraj",3,2,3
+SE,SE312,Dalarnas län,Dalarnas län,"Dalarnas l&#x00E4;n","Dalarnas l&#x00E4;n",4,3,3
+SE,SE213,Kalmar län,Kalmar län,"Kalmar l&#x00E4;n","Kalmar l&#x00E4;n",4,3,1
+SE,SE123,Östergötlands län,Östergötlands län,"&#x00D6;sterg&#x00F6;tlands l&#x00E4;n","&#x00D6;sterg&#x00F6;tlands l&#x00E4;n",4,2,1
+PT,PT2,REGIÃO AUTÓNOMA DOS AÇORES,REGIÃO AUTÓNOMA DOS AÇORES,"REGI&#x00C3;O AUT&#x00D3;NOMA DOS A&#x00C7;ORES","REGI&#x00C3;O AUT&#x00D3;NOMA DOS A&#x00C7;ORES",0,0,0
+FR,FRJ15,Pyrénées-Orientales,Pyrénées-Orientales,"Pyr&#x00E9;n&#x00E9;es-Orientales","Pyr&#x00E9;n&#x00E9;es-Orientales",2,2,1
+HU,HU332,Békés,Békés,"B&#x00E9;k&#x00E9;s","B&#x00E9;k&#x00E9;s",4,2,3
+HU,HU311,Borsod-Abaúj-Zemplén,Borsod-Abaúj-Zemplén,"Borsod-Aba&#x00FA;j-Zempl&#x00E9;n","Borsod-Aba&#x00FA;j-Zempl&#x00E9;n",4,2,3
+HR,HR047,Bjelovarsko-bilogorska županija,Bjelovarsko-bilogorska županija,"Bjelovarsko-bilogorska &#x017E;upanija","Bjelovarsko-bilogorska &#x017E;upanija",4,3,3
+ES,ES62,Región de Murcia,Región de Murcia,"Regi&#x00F3;n de Murcia","Regi&#x00F3;n de Murcia",0,0,0
+ES,ES617,Málaga,Málaga,"M&#x00E1;laga","M&#x00E1;laga",2,1,1
+DE,DE257,Erlangen-Höchstadt,Erlangen-Höchstadt,"Erlangen-H&#x00F6;chstadt","Erlangen-H&#x00F6;chstadt",4,1,3
+TR,TR83,"Samsun, Tokat, Çorum, Amasya","Samsun, Tokat, Çorum, Amasya","Samsun, Tokat, &#x00C7;orum, Amasya","Samsun, Tokat, &#x00C7;orum, Amasya",0,0,0
+CH,CH01,Région lémanique,Région lémanique,"R&#x00E9;gion l&#x00E9;manique","R&#x00E9;gion l&#x00E9;manique",0,0,0
+DE,DE21C,Fürstenfeldbruck,Fürstenfeldbruck,"F&#x00FC;rstenfeldbruck","F&#x00FC;rstenfeldbruck",4,2,3
+AT,AT225,West- und Südsteiermark,West- und Südsteiermark,"West- und S&#x00FC;dsteiermark","West- und S&#x00FC;dsteiermark",3,3,3
+RS,RS,REPUBLIKA SRBIJA /РЕПУБЛИКА СРБИЈА,REPUBLIKA SRBIJA /РЕПУБЛИКА СРБИЈА,"REPUBLIKA SRBIJA /&#x0420;&#x0415;&#x041F;&#x0423;&#x0411;&#x041B;&#x0418;&#x041A;&#x0410; &#x0421;&#x0420;&#x0411;&#x0418;&#x0408;&#x0410;","REPUBLIKA SRBIJA /&#x0420;&#x0415;&#x041F;&#x0423;&#x0411;&#x041B;&#x0418;&#x041A;&#x0410; &#x0421;&#x0420;&#x0411;&#x0418;&#x0408;&#x0410;",0,0,3
+DE,DE937,Rotenburg (Wümme),Rotenburg (Wümme),"Rotenburg (W&#x00FC;mme)","Rotenburg (W&#x00FC;mme)",4,3,3
+AL,AL011,Dibër,Dibër,"Dib&#x00EB;r","Dib&#x00EB;r",4,3,3

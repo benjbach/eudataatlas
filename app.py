@@ -6,7 +6,7 @@ import re
 from functools import lru_cache
 from pathlib import Path
 
-from flask import Flask, abort, jsonify, render_template, request, send_from_directory
+from flask import Flask, abort, jsonify, redirect, render_template, request, send_from_directory, url_for
 
 
 app = Flask(__name__)
@@ -219,6 +219,11 @@ def region_profile(code):
             entry.update(low=min(peers), high=max(peers))
         result.append(entry)
     return jsonify(result)
+
+
+@app.get("/pages/nuts2-multiples.html")
+def nuts2_multiples():
+    return redirect(url_for("static", filename="pages/nuts2-multiples.html"))
 
 
 @app.get("/measure-map/map.svg")

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NUTS 2 regions by year</title>
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    :root { --canvas: #000; --unchanged: #484848; --new: #a4ed9a; --changed: #ffca39; }
+    main { width: min(94%, 1500px); margin: 2rem auto; }
+    h1 { margin: 0; font-size: clamp(1.6rem, 3vw, 2.5rem); letter-spacing: -.035em; }
+    .maps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 1rem; margin-top: 1.5rem; }
+    figure { margin: 0; border-top: 1px solid var(--border); }
+    figcaption { color: var(--accent); font-size: 1.25rem; font-weight: 600; padding: .5rem 0; }
+    figcaption span { color: var(--secondary); font-size: .875rem; font-weight: 400; margin-left: .5rem; }
+    object { background: transparent; color-scheme: normal; aspect-ratio: 384 / 334; display: block; width: 100%; height: auto; }
+    .controls { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; margin-top: 1rem; }
+    .key::before { content: ""; display: inline-block; width: .8em; height: .8em; background: var(--unchanged); margin-right: .4em; }
+    .new::before { background: var(--new); }
+    .changed::before { background: var(--changed); }
+    select { font: inherit; margin-left: .3rem; padding: .2rem; }
+    main p { color: var(--secondary); font-size: .9rem; }
+    footer { margin-top: 1.5rem; color: var(--muted); font-size: .85rem; }
+    @media screen and (max-width: 760px) { .maps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    #region-id {
+      position: fixed;
+      z-index: 10;
+      pointer-events: none;
+      background: #111;
+      color: white;
+      border: 1px solid #40dfff;
+      border-radius: 4px;
+      padding: .2rem .5rem;
+      font: bold .9rem monospace;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>NUTS 2 regions by year</h1>
+    <div class="controls">
+      <label>Area change
+        <select id="threshold">
+          <option value="0">Any size</option>
+          <option value="0.5">Over 0.5%</option>
+          <option value="1" selected>Over 1%</option>
+          <option value="2">Over 2%</option>
+          <option value="5">Over 5%</option>
+          <option value="10">Over 10%</option>
+        </select>
+      </label>
+      <span class="key new">New region ID</span>
+      <span class="key changed">Area changed</span>
+      <span class="key">Baseline or within threshold</span>
+    </div>
+    <p>2003 is the baseline. Each later map compares region IDs with the preceding map. Area change measures the increase or decrease as a percentage of the previous area. Small differences can result from rounding.</p>
+    <div class="maps">
+      <figure>
+        <figcaption>2003 <span>313 regions</span></figcaption>
+        <object type="image/svg+xml" data="maps/NUTS_RG_03M_2003_3035_LEVL_2.svg" aria-label="NUTS 2 regional boundaries in Europe, 2003" width="384" height="334"></object>
+      </figure>
+      <figure>
+        <figcaption>2006 <span>318 regions</span></figcaption>
+        <object type="image/svg+xml" data="maps/NUTS_RG_03M_2006_3035_LEVL_2.svg" aria-label="NUTS 2 regional boundaries in Europe, 2006" width="384" height="334"></object>
+      </figure>
+      <figure>
+        <figcaption>2010 <span>316 regions</span></figcaption>
+        <object type="image/svg+xml" data="maps/NUTS_RG_03M_2010_3035_LEVL_2.svg" aria-label="NUTS 2 regional boundaries in Europe, 2010" width="384" height="334"></object>
+      </figure>
+      <figure>
+        <figcaption>2016 <span>332 regions</span></figcaption>
+        <object type="image/svg+xml" data="maps/NUTS_RG_03M_2016_3035_LEVL_2.svg" aria-label="NUTS 2 regional boundaries in Europe, 2016" width="384" height="334"></object>
+      </figure>
+      <figure>
+        <figcaption>2021 <span>334 regions</span></figcaption>
+        <object type="image/svg+xml" data="maps/NUTS_RG_03M_2021_3035_LEVL_2.svg" aria-label="NUTS 2 regional boundaries in Europe, 2021" width="384" height="334"></object>
+      </figure>
+      <figure>
+        <figcaption>2024 <span>299 regions</span></figcaption>
+        <object type="image/svg+xml" data="maps/NUTS_RG_03M_2024_3035_LEVL_2.svg" aria-label="NUTS 2 regional boundaries in Europe, 2024" width="384" height="334"></object>
+      </figure>
+      <figure>
+        <figcaption>2027 <span>341 regions</span></figcaption>
+        <object type="image/svg+xml" data="maps/NUTS_RG_03M_2027_3035_LEVL_2.svg" aria-label="NUTS 2 regional boundaries in Europe, 2027" width="384" height="334"></object>
+      </figure>
+    </div>
+    <footer>Eurostat GISCO · EPSG 3035 · All maps use the same scale and show the European extent.</footer>
+  </main>
+  <div id="region-id" role="tooltip" hidden></div>
+  <script>
+    const colors = getComputedStyle(document.documentElement);
+    const yellow = colors.getPropertyValue('--changed').trim();
+    const gray = colors.getPropertyValue('--unchanged').trim();
+    const threshold = document.querySelector('#threshold');
+    const maps = document.querySelectorAll('.maps object');
+    let activeId = null;
+    function highlight(id) {
+      for (const map of maps) {
+        const doc = map.contentDocument;
+        if (activeId) doc?.getElementById(activeId)?.classList.remove('active-region');
+        if (id) doc?.getElementById(id)?.classList.add('active-region');
+      }
+      activeId = id;
+    }
+
+    const tooltip = document.querySelector('#region-id');
+    function showRegion(event, map) {
+      const id = event.target.closest('path[id]')?.id;
+      if (!id) return clearHighlight();
+      if (id !== activeId) {
+        highlight(id);
+        tooltip.textContent = id;
+        tooltip.hidden = false;
+      }
+      // Pointer coordinates are relative to the embedded SVG document.
+      const rect = map.getBoundingClientRect();
+      const x = rect.left + event.clientX;
+      const y = rect.top + event.clientY;
+      const left = x + 12 + tooltip.offsetWidth > innerWidth ? x - tooltip.offsetWidth - 12 : x + 12;
+      const top = y + 12 + tooltip.offsetHeight > innerHeight ? y - tooltip.offsetHeight - 12 : y + 12;
+      tooltip.style.left = left + 'px';
+      tooltip.style.top = top + 'px';
+    }
+
+    function clearHighlight() {
+      if (activeId) highlight(null);
+      tooltip.hidden = true;
+    }
+
+    for (const map of maps) {
+      const caption = map.closest('figure').querySelector('figcaption span');
+      const total = caption.textContent;
+      function updateMap() {
+        const regions = map.contentDocument?.querySelectorAll('path[data-change]');
+        if (!regions?.length) return;
+        const added = map.contentDocument.querySelectorAll('path[data-new]').length;
+        let count = 0;
+        for (const region of regions) {
+          const changed = Number(region.dataset.change) > Number(threshold.value);
+          region.setAttribute('fill', changed ? yellow : gray);
+          if (changed) count++;
+        }
+        caption.textContent = total + ' · ' + added + ' new · ' + count + ' changed';
+      }
+      function connectMap() {
+        const svg = map.contentDocument?.documentElement;
+        if (svg?.localName !== 'svg') return;
+        // Each embedded SVG has its own document and stylesheet.
+        const style = svg.ownerDocument.createElementNS(svg.namespaceURI, 'style');
+        style.textContent = `
+          svg { background: transparent; }
+          path { cursor: crosshair; }
+          .active-region { fill: #40dfff; stroke: white; stroke-width: 1.4; }
+        `;
+        svg.append(style);
+        svg.addEventListener('pointerover', event => showRegion(event, map));
+        svg.addEventListener('pointermove', event => showRegion(event, map));
+        svg.addEventListener('pointerleave', clearHighlight);
+        if (activeId) highlight(activeId);
+        updateMap();
+      }
+      map.addEventListener('load', connectMap);
+      map.addEventListener('pointerleave', clearHighlight);
+      threshold.addEventListener('change', updateMap);
+      if (map.contentDocument?.readyState === 'complete') connectMap();
+    }
+  </script>
+</body>
+</html>
