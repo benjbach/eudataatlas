@@ -272,3 +272,14 @@ a:focus-visible, button:focus-visible {
 @media (max-width: 800px) {
   .measure-table { min-width: 900px; }
 }
+
+.nuts-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .5rem 1rem;
+  margin-top: 1.25rem;
+  color: var(--secondary);
+}
+.nuts-links a { color: var(--accent); font-weight: 600; }
+.nuts-links a:hover { color: var(--link-hover); }

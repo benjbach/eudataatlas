@@ -1,0 +1,27 @@
+:root { --canvas: #000; --unchanged: #484848; --new: #a4ed9a; --changed: #ffca39; }
+main { width: min(94%, 1500px); margin: 2rem auto; }
+h1 { margin: 0; font-size: clamp(1.6rem, 3vw, 2.5rem); letter-spacing: -.035em; }
+.maps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 1rem; margin-top: 1.5rem; }
+figure { margin: 0; border-top: 1px solid var(--border); }
+figcaption { color: var(--accent); font-size: 1.25rem; font-weight: 600; padding: .5rem 0; }
+figcaption span { color: var(--secondary); font-size: .875rem; font-weight: 400; margin-left: .5rem; }
+object { background: transparent; color-scheme: normal; aspect-ratio: 384 / 334; display: block; width: 100%; height: auto; }
+.controls { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; margin-top: 1rem; }
+.key::before { content: ""; display: inline-block; width: .8em; height: .8em; background: var(--unchanged); margin-right: .4em; }
+.new::before { background: var(--new); }
+.changed::before { background: var(--changed); }
+select { font: inherit; margin-left: .3rem; padding: .2rem; }
+main p { color: var(--secondary); font-size: .9rem; }
+footer { margin-top: 1.5rem; color: var(--muted); font-size: .85rem; }
+@media screen and (max-width: 760px) { .maps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+#region-id {
+  position: fixed;
+  z-index: 10;
+  pointer-events: none;
+  background: #111;
+  color: white;
+  border: 1px solid #40dfff;
+  border-radius: 4px;
+  padding: .2rem .5rem;
+  font: bold .9rem monospace;
+}

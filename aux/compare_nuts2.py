@@ -1,4 +1,4 @@
-"""Compare consecutive NUTS 2 SVGs. Requires Shapely 2."""
+"""Compare consecutive NUTS SVGs for levels 0 through 3. Requires Shapely 2."""
 import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -19,10 +19,10 @@ def shape(d):
     return build_area(unary_union(rings)).buffer(0)
 
 
-def main():
+def compare_level(level):
     previous = None
     ET.register_namespace("", "http://www.w3.org/2000/svg")
-    for path in sorted(MAPS.glob("NUTS_RG_03M_????_3035_LEVL_2.svg")):
+    for path in sorted(MAPS.glob(f"NUTS_RG_03M_????_3035_LEVL_{level}.svg")):
         tree = ET.parse(path)
         paths = tree.findall(".//{*}path")
         current = {el.attrib["id"]: round(shape(el.attrib["d"]).area, 10) for el in paths}
@@ -53,4 +53,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    for level in range(4):
+        compare_level(level)

@@ -5,35 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NUTS 2 regions by year</title>
   <link rel="stylesheet" href="../styles.css">
-  <style>
-    :root { --canvas: #000; --unchanged: #484848; --new: #a4ed9a; --changed: #ffca39; }
-    main { width: min(94%, 1500px); margin: 2rem auto; }
-    h1 { margin: 0; font-size: clamp(1.6rem, 3vw, 2.5rem); letter-spacing: -.035em; }
-    .maps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 1rem; margin-top: 1.5rem; }
-    figure { margin: 0; border-top: 1px solid var(--border); }
-    figcaption { color: var(--accent); font-size: 1.25rem; font-weight: 600; padding: .5rem 0; }
-    figcaption span { color: var(--secondary); font-size: .875rem; font-weight: 400; margin-left: .5rem; }
-    object { background: transparent; color-scheme: normal; aspect-ratio: 384 / 334; display: block; width: 100%; height: auto; }
-    .controls { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; margin-top: 1rem; }
-    .key::before { content: ""; display: inline-block; width: .8em; height: .8em; background: var(--unchanged); margin-right: .4em; }
-    .new::before { background: var(--new); }
-    .changed::before { background: var(--changed); }
-    select { font: inherit; margin-left: .3rem; padding: .2rem; }
-    main p { color: var(--secondary); font-size: .9rem; }
-    footer { margin-top: 1.5rem; color: var(--muted); font-size: .85rem; }
-    @media screen and (max-width: 760px) { .maps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    #region-id {
-      position: fixed;
-      z-index: 10;
-      pointer-events: none;
-      background: #111;
-      color: white;
-      border: 1px solid #40dfff;
-      border-radius: 4px;
-      padding: .2rem .5rem;
-      font: bold .9rem monospace;
-    }
-  </style>
+  <link rel="stylesheet" href="nuts-multiples.css">
 </head>
 <body>
   <main>
@@ -87,83 +59,6 @@
     <footer>Eurostat GISCO · EPSG 3035 · All maps use the same scale and show the European extent.</footer>
   </main>
   <div id="region-id" role="tooltip" hidden></div>
-  <script>
-    const colors = getComputedStyle(document.documentElement);
-    const yellow = colors.getPropertyValue('--changed').trim();
-    const gray = colors.getPropertyValue('--unchanged').trim();
-    const threshold = document.querySelector('#threshold');
-    const maps = document.querySelectorAll('.maps object');
-    let activeId = null;
-    function highlight(id) {
-      for (const map of maps) {
-        const doc = map.contentDocument;
-        if (activeId) doc?.getElementById(activeId)?.classList.remove('active-region');
-        if (id) doc?.getElementById(id)?.classList.add('active-region');
-      }
-      activeId = id;
-    }
-
-    const tooltip = document.querySelector('#region-id');
-    function showRegion(event, map) {
-      const id = event.target.closest('path[id]')?.id;
-      if (!id) return clearHighlight();
-      if (id !== activeId) {
-        highlight(id);
-        tooltip.textContent = id;
-        tooltip.hidden = false;
-      }
-      // Pointer coordinates are relative to the embedded SVG document.
-      const rect = map.getBoundingClientRect();
-      const x = rect.left + event.clientX;
-      const y = rect.top + event.clientY;
-      const left = x + 12 + tooltip.offsetWidth > innerWidth ? x - tooltip.offsetWidth - 12 : x + 12;
-      const top = y + 12 + tooltip.offsetHeight > innerHeight ? y - tooltip.offsetHeight - 12 : y + 12;
-      tooltip.style.left = left + 'px';
-      tooltip.style.top = top + 'px';
-    }
-
-    function clearHighlight() {
-      if (activeId) highlight(null);
-      tooltip.hidden = true;
-    }
-
-    for (const map of maps) {
-      const caption = map.closest('figure').querySelector('figcaption span');
-      const total = caption.textContent;
-      function updateMap() {
-        const regions = map.contentDocument?.querySelectorAll('path[data-change]');
-        if (!regions?.length) return;
-        const added = map.contentDocument.querySelectorAll('path[data-new]').length;
-        let count = 0;
-        for (const region of regions) {
-          const changed = Number(region.dataset.change) > Number(threshold.value);
-          region.setAttribute('fill', changed ? yellow : gray);
-          if (changed) count++;
-        }
-        caption.textContent = total + ' · ' + added + ' new · ' + count + ' changed';
-      }
-      function connectMap() {
-        const svg = map.contentDocument?.documentElement;
-        if (svg?.localName !== 'svg') return;
-        // Each embedded SVG has its own document and stylesheet.
-        const style = svg.ownerDocument.createElementNS(svg.namespaceURI, 'style');
-        style.textContent = `
-          svg { background: transparent; }
-          path { cursor: crosshair; }
-          .active-region { fill: #40dfff; stroke: white; stroke-width: 1.4; }
-        `;
-        svg.append(style);
-        svg.addEventListener('pointerover', event => showRegion(event, map));
-        svg.addEventListener('pointermove', event => showRegion(event, map));
-        svg.addEventListener('pointerleave', clearHighlight);
-        if (activeId) highlight(activeId);
-        updateMap();
-      }
-      map.addEventListener('load', connectMap);
-      map.addEventListener('pointerleave', clearHighlight);
-      threshold.addEventListener('change', updateMap);
-      if (map.contentDocument?.readyState === 'complete') connectMap();
-    }
-  </script>
+  <script src="nuts-multiples.js"></script>
 </body>
 </html>

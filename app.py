@@ -221,9 +221,9 @@ def region_profile(code):
     return jsonify(result)
 
 
-@app.get("/pages/nuts2-multiples.html")
-def nuts2_multiples():
-    return redirect(url_for("static", filename="pages/nuts2-multiples.html"))
+@app.get("/pages/nuts<int(min=0,max=3):level>-multiples.html")
+def nuts_multiples(level):
+    return redirect(url_for("static", filename=f"pages/nuts{level}-multiples.html"))
 
 
 @app.get("/measure-map/map.svg")
