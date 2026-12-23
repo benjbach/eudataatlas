@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore {{MEASURE}} values by country or region over time.">
+    <title>{{MEASURE}}</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../measure.css">
+    <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+    <script src="../js/site-config.js" defer></script>
+    <script src="../js/measure.js" defer></script>
+  </head>
+  <body class="measure-page" data-measure="{{MEASURE}}" data-color-low="#333" data-color-high="{{COLOR_HIGH}}">
+    <main class="page">
+      <section class="measure-map" aria-label="Interactive map">
+        <div id="map-viewport" class="map-viewport" aria-label="Map of Europe. Drag to pan, scroll to zoom.">
+          <div id="map-content" class="map-content" role="img" aria-label="Regional map"></div>
+          <a class="page-subtitle measure-atlas-title map-atlas-title" href="../../"><span data-atlas-name></span></a>
+          <h1 id="map-measure-title" class="page-title map-measure-title">{{MEASURE}}</h1>
+          <div id="map-current-year" class="page-title map-current-year" aria-live="polite">—</div>
+          <div class="map-legend" role="img">
+            <div class="map-legend-gradient"></div>
+            <div class="map-legend-labels"><span id="legend-below"></span><span id="legend-min"></span><span id="legend-max"></span><span id="legend-above"></span></div>
+            <div>Values outside the data range are black.</div>
+          </div>
+          <fieldset id="measure-column-selector" class="measure-column-selector">
+            <legend>Data column</legend>
+            <div class="measure-column-options"></div>
+          </fieldset>
+          <div id="map-tooltip" class="map-tooltip" role="status" aria-live="polite">
+            <strong id="map-tooltip-region"></strong>
+            <span id="map-tooltip-country"></span>
+            <span class="map-tooltip-label" data-measure-label></span>
+            <strong id="map-tooltip-measure" class="map-tooltip-value"></strong>
+          </div>
+        </div>
+        <section class="remote-region-section" aria-label="Regional detail maps">
+          <div id="remote-map-grid" class="remote-map-grid"></div>
+        </section>
+      </section>
+      <div class="measure-info">
+        <nav class="measure-menu-bar" aria-label="Atlas navigation">
+          <div class="measure-menu-controls">
+            <button type="button" class="measure-order-button" data-page-url="{{PREVIOUS_URL}}" {{PREVIOUS_DISABLED}}>Previous</button>
+            <details class="measure-page-dropdown">
+              <summary>Other measures</summary>
+              <ul class="measure-page-list">{{MEASURE_MENU_ITEMS}}</ul>
+            </details>
+            <button type="button" class="measure-order-button" data-page-url="{{NEXT_URL}}" {{NEXT_DISABLED}}>Next</button>
+          </div>
+        </nav>
+        <header class="measure-header">
+          <div class="measure-title-block">
+            <div class="measure-title-badges">{{MEASURE_BADGES}}</div>
+            <p class="measure-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.</p>
+          </div>
+          <section class="coverage-overview" aria-label="Data coverage summary">
+            <h2 class="coverage-overview-heading">Data Coverage</h2>
+            <div class="coverage-overview-block coverage-overview-years">
+              <div class="coverage-overview-title">Years <span id="coverage-year-count"></span></div>
+              <div id="coverage-year-cells" class="summary-heatmap" role="group" aria-label="Missing data fraction by year"></div>
+            </div>
+            <div class="coverage-overview-block coverage-overview-countries">
+              <div class="coverage-overview-title">Countries <span id="coverage-country-summary"></span></div>
+              <div id="coverage-country-cells" class="summary-heatmap" role="group" aria-label="Missing-year fraction by country"></div>
+            </div>
+            <div class="coverage-overview-block coverage-overview-regions">
+              <div class="coverage-overview-title">Regions <span id="coverage-region-summary"></span></div>
+              <div id="coverage-region-cells" class="summary-heatmap summary-region-heatmap" role="group" aria-label="Missing-year fraction by region"></div>
+            </div>
+          </section>
+        </header>
+        <div class="widget bar-widget measure-data">
+          <h2 id="bar-chart-title" class="widget-title">Country values</h2>
+          <p id="load-status" role="status">Loading data…</p>
+          <div id="measure-data"></div>
+          <p id="year-description" class="widget-description">Measure values by country.</p>
+        </div>
+        <section class="trend-section">
+          <div class="widget trend-widget trend-main">
+            <h2 class="widget-title">Temporal trends</h2>
+            <div class="trend-hover-summary" aria-live="polite" hidden>
+              <div class="trend-hover-place"><strong class="trend-hover-region"></strong><span class="trend-hover-country"></span></div>
+              <div class="trend-hover-measure"><span class="trend-hover-label"></span><strong class="trend-hover-value"></strong></div>
+            </div>
+            <div id="trend-chart" class="trend-chart"></div>
+            <div class="trend-widget-footer">
+              <p class="widget-description trend-description">Lines show how regions change over time. Use the timeline to browse years; axes stay fixed.</p>
+            </div>
+          </div>
+          <div class="widget scatter-widget scatter-panel" role="group" aria-labelledby="scatter-title">
+            <h2 id="scatter-title" class="widget-title">Measure comparison</h2>
+            <div class="scatter-controls">
+              <label class="scatter-select-label" for="scatter-measure-select">Y-axis measure</label>
+              <select id="scatter-measure-select" class="scatter-measure-select"></select>
+            </div>
+            <div id="scatter-chart" class="scatter-chart" role="img" aria-label="Measure comparison by region or country"></div>
+            <p id="scatter-status" class="widget-description scatter-status" role="status">Each dot represents a region or country with values in both measures.</p>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

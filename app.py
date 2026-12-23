@@ -226,33 +226,40 @@ def nuts_multiples(level):
     return redirect(url_for("static", filename=f"pages/nuts{level}-multiples.html"))
 
 
+@app.get("/measure-map/temporal/<path:filename>")
+def temporal_map(filename):
+    if filename != "editions.json" and not filename.endswith((".svg", ".csv")):
+        abort(404)
+    return send_from_directory(Path(__file__).parent / "data/geo/geo-temporal", filename)
+
+
 @app.get("/measure-map/map.svg")
 def measure_map():
     return send_from_directory(
-        Path(__file__).parent / "data/geo",
-        "NUTS_RG_10M_2024_3035_LEVL_2.svg",
+        Path(__file__).parent / "data/geo/geo-temporal",
+        "NUTS_RG_03M_2027_3035_LEVL_2.svg",
     )
 
 
 @app.get("/measure-map/countries.svg")
 def country_map():
     return send_from_directory(
-        Path(__file__).parent / "data/geo",
-        "NUTS_RG_03M_2024_3035_LEVL_0.svg",
+        Path(__file__).parent / "data/geo/geo-temporal",
+        "NUTS_RG_03M_2016_3035_LEVL_0.svg",
     )
 
 
 @app.get("/measure-map/country-borders.svg")
 def country_borders():
     return send_from_directory(
-        Path(__file__).parent / "data/geo",
-        "NUTS_BN_03M_2024_3035_LEVL_0.svg",
+        Path(__file__).parent / "data/geo/geo-temporal",
+        "NUTS_BN_03M_2016_3035_LEVL_0.svg",
     )
 
 
 @app.get("/measure-map/nuts.csv")
 def nuts_names():
-    return send_from_directory(Path(__file__).parent / "data/geo", "NUTS_AT_2024.csv")
+    return send_from_directory(Path(__file__).parent / "data/geo/geo-temporal", "ref-nuts-2027-03m.svg/NUTS_AT_2027.csv")
 
 
 @app.get("/measure-map/region-codes.json")

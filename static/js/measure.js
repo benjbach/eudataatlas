@@ -186,7 +186,42 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         document.querySelector('#coverage-region-summary').textContent = formatFraction(averageMissing(regionCells));
       }
 
-      function renderCsv(rows, svgText, nutsRows, selectedYear, countryOnly, bordersSvgText, countryOutlinesSvgText, onCountryHover, onCountryLeave) {
+      function editionForYear(editions, year) {
+        return editions.findLast(edition => edition.year <= year) || editions[0];
+      }
+
+      function createMapLoader(countryOnly, countryEdition) {
+        const cache = new Map();
+        async function readSvg(file) {
+          const text = await temporalText(file);
+          const doc = new DOMParser().parseFromString(text, 'image/svg+xml');
+          if (doc.querySelector('parsererror')) throw new Error(`Invalid SVG: ${file}`);
+          return doc.documentElement;
+        }
+        function cached(file, load) {
+          if (!cache.has(file)) {
+            cache.set(file, load(file).catch(error => {
+              cache.delete(file);
+              throw error;
+            }));
+          }
+          return cache.get(file);
+        }
+        return edition => Promise.all([
+          cached(countryOnly ? countryEdition.countries : edition.regions, readSvg),
+          countryOnly ? null : cached(countryEdition.outlines, readSvg),
+          cached(edition.names, file => temporalText(file).then(parseCsv)),
+        ]);
+      }
+
+      async function temporalText(file) {
+        const base = staticAtlas ? 'data/geo/geo-temporal/' : 'measure-map/temporal/';
+        const response = await fetch(atlasUrl(base + file));
+        if (!response.ok) throw new Error(`Could not load ${file} (${response.status})`);
+        return response.text();
+      }
+
+      function renderCsv(rows, mapSvg, nutsRows, selectedYear, countryOnly, outlineSource, onCountryHover, onCountryLeave) {
         const headers = rows[0];
         const codeIndex = headers.indexOf('NUTS_ID');
         const yearIndex = headers.indexOf('Year');
@@ -241,12 +276,9 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         const mapData = allData.filter(item => countryOnly ? item.code.length === 2 : item.code.length >= 3);
         const countryValues = new Map((countryOnly ? mapData : allData.filter(item => item.code.length === 2))
           .map(item => [item.code, item]));
-        const countryData = allCountryCodes
-          .map(code => countryValues.get(code) || { code, year: selectedYear, value: null })
-          .sort((a, b) => (latestCountryOrder.get(a.code) ?? Number.MAX_SAFE_INTEGER) - (latestCountryOrder.get(b.code) ?? Number.MAX_SAFE_INTEGER) || a.code.localeCompare(b.code));
         const measureByCode = new Map(mapData.map(item => [item.code, item]));
         const nameHeaders = nutsRows[0];
-        const nameIndex = nameHeaders.indexOf('NAME_LATN');
+        const nameIndex = nameHeaders.indexOf(nameHeaders.includes('NAME_LATN') ? 'NAME_LATN' : 'NUTS_NAME');
         const nutsCodeIndex = nameHeaders.indexOf('NUTS_ID');
         const countryCodeIndex = nameHeaders.indexOf('CNTR_CODE');
         if ([nameIndex, nutsCodeIndex, countryCodeIndex].some(index => index < 0)) {
@@ -278,9 +310,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           region.querySelectorAll('title').forEach(title => title.remove());
         });
 
-        const svgDocument = new DOMParser().parseFromString(svgText, 'image/svg+xml');
-        if (svgDocument.querySelector('parsererror')) throw new Error('The regional map SVG could not be parsed.');
-        const svg = document.importNode(svgDocument.documentElement, true);
+        const svg = document.importNode(mapSvg, true);
         svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
         const svgNamespace = 'http://www.w3.org/2000/svg';
         const defs = document.createElementNS(svgNamespace, 'defs');
@@ -300,15 +330,18 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         pattern.append(patternBase, hatch);
         defs.append(pattern);
         svg.prepend(defs);
+        const mappedCountries = new Set(remoteRegionCountries.values());
         svg.querySelectorAll('path[id]').forEach((region, index) => {
           originalRegionNextSiblings.set(region, region.nextSibling);
           region.dataset.originalOrder = String(index);
           const item = measureByCode.get(region.id);
           const countryCode = region.id.slice(0, 2);
+          mappedCountries.add(countryCode);
           const regionName = regionNames.get(region.id) || region.id;
           const countryName = countryNames.get(countryCode) || countryCode;
           region.setAttribute('fill', item ? valueColor(item.value) : 'url(#no-data-hatch)');
-          region.setAttribute('stroke', 'var(--canvas)');
+          region.dataset.baseStroke = countryOnly ? 'var(--country-boundary)' : 'var(--canvas)';
+          region.setAttribute('stroke', region.dataset.baseStroke);
           region.dataset.baseStrokeWidth = region.getAttribute('stroke-width') || '0.05';
           region.setAttribute('tabindex', '0');
           region.setAttribute('role', 'graphics-symbol');
@@ -323,37 +356,19 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         mapContentElement.replaceChildren(svg);
         mapContentElement.classList.toggle('region-links', !countryOnly);
         countryOutlineElements = new Map();
-        if (bordersSvgText) {
-          const borderDocument = new DOMParser().parseFromString(bordersSvgText, 'image/svg+xml');
-          if (borderDocument.querySelector('parsererror')) throw new Error('The country boundary SVG could not be parsed.');
-          const borderSvg = document.importNode(borderDocument.documentElement, true);
-          borderSvg.setAttribute('class', 'country-boundary-overlay');
-          borderSvg.setAttribute('aria-hidden', 'true');
-          borderSvg.setAttribute('pointer-events', 'none');
-          borderSvg.querySelectorAll('path').forEach(path => {
-            path.classList.add('country-boundary');
+        if (outlineSource) {
+          const outlineSvg = document.importNode(outlineSource, true);
+          outlineSvg.setAttribute('class', 'country-highlight-overlay');
+          outlineSvg.setAttribute('aria-hidden', 'true');
+          outlineSvg.querySelectorAll('path[id]').forEach(path => {
+            path.classList.add('country-outline');
             path.setAttribute('fill', 'none');
             path.removeAttribute('stroke');
             path.removeAttribute('stroke-width');
+            path.setAttribute('pointer-events', 'none');
+            countryOutlineElements.set(path.id, path);
           });
-          mapContentElement.append(borderSvg);
-
-          if (countryOutlinesSvgText) {
-            const outlineDocument = new DOMParser().parseFromString(countryOutlinesSvgText, 'image/svg+xml');
-            if (outlineDocument.querySelector('parsererror')) throw new Error('The country outline SVG could not be parsed.');
-            const outlineSvg = document.importNode(outlineDocument.documentElement, true);
-            outlineSvg.setAttribute('class', 'country-highlight-overlay');
-            outlineSvg.setAttribute('aria-hidden', 'true');
-            outlineSvg.querySelectorAll('path[id]').forEach(path => {
-              path.classList.add('country-outline');
-              path.setAttribute('fill', 'none');
-              path.removeAttribute('stroke');
-              path.removeAttribute('stroke-width');
-              path.setAttribute('pointer-events', 'none');
-              countryOutlineElements.set(path.id, path);
-            });
-            mapContentElement.append(outlineSvg);
-          }
+          mapContentElement.append(outlineSvg);
         }
         svg.querySelectorAll('path[id]').forEach(region => {
           const item = measureByCode.get(region.id);
@@ -367,6 +382,11 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           label.textContent = formatMeasureValue(item.value);
           svg.append(label);
         });
+
+        const countryData = allCountryCodes
+          .filter(code => mappedCountries.has(code))
+          .map(code => countryValues.get(code) || { code, year: selectedYear, value: null })
+          .sort((a, b) => (latestCountryOrder.get(a.code) ?? Number.MAX_SAFE_INTEGER) - (latestCountryOrder.get(b.code) ?? Number.MAX_SAFE_INTEGER) || a.code.localeCompare(b.code));
 
         // Keep bar heights comparable between years by scaling to the full
         // measure range, calculated once from every year in the CSV.
@@ -1174,7 +1194,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           const nextSet = new Set(nextRegions);
           highlightedRegions.slice().reverse().forEach(region => {
             if (nextSet.has(region)) return;
-            region.setAttribute('stroke', 'var(--canvas)');
+            region.setAttribute('stroke', region.dataset.baseStroke);
             region.setAttribute('stroke-width', region.dataset.baseStrokeWidth);
             const parent = region.parentNode;
             const nextSibling = originalRegionNextSiblings.get(region);
@@ -1309,45 +1329,26 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           const hasRegionalCodes = sourceCodes.some(isNutsRegionCode);
           const countryOnly = !hasRegionalCodes && sourceCodes.some(isCountryCode);
           countryOnlyPage = countryOnly;
-          const geo = (endpoint, filename) => atlasUrl(staticAtlas ? `data/geo/${filename}` : `measure-map/${endpoint}`);
-          const countries = geo('countries.svg', 'NUTS_RG_03M_2024_3035_LEVL_0.svg');
-          const mapUrl = countryOnly ? countries : geo('map.svg', 'NUTS_RG_10M_2024_3035_LEVL_2.svg');
-          const [mapResponse, namesResponse, regionCodesResponse, bordersResponse, countryOutlinesResponse] = await Promise.all([
-            fetch(mapUrl),
-            fetch(geo('nuts.csv', 'NUTS_AT_2024.csv')),
-            countryOnly ? null : fetch(geo('region-codes.json', 'region_codes.json')),
-            fetch(geo('country-borders.svg', 'NUTS_BN_03M_2024_3035_LEVL_0.svg')),
-            countryOnly ? null : fetch(countries),
-          ]);
-          const remoteMapResponses = await Promise.all(REMOTE_REGIONS.map(({ code }) =>
-            fetch(atlasUrl(staticAtlas ? `pages-data/${code}-map.json` : `measure-map/remote/${code}.json`))));
-          if (!mapResponse.ok) throw new Error(`Map request failed (${mapResponse.status})`);
-          if (!namesResponse.ok) throw new Error(`NUTS names request failed (${namesResponse.status})`);
-          if (regionCodesResponse && !regionCodesResponse.ok) throw new Error(`Region code list request failed (${regionCodesResponse.status})`);
-          if (!bordersResponse.ok) throw new Error(`Country boundaries request failed (${bordersResponse.status})`);
-          if (countryOutlinesResponse && !countryOutlinesResponse.ok) throw new Error(`Country outline request failed (${countryOutlinesResponse.status})`);
-          const failedRemoteMap = remoteMapResponses.find(response => !response.ok);
-          if (failedRemoteMap) throw new Error(`A regional detail map request failed (${failedRemoteMap.status})`);
-          const [svgText, namesText, regionCodes, bordersSvgText, countryOutlinesSvgText] = await Promise.all([
-            mapResponse.text(),
-            namesResponse.text(),
-            regionCodesResponse ? regionCodesResponse.json() : Promise.resolve([]),
-            bordersResponse.text(),
-            countryOutlinesResponse ? countryOutlinesResponse.text() : Promise.resolve(''),
-          ]);
-          const remoteMapAssets = new Map(await Promise.all(remoteMapResponses.map(async response => {
-            const asset = await response.json();
-            return [asset.code, asset];
-          })));
-          const nutsRows = parseCsv(namesText);
-          if (!rows.length) throw new Error('The CSV file is empty.');
-          if (!nutsRows.length) throw new Error('The NUTS names file is empty.');
           const yearIndex = rows[0].indexOf('Year');
           if (yearIndex < 0) throw new Error(`The ${measureName} CSV is missing its Year column.`);
           const years = [...new Set(rows.slice(1).map(values => values[yearIndex]?.trim() ? Number(values[yearIndex]) : NaN).filter(Number.isFinite))].sort((a, b) => a - b);
           if (!years.length) throw new Error(`The ${measureName} CSV contains no years.`);
-          buildRemoteMaps(remoteMapAssets, nutsRows);
           const latestYear = years[years.length - 1];
+          const editions = JSON.parse(await temporalText('editions.json'));
+          const countryEdition = editions.find(edition => edition.year === 2016);
+          const mapForYear = year => countryOnly ? countryEdition : editionForYear(editions, year);
+          const loadMap = createMapLoader(countryOnly, countryEdition);
+          const codeField = countryOnly ? 'countryCodes' : 'regionCodes';
+          // Timeline series must also include IDs that only exist on older maps.
+          const usedEditions = new Set(years.map(mapForYear));
+          const mapCodes = new Set([...usedEditions].flatMap(edition => edition[codeField]));
+          const remoteMapAssets = new Map(await Promise.all(REMOTE_REGIONS.map(async ({ code }) => {
+            const response = await fetch(atlasUrl(staticAtlas ? `pages-data/${code}-map.json` : `measure-map/remote/${code}.json`));
+            if (!response.ok) throw new Error(`A regional detail map request failed (${response.status})`);
+            return [code, await response.json()];
+          })));
+          // Inset geometry and labels are independent of the timeline.
+          buildRemoteMaps(remoteMapAssets, parseCsv(await temporalText(editions.at(-1).names)));
           const everyCountry = [...new Set(sourceCodes.map(code => isCountryCode(code) ? code : isNutsRegionCode(code) ? code.slice(0, 2) : '').filter(Boolean))];
           allCountryCodes = everyCountry;
           const updateCountryOrder = () => {
@@ -1376,17 +1377,34 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           legend.setAttribute('role', 'group');
           const legendBadge = createTruncationBadge('legend-start-badge', 'Truncated Legend');
           legend.append(legendBadge);
-          const selectYear = year => {
+          let requestId = 0;
+          const selectYear = async year => {
             if (!years.includes(year)) return;
+            const request = ++requestId;
             selectedYear = year;
+            const edition = mapForYear(year);
+            let assets;
+            try {
+              assets = await loadMap(edition);
+            } catch (error) {
+              if (request === requestId) status.textContent = error.message;
+              return;
+            }
+            // Rapid pointer movement can complete requests out of order.
+            if (request !== requestId) return;
+            const [mapSvg, outlineSvg, nutsRows] = assets;
             legendBadge.hidden = VALUE_MIN === 0;
             mapCurrentYear.textContent = String(year);
-            mapRegionElements = renderCsv(rows, svgText, nutsRows, year, countryOnly, bordersSvgText, countryOutlinesSvgText, highlightCountryOutline, clearCountryOutlineHighlight);
+            mapContent.dataset.mapYear = String(edition.year);
+            mapRegionElements = renderCsv(rows, mapSvg, nutsRows, year, countryOnly, outlineSvg, highlightCountryOutline, clearCountryOutlineHighlight);
+            status.textContent += countryOnly
+              ? ` NUTS ${countryEdition.year} countries.`
+              : ` NUTS ${edition.year} regions · ${countryEdition.year} country outlines.`;
             if (highlightedCode) crossHighlightRegion(highlightedCode);
             else setHighlightedRegions([]);
             refreshScatter();
           };
-          selectYear(years[years.length - 1]);
+          await selectYear(latestYear);
           const refreshColors = () => {
             selectYear(selectedYear);
             alignMapYear();
@@ -1402,7 +1420,6 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
               countryName: region.dataset.countryName,
             } : null;
           };
-          const mapCodes = countryOnly ? new Set(mapRegionElements.keys()) : new Set(regionCodes);
           if (staticAtlas) {
             // Exported profiles use the default column. Recalculate a selected alternative locally.
             updateProfileColumn = (entries, code) => {
@@ -1464,7 +1481,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
               rows,
               comparison.rows,
               year,
-              mapCodes,
+              new Set(mapRegionElements.keys()),
               comparison.countryOnly,
               onRegionHover,
               onRegionLeave,
@@ -1531,6 +1548,6 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
             loadScatterMeasure();
           }
         } catch (error) {
-          status.textContent = `Could not load ${measureName}.csv: ${error.message}`;
+          status.textContent = `Could not load ${measureName}: ${error.message}`;
         }
       });
