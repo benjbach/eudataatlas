@@ -18,6 +18,13 @@
         <div id="map-viewport" class="map-viewport" aria-label="Map of Europe. Drag to pan, scroll to zoom.">
           <div id="map-content" class="map-content" role="img" aria-label="Regional map"></div>
           <a class="page-subtitle measure-atlas-title map-atlas-title" href="../"><span data-atlas-name></span></a>
+          <fieldset id="map-mode-selector" class="measure-column-selector">
+            <legend>Map mode</legend>
+            <div class="measure-column-options">
+              <label class="measure-column-option"><input type="radio" name="map-mode" value="choropleth" checked>Choropleth</label>
+              <label class="measure-column-option"><input type="radio" name="map-mode" value="circle">Circle</label>
+            </div>
+          </fieldset>
           <div id="map-top-right">
             <nav class="measure-menu-bar map-measure-navigation" aria-label="Atlas navigation">
               <div class="measure-menu-controls">

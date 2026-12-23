@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Multidimensional scaling · EU Data Atlas</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="theme.js"></script>
+  <script defer src="mds.js"></script>
+  <style>
+    main { width: min(94%, 1180px); margin: 3rem auto; }
+    header, .row, .comparison { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 1rem; }
+    h1 { font-size: clamp(1.7rem, 4vw, 3rem); margin: 0; line-height: 1.15; overflow-wrap: anywhere; }
+    .eyebrow { color: var(--accent); font-size: .75rem; font-weight: bold; letter-spacing: .12em; text-transform: uppercase; }
+    p, label { color: var(--secondary); }
+    select { font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--border); border-radius: .35rem; padding: .5rem; max-width: 80vw; }
+    input { accent-color: var(--accent); }
+    #plot { display: block; width: 100%; overflow: hidden; touch-action: none; cursor: grab; }
+    #plot.dragging, #plot.dragging circle { cursor: grabbing; }
+    .zoom { display: flex; align-items: center; gap: .3rem; }
+    .zoom button { background: var(--track); border: 1px solid var(--border); border-radius: .3rem; color: var(--text); min-width: 2rem; height: 2rem; cursor: pointer; }
+    .zoom button:hover { border-color: var(--accent); }
+    #zoom-value { font-size: .85rem; text-align: center; min-width: 4ch; }
+    aside h3 { margin: 0 0 .6rem; }
+    #plot text { fill: var(--secondary); font: 12px system-ui; }
+    circle { stroke: var(--canvas); cursor: pointer; }
+    circle:hover, circle:focus { stroke: var(--contrast); stroke-width: 2; }
+    summary { color: var(--accent); cursor: pointer; }
+    #plot text { pointer-events: none; }
+    circle.selected { stroke: var(--contrast); stroke-width: 2; }
+    .plot-layout { display: grid; grid-template-columns: minmax(0, 1fr) 19rem; gap: 1rem; }
+    #legend { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .1rem .5rem; }
+    #legend button { display: flex; align-items: center; gap: .4rem; text-align: left; background: none; color: var(--secondary); border: none; border-radius: .2rem; padding: .2rem; cursor: pointer; font-size: .75rem; }
+    #legend button::before { content: ""; flex: none; width: .75rem; height: .75rem; border-radius: 50%; background: var(--swatch); }
+    #legend button.active { background: var(--track); color: var(--heading); }
+    #plot .dim { opacity: .13; }
+    @media (max-width: 900px) {
+      .plot-layout { grid-template-columns: 1fr; }
+      #legend { grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); }
+    }
+    .chart { min-width: 0; align-self: start; position: relative; background: var(--panel); border-radius: .6rem; padding: 1rem; }
+    #tip { position: absolute; background: var(--canvas); color: var(--text); border: 1px solid var(--border); padding: .45rem .7rem; border-radius: .3rem; pointer-events: none; max-width: 85%; }
+    .note { font-size: .88rem; margin-bottom: 0; }
+    .comparison { justify-content: flex-start; }
+    .comparison label { flex: 1 1 15rem; min-width: 0; }
+    .comparison select { display: block; width: 100%; max-width: 100%; margin-top: .3rem; }
+    output { font-size: 1.6rem; font-weight: bold; display: block; font-variant-numeric: tabular-nums; }
+    .distance { min-width: 10rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="../../">EU Data Atlas</a>
+      <label>Compare <select id="level"><option value="regions">NUTS 2 regions</option><option value="countries">Countries</option></select></label>
+    </header>
+    <p id="status" role="status">Loading layout…</p>
+    <div id="view" hidden>
+      <section>
+        <div class="eyebrow">Multidimensional scaling</div>
+        <h1>Similarity across all measures</h1>
+        <p id="metadata"></p>
+        <div class="plot-layout">
+          <div class="chart">
+            <div class="row">
+              <strong id="fit"></strong>
+              <label><input id="labels" type="checkbox"> Show IDs</label>
+              <div class="zoom" role="group" aria-label="Plot controls">
+                <button id="rotation">Stop animation</button>
+                <button id="zoom-out" aria-label="Zoom out">−</button>
+                <span id="zoom-value">100%</span>
+                <button id="zoom-in" aria-label="Zoom in">+</button>
+                <button id="reset">Reset</button>
+              </div>
+            </div>
+            <svg id="plot" role="group" aria-label="Two-dimensional similarity plot"></svg>
+            <div id="tip" hidden></div>
+            <p class="note">Drag to pan. Scroll or pinch to zoom. Nearby dots generally have similar profiles. Distances on screen are approximate.</p>
+          </div>
+          <aside aria-label="Country color legend">
+            <h3>Countries</h3>
+            <div id="legend"></div>
+          </aside>
+        </div>
+      </section>
+      <section>
+        <h2>Compare two points</h2>
+        <div class="comparison">
+          <label>First point<select id="first"></select></label>
+          <label>Second point<select id="second"></select></label>
+          <div class="distance">Full distance<output id="distance" for="first second"></output></div>
+        </div>
+        <p class="note">Select two dots or use the lists. Smaller distances indicate more similar profiles.</p>
+        <p id="coverage"></p>
+        <details>
+          <summary>How the comparison works</summary>
+          <p>Each measure uses its first numeric column and latest comparable year. Years vary by measure. Values are standardized within each view so different units have equal weight. Missing values use the mean. This can make places with little data appear closer to the center.</p>
+          <p id="method"></p>
+          <p>Classical MDS projects Euclidean distances onto two dimensions. The comparison above reports the original distance across all measures, before projection.</p>
+          <p id="excluded"></p>
+        </details>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

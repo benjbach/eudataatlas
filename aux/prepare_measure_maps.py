@@ -4,6 +4,11 @@ from pathlib import Path
 import xml.etree.ElementTree as ET
 from zipfile import ZipFile
 
+if __package__:
+    from .compare_nuts2 import shape
+else:
+    from compare_nuts2 import shape
+
 GEO = Path(__file__).resolve().parents[1] / "data/geo"
 TARGET = GEO / "geo-temporal"
 SVG = "http://www.w3.org/2000/svg"
@@ -28,6 +33,17 @@ def prepare(source, year):
     regional_file, regions = load("RG", 2)
     country_file, countries = load("RG", 0, scale)
     outline_file, outlines = load("BN", 0, scale)
+
+    # Anchor symbols inside the largest land mass, away from overseas islands.
+    for root in (regions, countries):
+        for path in root.findall(".//{*}path"):
+            geometry = shape(path.attrib["d"])
+            land = max(geometry.geoms, key=lambda g: g.area) if geometry.geom_type == "MultiPolygon" else geometry
+            center = land.centroid
+            if not land.contains(center):
+                center = land.representative_point()
+            path.set("data-cx", f"{center.x:.5f}")
+            path.set("data-cy", f"{center.y:.5f}")
 
     # BN has numeric segment IDs. Draw its lines as one stroke and keep
     # country-coded polygons invisible until a bar or chart item is hovered.

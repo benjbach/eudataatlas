@@ -116,6 +116,18 @@ def measure_data(measure_name, extension):
     return send_from_directory(matches[0].parent, matches[0].name)
 
 
+@app.get("/mds.html")
+def mds_page():
+    return redirect(url_for("static", filename="js/mds.html", level=request.args.get("level")))
+
+
+@app.get("/data/mds/<filename>")
+def mds_data(filename):
+    if filename != "mds.json" and not filename.endswith("-mds.json"):
+        abort(404)
+    return send_from_directory(Path(__file__).parent / "data/mds", filename)
+
+
 @app.get("/measure-catalog.json")
 def measure_catalog():
     project_dir = Path(__file__).parent
