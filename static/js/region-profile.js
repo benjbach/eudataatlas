@@ -48,10 +48,11 @@ export function renderProfile(container, entries, active, pageUrl, suffixFor, si
     row.append(name);
     const link = document.createElement('a');
     link.href = pageUrl(entry.name);
-    link.textContent = entry.name;
+    link.dataset.measureTarget = entry.name;
+    link.textContent = formatMeasureName(entry.name);
     const scope = entry.national ? 'National' : 'Regional';
-    link.title = `${entry.name} · ${entry.field} · ${scope}`;
-    link.setAttribute('aria-label', `${entry.name}, ${scope} data`);
+    link.title = `${formatMeasureName(entry.name)} · ${formatMeasureName(entry.field)} · ${scope}`;
+    link.setAttribute('aria-label', `${formatMeasureName(entry.name)}, ${scope} data`);
     const label = document.createElement('span');
     label.className = 'profile-label';
     label.append(link);
@@ -69,7 +70,7 @@ export function renderProfile(container, entries, active, pageUrl, suffixFor, si
     drawRange(range, entry, year, value);
     drawTrend(trend, entry.points);
     latest.textContent = format(value) + suffixFor(entry.name);
-    latest.title = `${entry.field} · ${year}: ${value}${suffixFor(entry.name)}`;
+    latest.title = `${formatMeasureName(entry.field)} · ${year}: ${value}${suffixFor(entry.name)}`;
     const date = document.createElement('small');
     date.textContent = year;
     label.append(date);

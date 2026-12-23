@@ -37,6 +37,7 @@
         </div>
         <section class="remote-region-section" aria-label="Regional detail maps">
           <div id="remote-map-grid" class="remote-map-grid"></div>
+          <p class="widget-description map-caption"></p>
         </section>
       </section>
       <div class="measure-info">
@@ -48,6 +49,7 @@
               <ul class="measure-page-list">{{MEASURE_MENU_ITEMS}}</ul>
             </details>
             <button type="button" class="measure-order-button" data-page-url="{{NEXT_URL}}" {{NEXT_DISABLED}}>Next</button>
+            <button type="button" class="measure-order-button measure-automate" aria-pressed="false" title="Advance to the next measure every 8 seconds" disabled>Automate<span aria-hidden="true"></span></button>
           </div>
         </nav>
         <header class="measure-header">
@@ -69,13 +71,22 @@
               <div class="coverage-overview-title">Regions <span id="coverage-region-summary"></span></div>
               <div id="coverage-region-cells" class="summary-heatmap summary-region-heatmap" role="group" aria-label="Missing-year fraction by region"></div>
             </div>
+            <p class="widget-description">Each cell represents one year, country or region. Green means complete data. Yellow to red shows a growing share of missing values.</p>
           </section>
         </header>
-        <div class="widget bar-widget measure-data">
-          <h2 id="bar-chart-title" class="widget-title">Country values</h2>
-          <p id="load-status" role="status">Loading data…</p>
-          <div id="measure-data"></div>
-          <p id="year-description" class="widget-description">Measure values by country.</p>
+        <div class="measure-data distribution-row">
+          <div class="widget bar-widget">
+            <h2 id="bar-chart-title" class="widget-title">Values by country</h2>
+            <p id="load-status" role="status">Loading data…</p>
+            <div id="measure-data"></div>
+            <p class="widget-description bar-caption">Bar height and color show the national value. <span>White dots mark regional values.</span></p>
+          </div>
+          <div class="widget swarm-widget">
+            <h2 class="widget-title" id="swarm-title">Value distribution</h2>
+            <p class="widget-description" id="swarm-summary"></p>
+            <div id="beeswarm" role="group" aria-labelledby="swarm-title"></div>
+            <p class="widget-description swarm-caption"></p>
+          </div>
         </div>
         <section class="trend-section">
           <div class="widget trend-widget trend-main">
@@ -86,7 +97,7 @@
             </div>
             <div id="trend-chart" class="trend-chart"></div>
             <div class="trend-widget-footer">
-              <p class="widget-description trend-description">Lines show how regions change over time. Use the timeline to browse years; axes stay fixed.</p>
+              <p class="widget-description trend-description">Each line tracks one place over time. Height shows its value.</p>
             </div>
           </div>
           <div class="widget scatter-widget scatter-panel" role="group" aria-labelledby="scatter-title">
@@ -94,10 +105,21 @@
             <div class="scatter-controls">
               <label class="scatter-select-label" for="scatter-measure-select">Y-axis measure</label>
               <select id="scatter-measure-select" class="scatter-measure-select"></select>
+              <div id="scatter-stats" title="Pearson correlation and root mean square error in Y-axis units"></div>
             </div>
             <div id="scatter-chart" class="scatter-chart" role="img" aria-label="Measure comparison by region or country"></div>
             <p id="scatter-status" class="widget-description scatter-status" role="status">Each dot represents a region or country with values in both measures.</p>
           </div>
+        </section>
+        <section class="widget yearly-maps" aria-label="Year-over-year change">
+          <h2 class="widget-title">Year-over-year change</h2>
+          <div class="change-legend">
+            <div class="change-scale"></div>
+            <div class="change-labels"><span>Decrease</span><span>No change</span><span>Increase</span></div>
+            <div>Hatching indicates missing data for either year.</div>
+          </div>
+          <div class="year-map-grid"></div>
+          <p class="widget-description change-caption"></p>
         </section>
       </div>
     </main>

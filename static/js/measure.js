@@ -15,7 +15,6 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
       let VALUE_SUFFIX = '';
       const regionSymbols = new WeakMap();
       const originalRegionNextSiblings = new WeakMap();
-      let latestCountryOrder = new Map();
       let allCountryCodes = [];
       let countryOutlineElements = new Map();
       let remoteRegionElements = new Map();
@@ -222,6 +221,175 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         return response.text();
       }
 
+      // Compare only matching geographic IDs in consecutive calendar years.
+      function annualChanges(byYear, mapForYear, countryOnly) {
+        const field = countryOnly ? 'countryCodes' : 'regionCodes';
+        const changes = new Map();
+        let limit = 0;
+        for (const [year, current] of byYear) {
+          const previous = byYear.get(year - 1);
+          const deltas = new Map();
+          changes.set(year, deltas);
+          if (!previous) continue;
+          const previousCodes = new Set(mapForYear(year - 1)[field]);
+          for (const code of mapForYear(year)[field]) {
+            if (!previousCodes.has(code) || !previous.has(code) || !current.has(code)) continue;
+            const delta = current.get(code).value - previous.get(code).value;
+            deltas.set(code, delta);
+            limit = Math.max(limit, Math.abs(delta));
+          }
+        }
+        return { changes, limit };
+      }
+
+      function createYearMaps(grid, years, mapForYear, loadMap, countryOnly, selectYear) {
+        const geometry = new WeakMap();
+        const legend = grid.parentElement.querySelector('.change-scale');
+        const changeColor = d3.scaleLinear().clamp(true);
+        let changes;
+        function pathsFor(svg) {
+          if (!geometry.has(svg)) {
+            const paths = [...svg.querySelectorAll('path')].map(path => ({
+              code: path.id,
+              shape: new Path2D(path.getAttribute('d')),
+              rule: path.getAttribute('fill-rule') || 'nonzero',
+              cx: Number(path.dataset.cx),
+              cy: Number(path.dataset.cy),
+            }));
+            geometry.set(svg, paths);
+          }
+          return geometry.get(svg);
+        }
+
+        function project(ctx, svg) {
+          const [x, y, width] = svg.getAttribute('viewBox').split(' ').map(Number);
+          const scale = ctx.canvas.width / width;
+          ctx.setTransform(scale, 0, 0, scale, -x * scale, -y * scale);
+        }
+
+        const hatch = document.createElement('canvas');
+        hatch.width = hatch.height = 8;
+        const ink = hatch.getContext('2d');
+        let values, maximum, circles, boundary, background, axis, palette;
+        const buttons = new Map();
+        const visible = new Set();
+
+        async function paint(button) {
+          if (!values) return;
+          const year = Number(button.dataset.year);
+          const canvas = button.querySelector('canvas');
+          const [map, outline] = await loadMap(mapForYear(year));
+          if (!visible.has(button)) return;
+          button.querySelector('.year-map-year').textContent = year;
+          const ctx = canvas.getContext('2d');
+          ctx.resetTransform();
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          project(ctx, map);
+          const missing = ctx.createPattern(hatch, 'repeat');
+          const symbols = [];
+          ctx.lineWidth = countryOnly ? .5 : .25;
+          ctx.strokeStyle = countryOnly ? boundary : circles ? axis : background;
+          for (const path of pathsFor(map)) {
+            const delta = changes.get(year).get(path.code);
+            if (delta === undefined || !circles) {
+              ctx.fillStyle = delta === undefined ? missing : changeColor(delta);
+              ctx.fill(path.shape, path.rule);
+            } else {
+              symbols.push({ path, value: values.get(year).get(path.code).value, delta });
+            }
+            ctx.stroke(path.shape);
+          }
+          if (outline) {
+            project(ctx, outline);
+            ctx.strokeStyle = boundary;
+            ctx.lineWidth = .55;
+            for (const path of pathsFor(outline)) {
+              if (!path.code) ctx.stroke(path.shape);
+            }
+          }
+          if (circles) {
+            project(ctx, map);
+            for (const { path, value, delta } of symbols.sort((a, b) => Math.abs(b.value) - Math.abs(a.value))) {
+              ctx.beginPath();
+              ctx.arc(path.cx, path.cy, symbolRadius(value, countryOnly ? 15 : 6, maximum), 0, Math.PI * 2);
+              ctx.fillStyle = changeColor(delta);
+              ctx.fill();
+            }
+          }
+        }
+
+        function render(button) {
+          paint(button).catch(error => {
+            button.querySelector('.year-map-year').textContent = button.dataset.year + ' · Map unavailable';
+            console.error(error);
+          });
+        }
+        const observer = new IntersectionObserver(entries => {
+          for (const { target, isIntersecting } of entries) {
+            if (isIntersecting) {
+              visible.add(target);
+              render(target);
+            } else visible.delete(target);
+          }
+        }, { rootMargin: '350px' });
+        for (const year of years) {
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.dataset.year = year;
+          button.title = `Show ${year} on the main map`;
+          const name = document.createElement('span');
+          name.className = 'widget-measure';
+          name.textContent = formatMeasureName(measureName);
+          const label = document.createElement('span');
+          label.className = 'year-map-year';
+          label.textContent = year;
+          const canvas = document.createElement('canvas');
+          canvas.width = canvas.height = 480;
+          canvas.setAttribute('aria-hidden', 'true');
+          button.append(name, ' ', label, canvas);
+          button.addEventListener('click', () => selectYear(year));
+          grid.append(button);
+          buttons.set(year, button);
+          observer.observe(button);
+        }
+
+        return (year, byYear, symbolMaximum, useCircles) => {
+          for (const [key, button] of buttons) button.setAttribute('aria-pressed', key === year);
+          const key = [COLOR_LOW, COLOR_HIGH, monochrome()].join('/');
+          if (byYear === values && useCircles === circles && key === palette) return;
+          if (byYear !== values) {
+            const result = annualChanges(byYear, mapForYear, countryOnly);
+            changes = result.changes;
+            const bound = result.limit || 1;
+            changeColor.domain([-bound, -bound / 2, 0, bound / 2, bound]);
+          }
+          palette = key;
+          values = byYear;
+          circles = useCircles;
+          grid.parentElement.querySelector('.change-caption').textContent =
+            'Colors show change from the previous year. Orange marks decreases and green marks increases. Stronger colors show larger changes.' +
+            (circles ? ' Circle area shows the magnitude of the current value.' : '');
+          maximum = symbolMaximum;
+          const styles = getComputedStyle(document.body);
+          const color = key => styles.getPropertyValue(key).trim();
+          background = color('--canvas');
+          const colors = ['#e66b00', '#ffcc59', background, '#70cf89', '#008342'];
+          changeColor.range(colors);
+          legend.style.background = `linear-gradient(to right, ${colors.join(', ')})`;
+          axis = color('--axis');
+          boundary = color('--year-map-boundary');
+          ink.fillStyle = color('--track');
+          ink.fillRect(0, 0, 8, 8);
+          ink.strokeStyle = color('--hatch');
+          ink.stroke(new Path2D('M-2 2L2 -2M0 8L8 0M6 10L10 6'));
+          visible.forEach(render);
+        };
+      }
+
+      function symbolRadius(value, maxRadius, maximum) {
+        return maximum ? maxRadius * Math.sqrt(Math.abs(value) / maximum) : 0;
+      }
+
       function drawSymbol(layer, region, value, x, y, maxRadius, maximum) {
         const symbol = document.createElementNS('http://www.w3.org/2000/svg', 'g');
         const circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
@@ -231,7 +399,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         circle.setAttribute('cx', x);
         circle.setAttribute('cy', y);
         // Keep area proportional to magnitude on a fixed scale across years.
-        const radius = maximum ? maxRadius * Math.sqrt(Math.abs(value) / maximum) : 0;
+        const radius = symbolRadius(value, maxRadius, maximum);
         circle.setAttribute('r', radius);
         circle.setAttribute('fill', valueColor(value));
         const label = document.createElementNS('http://www.w3.org/2000/svg', 'text');
@@ -246,28 +414,26 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         layer.append(symbol);
       }
 
-      function renderCsv(rows, symbolMaximum, mapSvg, nutsRows, selectedYear, countryOnly, outlineSource, onCountryHover, onCountryLeave) {
-        const headers = rows[0];
-        const codeIndex = headers.indexOf('NUTS_ID');
-        const yearIndex = headers.indexOf('Year');
-        const valueIndex = valueColumnIndex;
-        const circles = document.querySelector('input[name="map-mode"]:checked')?.value === 'circle';
-        const maxRadius = countryOnly ? 15 : 6;
-        if (codeIndex < 0 || yearIndex < 0 || valueIndex < 0 || headers.length <= valueIndex) {
-          throw new Error('Expected NUTS_ID and Year columns, plus a third value column.');
+      function setWidgetYear(title, year) {
+        let stamp = title.querySelector('.widget-year');
+        if (!stamp) {
+          const name = document.createElement('span');
+          name.className = 'widget-measure';
+          name.textContent = ' ' + formatMeasureName(measureName);
+          stamp = document.createElement('span');
+          stamp.className = 'widget-year';
+          title.append(name, stamp);
         }
-        valueColumnName = headers[valueIndex];
+        stamp.textContent = ' ' + year;
+      }
 
-        const allData = rows.slice(1).flatMap(values => {
-          const code = values[codeIndex]?.trim();
-          const rawYear = values[yearIndex];
-          const rawValue = values[valueIndex];
-          if (!rawYear?.trim() || !rawValue?.trim()) return [];
-          const year = Number(values[yearIndex]);
-          const value = Number(rawValue);
-          if ((!isCountryCode(code) && !isNutsRegionCode(code)) || year !== selectedYear || !Number.isFinite(value)) return [];
-          return [{ code, year, value }];
-        }).sort((a, b) => b.value - a.value || a.code.localeCompare(b.code));
+      function renderCsv(measureByCode, symbolMaximum, mapSvg, nutsRows, selectedYear, countryOnly, outlineSource, onCountryHover, onCountryLeave) {
+        const circles = document.querySelector('input[name="map-mode"]:checked')?.value === 'circle';
+        const mapCaption = document.querySelector('.map-caption');
+        if (mapCaption) mapCaption.textContent =
+          (circles ? 'Circle color shows the value and area shows its magnitude.' : 'Fill color shows the value on the map scale.') +
+          ' Hatching marks missing data.';
+        const maxRadius = countryOnly ? 15 : 6;
         const start = VALUE_MIN;
         const end = VALUE_MAX;
         COLOR_SCALE = d3.scaleLinear(
@@ -300,13 +466,9 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         document.querySelector('.map-legend-labels').nextElementSibling.textContent = rangeNote;
         document.querySelector('.map-legend').setAttribute(
           'aria-label',
-          `${valueColumnName} legend for ${selectedYear}. ${startLabel} to ${endLabel}. ${rangeNote}`,
+          `${formatMeasureName(valueColumnName)} legend for ${selectedYear}. ${startLabel} to ${endLabel}. ${rangeNote}`,
         );
 
-        const mapData = allData.filter(item => countryOnly ? item.code.length === 2 : item.code.length >= 3);
-        const countryValues = new Map((countryOnly ? mapData : allData.filter(item => item.code.length === 2))
-          .map(item => [item.code, item]));
-        const measureByCode = new Map(mapData.map(item => [item.code, item]));
         const nameHeaders = nutsRows[0];
         const nameIndex = nameHeaders.indexOf(nameHeaders.includes('NAME_LATN') ? 'NAME_LATN' : 'NUTS_NAME');
         const nutsCodeIndex = nameHeaders.indexOf('NUTS_ID');
@@ -339,9 +501,9 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
             drawSymbol(region.parentNode, region, item.value, box.x + box.width / 2, box.y + box.height / 2,
               maxRadius * box.width * 9 / 386.5, symbolMaximum);
           }
-          region.setAttribute('aria-label', `${regionName}, ${countryName}. ${valueColumnName}: ${item ? formatMeasureValue(item.value) : 'no data'}`);
+          region.setAttribute('aria-label', `${regionName}, ${countryName}. ${formatMeasureName(valueColumnName)}: ${item ? formatMeasureValue(item.value) : 'no data'}`);
           const remoteTooltipLabel = remoteTooltipElements.get(code)?.querySelector('.map-tooltip-label');
-          if (remoteTooltipLabel) remoteTooltipLabel.textContent = valueColumnName;
+          if (remoteTooltipLabel) remoteTooltipLabel.textContent = formatMeasureName(valueColumnName);
           // Keep the accessible label, but avoid SVG's native small tooltip.
           region.querySelectorAll('title').forEach(title => title.remove());
         });
@@ -381,7 +543,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           region.dataset.baseStrokeWidth = region.getAttribute('stroke-width') || '0.05';
           region.setAttribute('tabindex', '0');
           region.setAttribute('role', 'graphics-symbol');
-          region.setAttribute('aria-label', `${regionName}, ${countryName}. ${valueColumnName}: ${item ? formatMeasureValue(item.value) : 'no data'}`);
+          region.setAttribute('aria-label', `${regionName}, ${countryName}. ${formatMeasureName(valueColumnName)}: ${item ? formatMeasureValue(item.value) : 'no data'}`);
           region.dataset.regionName = regionName;
           region.dataset.countryName = countryName;
           region.dataset.measureValue = item ? String(item.value) : 'No data';
@@ -433,17 +595,24 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
 
         const countryData = allCountryCodes
           .filter(code => mappedCountries.has(code))
-          .map(code => countryValues.get(code) || { code, year: selectedYear, value: null })
-          .sort((a, b) => (latestCountryOrder.get(a.code) ?? Number.MAX_SAFE_INTEGER) - (latestCountryOrder.get(b.code) ?? Number.MAX_SAFE_INTEGER) || a.code.localeCompare(b.code));
+          .map(code => measureByCode.get(code) || { code, year: selectedYear, value: null })
+          .sort((a, b) => (a.value ?? Infinity) - (b.value ?? Infinity) || a.code.localeCompare(b.code));
 
         // Keep bar heights comparable between years by scaling to the full
         // measure range, calculated once from every year in the CSV.
-        const maxValue = Math.max(VALUE_MAX, 0);
+        const barPosition = d3.scaleLinear()
+          .domain([Math.min(VALUE_MIN, 0), Math.max(VALUE_MAX, 0)])
+          .range([0, 100]);
+        const zero = barPosition(0);
+        const regionsByCountry = d3.group(
+          [...measureByCode.values()].filter(item => isNutsRegionCode(item.code)),
+          item => item.code.slice(0, 2),
+        );
         const chart = document.createElement('div');
         chart.className = 'bar-chart';
-        chart.style.gridTemplateColumns = `repeat(${countryData.length}, minmax(0, 1fr))`;
+        chart.style.gridTemplateColumns = `repeat(${countryData.length}, minmax(10px, 1fr))`;
         chart.setAttribute('role', 'list');
-        chart.setAttribute('aria-label', `${valueColumnName} values by country for ${selectedYear}`);
+        chart.setAttribute('aria-label', `${formatMeasureName(valueColumnName)} values by country for ${selectedYear}`);
         countryData.forEach(item => {
           const line = document.createElement('div');
           line.className = 'bar-column';
@@ -459,11 +628,22 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           if (hasValue) {
             const fill = document.createElement('div');
             fill.className = 'bar-fill';
-            fill.style.height = `${maxValue ? (item.value / maxValue) * 100 : 0}%`;
+            const position = barPosition(item.value);
+            fill.style.bottom = `${Math.min(zero, position)}%`;
+            fill.style.height = `${Math.abs(position - zero)}%`;
             fill.style.backgroundColor = valueColor(item.value);
             fill.title = `${item.code}: ${formatMeasureValue(item.value)} · ${item.year}`;
             track.append(fill);
           }
+          const regionalValues = regionsByCountry.get(item.code) || [];
+          regionalValues.forEach(region => {
+            const tick = document.createElement('span');
+            tick.className = 'bar-region-tick';
+            tick.dataset.regionCode = region.code;
+            tick.style.bottom = `${barPosition(region.value)}%`;
+            tick.title = `${region.code}: ${formatMeasureValue(region.value)}`;
+            track.append(tick);
+          });
           const flag = document.createElement('img');
           const flagCode = item.code === 'EL' ? 'gr' : item.code.toLowerCase();
           flag.className = 'bar-flag';
@@ -474,23 +654,180 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           value.textContent = hasValue ? formatMeasureValue(item.value) : '—';
           value.title = hasValue ? `${formatMeasureValue(item.value)} · ${item.year}` : `No data for ${selectedYear}`;
           line.setAttribute('aria-label', `${countryNames.get(item.code) || item.code}: ${hasValue ? formatMeasureValue(item.value) : 'No data'} for ${selectedYear}`);
+          line.title = line.getAttribute('aria-label');
           line.append(value, track, flag, code);
           line.dataset.countryCode = item.code;
+          d3.select(line).datum(item);
           line.addEventListener('pointerenter', () => onCountryHover(item.code));
           line.addEventListener('pointerleave', onCountryLeave);
           chart.append(line);
         });
         document.querySelector('#measure-data').replaceChildren(chart);
-        document.querySelector('#load-status').textContent = `${countryData.length} countries shown for ${selectedYear}.`;
-        document.querySelector('#bar-chart-title').textContent = `${valueColumnName} by country`;
-        document.querySelector('#year-description').textContent = `${valueColumnName} values by country for ${selectedYear}. Bars use the full data range.`;
-        document.querySelector('#map-content').setAttribute('aria-label', `${countryOnly ? 'Country' : 'Regional'} map colored by ${valueColumnName} in ${selectedYear}`);
+        document.querySelector('#load-status').textContent = '';
+        document.querySelectorAll('.measure-info .widget-title, .coverage-overview-heading').forEach(title => {
+          setWidgetYear(title, selectedYear);
+        });
+        document.querySelector('#map-content').setAttribute('aria-label', `${countryOnly ? 'Country' : 'Regional'} map colored by ${formatMeasureName(valueColumnName)} in ${selectedYear}`);
         return regions;
+      }
+
+      // Greedily assign the closest available lane to the center line.
+      // Only y changes to prevent collisions, so x always encodes the exact value.
+      function packSwarm(points, height, maxDiameter) {
+        let diameter = maxDiameter;
+        while (true) {
+          const ends = [];
+          for (const point of points) {
+            let lane = 0;
+            while (lane < ends.length && point.x - ends[lane] < diameter) lane++;
+            ends[lane] = point.x;
+            point.offset = Math.ceil(lane / 2) * (lane % 2 ? -1 : 1);
+          }
+          if ((ends.length + 1) * diameter <= height) return diameter;
+          diameter *= .9;
+        }
+      }
+
+      function renderBeeswarm(regions, domain, countryOnly, year, highlight) {
+        const container = document.getElementById('beeswarm');
+        if (!container || !container.clientWidth) return;
+        const width = container.clientWidth;
+        const height = 178;
+        const points = [];
+        for (const [code, path] of regions) {
+          const value = Number(path.dataset.measureValue);
+          if (!Number.isFinite(value)) continue;
+          points.push({ code, value, name: path.dataset.regionName, country: path.dataset.countryName });
+        }
+        const summary = document.getElementById('swarm-summary');
+        summary.textContent = '';
+        container.replaceChildren();
+        if (!points.length) {
+          summary.textContent = `No mapped values for ${year}.`;
+          return;
+        }
+        const bars = d3.selectAll('#measure-data .bar-column');
+        const x = d3.scaleLinear().domain(domain).range([22, width - 22]);
+        const svg = d3.select(container).append('svg').attr('height', height)
+          .attr('viewBox', `0 0 ${width} ${height}`);
+        svg.append('g').attr('transform', `translate(0,${height - 24})`)
+          .call(d3.axisBottom(x).ticks(Math.max(2, Math.floor(width / 65)), '~s').tickSizeOuter(0));
+        points.sort((a, b) => a.value - b.value || a.code.localeCompare(b.code));
+        for (const point of points) point.x = x(point.value);
+        const diameter = packSwarm(points, height - 30, countryOnly ? 10 : 8);
+        const describe = p => [p.code, p.name !== p.code && p.name, !countryOnly && p.country,
+          formatMeasureValue(p.value)].filter(Boolean).join(' · ');
+        function show(event, point) {
+          summary.textContent = describe(point);
+          highlight(point.code);
+        }
+        function clear() {
+          summary.textContent = '';
+          highlight(null);
+        }
+        svg.selectAll('circle').data(points).join('circle')
+          .attr('cx', p => p.x).attr('cy', p => (height - 30) / 2 + p.offset * diameter)
+          .attr('r', diameter * .46).attr('data-region-code', p => p.code)
+          .attr('fill', p => valueColor(p.value))
+          .attr('tabindex', 0).attr('aria-label', describe)
+          .on('pointerenter focus', show).on('pointerleave blur', clear);
+        function guide(value) {
+          return svg.append('line')
+            .attr('x1', x(value)).attr('x2', x(value))
+            .attr('y1', 0).attr('y2', height - 24)
+            .attr('stroke', 'var(--contrast)').attr('pointer-events', 'none');
+        }
+        const median = d3.median(points, point => point.value);
+        guide(median).attr('stroke-dasharray', '4 4').attr('opacity', .55)
+          .attr('aria-label', `Median: ${formatMeasureValue(median)}`);
+        const marker = guide(median).attr('stroke-width', 1.5).attr('display', 'none');
+        bars.on('pointerenter.swarm', (_, item) => {
+          if (item.value == null) return;
+          const position = x(item.value);
+          marker.attr('x1', position).attr('x2', position).attr('display', null);
+        }).on('pointerleave.swarm pointercancel.swarm', () => marker.attr('display', 'none'));
+      }
+
+      const fadeDuration = 500;
+      let leavingAnimation;
+      async function switchMeasure(target, replace = false) {
+        if (leavingAnimation) return;
+        const url = new URL(target);
+        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          url.searchParams.set('fade', '1');
+          leavingAnimation = document.body.animate([{ opacity: 1 }, { opacity: 0 }],
+            { duration: fadeDuration, easing: 'ease-in', fill: 'forwards' });
+          await leavingAnimation.finished;
+        }
+        if (replace) window.location.replace(url.href);
+        else window.location.assign(url.href);
+      }
+
+      // Restore the page when returning through the browser's back/forward cache.
+      window.addEventListener('pageshow', event => {
+        if (event.persisted) {
+          leavingAnimation?.cancel();
+          leavingAnimation = null;
+        }
+      });
+
+      function setupAutomation(nextButton, pageUrl, resume) {
+        const button = document.querySelector('.measure-automate');
+        if (!button || nextButton.disabled) return;
+        const progress = button.querySelector('span');
+        const startTitle = button.title;
+        let countdown;
+        function stop() {
+          countdown?.cancel();
+          countdown = null;
+          button.setAttribute('aria-pressed', 'false');
+          button.title = startTitle;
+        }
+        function start() {
+          button.setAttribute('aria-pressed', 'true');
+          button.title = 'Stop automatic navigation';
+          countdown = progress.animate(
+            [{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }],
+            { duration: 8000, fill: 'forwards' },
+          );
+          countdown.onfinish = () => {
+            const url = new URL(pageUrl(nextButton.dataset.measureTarget));
+            url.searchParams.set('automate', '1');
+            switchMeasure(url.href, true);
+          };
+        }
+        button.disabled = false;
+        button.addEventListener('click', () => countdown ? stop() : start());
+        window.addEventListener('pagehide', stop);
+        if (resume) start();
+      }
+
+      function scatterFit(points) {
+        const [left, right] = d3.extent(points, p => p.x);
+        if (!(left < right)) return null;
+        const meanX = d3.mean(points, p => p.x);
+        const meanY = d3.mean(points, p => p.y);
+        const xx = d3.sum(points, p => (p.x - meanX) ** 2);
+        const yy = d3.sum(points, p => (p.y - meanY) ** 2);
+        const xy = d3.sum(points, p => (p.x - meanX) * (p.y - meanY));
+        const r = d3.min(points, p => p.y) === d3.max(points, p => p.y)
+          ? null : xy / Math.sqrt(xx * yy);
+        const predict = value => meanY + (xy / xx) * (value - meanX);
+        // Avoid magnifying floating-point noise when the fit is exact.
+        const tolerance = 16 * Number.EPSILON * d3.max(points, p => Math.abs(p.y));
+        for (const point of points) {
+          const error = point.y - predict(point.x);
+          point.residual = Math.abs(error) <= tolerance ? 0 : error;
+        }
+        const rmse = Math.sqrt(d3.mean(points, p => p.residual ** 2));
+        return { left, right, predict, r, rmse };
       }
 
       function renderScatterChart(currentRows, comparisonRows, selectedYear, mapCodes, comparisonCountryOnly, onRegionHover, onRegionLeave, onCountryHover, onCountryLeave) {
         const element = document.querySelector('#scatter-chart');
         const status = document.querySelector('#scatter-status');
+        const stats = document.querySelector('#scatter-stats');
+        stats.textContent = '';
         const currentHeaders = currentRows[0];
         const otherHeaders = comparisonRows[0];
         const currentCodeIndex = currentHeaders.indexOf('NUTS_ID');
@@ -530,6 +867,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           .filter(year => otherValuesByYear.has(year) && [...valuesByYear.get(year).keys()].some(code => otherValuesByYear.get(year).has(code)))
           .sort((a, b) => a - b);
         const chartYear = yearsWithSharedValues.includes(selectedYear) ? selectedYear : yearsWithSharedValues.at(-1);
+        setWidgetYear(document.querySelector('#scatter-title'), chartYear ?? selectedYear);
         const currentValues = valuesByYear.get(chartYear) || new Map();
         const comparisonValues = otherValuesByYear.get(chartYear) || new Map();
         const points = [...currentValues]
@@ -540,9 +878,11 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           status.textContent = `No shared ${currentCountryMode ? 'country' : 'region'} data for these measures.`;
           return;
         }
-          status.textContent = `Dots show shared ${currentCountryMode ? 'countries' : 'regions'}; ${points.length} shown for ${chartYear}${chartYear !== selectedYear ? ` (latest shared year; timeline is ${selectedYear})` : ''}.`;
+        const yearNote = chartYear === selectedYear ? '' : ' (latest shared year)';
+        status.textContent = `${points.length} ${currentCountryMode ? 'countries' : 'regions'} in ${chartYear}${yearNote}. Each dot pairs the current measure (horizontal) with the selected measure (vertical).`;
         const width = element.clientWidth || 500;
         const height = 300;
+        const fit = scatterFit(points);
         const margin = { top: 10, right: 12, bottom: 42, left: 48 };
         const innerWidth = width - margin.left - margin.right;
         const innerHeight = height - margin.top - margin.bottom;
@@ -560,10 +900,26 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           .attr('transform', `translate(0,${innerHeight})`).call(d3.axisBottom(x).ticks(5));
         plot.append('text').attr('class', 'scatter-axis-label')
           .attr('x', innerWidth / 2).attr('y', innerHeight + 36).attr('text-anchor', 'middle')
-          .text(valueColumnName);
+          .text(formatMeasureName(valueColumnName));
         plot.append('text').attr('class', 'scatter-axis-label')
           .attr('transform', 'rotate(-90)').attr('x', -innerHeight / 2).attr('y', -36)
-          .attr('text-anchor', 'middle').text(otherHeaders[otherValueIndex]);
+          .attr('text-anchor', 'middle').text(formatMeasureName(otherHeaders[otherValueIndex]));
+        if (fit) {
+          status.textContent += ' The dashed line shows the linear fit.';
+          const { left, right, predict, r, rmse } = fit;
+          const number = d3.format('.3~g');
+          stats.textContent = `Pearson r = ${r === null ? '—' : r.toFixed(3)} · RMSE = ${number(rmse)}`;
+          const fittedY = value => y(predict(value));
+          plot.append('svg').attr('width', innerWidth).attr('height', innerHeight)
+            .attr('overflow', 'hidden').attr('pointer-events', 'none')
+            .append('line').attr('aria-label', 'Linear trend')
+            .attr('x1', x(left)).attr('y1', fittedY(left))
+            .attr('x2', x(right)).attr('y2', fittedY(right))
+            .attr('stroke', 'var(--contrast)').attr('stroke-width', 1.5)
+            .attr('stroke-dasharray', '5 4').attr('opacity', .75);
+        } else {
+          stats.textContent = 'Correlation and RMSE need two distinct X values.';
+        }
         plot.selectAll('.scatter-dot').data(points).join('circle')
           .attr('class', 'scatter-dot').attr('data-region-code', point => point.code)
           .attr('cx', point => x(point.x)).attr('cy', point => y(point.y)).attr('r', 3.5)
@@ -655,7 +1011,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           if (!details || !item) return;
           summaryRegion.textContent = details.regionName || code;
           summaryCountry.textContent = details.countryName || '';
-          summaryLabel.textContent = valueColumnName;
+          summaryLabel.textContent = formatMeasureName(valueColumnName);
           if (point?.value === null || point?.value === undefined) {
             summaryValue.textContent = 'No data';
             summaryValue.style.color = 'var(--muted)';
@@ -733,6 +1089,18 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
       }
 
       document.addEventListener('DOMContentLoaded', async () => {
+        try {
+          await initializeMeasure();
+        } finally {
+          if (document.documentElement.classList.contains('measure-entering')) {
+            document.documentElement.classList.remove('measure-entering');
+            document.body.animate([{ opacity: 0 }, { opacity: 1 }],
+              { duration: fadeDuration, easing: 'ease-out' });
+          }
+        }
+      });
+
+      async function initializeMeasure() {
         const catalogStatus = document.querySelector('#load-status');
         let catalog;
         try {
@@ -759,6 +1127,9 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
 
         function updateAddress() {
           const url = new URL(window.location.href);
+          // Consume the autoplay flag so a later manual reload starts paused.
+          url.searchParams.delete('automate');
+          url.searchParams.delete('fade');
           url.searchParams.set('measure', measureName);
           url.searchParams.set('mapMode', mapMode);
           window.history.replaceState(window.history.state, '', url);
@@ -771,7 +1142,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           mapMode = event.target.value;
           updateAddress();
           document.querySelectorAll('.measure-page-name, .profile-label a').forEach(link => {
-            link.href = pageUrl(link.textContent);
+            link.href = pageUrl(link.dataset.measureTarget);
           });
         });
         menuList.replaceChildren(...catalog
@@ -784,7 +1155,8 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
             const link = document.createElement('a');
             link.className = 'measure-page-name';
             link.href = pageUrl(measure.name);
-            link.textContent = measure.name;
+            link.dataset.measureTarget = measure.name;
+            link.textContent = formatMeasureName(measure.name);
             summary.append(link);
             if (measure.hasEu) {
               const badge = document.createElement('span');
@@ -799,13 +1171,21 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
               button.type = 'button';
               button.dataset.measureTarget = measure.name;
               button.dataset.openMode = mode;
-              button.setAttribute('aria-label', `Open ${measure.name} in the ${label.toLowerCase()}`);
+              button.setAttribute('aria-label', `Open ${formatMeasureName(measure.name)} in the ${label.toLowerCase()}`);
               button.textContent = label;
               actions.append(button);
             }
             item.append(summary, actions);
             return item;
           }));
+
+        document.addEventListener('click', event => {
+          if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+          const link = event.target.closest('a[data-measure-target]');
+          if (!link || link.target === '_blank') return;
+          event.preventDefault();
+          switchMeasure(link.href);
+        });
 
         const previousButton = document.querySelector('[data-measure-direction="previous"]');
         const nextButton = document.querySelector('[data-measure-direction="next"]');
@@ -821,10 +1201,11 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         }
 
         const selectedMeasure = catalog[selectedIndex];
+        document.body.style.setProperty('--measure-original-color', selectedMeasure.colorHigh);
         document.body.dataset.measure = measureName;
-        document.title = measureName;
-        document.querySelector('meta[name="description"]').content = `Explore ${measureName} values by country or region over time.`;
-        document.querySelector('#map-measure-title').textContent = `${selectedIndex + 1}. ${measureName}`;
+        document.title = formatMeasureName(measureName);
+        document.querySelector('meta[name="description"]').content = `Explore ${formatMeasureName(measureName)} values by country or region over time.`;
+        document.querySelector('#map-measure-title').textContent = `${selectedIndex + 1}. ${formatMeasureName(measureName)}`;
         function updatePalette() {
           const styles = getComputedStyle(document.documentElement);
           COLOR_LOW = styles.getPropertyValue('--canvas').trim();
@@ -885,7 +1266,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         const tooltipRegion = document.querySelector('#map-tooltip-region');
         const tooltipCountry = document.querySelector('#map-tooltip-country');
         const tooltipMeasure = document.querySelector('#map-tooltip-measure');
-        document.querySelectorAll('[data-measure-label]').forEach(label => { label.textContent = measureName; });
+        document.querySelectorAll('[data-measure-label]').forEach(label => { label.textContent = formatMeasureName(measureName); });
         const legendGradient = document.querySelector('.map-legend-gradient');
         let zoom = 1;
         let panX = 0;
@@ -905,7 +1286,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
               const dropdown = button.closest('details');
               if (dropdown) dropdown.open = false;
             } else {
-              window.location.assign(target);
+              switchMeasure(target);
             }
           });
         });
@@ -950,6 +1331,10 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           const countryCode = !code ? null : isCountryCode(code) ? code : code.slice(0, 2);
           document.querySelectorAll('#measure-data .bar-column').forEach(column => {
             column.classList.toggle('is-highlighted', Boolean(countryCode) && column.dataset.countryCode === countryCode);
+          });
+          document.querySelectorAll('#beeswarm circle').forEach(dot => {
+            const id = dot.dataset.regionCode;
+            dot.classList.toggle('is-highlighted', Boolean(code) && (id === code || (isCountryCode(code) && id.startsWith(code))));
           });
           document.querySelectorAll('#trend-chart .region-line').forEach(line => {
             line.classList.toggle('is-highlighted', Boolean(code) && line.dataset.regionCode === code);
@@ -1115,7 +1500,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
             const tooltipElement = document.createElement('div');
             tooltipElement.className = 'map-tooltip remote-map-tooltip';
             tooltipElement.innerHTML = '<strong class="remote-tooltip-region"></strong><span class="remote-tooltip-country"></span><span class="map-tooltip-label"></span><strong class="map-tooltip-value remote-tooltip-value"></strong>';
-            tooltipElement.querySelector('.map-tooltip-label').textContent = valueColumnName;
+            tooltipElement.querySelector('.map-tooltip-label').textContent = formatMeasureName(valueColumnName);
             shell.append(tooltipElement);
             feature.addEventListener('pointerenter', event => {
               crossHighlightRegion(countryOnlyPage ? regionInfo.country : (regionInfo.dataCode || code));
@@ -1408,14 +1793,37 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           // Timeline series must also include IDs that only exist on older maps.
           const usedEditions = new Set(years.map(mapForYear));
           const mapCodes = new Set([...usedEditions].flatMap(edition => edition[codeField]));
-          function maximumMagnitude() {
-            return d3.max(rows.slice(1), row => {
-              if (!mapCodes.has(row[codeIndex]?.trim())) return undefined;
-              const value = Number(row[valueColumnIndex]);
-              return Number.isFinite(value) ? Math.abs(value) : undefined;
-            }) || 0;
+          function indexYearValues() {
+            const byYear = new Map(years.map(year => [year, new Map()]));
+            for (const row of rows.slice(1)) {
+              const code = row[codeIndex]?.trim();
+              const raw = row[valueColumnIndex]?.trim();
+              if (!raw || !row[yearIndex]?.trim() || (!isCountryCode(code) && !isNutsRegionCode(code))) continue;
+              const year = Number(row[yearIndex]);
+              const value = Number(raw);
+              if (!byYear.has(year) || !Number.isFinite(value)) continue;
+              const items = byYear.get(year);
+              // Preserve the main map's existing tie-break for duplicate observations.
+              if (!items.has(code) || value < items.get(code).value) items.set(code, { code, year, value });
+            }
+            return byYear;
           }
-          let symbolMaximum = maximumMagnitude();
+          let byYear = indexYearValues();
+          // Keep the swarm scale fixed across years and include national values outside the regional range.
+          const swarmCodes = new Set([...mapCodes, ...countryEdition.countryCodes]);
+          function mappedExtent(codes = mapCodes) {
+            return d3.extent(rows.slice(1), row => {
+              if (!codes.has(row[codeIndex]?.trim()) || !row[valueColumnIndex]?.trim()) return undefined;
+              const value = Number(row[valueColumnIndex]);
+              return Number.isFinite(value) ? value : undefined;
+            });
+          }
+          let domain = mappedExtent();
+          let swarmDomain = mappedExtent(swarmCodes);
+          function refreshSwarm() {
+            renderBeeswarm(mapRegionElements, swarmDomain, countryOnly, mapCurrentYear.textContent, crossHighlightRegion);
+          }
+          window.addEventListener('resize', refreshSwarm);
           const remoteMapAssets = new Map(await Promise.all(REMOTE_REGIONS.map(async ({ code }) => {
             const response = await fetch(atlasUrl(staticAtlas ? `pages-data/${code}-map.json` : `measure-map/remote/${code}.json`));
             if (!response.ok) throw new Error(`A regional detail map request failed (${response.status})`);
@@ -1423,28 +1831,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           })));
           // Inset geometry and labels are independent of the timeline.
           buildRemoteMaps(remoteMapAssets, parseCsv(await temporalText(editions.at(-1).names)));
-          const everyCountry = [...new Set(sourceCodes.map(code => isCountryCode(code) ? code : isNutsRegionCode(code) ? code.slice(0, 2) : '').filter(Boolean))];
-          allCountryCodes = everyCountry;
-          const updateCountryOrder = () => {
-            const latestCountryValues = new Map();
-            const latestYearWithColumnData = d3.max(rows.slice(1)
-              .filter(values => values[valueColumnIndex]?.trim())
-              .map(values => Number(values[yearIndex]))
-              .filter(Number.isFinite));
-            rows.slice(1).forEach(values => {
-              const code = values[codeIndex]?.trim();
-              const year = Number(values[yearIndex]);
-              const rawValue = values[valueColumnIndex]?.trim();
-              const value = Number(rawValue);
-              if (isCountryCode(code) && year === latestYearWithColumnData && rawValue && Number.isFinite(value)) latestCountryValues.set(code, value);
-            });
-            const orderedCountries = [...latestCountryValues]
-              .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
-              .map(([code]) => code);
-            everyCountry.filter(code => !latestCountryValues.has(code)).sort().forEach(code => orderedCountries.push(code));
-            latestCountryOrder = new Map(orderedCountries.map((code, index) => [code, index]));
-          };
-          updateCountryOrder();
+          allCountryCodes = [...new Set(sourceCodes.map(code => isCountryCode(code) ? code : isNutsRegionCode(code) ? code.slice(0, 2) : '').filter(Boolean))];
           let refreshScatter = () => {};
           let selectedYear = latestYear;
           const legend = legendGradient.closest('.map-legend');
@@ -1470,14 +1857,16 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
             legendBadge.hidden = VALUE_MIN === 0;
             mapCurrentYear.textContent = String(year);
             mapContent.dataset.mapYear = String(edition.year);
-            mapRegionElements = renderCsv(rows, symbolMaximum, mapSvg, nutsRows, year, countryOnly, outlineSvg, highlightCountryOutline, clearCountryOutlineHighlight);
-            status.textContent += countryOnly
-              ? ` NUTS ${countryEdition.year} countries.`
-              : ` NUTS ${edition.year} regions · ${countryEdition.year} country outlines.`;
+            const symbolMaximum = Math.max(...domain.map(Math.abs)) || 0;
+            mapRegionElements = renderCsv(byYear.get(year), symbolMaximum, mapSvg, nutsRows, year, countryOnly, outlineSvg, highlightCountryOutline, clearCountryOutlineHighlight);
+            updateYearMaps?.(year, byYear, symbolMaximum, mapMode === 'circle');
+            refreshSwarm();
             if (highlightedCode) crossHighlightRegion(highlightedCode);
             else setHighlightedRegions([]);
             refreshScatter();
           };
+          const yearGrid = document.querySelector('.year-map-grid');
+          const updateYearMaps = yearGrid && createYearMaps(yearGrid, years, mapForYear, loadMap, countryOnly, selectYear);
           await selectYear(latestYear);
           const refreshColors = () => {
             selectYear(selectedYear);
@@ -1517,7 +1906,12 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
               [entry.low, entry.high] = d3.extent(series.values(), values => values.get(latest));
             };
           }
-          trendDescription.textContent = `Lines show ${valueColumnName} over time for each ${countryOnly ? 'country' : 'region'}. Use the timeline to browse years; axes stay fixed.`;
+          const place = countryOnly ? 'country' : 'region';
+          trendDescription.textContent = `Each line tracks one ${place} over time. Height shows the value. Hover to select a year.`;
+          document.querySelector('.bar-caption span')?.toggleAttribute('hidden', countryOnly);
+          const swarmCaption = document.querySelector('.swarm-caption');
+          if (swarmCaption) swarmCaption.textContent =
+            `Each dot is one ${place}. Higher values sit farther right. Colors match the map. The dashed line marks the median. Hover over a bar to see the country value as a solid line.`;
           const columnSelector = document.querySelector('#measure-column-selector');
           columnSelector.hidden = valueColumnIndexes.length <= 1;
           const columnOptions = columnSelector.querySelector('.measure-column-options');
@@ -1530,7 +1924,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
             radio.value = String(index);
             radio.checked = index === valueColumnIndex;
             const text = document.createElement('span');
-            text.textContent = rows[0][index];
+            text.textContent = formatMeasureName(rows[0][index]);
             label.append(radio, text);
             return label;
           }));
@@ -1550,15 +1944,14 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
               next.scrollIntoView({ block: 'nearest', inline: 'nearest' });
             });
           }
-          document.querySelectorAll('[data-measure-label]').forEach(label => { label.textContent = valueColumnName; });
+          document.querySelectorAll('[data-measure-label]').forEach(label => { label.textContent = formatMeasureName(valueColumnName); });
           const scatterSelect = document.querySelector('#scatter-measure-select');
           const scatterStatus = document.querySelector('#scatter-status');
-          const scatterMeasures = [...document.querySelectorAll('.measure-page-name')]
-            .map(link => link.textContent.trim()).filter(name => name && name !== measureName);
+          const scatterMeasures = catalog.map(item => item.name).filter(name => name !== measureName);
           scatterSelect.replaceChildren(...scatterMeasures.map(name => {
             const option = document.createElement('option');
             option.value = name;
-            option.textContent = name;
+            option.textContent = formatMeasureName(name);
             return option;
           }));
           const scatterCache = new Map();
@@ -1581,12 +1974,14 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
             );
           };
           const loadScatterMeasure = async () => {
+            document.querySelector('#scatter-stats').textContent = '';
+            document.querySelector('#scatter-chart').replaceChildren();
             const otherMeasure = scatterSelect.value;
             if (!otherMeasure) {
               scatterStatus.textContent = 'No other measures are available.';
               return;
             }
-            scatterStatus.textContent = `Loading ${otherMeasure}…`;
+            scatterStatus.textContent = `Loading ${formatMeasureName(otherMeasure)}…`;
             try {
               if (!scatterCache.has(otherMeasure)) {
                 const response = await fetch(csvFor(otherMeasure));
@@ -1601,7 +1996,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
               }
               refreshScatter();
             } catch (error) {
-              scatterStatus.textContent = `Could not load ${otherMeasure}: ${error.message}`;
+              scatterStatus.textContent = `Could not load ${formatMeasureName(otherMeasure)}: ${error.message}`;
             }
           };
           scatterSelect.addEventListener('change', loadScatterMeasure);
@@ -1617,22 +2012,23 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
               .filter(Number.isFinite);
             if (!values.length) return;
             valueColumnIndex = nextIndex;
-            symbolMaximum = maximumMagnitude();
+            byYear = indexYearValues();
+            domain = mappedExtent();
+            swarmDomain = mappedExtent(swarmCodes);
             const profile = document.querySelector('.region-info');
             if (profile && selectedRegionCode) loadProfile(profile, selectedRegionCode);
             valueColumnName = rows[0][valueColumnIndex];
             updateDescription();
             VALUE_MIN = d3.min(values);
             VALUE_MAX = d3.max(values);
-            document.querySelectorAll('[data-measure-label]').forEach(label => { label.textContent = valueColumnName; });
-            updateCountryOrder();
-            trendDescription.textContent = `Lines show ${valueColumnName} over time for each ${countryOnly ? 'country' : 'region'}. Use the timeline to browse years; axes stay fixed.`;
+            document.querySelectorAll('[data-measure-label]').forEach(label => { label.textContent = formatMeasureName(valueColumnName); });
             selectYear(selectedYear);
             renderTrendChart(rows, years, mapCodes, countryOnly, selectYear, onRegionHover, onRegionLeave, getRegionDetails);
             if (highlightedCode) crossHighlightRegion(highlightedCode);
             alignMapYear();
           });
           alignMapYear();
+          setupAutomation(nextButton, pageUrl, currentUrl.searchParams.get('automate') === '1');
           if (scatterMeasures.length) {
             const defaultMeasure = countryOnly ? 'GDPAggregates' : 'GDP';
             const defaultIndex = scatterMeasures.findIndex(name => name.toLowerCase() === defaultMeasure.toLowerCase());
@@ -1642,4 +2038,4 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         } catch (error) {
           status.textContent = `Could not load ${measureName}: ${error.message}`;
         }
-      });
+      }
