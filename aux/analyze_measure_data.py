@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data/csv"
 METADATA_FILE = ROOT / "data/meta/measures.csv"
 OUTPUT_COLUMNS = [
+    "description",
     "value_min",
     "value_max",
     "country_coverage_by_year",
@@ -27,6 +28,32 @@ OUTPUT_COLUMNS = [
 ]
 COUNTRY_CODE = re.compile(r"^[A-Za-z]{2}$")
 REGION_CODE = re.compile(r"^[A-Za-z]{2}[A-Za-z0-9]{1,3}$")
+
+
+def measure_description(path):
+    """Prefer the first measure after Year, even when NUTS_ID follows Year."""
+    text = path.with_suffix(".txt").read_text(encoding="utf-8-sig")
+    before_year = None
+    seen_year = False
+    for line in text.splitlines():
+        if not line.startswith("- "):
+            continue
+        name, _, description = line[2:].partition(":")
+        name = name.strip().casefold()
+        if name == "year":
+            seen_year = True
+            continue
+        if name in {"country", "nuts", "nuts_id", "nuts1_id", "nuts_level", "nuts_label"}:
+            continue
+        description = description.strip()
+        if description == "No description recorded in the Stata file.":
+            description = ""
+        if seen_year:
+            return description
+        if before_year is None:
+            before_year = description
+    # Some files put the measure before Year.
+    return before_year or ""
 
 
 def finite_number(raw_value):
@@ -168,6 +195,7 @@ def main():
         path = data_files.get(row["measure"])
         if path is None:
             raise FileNotFoundError(f"Missing data CSV for measure {row['measure']}")
+        row["description"] = measure_description(path)
         row.update(analyze_file(path))
 
     with METADATA_FILE.open("w", newline="", encoding="utf-8") as destination:

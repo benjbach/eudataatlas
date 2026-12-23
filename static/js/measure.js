@@ -754,6 +754,29 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         updatePalette();
         window.addEventListener('themechange', updatePalette);
         csvUrl = csvFor(measureName);
+        const description = document.querySelector('.measure-description');
+        const descriptions = new Map();
+        function updateDescription() {
+          description.textContent = descriptions.get(valueColumnName.trim()) || 'No description available.';
+        }
+
+        // Load all columns once, without blocking the map if metadata is unavailable.
+        async function loadDescriptions() {
+          try {
+            const response = await fetch(csvUrl.replace(/\.csv$/, '.txt'));
+            if (response.ok) {
+              const text = await response.text();
+              for (const [, column, label] of text.matchAll(/^- ([^:\r\n]+):[ \t]*(.*)$/gm)) {
+                if (label.trim() !== 'No description recorded in the Stata file.') {
+                  descriptions.set(column.trim(), label.trim());
+                }
+              }
+            }
+          } catch (error) {
+            console.warn('Could not load measure descriptions', error);
+          }
+          updateDescription();
+        }
         const suffixFor = name => name === 'Biowaste' ? ' kg/capita' : ['Activity', 'AdultLearn'].includes(name) ? '%' : '';
         VALUE_SUFFIX = suffixFor(measureName);
         const badges = document.querySelector('.measure-title-badges');
@@ -1262,6 +1285,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
 
         const status = document.querySelector('#load-status');
         try {
+          loadDescriptions();
           const csvResponse = await fetch(csvUrl);
           if (!csvResponse.ok) throw new Error(`${measureName}.csv request failed (${csvResponse.status})`);
           const rows = parseCsv(await csvResponse.text());
@@ -1271,6 +1295,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           valueColumnIndex = valueColumnIndexes[0] ?? -1;
           if (valueColumnIndex < 0) throw new Error('The CSV does not contain a numeric measure column.');
           valueColumnName = rows[0][valueColumnIndex];
+          if (descriptions.size) updateDescription();
           const allValues = rows.slice(1)
             .filter(values => values[valueColumnIndex]?.trim())
             .map(values => Number(values[valueColumnIndex]))
@@ -1487,6 +1512,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
             const profile = document.querySelector('.region-info');
             if (profile && selectedRegionCode) loadProfile(profile, selectedRegionCode);
             valueColumnName = rows[0][valueColumnIndex];
+            updateDescription();
             VALUE_MIN = d3.min(values);
             VALUE_MAX = d3.max(values);
             document.querySelectorAll('[data-measure-label]').forEach(label => { label.textContent = valueColumnName; });

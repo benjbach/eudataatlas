@@ -1,35 +1,4 @@
 
-# Questions
-- which NUTS level to use? Are all of them of importance? 
-  - 2, or all in the files (including NUTS-3)
-- which data files to start with?
-- descriptions 
-    - what measures mean
-    - where data came from 
-    - why this is interesting...
-   
-    - what descriptions are of importance?\
-- what's a good project title
-  - EU (Regional) Indicators Atlas 
-- Grouping measures? 
-  - there are 173 files / measures
-  - grouped by something
-  - which measures do strongly belong together and should be shown in the same page? 
-  - how to deal with multi-dimensional measures, e.g., Male/Female
-    - [ ] show these in the same map and allow for switch? 
-    - very high-dimensional
-      - data_circular
-      - EcologicalFootprint
-- Many files do not contain regional data but rather country level data. 
-- what about UK? Sometimes there is UK data (and also US data)
-- formatting measures and displaying units
-- comparative projects
-  - better life index
-click
-- Questions for landing page
-  - How are we doing? 
-  - What  
-
 # Data 
 
 ## NUTS Data
@@ -41,6 +10,7 @@ click
 
 ## NUTS geo polygons
 - NUTS SVG and other geo files here: https://gisco-services.ec.europa.eu/distribution/v2/nuts/nuts-2024-files.html
+  - use SVG.
 - interpretation of these files
   - BN, RG and LB
     - BN: Boundaries.  Lines separating administrative regions
