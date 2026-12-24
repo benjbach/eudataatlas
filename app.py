@@ -1,4 +1,5 @@
 import csv
+from collections import defaultdict
 import json
 import math
 import os
@@ -23,9 +24,55 @@ def read_csv():
         return reader.fieldnames, list(reader)
 
 
+def measure_color(hue):
+    return f"hsl({hue:g}, 72%, 62%)"
+
+
 @app.get("/")
 def index():
-    return render_template("index.html")
+    schemes = {key: defaultdict(list) for key in ("Ben test", "Eurostats", "SPES")}
+    meta = Path(__file__).parent / "data/meta"
+    with (meta / "measures.csv").open(newline="", encoding="utf-8-sig") as source:
+        colors = {row["measure"]: measure_color(float(row["color_hue"])) for row in csv.DictReader(source)}
+    with (meta / "categories.csv").open(
+        encoding="utf-8-sig", newline=""
+    ) as source:
+        next(source)  # Group headings above the CSV field names
+        for row in csv.DictReader(source):
+            name = row["measure"]
+            label = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", name.replace("_", " "))
+            measure = (name, label, row["description (from meta data)"])
+            for key, groups in schemes.items():
+                category = row[key].strip()
+                if key == "Ben test":
+                    category = category.capitalize().replace("Demograhy", "Demography")
+                groups[category].append(measure)
+
+    trees = {key: radial_tree(groups) for key, groups in schemes.items()}
+    return render_template("index.html", trees=trees, colors=colors)
+
+
+def radial_tree(groups):
+    # Reserve extra space for captions when there are many small branches.
+    gap = 2 if len(groups) <= 5 else 5
+    total = sum(map(len, groups.values()))
+    step = 360 / (total + gap * len(groups))
+    branches = []
+    slot = gap / 2
+    for pillar, measures in sorted(groups.items()):
+        angle = (slot + (len(measures) - 1) / 2) * step - 90
+        leaves = []
+        for name, label, description in sorted(measures, key=lambda item: item[1].casefold()):
+            leaf_angle = slot * step - 90
+            delta = math.radians(leaf_angle - angle)
+            # Cubic curve in the pillar's local coordinate system, tangent to both radii.
+            x, y = math.cos(delta), math.sin(delta)
+            path = f"M215,0 C352,0 {352*x:.2f},{352*y:.2f} {490*x:.2f},{490*y:.2f}"
+            leaves.append((name, label, description, leaf_angle, path))
+            slot += 1
+        branches.append((pillar, angle, leaves))
+        slot += gap
+    return branches
 
 
 @app.get("/static/pages/regionchanges.html")
@@ -156,7 +203,7 @@ def measure_catalog():
         catalog.append({
             "name": path.stem,
             "hue": hue,
-            "colorHigh": f"hsl({hue:g}, 72%, 62%)",
+            "colorHigh": measure_color(hue),
             "hasEu": bool(row.get("EU27", "").strip()),
         })
     return jsonify(catalog)

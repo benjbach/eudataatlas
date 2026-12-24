@@ -13,24 +13,79 @@
     <main class="atlas-home">
       <header>
         <span class="atlas-logo" role="img" aria-label="EU Data Atlas"></span>
-        <h1>How are we doing?</h1>
+        <h1 id="leader" data-content="{{ url_for('static', filename='content.json') }}">How are we doing?</h1>
+        <script defer src="{{ url_for('static', filename='js/leader.js') }}"></script>
         <p class="subtitle">Learn, explore, and analyze EU data through interactive visualizations and analysis</p>
       </header>
-      <nav class="atlas-cards" aria-label="Atlas visualizations">
-        {%- for page, preview, title, description in [
-          ('measures.html', 'measures', 'Explore measures', 'Follow a measure over time with maps, country rankings and regional trends.'),
-          ('pages/similarity.html', 'similarity', 'Country and measure similarity', 'Find countries and measures with similar patterns using heatmaps and similarity matrices.'),
-          ('js/mds.html', 'mds', 'MDS similarity plot', 'See which European regions cluster together across measures in a rotating scatterplot.'),
-          ('pages/nuts-changes.html', 'nuts-changes', 'NUTS boundary changes', 'Compare boundary maps from 2003 to 2027 to spot new regions and changes in area.'),
-          ('pages/regionchanges.html', 'data-coverage', 'Data coverage', 'Check which years, countries and regions have missing data for each measure.')
-        ] %}
-        <a class="atlas-card" href="{{ url_for('static', filename=page) }}">
-          <h2>{{ title }}</h2>
-          <img class="preview-{{ preview }}" src="{{ url_for('static', filename='graphics/page-' ~ preview ~ '.png') }}" alt="">
-          <p>{{ description }}</p>
-        </a>
-        {%- endfor %}
-      </nav>
+      <div class="atlas-layout">
+        <section class="spes" aria-label="Measure classifications">
+          <div class="tree-controls" role="group" aria-label="Classification">
+            {% for scheme in trees %}
+            <label><input type="radio" name="classification" value="{{ scheme }}"
+              {% if scheme == 'SPES' %}checked{% endif %}> {{ scheme }}</label>
+            {% endfor %}
+            <button type="button" aria-pressed="false" class="tree-auto">Automate<span></span></button>
+          </div>
+          <div class="tree-search">
+            <input id="measure-search" type="search" placeholder="Search measures" aria-label="Search measure names">
+            <output for="measure-search"></output>
+          </div>
+          {% macro measure_link(name, label, description, left, transform) %}
+            <a href="{{ url_for('static', filename='measures.html', measure=name) }}" transform="{{ transform }}">
+              <title>{{ name }}{% if description %} — {{ description }}{% endif %}</title>
+              <circle r="4.55" fill="{{ colors[name] }}"/>
+              <text x="{{ -9 if left else 9 }}" text-anchor="{{ 'end' if left else 'start' }}" dy=".33em"
+                    {% if label|length > 27 %}textLength="215" lengthAdjust="spacingAndGlyphs"{% endif %}>{{ label }}</text>
+            </a>
+          {% endmacro %}
+          <div class="spes-scroll">
+            {% for scheme, branches in trees.items() %}
+            <div data-tree="{{ scheme }}" {% if scheme != 'SPES' %}hidden{% endif %}>
+            <svg class="radial-tree" viewBox="-730 -730 1460 1460" aria-label="Measures by {{ scheme }}">
+              {% for pillar, angle, leaves in branches %}
+              <g class="spes-branch" style="--branch: var(--pillar-{{ loop.index }}, hsl({{ loop.index * 137 % 360 }} 65% var(--tree-lightness)))">
+                <g transform="rotate({{ angle }})">
+                  <path class="spes-stem" d="M0,0 H215"/>
+                  {% for name, label, description, a, path in leaves %}
+                  <path class="spes-link" d="{{ path }}"/>
+                  {% endfor %}
+                  <circle cx="215" r="6"/>
+                </g>
+                {% for name, label, description, a, path in leaves %}
+                {{ measure_link(name, label, description, a > 90, 'rotate(' ~ a ~ ') translate(490)' ~ (' rotate(180)' if a > 90 else '')) }}
+                {% endfor %}
+                <g class="spes-caption" transform="rotate({{ angle }}) translate(215) rotate({{ -angle if scheme == "SPES" else (180 if angle > 90 else 0) }})">
+                  {% set words = pillar.split(' ', 1) if scheme == 'SPES' else [pillar] %}
+                  <text y="-8">{{ words[0] }}</text>
+                  {% if words|length > 1 %}<text y="13">{{ words[1] }}</text>{% endif %}
+                  <text class="spes-count" y="{{ 35 if words|length > 1 else 14 }}">{{ leaves|length }} measures</text>
+                </g>
+              </g>
+              {% endfor %}
+              <circle r="57" fill="var(--canvas)" stroke="var(--border)"/>
+              <text class="spes-root" dy=".35em">{{ scheme }}</text>
+            </svg>
+            </div>
+            {% endfor %}
+          </div>
+          <script defer src="{{ url_for('static', filename='js/classification.js') }}"></script>
+        </section>
+        <nav class="atlas-cards" aria-label="Atlas visualizations">
+          {%- for page, preview, title, description in [
+            ('measures.html', 'measures', 'Explore measures', 'Follow a measure over time with maps, country rankings and regional trends.'),
+            ('pages/similarity.html', 'similarity', 'Country and measure similarity', 'Find countries and measures with similar patterns using heatmaps and similarity matrices.'),
+            ('js/mds.html', 'mds', 'MDS similarity plot', 'See which European regions cluster together across measures in a rotating scatterplot.'),
+            ('pages/nuts-changes.html', 'nuts-changes', 'NUTS boundary changes', 'Compare boundary maps from 2003 to 2027 to spot new regions and changes in area.'),
+            ('pages/regionchanges.html', 'data-coverage', 'Data coverage', 'Check which years, countries and regions have missing data for each measure.')
+          ] %}
+          <a class="atlas-card" href="{{ url_for('static', filename=page) }}">
+            <h2>{{ title }}</h2>
+            <img class="preview-{{ preview }}" src="{{ url_for('static', filename='graphics/page-' ~ preview ~ '.png') }}" alt="">
+            <p>{{ description }}</p>
+          </a>
+          {%- endfor %}
+        </nav>
+      </div>
     </main>
   </body>
 </html>
