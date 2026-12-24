@@ -3,81 +3,34 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Explore and visualize data from a CSV file.">
+    <meta name="description" content="Explore European measures, compare countries and regions, and check data coverage over time.">
     <script src="{{ url_for('static', filename='js/theme.js') }}"></script>
-    <title>CSV Explorer</title>
+    <title>EU Data Atlas</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
-    <script src="{{ url_for('static', filename='js/site-config.js') }}" defer></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}">
   </head>
   <body>
-    <main class="page">
-      <header class="page-header">
-          <h1 class="page-title">How are we doing?</h1>
-          <h2 class="page-subtitle">Explore the data and visualziations in the<br/> 
-          <span data-atlas-name></span></h2>
-          <nav class="nuts-links" aria-label="Boundary maps and similarity plot">
-            <span>Compare boundaries by year</span>
-            <a href="{{ url_for('static', filename='pages/nuts0-multiples.html') }}">NUTS 0</a>
-            <a href="{{ url_for('static', filename='pages/nuts1-multiples.html') }}">NUTS 1</a>
-            <a href="{{ url_for('static', filename='pages/nuts2-multiples.html') }}">NUTS 2</a>
-            <a href="{{ url_for('static', filename='pages/nuts3-multiples.html') }}">NUTS 3</a>
-            <a href="{{ url_for('static', filename='js/mds.html') }}">MDS similarity plot</a>
-          </nav>
+    <main class="atlas-home">
+      <header>
+        <span class="atlas-logo" role="img" aria-label="EU Data Atlas"></span>
+        <h1>How are we doing?</h1>
+        <p class="subtitle">Learn, explore, and analyze EU data through interactive visualizations and analysis</p>
       </header>
-      <section class="measure-catalog" aria-labelledby="measure-catalog-title">
-        <h2 id="measure-catalog-title">Explore all {{ measures|length }} measures in the data set.</h2>
-        <div class="measure-table-scroll">
-        <table class="measure-table">
-          <thead>
-            <tr>
-              <th scope="col" class="measure-number" aria-label="Measure number">#</th>
-              <th scope="col">Measure</th>
-              <th scope="col">EU27</th>
-              <th scope="col">Years covered</th>
-              <th scope="col">Countries without data</th>
-              <th scope="col">Regions without data</th>
-            </tr>
-          </thead>
-          <tbody>
-          {% for measure in measures %}
-          <tr>
-            <td class="measure-number">{{ loop.index }}</td>
-            <th scope="row"><span class="measure-hue-dot" style="--measure-hue: {{ measure.hue }}" aria-hidden="true"></span><a href="{{ url_for('static', filename='measures.html') }}?measure={{ measure.name|urlencode }}">{{ measure.name }}</a></th>
-            <td>{% if measure.has_eu %}<span class="level-badge level-badge--eu">EU27</span>{% else %}<span class="catalog-empty">—</span>{% endif %}</td>
-            <td>
-              <div class="years-cell">
-                <span class="years-count">{{ measure.years_count }}</span>
-                <div class="coverage-heatmap years-heatmap" role="img" aria-label="Overall missing data fraction by year">
-                  {% for cell in measure.year_heat %}<span class="coverage-heat" style="background: {{ cell.color }}; --missing: {{ cell.percent }}" title="{{ cell.year }}: {{ cell.percent }} missing across available country and regional entries"></span>{% endfor %}
-                </div>
-              </div>
-            </td>
-            <td>
-              <div class="entity-coverage-wrap country-coverage-wrap">
-              <span class="entity-coverage-percent">{% if measure.country_missing_fraction is not none %}{{ '%.1f'|format(measure.country_missing_fraction * 100) }}%{% else %}—{% endif %}</span>
-              <div class="entity-coverage-grid country-coverage-grid" role="group" aria-label="Country missing-year fractions">
-                {% for cell in measure.country_cells %}
-                <span class="coverage-heat entity-coverage-cell" style="background: {{ cell.color }}; --missing: {{ cell.percent }}" title="{{ cell.code }}: {{ cell.percent }} of years missing" aria-label="{{ cell.code }}: {{ cell.percent }} of years missing"></span>
-                {% else %}<span class="catalog-empty">—</span>{% endfor %}
-              </div>
-              </div>
-            </td>
-            <td>
-              <div class="entity-coverage-wrap region-coverage-wrap">
-              <span class="entity-coverage-percent">{% if measure.region_missing_fraction is not none %}{{ '%.1f'|format(measure.region_missing_fraction * 100) }}%{% else %}—{% endif %}</span>
-              <div class="entity-coverage-grid region-coverage-grid" role="group" aria-label="Region missing-year fractions">
-                {% for cell in measure.region_cells %}
-                <span class="coverage-heat entity-coverage-cell" style="background: {{ cell.color }}; --missing: {{ cell.percent }}" title="{{ cell.code }}: {{ cell.percent }} of years missing" aria-label="{{ cell.code }}: {{ cell.percent }} of years missing"></span>
-                {% else %}<span class="catalog-empty">—</span>{% endfor %}
-                </div>
-              </div>
-            </td>
-          </tr>
-          {% endfor %}
-          </tbody>
-        </table>
-        </div>
-      </section>
+      <nav class="atlas-cards" aria-label="Atlas visualizations">
+        {%- for page, preview, title, description in [
+          ('measures.html', 'measures', 'Explore measures', 'Follow a measure over time with maps, country rankings and regional trends.'),
+          ('pages/similarity.html', 'similarity', 'Country and measure similarity', 'Find countries and measures with similar patterns using heatmaps and similarity matrices.'),
+          ('js/mds.html', 'mds', 'MDS similarity plot', 'See which European regions cluster together across measures in a rotating scatterplot.'),
+          ('pages/nuts-changes.html', 'nuts-changes', 'NUTS boundary changes', 'Compare boundary maps from 2003 to 2027 to spot new regions and changes in area.'),
+          ('pages/regionchanges.html', 'data-coverage', 'Data coverage', 'Check which years, countries and regions have missing data for each measure.')
+        ] %}
+        <a class="atlas-card" href="{{ url_for('static', filename=page) }}">
+          <h2>{{ title }}</h2>
+          <img class="preview-{{ preview }}" src="{{ url_for('static', filename='graphics/page-' ~ preview ~ '.png') }}" alt="">
+          <p>{{ description }}</p>
+        </a>
+        {%- endfor %}
+      </nav>
     </main>
   </body>
 </html>

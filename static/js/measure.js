@@ -1674,13 +1674,13 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           return mapRegionElements.get(target.dataset.regionCode || target.closest('path[id]')?.id);
         }
         viewport.addEventListener('wheel', event => {
-          if (event.target instanceof Element && event.target.closest('.map-legend, .measure-column-selector, .map-measure-navigation, #map-measure-title')) return;
+          if (event.target instanceof Element && event.target.closest('.atlas-logo, .map-legend, .measure-column-selector, .map-measure-navigation, #map-measure-title')) return;
           event.preventDefault();
           const rect = viewport.getBoundingClientRect();
           zoomAt(zoom * Math.exp(-event.deltaY * 0.001), event.clientX - rect.left, event.clientY - rect.top);
         }, { passive: false });
         viewport.addEventListener('pointerdown', event => {
-          if (event.target instanceof Element && event.target.closest('.map-legend, .measure-column-selector, .map-measure-navigation, #map-measure-title')) return;
+          if (event.target instanceof Element && event.target.closest('.atlas-logo, .map-legend, .measure-column-selector, .map-measure-navigation, #map-measure-title')) return;
           const hit = mapHit(event.target);
           drag = {
             x: event.clientX - panX,

@@ -2,63 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>NUTS 0 regions by year</title>
-  <link rel="stylesheet" href="../styles.css">
-  <link rel="stylesheet" href="nuts-multiples.css">
+  <meta http-equiv="refresh" content="0; url=nuts-changes.html?level=0">
+  <title>NUTS 0 boundary changes</title>
 </head>
-<body>
-  <main>
-    <h1>NUTS 0 regions by year</h1>
-    <div class="controls">
-      <label>Area change
-        <select id="threshold">
-          <option value="0">Any size</option>
-          <option value="0.5">Over 0.5%</option>
-          <option value="1" selected>Over 1%</option>
-          <option value="2">Over 2%</option>
-          <option value="5">Over 5%</option>
-          <option value="10">Over 10%</option>
-        </select>
-      </label>
-      <span class="key new">New region ID</span>
-      <span class="key changed">Area changed</span>
-      <span class="key">Baseline or within threshold</span>
-    </div>
-    <p>2003 is the baseline. Each later map compares region IDs with the preceding map. Area change measures the increase or decrease as a percentage of the previous area. Small differences can result from rounding.</p>
-    <div class="maps">
-      <figure>
-        <figcaption>2003 <span>33 regions</span></figcaption>
-        <object type="image/svg+xml" data="maps/NUTS_RG_03M_2003_3035_LEVL_0.svg" aria-label="NUTS 0 regional boundaries in Europe, 2003" width="384" height="334"></object>
-      </figure>
-      <figure>
-        <figcaption>2006 <span>35 regions</span></figcaption>
-        <object type="image/svg+xml" data="maps/NUTS_RG_03M_2006_3035_LEVL_0.svg" aria-label="NUTS 0 regional boundaries in Europe, 2006" width="384" height="334"></object>
-      </figure>
-      <figure>
-        <figcaption>2010 <span>35 regions</span></figcaption>
-        <object type="image/svg+xml" data="maps/NUTS_RG_03M_2010_3035_LEVL_0.svg" aria-label="NUTS 0 regional boundaries in Europe, 2010" width="384" height="334"></object>
-      </figure>
-      <figure>
-        <figcaption>2016 <span>37 regions</span></figcaption>
-        <object type="image/svg+xml" data="maps/NUTS_RG_03M_2016_3035_LEVL_0.svg" aria-label="NUTS 0 regional boundaries in Europe, 2016" width="384" height="334"></object>
-      </figure>
-      <figure>
-        <figcaption>2021 <span>37 regions</span></figcaption>
-        <object type="image/svg+xml" data="maps/NUTS_RG_03M_2021_3035_LEVL_0.svg" aria-label="NUTS 0 regional boundaries in Europe, 2021" width="384" height="334"></object>
-      </figure>
-      <figure>
-        <figcaption>2024 <span>39 regions</span></figcaption>
-        <object type="image/svg+xml" data="maps/NUTS_RG_03M_2024_3035_LEVL_0.svg" aria-label="NUTS 0 regional boundaries in Europe, 2024" width="384" height="334"></object>
-      </figure>
-      <figure>
-        <figcaption>2027 <span>40 regions</span></figcaption>
-        <object type="image/svg+xml" data="maps/NUTS_RG_03M_2027_3035_LEVL_0.svg" aria-label="NUTS 0 regional boundaries in Europe, 2027" width="384" height="334"></object>
-      </figure>
-    </div>
-    <footer>Eurostat GISCO · EPSG 3035 · All maps use the same scale and show the European extent.</footer>
-  </main>
-  <div id="region-id" role="tooltip" hidden></div>
-  <script src="nuts-multiples.js"></script>
-</body>
+<body><a href="nuts-changes.html?level=0">View NUTS 0 boundary changes</a></body>
 </html>

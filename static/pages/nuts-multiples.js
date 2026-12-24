@@ -39,7 +39,7 @@ function clearHighlight() {
 
 for (const map of maps) {
   const caption = map.closest('figure').querySelector('figcaption span');
-  const total = caption.textContent;
+  let total;
   function updateMap() {
     const regions = map.contentDocument?.querySelectorAll('path[data-change]');
     if (!regions?.length) return;
@@ -55,6 +55,8 @@ for (const map of maps) {
   function connectMap() {
     const svg = map.contentDocument?.documentElement;
     if (svg?.localName !== 'svg') return;
+    total = svg.querySelectorAll('path[id]').length + ' regions';
+    caption.textContent = total;
     // Each embedded SVG has its own document and stylesheet.
     const style = svg.ownerDocument.createElementNS(svg.namespaceURI, 'style');
     style.textContent = `
@@ -72,5 +74,26 @@ for (const map of maps) {
   map.addEventListener('load', connectMap);
   map.addEventListener('pointerleave', clearHighlight);
   threshold.addEventListener('change', updateMap);
-  if (map.contentDocument?.readyState === 'complete') connectMap();
+  map.addEventListener('error', () => { caption.textContent = 'Map unavailable'; });
 }
+
+const levelPicker = document.getElementById('nuts-level');
+function showLevel(level) {
+  clearHighlight();
+  levelPicker.querySelector(`input[value="${level}"]`).checked = true;
+  document.title = `NUTS ${level} boundary changes by year`;
+  for (const map of maps) {
+    const year = map.dataset.year;
+    map.closest('figure').querySelector('figcaption span').textContent = 'Loading…';
+    map.setAttribute('aria-label', `NUTS ${level} regional boundaries in Europe, ${year}`);
+    map.data = `maps/NUTS_RG_03M_${year}_3035_LEVL_${level}.svg`;
+  }
+}
+levelPicker.addEventListener('change', event => {
+  const url = new URL(location.href);
+  url.searchParams.set('level', event.target.value);
+  history.replaceState(null, '', url);
+  showLevel(event.target.value);
+});
+const initialLevel = new URL(location.href).searchParams.get('level');
+showLevel(/^[0-3]$/.test(initialLevel) ? initialLevel : '0');

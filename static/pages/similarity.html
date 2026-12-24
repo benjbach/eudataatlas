@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Similarity Analysis across Countries and Measures · EU Data Atlas</title>
+  <link rel="stylesheet" href="../styles.css?v=theme-logos">
+  <link rel="stylesheet" href="../heatmap.css?v=section-list">
+  <script src="../js/theme.js"></script>
+  <script defer src="../js/site-config.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+  <script defer src="../js/heatmap-order.js?v=shared"></script>
+  <script defer src="../js/heatmap-mds.js?v=measures"></script>
+  <script defer src="../js/measure-comparison.js?v=release"></script>
+  <script defer src="../js/heatmap.js?v=shared"></script>
+</head>
+<body>
+  <main>
+    <a class="atlas-logo" href="../../" aria-label="EU Data Atlas home"></a>
+    <header>
+      <h1>Similarity Analysis across Countries and Measures</h1>
+      <span id="counts" role="status">Reading country values…</span>
+    </header>
+    <div class="analysis-overview">
+      <p class="analysis-intro">Explore which countries have similar values across measures and which measures show similar patterns across countries. Move the year slider to compare heatmaps over time. Use the matrices to inspect pairs, or switch to multidimensional scaling (MDS) to see which countries or measures cluster together.</p>
+      <nav class="section-links" aria-labelledby="explore-title">
+        <h2 id="explore-title">Explore similarities:</h2>
+        <ul>
+          <li><a href="#country-heading">Country similarity</a></li>
+          <li><a href="#measure-heading">Measure similarity</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="shared-controls">
+      <div class="timeline">
+        <output for="year" id="current"></output>
+        <span id="first"></span>
+        <input id="year" type="range" aria-label="Year" disabled>
+        <span id="last"></span>
+      </div>
+      <div class="tools">
+        <label>Colors
+          <select id="scheme" disabled>
+            <option>Viridis</option>
+            <option>Greys</option>
+            <option selected>Magma</option>
+            <option>Cividis</option>
+          </select>
+        </label>
+        <div class="legend">0 <span class="scale"></span> 1 <span class="missing"></span> No data</div>
+      </div>
+    </div>
+    <h2 class="row-title" id="country-heading">Country similarity</h2>
+    <div class="comparisons" role="group" aria-labelledby="country-heading">
+      <section class="heatmap-panel">
+        <h3 class="widget-title">Country values <span class="plot-year"></span></h3>
+        <div class="ordering">
+          <label>Rows <select id="rows" disabled><option value="default">Country code</option><option value="similar" selected>Similarity</option></select></label>
+          <label>Columns <select id="columns" disabled><option value="default">Atlas order</option><option value="similar" selected>Similarity</option></select></label>
+          <button id="order-year" type="button" disabled>Recompute similarity on this year</button>
+          <button id="order-all" type="button" disabled>Compute similarity across years</button>
+          <span id="order-source" role="status"></span>
+        </div>
+        <div class="matrix">
+          <table aria-label="Country values" aria-describedby="guide">
+            <colgroup><col class="country-labels"><col class="measure-columns" span="180"></colgroup>
+            <thead><tr><th scope="col">Country</th></tr></thead>
+            <tbody></tbody>
+          </table>
+          <div id="column-highlight" hidden></div>
+        </div>
+        <div class="column-caption"><span id="hover-measure"></span></div>
+        <p id="guide">Colors show each measure’s range across all years from lowest (0) to highest (1). Blank cells have no data. The slider changes values without changing the order.</p>
+      </section>
+      <section class="pair-panel" id="upper-comparison">
+        <h3 class="widget-title">Country similarity <span class="plot-year"></span></h3>
+        <button type="button" id="toggle-mds" aria-pressed="false" aria-label="MDS view" disabled><span>Matrix</span><span class="switch" aria-hidden="true"></span><span>MDS</span></button>
+        <div class="upper-plot" hidden>
+          <svg class="country-mds" viewBox="0 0 500 500" aria-label="Multidimensional scaling of countries"></svg>
+        </div>
+        <p class="mds-note" hidden></p>
+      </section>
+    </div>
+    <template id="pair-template">
+        <div class="similarity-tools">
+        <button class="normalize-similarity" type="button" aria-pressed="false" disabled>Normalize similarity <span class="switch" aria-hidden="true"></span><span class="switch-state" aria-hidden="true"></span></button>
+        </div>
+        <div class="matrix" data-pairs>
+          <table aria-label="Pairwise country similarity">
+            <colgroup><col class="country-labels"><col class="similarity-columns" span="33"></colgroup>
+            <thead><tr><th scope="col">Country</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="matrix-note">Similarity is 1 minus the root mean square difference across shared measures. Normalizing maps the year’s lowest similarity to 0. Blank cells have no shared data.</p>
+    </template>
+    <section id="measure-comparison" aria-labelledby="measure-heading">
+      <h2 class="row-title" id="measure-heading">Measure similarity</h2>
+      <div class="measure-headings">
+        <h3 class="widget-title">Measures by country <span class="plot-year"></span></h3>
+        <div class="similarity-tools">
+          <h3 class="widget-title">Measure similarity <span class="measure-basis"></span></h3>
+          <button type="button" class="view-switch" aria-label="Measure MDS view" aria-pressed="false"><span>Matrix</span><span class="switch" aria-hidden="true"></span><span>MDS</span></button>
+          <button type="button" class="normalize-similarity" aria-pressed="false">Normalize similarity <span class="switch" aria-hidden="true"></span><span class="switch-state" aria-hidden="true"></span></button>
+        </div>
+      </div>
+      <div class="measure-grid">
+        <div class="axis-label">Measure</div>
+        <div id="country-axis"></div>
+        <div id="measure-axis"></div>
+        <div id="measure-labels">
+          <svg id="measure-leaders" aria-label="Highlighted measures"></svg>
+        </div>
+        <div class="measure-canvas">
+          <canvas id="transposed" tabindex="0" aria-label="Measure values by country. Use arrow keys to inspect cells."></canvas>
+          <div class="crosshair" hidden></div>
+        </div>
+        <div class="measure-canvas" id="measure-map">
+          <canvas id="measure-scores" tabindex="0" aria-label="Measure similarities. Use arrow keys to inspect pairs."></canvas>
+          <div class="crosshair" hidden></div>
+        </div>
+        <div id="measure-plot" hidden>
+          <svg viewBox="0 0 600 500" aria-label="Multidimensional scaling of measures"></svg>
+          <p role="status"></p>
+        </div>
+      </div>
+      <div id="brushed-measures" hidden>
+        <strong role="status"></strong>
+      </div>
+      <p class="measure-guide">Each row is a measure. Flags identify countries in the left heatmap. The matrix and MDS use the same comparisons as the heatmap ordering. Use the similarity buttons above to change the comparison year or include all years. Hover or use the arrow keys to inspect values. Drag across rows to expand their labels. Release to clear.</p>
+    </section>
+    <div id="detail" role="status" hidden></div>
+  </main>
+</body>
+</html>

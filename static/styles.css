@@ -1,6 +1,7 @@
 * { box-sizing: border-box; }
 
 :root {
+  --widget-title-size: 1.35rem;
   --canvas: #11171c;
   --panel: #1a2228;
   --track: #273139;
@@ -283,3 +284,20 @@ a:focus-visible, button:focus-visible {
 }
 .nuts-links a { color: var(--accent); font-weight: 600; }
 .nuts-links a:hover { color: var(--link-hover); }
+
+.atlas-logo {
+  display: block;
+  width: 11rem;
+  max-width: 100%;
+  margin-bottom: .6rem;
+  aspect-ratio: 515 / 148;
+  background: url("graphics/logo-a-dark.svg") center / contain no-repeat;
+  cursor: pointer;
+}
+:root[data-theme="bright"] .atlas-logo { background-image: url("graphics/logo-a-bright.svg"); }
+.atlas-logo:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.coverage-page { padding-top: 1.2rem; }
+.coverage-page h1 { margin: .6rem 0; color: var(--text); font-size: clamp(1.75rem, 3vw, 2.15rem); line-height: 1.2; }
+.coverage-page .analysis-intro { max-width: 54ch; margin: 0; color: var(--secondary); font-size: .9rem; line-height: 1.55; }
+@media (max-width: 700px) { .coverage-page { padding-top: 3rem; } }

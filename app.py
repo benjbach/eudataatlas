@@ -25,6 +25,11 @@ def read_csv():
 
 @app.get("/")
 def index():
+    return render_template("index.html")
+
+
+@app.get("/static/pages/regionchanges.html")
+def data_coverage():
     project_dir = Path(__file__).parent
     csv_dir = project_dir / "data/csv"
     csv_files = sorted(csv_dir.rglob("*.csv"), key=lambda path: (path.stem.casefold(), path.as_posix().casefold()))
@@ -101,7 +106,7 @@ def index():
             "country_cells": entity_cells(row.get("country_missing_fraction_by_code")),
             "region_cells": entity_cells(row.get("region_missing_fraction_by_code")),
         })
-    return render_template("index.html", measures=measures)
+    return render_template("regionchanges.html", measures=measures)
 
 
 @app.get("/measure-data/<measure_name>.csv", defaults={"extension": "csv"})
@@ -296,6 +301,7 @@ def remote_region_maps(region_code):
     return jsonify(code=region_code, **maps)
 
 
+@app.get("/data/flags/<flag_code>.svg")
 @app.get("/flags/<flag_code>.svg")
 def country_flag(flag_code):
     return send_from_directory(Path(__file__).parent / "data/flags", f"{flag_code.lower()}.svg")

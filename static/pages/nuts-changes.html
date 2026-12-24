@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NUTS boundary changes by year</title>
+  <script src="../js/theme.js"></script>
+  <link rel="stylesheet" href="../styles.css?v=theme-logos">
+  <link rel="stylesheet" href="nuts-multiples.css">
+</head>
+<body>
+  <main>
+    <a class="atlas-logo" href="../../" aria-label="EU Data Atlas home"></a>
+    <h1>NUTS boundary changes by year</h1>
+    <fieldset id="nuts-level">
+      <legend>Boundary level</legend>
+      <label><input type="radio" name="level" value="0" checked> NUTS 0</label>
+      <label><input type="radio" name="level" value="1"> NUTS 1</label>
+      <label><input type="radio" name="level" value="2"> NUTS 2</label>
+      <label><input type="radio" name="level" value="3"> NUTS 3</label>
+    </fieldset>
+    <div class="controls">
+      <label>Area change
+        <select id="threshold">
+          <option value="0">Any size</option>
+          <option value="0.5">Over 0.5%</option>
+          <option value="1" selected>Over 1%</option>
+          <option value="2">Over 2%</option>
+          <option value="5">Over 5%</option>
+          <option value="10">Over 10%</option>
+        </select>
+      </label>
+      <span class="key new">New region ID</span>
+      <span class="key changed">Area changed</span>
+      <span class="key">Baseline or within threshold</span>
+    </div>
+    <p>2003 is the baseline. Each later map compares region IDs with the preceding map. Area change measures the increase or decrease as a percentage of the previous area. Small differences can result from rounding.</p>
+    <div class="maps">
+      <figure>
+        <figcaption>2003 <span></span></figcaption>
+        <object type="image/svg+xml" data-year="2003" width="384" height="334"></object>
+      </figure>
+      <figure>
+        <figcaption>2006 <span></span></figcaption>
+        <object type="image/svg+xml" data-year="2006" width="384" height="334"></object>
+      </figure>
+      <figure>
+        <figcaption>2010 <span></span></figcaption>
+        <object type="image/svg+xml" data-year="2010" width="384" height="334"></object>
+      </figure>
+      <figure>
+        <figcaption>2016 <span></span></figcaption>
+        <object type="image/svg+xml" data-year="2016" width="384" height="334"></object>
+      </figure>
+      <figure>
+        <figcaption>2021 <span></span></figcaption>
+        <object type="image/svg+xml" data-year="2021" width="384" height="334"></object>
+      </figure>
+      <figure>
+        <figcaption>2024 <span></span></figcaption>
+        <object type="image/svg+xml" data-year="2024" width="384" height="334"></object>
+      </figure>
+      <figure>
+        <figcaption>2027 <span></span></figcaption>
+        <object type="image/svg+xml" data-year="2027" width="384" height="334"></object>
+      </figure>
+    </div>
+    <footer>Eurostat GISCO · EPSG 3035 · All maps use the same scale and show the European extent.</footer>
+  </main>
+  <div id="region-id" role="tooltip" hidden></div>
+  <script src="nuts-multiples.js"></script>
+</body>
+</html>

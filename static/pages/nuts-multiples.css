@@ -25,3 +25,9 @@ footer { margin-top: 1.5rem; color: var(--muted); font-size: .85rem; }
   padding: .2rem .5rem;
   font: bold .9rem monospace;
 }
+
+#nuts-level { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; margin: 1.25rem 0 0; padding: 0; border: 0; }
+#nuts-level legend { padding: 0 0 .4rem; font-size: .85rem; color: var(--secondary); }
+#nuts-level label { display: flex; align-items: center; gap: .35rem; cursor: pointer; }
+#nuts-level input { margin: 0; accent-color: var(--accent); }
+#nuts-level label:has(:checked) { color: var(--accent); }
