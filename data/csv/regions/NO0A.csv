@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+NO0A,Vestlandet,Norge,GDP,GDPc,region,NO0A,2021,42400.0,42400.0,,0.6538151020029476,Productivity,Economic opportunities,0.4062397692934865,0.7097984805116244,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,Employment_20_64,Emp_2064_T,missing,,,,,% aged 20-64,,Productivity,Economic opportunities,0.4062397692934865,0.7097984805116244,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,HHIncome,HHIncPc,region,NO0A,2020,20100.0,20100.0,,0.7657818590203013,Productivity,Economic opportunities,0.4062397692934865,0.7097984805116244,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.4062397692934865,0.2222222222222222,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,Patent,Patent,missing,,,,,,,Productivity,Innovation,0.4062397692934865,0.2222222222222222,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,EmpTech,EmpTech,region,NO0A,2023,2.9,2.9,,0.2222222222222222,Productivity,Innovation,0.4062397692934865,0.2222222222222222,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,LifeExp,LifeExpT,missing,,,,,,,Equity,Social wellbeing,0.8023006531846426,,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,InfMort,InfMort,missing,,,,,,,Equity,Social wellbeing,0.8023006531846426,,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.8023006531846426,,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.8023006531846426,0.9783549783549783,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.8023006531846426,0.9783549783549783,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,LTUnemp,LTUnemp_T,region,NO0A,2021,0.8,0.8,,0.9783549783549783,Equity,Social inclusion,0.8023006531846426,0.9783549783549783,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,Education,TertT,missing,,,,,,,Equity,Human capital,0.8023006531846426,0.6607377551914484,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,EarlyLeave,EarlyLeave_T,region,NO0A,2023,10.2,10.2,,0.7942477876106195,Equity,Human capital,0.8023006531846426,0.6607377551914484,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,AdultLearn,AdultLearn_T,region,NO0A,2023,22.2,22.2,,0.5272277227722773,Equity,Human capital,0.8023006531846426,0.6607377551914484,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,AirPollution,AirPollutionB,country,NO,2019,6.5,6.5,,0.7845025816977356,Sustainability,Environmental impact,0.5382672708577656,0.4253376927663017,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,Emissions,Emissions,country,NO,2022,6.7,6.7,,0.40490160425420463,Sustainability,Environmental impact,0.5382672708577656,0.4253376927663017,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,ResourceProductivity,DMC,country,NO,2019,164642.47,30.900134979614176,tonnes per resident,0.08660889234696467,Sustainability,Environmental impact,0.5382672708577656,0.4253376927663017,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,Renewable,Renewable_Total,country,NO,2022,75.82,75.82,,0.9455607024233307,Sustainability,Green transition,0.5382672708577656,0.680249082001128,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,Recycling,Recycling,country,NO,2022,41.2,41.2,,0.5953757225433526,Sustainability,Green transition,0.5382672708577656,0.680249082001128,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,EnergyProductivity,EnergyProductivity,country,NO,2022,15.57,15.57,,0.49981082103670077,Sustainability,Green transition,0.5382672708577656,0.680249082001128,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.8692636679169454,,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,Participation,Participation,missing,,,,,,,Empowerment,Governance and democracy,0.8692636679169454,,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.8692636679169454,,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.8692636679169454,0.8692636679169454,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,Corruption,CPI,country,NO,2023,84.0,84.0,,0.8928571428571429,Empowerment,Crime and corruption,0.8692636679169454,0.8692636679169454,0.6268998641504103,14,7,7,7,4
+NO0A,Vestlandet,Norge,OECD_Regional,HOMIC_RA,region,NO0A,2019,0.525,0.525,,0.8456701929767478,Empowerment,Crime and corruption,0.8692636679169454,0.8692636679169454,0.6268998641504103,14,7,7,7,4

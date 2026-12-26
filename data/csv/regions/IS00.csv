@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+IS00,Ísland,Ísland,GDP,GDPc,missing,,,,,,,Productivity,Economic opportunities,0.6303252060223986,0.9044484607636987,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,Employment_20_64,Emp_2064_T,region,IS00,2023,195.7,83.21639664923246,% aged 20-64,0.9044484607636987,Productivity,Economic opportunities,0.6303252060223986,0.9044484607636987,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.6303252060223986,0.9044484607636987,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,GERD,GERD_c,region,IS00,2022,954.971,954.971,,0.7520746536397956,Productivity,Innovation,0.6303252060223986,0.4379477727432976,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,Patent,Patent,region,IS00,2012,64.617,64.617,,0.10938771220914469,Productivity,Innovation,0.6303252060223986,0.4379477727432976,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,EmpTech,EmpTech,region,IS00,2023,5.8,5.8,,0.4523809523809524,Productivity,Innovation,0.6303252060223986,0.4379477727432976,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,LifeExp,LifeExpT,region,IS00,2022,82.1,82.1,,0.7596899224806196,Equity,Social wellbeing,0.7897525208748589,0.820817183462532,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,InfMort,InfMort,region,IS00,2018,1.7,1.7,,0.8819444444444444,Equity,Social wellbeing,0.7897525208748589,0.820817183462532,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.7897525208748589,0.820817183462532,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.7897525208748589,1.0,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.7897525208748589,1.0,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,LTUnemp,LTUnemp_T,region,IS00,2023,0.3,0.3,,1.0,Equity,Social inclusion,0.7897525208748589,1.0,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,Education,TertT,region,IS00,2023,44.0,44.0,,0.521594684385382,Equity,Human capital,0.7897525208748589,0.6052370143079636,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,EarlyLeave,EarlyLeave_T,region,IS00,2023,15.8,15.8,,0.6703539823008849,Equity,Human capital,0.7897525208748589,0.6052370143079636,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,AdultLearn,AdultLearn_T,region,IS00,2023,26.1,26.1,,0.6237623762376239,Equity,Human capital,0.7897525208748589,0.6052370143079636,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,AirPollution,AirPollutionB,country,IS,2019,5.9,5.9,,0.8533410822733646,Sustainability,Environmental impact,0.4815407832905041,0.5204078560152557,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,Emissions,Emissions,country,IS,2022,34.6,34.6,,0.0,Sustainability,Environmental impact,0.4815407832905041,0.5204078560152557,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,ResourceProductivity,DMC,country,IS,2020,5503.477,15.113878407399474,tonnes per resident,0.7078824857724026,Sustainability,Environmental impact,0.4815407832905041,0.5204078560152557,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,Renewable,Renewable_Total,country,IS,2022,79.475,79.475,,1.0,Sustainability,Green transition,0.4815407832905041,0.44556840077071297,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,Recycling,Recycling,country,IS,2022,23.3,23.3,,0.33670520231213874,Sustainability,Green transition,0.4815407832905041,0.44556840077071297,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,EnergyProductivity,EnergyProductivity,country,IS,2021,2.36,2.36,,0.0,Sustainability,Green transition,0.4815407832905041,0.44556840077071297,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.7775854719980293,,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,Participation,Participation,missing,,,,,,,Empowerment,Governance and democracy,0.7775854719980293,,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.7775854719980293,,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,Crimes,Crimes,region,IS00,2022,462.0,122.79135038591568,"per 100,000 residents",0.888920765975206,Empowerment,Crime and corruption,0.7775854719980293,0.7775854719980293,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,Corruption,CPI,country,IS,2023,72.0,72.0,,0.6785714285714286,Empowerment,Crime and corruption,0.7775854719980293,0.7775854719980293,0.6583456429241845,19,12,7,8,4
+IS00,Ísland,Ísland,OECD_Regional,HOMIC_RA,region,IS00,2015,0.9,0.9,,0.7652642214474531,Empowerment,Crime and corruption,0.7775854719980293,0.7775854719980293,0.6583456429241845,19,12,7,8,4

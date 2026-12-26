@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+UKK2,Dorset and Somerset,United Kingdom,GDP,GDPc,missing,,,,,,,Productivity,Economic opportunities,0.4899690378428311,0.8059246349082291,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,Employment_20_64,Emp_2064_T,region,UKK2,2019,565.3,78.4772661646787,% aged 20-64,0.8059246349082291,Productivity,Economic opportunities,0.4899690378428311,0.8059246349082291,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.4899690378428311,0.8059246349082291,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,GERD,GERD_c,region,UKK2,2018,189.2,189.2,,0.4774204122961517,Productivity,Innovation,0.4899690378428311,0.2900575340261435,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,Patent,Patent,region,UKK2,2012,44.501,44.501,,0.07529187232196129,Productivity,Innovation,0.4899690378428311,0.2900575340261435,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,EmpTech,EmpTech,region,UKK2,2019,4.1,4.1,,0.31746031746031744,Productivity,Innovation,0.4899690378428311,0.2900575340261435,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,LifeExp,LifeExpT,region,UKK2,2018,82.4,82.4,,0.7829457364341088,Equity,Social wellbeing,0.6908606827997856,0.7560562015503878,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,InfMort,InfMort,region,UKK2,2018,3.9,3.9,,0.7291666666666667,Equity,Social wellbeing,0.6908606827997856,0.7560562015503878,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.6908606827997856,0.7560562015503878,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,AROP,AROP,region,UKK2,2019,15.235964,15.235964,,0.6588061298701299,Equity,Social inclusion,0.6908606827997856,0.8164160519480519,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.6908606827997856,0.8164160519480519,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,LTUnemp,LTUnemp_T,region,UKK2,2016,0.9,0.9,,0.974025974025974,Equity,Social inclusion,0.6908606827997856,0.8164160519480519,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,Education,TertT,region,UKK2,2019,41.7,41.7,,0.48338870431893693,Equity,Human capital,0.6908606827997856,0.5311681206341315,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,EarlyLeave,EarlyLeave_T,region,UKK2,2019,13.6,13.6,,0.7190265486725664,Equity,Human capital,0.6908606827997856,0.5311681206341315,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,AdultLearn,AdultLearn_T,region,UKK2,2019,16.7,16.7,,0.3910891089108911,Equity,Human capital,0.6908606827997856,0.5311681206341315,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,AirPollution,AirPollutionB,country,UK,2019,10.2,10.2,,0.46423733732695394,Sustainability,Environmental impact,0.4473100442208052,0.6020189106236313,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,Emissions,Emissions,country,UK,2018,7.6,7.6,,0.37381635400663327,Sustainability,Environmental impact,0.4473100442208052,0.6020189106236313,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,ResourceProductivity,DMC,country,UK,2019,566789.9,8.504342993886967,tonnes per resident,0.9680030405373068,Sustainability,Environmental impact,0.4473100442208052,0.6020189106236313,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,Renewable,Renewable_Total,country,UK,2019,12.336,12.336,,0.0,Sustainability,Green transition,0.4473100442208052,0.33110601530782224,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,Recycling,Recycling,country,UK,2018,44.1,44.1,,0.6372832369942196,Sustainability,Green transition,0.4473100442208052,0.33110601530782224,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,EnergyProductivity,EnergyProductivity,country,UK,2019,11.77,11.77,,0.3560348089292471,Sustainability,Green transition,0.4473100442208052,0.33110601530782224,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.7394693870348036,0.7382976376467615,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,Participation,Participation,region,UKK2,2019,70.89407,70.89407,,0.7382976376467615,Empowerment,Governance and democracy,0.7394693870348036,0.7382976376467615,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.7394693870348036,0.7382976376467615,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.7394693870348036,0.7406429961028811,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,Corruption,CPI,country,UK,2023,71.0,71.0,,0.6607142857142857,Empowerment,Crime and corruption,0.7394693870348036,0.7406429961028811,0.5787172657662529,20,13,7,9,4
+UKK2,Dorset and Somerset,United Kingdom,OECD_Regional,HOMIC_RA,region,UKK2,2017,0.6333333,0.6333333,,0.8205717064914764,Empowerment,Crime and corruption,0.7394693870348036,0.7406429961028811,0.5787172657662529,20,13,7,9,4

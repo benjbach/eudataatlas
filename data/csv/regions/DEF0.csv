@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+DEF0,Schleswig-Holstein,Deutschland,GDP,GDPc,region,DEF0,2022,34300.0,34300.0,,0.5694513955471974,Productivity,Economic opportunities,0.5425651110443549,0.750388844972529,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,Employment_20_64,Emp_2064_T,region,DEF0,2023,1374.9,80.0866279970596,% aged 20-64,0.8393823515566164,Productivity,Economic opportunities,0.5425651110443549,0.750388844972529,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,HHIncome,HHIncPc,region,DEF0,2021,22400.0,22400.0,,0.8423327878137733,Productivity,Economic opportunities,0.5425651110443549,0.750388844972529,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,GERD,GERD_c,region,DEF0,2021,439.841,439.841,,0.6205448060258604,Productivity,Innovation,0.5425651110443549,0.39044063871678086,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,Patent,Patent,region,DEF0,2012,147.098,147.098,,0.2491898085371807,Productivity,Innovation,0.5425651110443549,0.39044063871678086,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,EmpTech,EmpTech,region,DEF0,2023,3.9,3.9,,0.30158730158730157,Productivity,Innovation,0.5425651110443549,0.39044063871678086,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,LifeExp,LifeExpT,region,DEF0,2022,80.4,80.4,,0.6279069767441864,Equity,Social wellbeing,0.5954520955765858,0.6750645994832043,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,InfMort,InfMort,region,DEF0,2018,4.0,4.0,,0.7222222222222222,Equity,Social wellbeing,0.5954520955765858,0.6750645994832043,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.5954520955765858,0.6750645994832043,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,AROP,AROP,region,DEF0,2019,17.691954,17.691954,,0.5950141818181818,Equity,Social inclusion,0.5954520955765858,0.831159264013764,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,MatDepr,MatDepr,region,DEF0,2019,3.1080458,3.1080458,,0.9201086318681319,Equity,Social inclusion,0.5954520955765858,0.831159264013764,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,LTUnemp,LTUnemp_T,region,DEF0,2023,0.8,0.8,,0.9783549783549783,Equity,Social inclusion,0.5954520955765858,0.831159264013764,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,Education,TertT,region,DEF0,2023,29.3,29.3,,0.2774086378737542,Equity,Human capital,0.5954520955765858,0.3668277339891106,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,EarlyLeave,EarlyLeave_T,region,DEF0,2023,17.4,17.4,,0.6349557522123894,Equity,Human capital,0.5954520955765858,0.3668277339891106,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,AdultLearn,AdultLearn_T,region,DEF0,2023,8.5,8.5,,0.18811881188118812,Equity,Human capital,0.5954520955765858,0.3668277339891106,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,AirPollution,AirPollutionB,country,DE,2019,10.9,10.9,,0.41705955280264606,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,Emissions,Emissions,country,DE,2022,9.3,9.3,,0.32403038139550977,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,ResourceProductivity,DMC,country,DE,2020,1105261.6,13.289711552979412,tonnes per resident,0.7796732039498745,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,Renewable,Renewable_Total,country,DE,2022,20.796,20.796,,0.12600723871371333,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,Recycling,Recycling,country,DE,2022,69.2,69.2,,1.0,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,EnergyProductivity,EnergyProductivity,country,DE,2022,12.21,12.21,,0.37268255769958386,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.6820157206319879,0.5919693178159265,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,Participation,Participation,region,DEF0,2019,59.297222,59.297222,,0.5919693178159265,Empowerment,Governance and democracy,0.6820157206319879,0.5919693178159265,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.6820157206319879,0.5919693178159265,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.6820157206319879,0.7857142857142857,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,Corruption,CPI,country,DE,2023,78.0,78.0,,0.7857142857142857,Empowerment,Crime and corruption,0.6820157206319879,0.7857142857142857,0.5769375268774575,22,15,7,9,4
+DEF0,Schleswig-Holstein,Deutschland,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.6820157206319879,0.7857142857142857,0.5769375268774575,22,15,7,9,4

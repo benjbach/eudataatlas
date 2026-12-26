@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+HR01,Sjeverozapadna Hrvatska,Hrvatska,GDP,GDPc,missing,,,,,,,Productivity,Economic opportunities,,,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,Employment_20_64,Emp_2064_T,missing,,,,,% aged 20-64,,Productivity,Economic opportunities,,,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,,,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,,,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,Patent,Patent,missing,,,,,,,Productivity,Innovation,,,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,EmpTech,EmpTech,missing,,,,,,,Productivity,Innovation,,,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,LifeExp,LifeExpT,missing,,,,,,,Equity,Social wellbeing,,,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,InfMort,InfMort,missing,,,,,,,Equity,Social wellbeing,,,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,,,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,AROP,AROP,missing,,,,,,,Equity,Social inclusion,,,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,,,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,LTUnemp,LTUnemp_T,missing,,,,,,,Equity,Social inclusion,,,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,Education,TertT,missing,,,,,,,Equity,Human capital,,,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,EarlyLeave,EarlyLeave_T,missing,,,,,,,Equity,Human capital,,,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,AdultLearn,AdultLearn_T,missing,,,,,,,Equity,Human capital,,,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,AirPollution,AirPollutionB,country,HR,2019,16.0,16.0,,0.1442454156576305,Sustainability,Environmental impact,0.4254197120053659,0.4896408226507085,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,Emissions,Emissions,country,HR,2022,5.5,5.5,,0.4535760910070138,Sustainability,Environmental impact,0.4254197120053659,0.4896408226507085,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,ResourceProductivity,DMC,country,HR,2020,43137.152,10.96657718765754,tonnes per resident,0.8711009612874812,Sustainability,Environmental impact,0.4254197120053659,0.4896408226507085,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,Renewable,Renewable_Total,country,HR,2022,29.354,29.354,,0.25347413574822386,Sustainability,Green transition,0.4254197120053659,0.3695490836341477,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,Recycling,Recycling,country,HR,2022,34.2,34.2,,0.49421965317919075,Sustainability,Green transition,0.4254197120053659,0.3695490836341477,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,EnergyProductivity,EnergyProductivity,country,HR,2022,11.9,11.9,,0.3609534619750284,Sustainability,Green transition,0.4254197120053659,0.3695490836341477,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.2857142857142857,,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,Participation,Participation,missing,,,,,,,Empowerment,Governance and democracy,0.2857142857142857,,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.2857142857142857,,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.2857142857142857,0.2857142857142857,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,Corruption,CPI,country,HR,2023,50.0,50.0,,0.2857142857142857,Empowerment,Crime and corruption,0.2857142857142857,0.2857142857142857,0.34877170443752337,7,0,7,3,2
+HR01,Sjeverozapadna Hrvatska,Hrvatska,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.2857142857142857,0.2857142857142857,0.34877170443752337,7,0,7,3,2

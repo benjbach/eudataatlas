@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+DE21,Oberbayern,Deutschland,GDP,GDPc,region,DE21,2022,60000.0,60000.0,,0.7919770958596437,Productivity,Economic opportunities,0.8530543703097179,0.907330207202821,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,Employment_20_64,Emp_2064_T,region,DE21,2023,2510.8,85.55649717225351,% aged 20-64,0.9530978189457256,Productivity,Economic opportunities,0.8530543703097179,0.907330207202821,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,HHIncome,HHIncPc,region,DE21,2021,27100.0,27100.0,,0.9769157068030934,Productivity,Economic opportunities,0.8530543703097179,0.907330207202821,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,GERD,GERD_c,region,DE21,2021,2049.232,2049.232,,0.8816147123073679,Productivity,Innovation,0.8530543703097179,0.8020725733682784,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,Patent,Patent,region,DE21,2012,464.107,464.107,,0.7865077697022294,Productivity,Innovation,0.8530543703097179,0.8020725733682784,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,EmpTech,EmpTech,region,DE21,2023,9.4,9.4,,0.7380952380952381,Productivity,Innovation,0.8530543703097179,0.8020725733682784,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,LifeExp,LifeExpT,region,DE21,2022,82.3,82.3,,0.7751937984496121,Equity,Social wellbeing,0.7169180227090264,0.807735788113695,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,InfMort,InfMort,region,DE21,2018,2.3,2.3,,0.8402777777777778,Equity,Social wellbeing,0.7169180227090264,0.807735788113695,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.7169180227090264,0.807735788113695,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,AROP,AROP,region,DE21,2019,12.588507,12.588507,,0.7275712467532467,Equity,Social inclusion,0.7169180227090264,0.8864411346986346,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,MatDepr,MatDepr,region,DE21,2019,2.2114942,2.2114942,,0.9447391703296704,Equity,Social inclusion,0.7169180227090264,0.8864411346986346,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,LTUnemp,LTUnemp_T,region,DE21,2021,0.6,0.6,,0.987012987012987,Equity,Social inclusion,0.7169180227090264,0.8864411346986346,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,Education,TertT,region,DE21,2023,42.9,42.9,,0.5033222591362126,Equity,Human capital,0.7169180227090264,0.5082922089874586,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,EarlyLeave,EarlyLeave_T,region,DE21,2023,9.1,9.1,,0.8185840707964602,Equity,Human capital,0.7169180227090264,0.5082922089874586,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,AdultLearn,AdultLearn_T,region,DE21,2023,9.1,9.1,,0.20297029702970296,Equity,Human capital,0.7169180227090264,0.5082922089874586,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,AirPollution,AirPollutionB,country,DE,2019,10.9,10.9,,0.41705955280264606,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,Emissions,Emissions,country,DE,2022,9.3,9.3,,0.32403038139550977,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,ResourceProductivity,DMC,country,DE,2020,1105261.6,13.289711552979412,tonnes per resident,0.7796732039498745,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,Renewable,Renewable_Total,country,DE,2022,20.796,20.796,,0.12600723871371333,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,Recycling,Recycling,country,DE,2022,69.2,69.2,,1.0,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,EnergyProductivity,EnergyProductivity,country,DE,2022,12.21,12.21,,0.37268255769958386,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.7143527047064089,0.6494741612748741,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,Participation,Participation,region,DE21,2019,63.85461,63.85461,,0.6494741612748741,Empowerment,Governance and democracy,0.7143527047064089,0.6494741612748741,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.7143527047064089,0.6494741612748741,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.7143527047064089,0.7857142857142857,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,Corruption,CPI,country,DE,2023,78.0,78.0,,0.7857142857142857,Empowerment,Crime and corruption,0.7143527047064089,0.7857142857142857,0.6858578186818087,22,15,7,9,4
+DE21,Oberbayern,Deutschland,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.7143527047064089,0.7857142857142857,0.6858578186818087,22,15,7,9,4

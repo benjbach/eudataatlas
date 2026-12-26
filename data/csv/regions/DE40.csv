@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+DE40,Brandenburg,Deutschland,GDP,GDPc,region,DE40,2022,31100.0,31100.0,,0.5304784888512438,Productivity,Economic opportunities,0.5067946048988498,0.7200136872928821,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,Employment_20_64,Emp_2064_T,region,DE40,2023,1168.4,80.42511598452623,% aged 20-64,0.8464193241911591,Productivity,Economic opportunities,0.5067946048988498,0.7200136872928821,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,HHIncome,HHIncPc,region,DE40,2021,20600.0,20600.0,,0.7831432488362435,Productivity,Economic opportunities,0.5067946048988498,0.7200136872928821,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,GERD,GERD_c,region,DE40,2021,398.477,398.477,,0.6037888508107864,Productivity,Innovation,0.5067946048988498,0.35426150347288865,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,Patent,Patent,region,DE40,2012,88.266,88.266,,0.1494718500840701,Productivity,Innovation,0.5067946048988498,0.35426150347288865,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,EmpTech,EmpTech,region,DE40,2023,4.0,4.0,,0.30952380952380953,Productivity,Innovation,0.5067946048988498,0.35426150347288865,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,LifeExp,LifeExpT,region,DE40,2022,80.3,80.3,,0.6201550387596897,Equity,Social wellbeing,0.6363380291677023,0.733688630490956,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,InfMort,InfMort,region,DE40,2018,2.2,2.2,,0.8472222222222222,Equity,Social wellbeing,0.6363380291677023,0.733688630490956,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.6363380291677023,0.733688630490956,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,AROP,AROP,region,DE40,2019,14.45977,14.45977,,0.6789670129870129,Equity,Social inclusion,0.6363380291677023,0.857128314074814,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,MatDepr,MatDepr,region,DE40,2019,2.5402298,2.5402298,,0.9357079725274725,Equity,Social inclusion,0.6363380291677023,0.857128314074814,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,LTUnemp,LTUnemp_T,region,DE40,2023,1.3,1.3,,0.9567099567099567,Equity,Social inclusion,0.6363380291677023,0.857128314074814,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,Education,TertT,region,DE40,2023,30.7,30.7,,0.30066445182724255,Equity,Human capital,0.6363380291677023,0.39941246498742133,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,EarlyLeave,EarlyLeave_T,region,DE40,2023,10.9,10.9,,0.7787610619469026,Equity,Human capital,0.6363380291677023,0.39941246498742133,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,AdultLearn,AdultLearn_T,region,DE40,2023,5.7,5.7,,0.1188118811881188,Equity,Human capital,0.6363380291677023,0.39941246498742133,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,AirPollution,AirPollutionB,country,DE,2019,10.9,10.9,,0.41705955280264606,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,Emissions,Emissions,country,DE,2022,9.3,9.3,,0.32403038139550977,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,ResourceProductivity,DMC,country,DE,2020,1105261.6,13.289711552979412,tonnes per resident,0.7796732039498745,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,Renewable,Renewable_Total,country,DE,2022,20.796,20.796,,0.12600723871371333,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,Recycling,Recycling,country,DE,2022,69.2,69.2,,1.0,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,EnergyProductivity,EnergyProductivity,country,DE,2022,12.21,12.21,,0.37268255769958386,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.675852918492494,0.5813023772222178,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,Participation,Participation,region,DE40,2019,58.451843,58.451843,,0.5813023772222178,Empowerment,Governance and democracy,0.675852918492494,0.5813023772222178,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.675852918492494,0.5813023772222178,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.675852918492494,0.7857142857142857,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,Corruption,CPI,country,DE,2023,78.0,78.0,,0.7857142857142857,Empowerment,Crime and corruption,0.675852918492494,0.7857142857142857,0.5754772667518956,22,15,7,9,4
+DE40,Brandenburg,Deutschland,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.675852918492494,0.7857142857142857,0.5754772667518956,22,15,7,9,4

@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+TR22,"Balıkesir, Çanakkale",Türkiye,GDP,GDPc,region,TR22,2022,21600.0,21600.0,,0.38542491184487804,Productivity,Economic opportunities,0.13008850734359134,0.39311413191530875,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,Employment_20_64,Emp_2064_T,region,TR22,2023,662.6,58.99037956472115,% aged 20-64,0.40080335198573946,Productivity,Economic opportunities,0.13008850734359134,0.39311413191530875,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.13008850734359134,0.39311413191530875,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.13008850734359134,0.015873015873015872,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,Patent,Patent,missing,,,,,,,Productivity,Innovation,0.13008850734359134,0.015873015873015872,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,EmpTech,EmpTech,region,TR22,2023,0.3,0.3,,0.015873015873015872,Productivity,Innovation,0.13008850734359134,0.015873015873015872,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,LifeExp,LifeExpT,region,TR22,2019,78.5,78.5,,0.4806201550387597,Equity,Social wellbeing,0.560008457185402,0.5146156330749354,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,InfMort,InfMort,region,TR22,2018,6.5,6.5,,0.5486111111111112,Equity,Social wellbeing,0.560008457185402,0.5146156330749354,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.560008457185402,0.5146156330749354,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.560008457185402,0.9567099567099567,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.560008457185402,0.9567099567099567,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,LTUnemp,LTUnemp_T,region,TR22,2023,1.3,1.3,,0.9567099567099567,Equity,Social inclusion,0.560008457185402,0.9567099567099567,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,Education,TertT,region,TR22,2023,25.4,25.4,,0.21262458471760798,Equity,Human capital,0.560008457185402,0.3683061533742826,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,EarlyLeave,EarlyLeave_T,region,TR22,2023,13.6,13.6,,0.7190265486725664,Equity,Human capital,0.560008457185402,0.3683061533742826,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,AdultLearn,AdultLearn_T,region,TR22,2023,7.9,7.9,,0.17326732673267328,Equity,Human capital,0.560008457185402,0.3683061533742826,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,AirPollution,AirPollutionB,missing,,,,,,,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,Emissions,Emissions,country,TR,2018,5.4,5.4,,0.4581015139280854,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,ResourceProductivity,DMC,country,TR,2019,878875.0,10.717480423670674,tonnes per resident,0.8809042506844845,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,Renewable,Renewable_Total,missing,,,,,,,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,Recycling,Recycling,country,TR,2021,12.3,12.3,,0.1777456647398844,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,EnergyProductivity,EnergyProductivity,country,TR,2022,11.94,11.94,,0.36246689368142265,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.6456401033226219,0.9998481557229305,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,Participation,Participation,region,TR22,2018,91.622536,91.622536,,0.9998481557229305,Empowerment,Governance and democracy,0.6456401033226219,0.9998481557229305,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.6456401033226219,0.9998481557229305,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,Crimes,Crimes,region,TR22,2022,3162.0,174.90040854345904,"per 100,000 residents",0.8406176118778524,Empowerment,Crime and corruption,0.6456401033226219,0.4203088059389262,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,Corruption,CPI,country,TR,2023,34.0,34.0,,0.0,Empowerment,Crime and corruption,0.6456401033226219,0.4203088059389262,0.39919751445363383,16,11,5,9,4
+TR22,"Balıkesir, Çanakkale",Türkiye,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.6456401033226219,0.4203088059389262,0.39919751445363383,16,11,5,9,4

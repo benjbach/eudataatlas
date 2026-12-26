@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+DE26,Unterfranken,Deutschland,GDP,GDPc,region,DE26,2022,41200.0,41200.0,,0.6423903068216233,Productivity,Economic opportunities,0.6608135622389656,0.7874891818123061,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,Employment_20_64,Emp_2064_T,region,DE26,2023,644.1,81.7805067572715,% aged 20-64,0.8745971270381804,Productivity,Economic opportunities,0.6608135622389656,0.7874891818123061,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,HHIncome,HHIncPc,region,DE26,2021,22500.0,22500.0,,0.8454801115771146,Productivity,Economic opportunities,0.6608135622389656,0.7874891818123061,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,GERD,GERD_c,region,DE26,2021,962.031,962.031,,0.7533242988662536,Productivity,Innovation,0.6608135622389656,0.5543991331803796,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,Patent,Patent,region,DE26,2012,326.182,326.182,,0.5527302435320282,Productivity,Innovation,0.6608135622389656,0.5543991331803796,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,EmpTech,EmpTech,region,DE26,2023,4.6,4.6,,0.35714285714285715,Productivity,Innovation,0.6608135622389656,0.5543991331803796,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,LifeExp,LifeExpT,region,DE26,2022,81.4,81.4,,0.7054263565891477,Equity,Social wellbeing,0.6578523139429469,0.7797965116279071,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,InfMort,InfMort,region,DE26,2018,2.1,2.1,,0.8541666666666666,Equity,Social wellbeing,0.6578523139429469,0.7797965116279071,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.6578523139429469,0.7797965116279071,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,AROP,AROP,region,DE26,2019,14.885058,14.885058,,0.6679205714285714,Equity,Social inclusion,0.6578523139429469,0.8599769909534909,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,MatDepr,MatDepr,region,DE26,2019,2.6149426,2.6149426,,0.9336554230769231,Equity,Social inclusion,0.6578523139429469,0.8599769909534909,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,LTUnemp,LTUnemp_T,region,DE26,2016,0.8,0.8,,0.9783549783549783,Equity,Social inclusion,0.6578523139429469,0.8599769909534909,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,Education,TertT,region,DE26,2023,33.1,33.1,,0.34053156146179403,Equity,Human capital,0.6578523139429469,0.41250435792410567,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,EarlyLeave,EarlyLeave_T,region,DE26,2022,13.5,13.5,,0.7212389380530974,Equity,Human capital,0.6578523139429469,0.41250435792410567,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,AdultLearn,AdultLearn_T,region,DE26,2023,8.0,8.0,,0.17574257425742573,Equity,Human capital,0.6578523139429469,0.41250435792410567,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,AirPollution,AirPollutionB,country,DE,2019,10.9,10.9,,0.41705955280264606,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,Emissions,Emissions,country,DE,2022,9.3,9.3,,0.32403038139550977,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,ResourceProductivity,DMC,country,DE,2020,1105261.6,13.289711552979412,tonnes per resident,0.7796732039498745,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,Renewable,Renewable_Total,country,DE,2022,20.796,20.796,,0.12600723871371333,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,Recycling,Recycling,country,DE,2022,69.2,69.2,,1.0,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,EnergyProductivity,EnergyProductivity,country,DE,2022,12.21,12.21,,0.37268255769958386,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.6974217391548929,0.6190421656945848,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,Participation,Participation,region,DE26,2019,61.442806,61.442806,,0.6190421656945848,Empowerment,Governance and democracy,0.6974217391548929,0.6190421656945848,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.6974217391548929,0.6190421656945848,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.6974217391548929,0.7857142857142857,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,Corruption,CPI,country,DE,2023,78.0,78.0,,0.7857142857142857,Empowerment,Crime and corruption,0.6974217391548929,0.7857142857142857,0.6255153982461538,22,15,7,9,4
+DE26,Unterfranken,Deutschland,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.6974217391548929,0.7857142857142857,0.6255153982461538,22,15,7,9,4

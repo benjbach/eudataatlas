@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+LI00,Liechtenstein,Liechtenstein,GDP,GDPc,missing,,,,,,,Productivity,Economic opportunities,,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,Employment_20_64,Emp_2064_T,missing,,,,,% aged 20-64,,Productivity,Economic opportunities,,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,Patent,Patent,missing,,,,,,,Productivity,Innovation,,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,EmpTech,EmpTech,missing,,,,,,,Productivity,Innovation,,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,LifeExp,LifeExpT,region,LI00,2022,83.9,83.9,,0.8992248062015507,Equity,Social wellbeing,0.9496124031007753,0.9496124031007753,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,InfMort,InfMort,region,LI00,2018,0.0,0.0,,1.0,Equity,Social wellbeing,0.9496124031007753,0.9496124031007753,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.9496124031007753,0.9496124031007753,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.9496124031007753,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.9496124031007753,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,LTUnemp,LTUnemp_T,missing,,,,,,,Equity,Social inclusion,0.9496124031007753,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,Education,TertT,missing,,,,,,,Equity,Human capital,0.9496124031007753,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,EarlyLeave,EarlyLeave_T,missing,,,,,,,Equity,Human capital,0.9496124031007753,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,AdultLearn,AdultLearn_T,missing,,,,,,,Equity,Human capital,0.9496124031007753,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,AirPollution,AirPollutionB,missing,,,,,,,Sustainability,Environmental impact,,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,Emissions,Emissions,missing,,,,,,,Sustainability,Environmental impact,,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,ResourceProductivity,DMC,missing,,,,,tonnes per resident,,Sustainability,Environmental impact,,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,Renewable,Renewable_Total,missing,,,,,,,Sustainability,Green transition,,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,Recycling,Recycling,missing,,,,,,,Sustainability,Green transition,,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,EnergyProductivity,EnergyProductivity,missing,,,,,,,Sustainability,Green transition,,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,Participation,Participation,missing,,,,,,,Empowerment,Governance and democracy,,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,Corruption,CPI,missing,,,,,,,Empowerment,Crime and corruption,,,0.9496124031007753,2,2,0,1,1
+LI00,Liechtenstein,Liechtenstein,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,,,0.9496124031007753,2,2,0,1,1

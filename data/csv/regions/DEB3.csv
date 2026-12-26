@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+DEB3,Rheinhessen-Pfalz,Deutschland,GDP,GDPc,region,DEB3,2022,41300.0,41300.0,,0.643355001512911,Productivity,Economic opportunities,0.6786026963034638,0.7787269400442453,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,Employment_20_64,Emp_2064_T,region,DEB3,2023,998.5,80.92588615263668,% aged 20-64,0.8568300510106325,Productivity,Economic opportunities,0.6786026963034638,0.7787269400442453,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,HHIncome,HHIncPc,region,DEB3,2021,22200.0,22200.0,,0.8359957676091923,Productivity,Economic opportunities,0.6786026963034638,0.7787269400442453,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,GERD,GERD_c,region,DEB3,2021,1361.378,1361.378,,0.8122303479363749,Productivity,Innovation,0.6786026963034638,0.5913173118837367,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,Patent,Patent,region,DEB3,2012,291.218,291.218,,0.49346761946086687,Productivity,Innovation,0.6786026963034638,0.5913173118837367,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,EmpTech,EmpTech,region,DEB3,2023,6.0,6.0,,0.4682539682539683,Productivity,Innovation,0.6786026963034638,0.5913173118837367,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,LifeExp,LifeExpT,region,DEB3,2022,80.8,80.8,,0.6589147286821703,Equity,Social wellbeing,0.6412646747399584,0.7148740310077518,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,InfMort,InfMort,region,DEB3,2018,3.3,3.3,,0.7708333333333334,Equity,Social wellbeing,0.6412646747399584,0.7148740310077518,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.6412646747399584,0.7148740310077518,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,AROP,AROP,region,DEB3,2019,14.034483,14.034483,,0.6900134285714286,Equity,Social inclusion,0.6412646747399584,0.8614946330058829,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,MatDepr,MatDepr,region,DEB3,2019,2.4655173,2.4655173,,0.9377605137362637,Equity,Social inclusion,0.6412646747399584,0.8614946330058829,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,LTUnemp,LTUnemp_T,region,DEB3,2022,1.3,1.3,,0.9567099567099567,Equity,Social inclusion,0.6412646747399584,0.8614946330058829,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,Education,TertT,region,DEB3,2023,34.3,34.3,,0.36046511627906974,Equity,Human capital,0.6412646747399584,0.42102539128166777,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,EarlyLeave,EarlyLeave_T,region,DEB3,2023,14.7,14.7,,0.6946902654867257,Equity,Human capital,0.6412646747399584,0.42102539128166777,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,AdultLearn,AdultLearn_T,region,DEB3,2023,9.3,9.3,,0.20792079207920794,Equity,Human capital,0.6412646747399584,0.42102539128166777,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,AirPollution,AirPollutionB,country,DE,2019,10.9,10.9,,0.41705955280264606,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,Emissions,Emissions,country,DE,2022,9.3,9.3,,0.32403038139550977,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,ResourceProductivity,DMC,country,DE,2020,1105261.6,13.289711552979412,tonnes per resident,0.7796732039498745,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,Renewable,Renewable_Total,country,DE,2022,20.796,20.796,,0.12600723871371333,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,Recycling,Recycling,country,DE,2022,69.2,69.2,,1.0,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,EnergyProductivity,EnergyProductivity,country,DE,2022,12.21,12.21,,0.37268255769958386,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.7172564109764317,0.6547654939646759,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,Participation,Participation,region,DEB3,2019,64.27396,64.27396,,0.6547654939646759,Empowerment,Governance and democracy,0.7172564109764317,0.6547654939646759,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.7172564109764317,0.6547654939646759,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.7172564109764317,0.7857142857142857,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,Corruption,CPI,country,DE,2023,78.0,78.0,,0.7857142857142857,Empowerment,Crime and corruption,0.7172564109764317,0.7857142857142857,0.6300798108852055,22,15,7,9,4
+DEB3,Rheinhessen-Pfalz,Deutschland,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.7172564109764317,0.7857142857142857,0.6300798108852055,22,15,7,9,4

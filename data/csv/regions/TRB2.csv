@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,GDP,GDPc,region,TRB2,2022,8600.0,8600.0,,0.018952932699607645,Productivity,Economic opportunities,0.011129664628573233,0.039206133137282904,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,Employment_20_64,Emp_2064_T,region,TRB2,2023,492.1,42.571266428131466,% aged 20-64,0.05945933357495817,Productivity,Economic opportunities,0.011129664628573233,0.039206133137282904,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.011129664628573233,0.039206133137282904,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.011129664628573233,0.0,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,Patent,Patent,missing,,,,,,,Productivity,Innovation,0.011129664628573233,0.0,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,EmpTech,EmpTech,region,TRB2,2023,0.1,0.1,,0.0,Productivity,Innovation,0.011129664628573233,0.0,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,LifeExp,LifeExpT,region,TRB2,2019,78.6,78.6,,0.4883720930232554,Equity,Social wellbeing,0.32129967772917534,0.3379360465116278,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,InfMort,InfMort,region,TRB2,2018,11.7,11.7,,0.1875000000000001,Equity,Social wellbeing,0.32129967772917534,0.3379360465116278,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.32129967772917534,0.3379360465116278,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.32129967772917534,0.7835497835497836,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.32129967772917534,0.7835497835497836,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,LTUnemp,LTUnemp_T,region,TRB2,2023,5.3,5.3,,0.7835497835497836,Equity,Social inclusion,0.32129967772917534,0.7835497835497836,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,Education,TertT,region,TRB2,2023,12.7,12.7,,0.0016611295681063065,Equity,Human capital,0.32129967772917534,0.10019154974621915,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,EarlyLeave,EarlyLeave_T,region,TRB2,2023,37.4,37.4,,0.1924778761061947,Equity,Human capital,0.32129967772917534,0.10019154974621915,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,AdultLearn,AdultLearn_T,region,TRB2,2023,5.2,5.2,,0.10643564356435643,Equity,Human capital,0.32129967772917534,0.10019154974621915,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,AirPollution,AirPollutionB,missing,,,,,,,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,Emissions,Emissions,country,TR,2018,5.4,5.4,,0.4581015139280854,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,ResourceProductivity,DMC,country,TR,2019,878875.0,10.717480423670674,tonnes per resident,0.8809042506844845,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,Renewable,Renewable_Total,missing,,,,,,,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,Recycling,Recycling,country,TR,2021,12.3,12.3,,0.1777456647398844,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,EnergyProductivity,EnergyProductivity,country,TR,2022,11.94,11.94,,0.36246689368142265,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.6504230302424122,0.888081607176155,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,Participation,Participation,region,TRB2,2018,82.764786,82.764786,,0.888081607176155,Empowerment,Governance and democracy,0.6504230302424122,0.888081607176155,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.6504230302424122,0.888081607176155,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,Crimes,Crimes,region,TRB2,2022,1204.0,55.31212300240084,"per 100,000 residents",0.9514714938893781,Empowerment,Crime and corruption,0.6504230302424122,0.47573574694468906,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,Corruption,CPI,country,TR,2023,34.0,34.0,,0.0,Empowerment,Crime and corruption,0.6504230302424122,0.47573574694468906,0.28319352493688243,16,11,5,9,4
+TRB2,"Van, Muş, Bitlis, Hakkari",Türkiye,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.6504230302424122,0.47573574694468906,0.28319352493688243,16,11,5,9,4

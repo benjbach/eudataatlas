@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+ITD5,Emilia-Romagna,Italia,GDP,GDPc,missing,,,,,,,Productivity,Economic opportunities,,,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,Employment_20_64,Emp_2064_T,missing,,,,,% aged 20-64,,Productivity,Economic opportunities,,,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,,,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,,,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,Patent,Patent,missing,,,,,,,Productivity,Innovation,,,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,EmpTech,EmpTech,missing,,,,,,,Productivity,Innovation,,,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,LifeExp,LifeExpT,missing,,,,,,,Equity,Social wellbeing,,,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,InfMort,InfMort,missing,,,,,,,Equity,Social wellbeing,,,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,,,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,AROP,AROP,missing,,,,,,,Equity,Social inclusion,,,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,,,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,LTUnemp,LTUnemp_T,missing,,,,,,,Equity,Social inclusion,,,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,Education,TertT,missing,,,,,,,Equity,Human capital,,,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,EarlyLeave,EarlyLeave_T,missing,,,,,,,Equity,Human capital,,,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,AdultLearn,AdultLearn_T,missing,,,,,,,Equity,Human capital,,,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,AirPollution,AirPollutionB,country,IT,2019,15.1,15.1,,0.18539504732687018,Sustainability,Environmental impact,0.47861721890100595,0.5300988838603583,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,Emissions,Emissions,country,IT,2022,6.7,6.7,,0.40490160425420463,Sustainability,Environmental impact,0.47861721890100595,0.5300988838603583,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,ResourceProductivity,DMC,country,IT,2020,458721.53,7.691315984604542,tonnes per resident,1.0,Sustainability,Environmental impact,0.47861721890100595,0.5300988838603583,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,Renewable,Renewable_Total,country,IT,2022,19.131,19.131,,0.10120794173282295,Sustainability,Green transition,0.47861721890100595,0.4321117023919469,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,Recycling,Recycling,country,IT,2022,53.3,53.3,,0.7702312138728323,Sustainability,Green transition,0.47861721890100595,0.4321117023919469,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,EnergyProductivity,EnergyProductivity,country,IT,2022,13.59,13.59,,0.4248959515701854,Sustainability,Green transition,0.47861721890100595,0.4321117023919469,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.3928571428571428,,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,Participation,Participation,missing,,,,,,,Empowerment,Governance and democracy,0.3928571428571428,,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.3928571428571428,,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.3928571428571428,0.39285714285714285,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,Corruption,CPI,country,IT,2023,56.0,56.0,,0.39285714285714285,Empowerment,Crime and corruption,0.3928571428571428,0.39285714285714285,0.4336326064871794,7,0,7,3,2
+ITD5,Emilia-Romagna,Italia,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.3928571428571428,0.39285714285714285,0.4336326064871794,7,0,7,3,2

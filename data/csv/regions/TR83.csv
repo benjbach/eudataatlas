@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,GDP,GDPc,region,TR83,2022,14000.0,14000.0,,0.21286538409462127,Productivity,Economic opportunities,0.10025427638821605,0.2893529904653687,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,Employment_20_64,Emp_2064_T,region,TR83,2023,977.3,57.30862332642166,% aged 20-64,0.3658405968361162,Productivity,Economic opportunities,0.10025427638821605,0.2893529904653687,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.10025427638821605,0.2893529904653687,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.10025427638821605,0.016740836017290976,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,Patent,Patent,region,TR83,2012,1.104,1.104,,0.0017356402885501982,Productivity,Innovation,0.10025427638821605,0.016740836017290976,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,EmpTech,EmpTech,region,TR83,2023,0.5,0.5,,0.03174603174603175,Productivity,Innovation,0.10025427638821605,0.016740836017290976,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,LifeExp,LifeExpT,region,TR83,2019,79.1,79.1,,0.5271317829457359,Equity,Social wellbeing,0.5235766330528362,0.4718992248062013,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,InfMort,InfMort,region,TR83,2018,8.4,8.4,,0.41666666666666663,Equity,Social wellbeing,0.5235766330528362,0.4718992248062013,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.5235766330528362,0.4718992248062013,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.5235766330528362,0.9264069264069263,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.5235766330528362,0.9264069264069263,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,LTUnemp,LTUnemp_T,region,TR83,2023,2.0,2.0,,0.9264069264069263,Equity,Social inclusion,0.5235766330528362,0.9264069264069263,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,Education,TertT,region,TR83,2023,20.9,20.9,,0.1378737541528239,Equity,Human capital,0.5235766330528362,0.33796410982056074,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,EarlyLeave,EarlyLeave_T,region,TR83,2023,14.0,14.0,,0.7101769911504425,Equity,Human capital,0.5235766330528362,0.33796410982056074,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,AdultLearn,AdultLearn_T,region,TR83,2023,7.6,7.6,,0.16584158415841582,Equity,Human capital,0.5235766330528362,0.33796410982056074,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,AirPollution,AirPollutionB,missing,,,,,,,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,Emissions,Emissions,country,TR,2018,5.4,5.4,,0.4581015139280854,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,ResourceProductivity,DMC,country,TR,2019,878875.0,10.717480423670674,tonnes per resident,0.8809042506844845,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,Renewable,Renewable_Total,missing,,,,,,,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,Recycling,Recycling,country,TR,2021,12.3,12.3,,0.1777456647398844,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,EnergyProductivity,EnergyProductivity,country,TR,2022,11.94,11.94,,0.36246689368142265,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.6729299076890887,0.9848315213678613,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,Participation,Participation,region,TR83,2018,90.432434,90.432434,,0.9848315213678613,Empowerment,Governance and democracy,0.6729299076890887,0.9848315213678613,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.6729299076890887,0.9848315213678613,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,Crimes,Crimes,region,TR83,2022,2368.0,83.51396284334008,"per 100,000 residents",0.9253294398237056,Empowerment,Crime and corruption,0.6729299076890887,0.4626647199118528,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,Corruption,CPI,country,TR,2023,34.0,34.0,,0.0,Empowerment,Crime and corruption,0.6729299076890887,0.4626647199118528,0.38226013251356683,17,12,5,9,4
+TR83,"Samsun, Tokat, Çorum, Amasya",Türkiye,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.6729299076890887,0.4626647199118528,0.38226013251356683,17,12,5,9,4

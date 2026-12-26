@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+FRL0,Provence-Alpes-Côte d’Azur,France,GDP,GDPc,region,FRL0,2022,36700.0,36700.0,,0.5963643893948262,Productivity,Economic opportunities,0.46048794691405903,0.6474861741998132,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,Employment_20_64,Emp_2064_T,region,FRL0,2023,1945.4,69.53782759165489,% aged 20-64,0.6200787941817744,Productivity,Economic opportunities,0.46048794691405903,0.6474861741998132,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,HHIncome,HHIncPc,region,FRL0,2021,19000.0,19000.0,,0.7260153390228392,Productivity,Economic opportunities,0.46048794691405903,0.6474861741998132,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.46048794691405903,0.32539682539682546,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,Patent,Patent,missing,,,,,,,Productivity,Innovation,0.46048794691405903,0.32539682539682546,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,EmpTech,EmpTech,region,FRL0,2023,4.2,4.2,,0.32539682539682546,Productivity,Innovation,0.46048794691405903,0.32539682539682546,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,LifeExp,LifeExpT,region,FRL0,2022,82.8,82.8,,0.8139534883720927,Equity,Social wellbeing,0.7433101481260882,0.7889211886304908,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,InfMort,InfMort,region,FRL0,2018,3.4,3.4,,0.7638888888888888,Equity,Social wellbeing,0.7433101481260882,0.7889211886304908,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.7433101481260882,0.7889211886304908,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.7433101481260882,0.9393939393939394,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.7433101481260882,0.9393939393939394,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,LTUnemp,LTUnemp_T,region,FRL0,2023,1.7,1.7,,0.9393939393939394,Equity,Social inclusion,0.7433101481260882,0.9393939393939394,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,Education,TertT,region,FRL0,2023,42.1,42.1,,0.49003322259136217,Equity,Human capital,0.7433101481260882,0.5525277948957393,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,EarlyLeave,EarlyLeave_T,region,FRL0,2023,7.2,7.2,,0.8606194690265487,Equity,Human capital,0.7433101481260882,0.5525277948957393,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,AdultLearn,AdultLearn_T,region,FRL0,2023,13.3,13.3,,0.3069306930693069,Equity,Human capital,0.7433101481260882,0.5525277948957393,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,AirPollution,AirPollutionB,country,FR,2019,10.4,10.4,,0.4504354342177952,Sustainability,Environmental impact,0.45570184890911536,0.5973049605187016,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,Emissions,Emissions,country,FR,2022,5.7,5.7,,0.4447669892487748,Sustainability,Environmental impact,0.45570184890911536,0.5973049605187016,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,ResourceProductivity,DMC,country,FR,2020,696044.8,10.315801645297066,tonnes per resident,0.896712458089535,Sustainability,Environmental impact,0.45570184890911536,0.5973049605187016,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,Renewable,Renewable_Total,country,FR,2022,20.259,20.259,,0.1180089068946514,Sustainability,Green transition,0.45570184890911536,0.3467619593397206,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,Recycling,Recycling,country,FR,2022,41.2,41.2,,0.5953757225433526,Sustainability,Green transition,0.45570184890911536,0.3467619593397206,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,EnergyProductivity,EnergyProductivity,country,FR,2022,11.0,11.0,,0.3269012485811578,Sustainability,Green transition,0.45570184890911536,0.3467619593397206,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,QualityGov,EQI_Qual,region,FRL0,2024,0.4,0.4,,0.5973051010587103,Empowerment,Governance and democracy,0.5816291513035554,0.5074901464550823,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,Participation,Participation,region,FRL0,2019,48.20046,48.20046,,0.45195105259225077,Empowerment,Governance and democracy,0.5816291513035554,0.5074901464550823,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,Dim4,EQI_Impart,region,FRL0,2024,0.039,0.039,,0.4732142857142858,Empowerment,Governance and democracy,0.5816291513035554,0.5074901464550823,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.5816291513035554,0.6665005980675864,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,Corruption,CPI,country,FR,2023,71.0,71.0,,0.6607142857142857,Empowerment,Crime and corruption,0.5816291513035554,0.6665005980675864,0.5479937584823023,21,14,7,9,4
+FRL0,Provence-Alpes-Côte d’Azur,France,OECD_Regional,HOMIC_RA,region,FRL0,2019,1.45,1.45,,0.6722869104208871,Empowerment,Crime and corruption,0.5816291513035554,0.6665005980675864,0.5479937584823023,21,14,7,9,4

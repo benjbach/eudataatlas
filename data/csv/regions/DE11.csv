@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+DE11,Stuttgart,Deutschland,GDP,GDPc,region,DE11,2022,51200.0,51200.0,,0.7288623866378727,Productivity,Economic opportunities,0.7899530411137892,0.8571534100522591,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,Employment_20_64,Emp_2064_T,region,DE11,2023,2155.3,85.33911737187354,% aged 20-64,0.9485786166011315,Productivity,Economic opportunities,0.7899530411137892,0.8571534100522591,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,HHIncome,HHIncPc,region,DE11,2021,24100.0,24100.0,,0.8940192269177732,Productivity,Economic opportunities,0.7899530411137892,0.8571534100522591,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,GERD,GERD_c,region,DE11,2021,2732.018,2732.018,,0.9304039952668053,Productivity,Innovation,0.7899530411137892,0.7280568675527523,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,Patent,Patent,region,DE11,2012,430.743,430.743,,0.7299570835819278,Productivity,Innovation,0.7899530411137892,0.7280568675527523,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,EmpTech,EmpTech,region,DE11,2023,6.7,6.7,,0.5238095238095238,Productivity,Innovation,0.7899530411137892,0.7280568675527523,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,LifeExp,LifeExpT,region,DE11,2022,82.0,82.0,,0.7519379844961239,Equity,Social wellbeing,0.6799807555494561,0.782218992248062,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,InfMort,InfMort,region,DE11,2018,2.7,2.7,,0.8125,Equity,Social wellbeing,0.6799807555494561,0.782218992248062,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.6799807555494561,0.782218992248062,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,AROP,AROP,region,DE11,2019,11.312644,11.312644,,0.7607105454545454,Equity,Social inclusion,0.6799807555494561,0.8995401124708624,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,MatDepr,MatDepr,region,DE11,2019,1.9873563,1.9873563,,0.9508968049450549,Equity,Social inclusion,0.6799807555494561,0.8995401124708624,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,LTUnemp,LTUnemp_T,region,DE11,2023,0.6,0.6,,0.987012987012987,Equity,Social inclusion,0.6799807555494561,0.8995401124708624,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,Education,TertT,region,DE11,2023,37.1,37.1,,0.4069767441860465,Equity,Human capital,0.6799807555494561,0.43682863347046785,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,EarlyLeave,EarlyLeave_T,region,DE11,2023,14.1,14.1,,0.7079646017699115,Equity,Human capital,0.6799807555494561,0.43682863347046785,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,AdultLearn,AdultLearn_T,region,DE11,2023,8.8,8.8,,0.19554455445544555,Equity,Human capital,0.6799807555494561,0.43682863347046785,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,AirPollution,AirPollutionB,country,DE,2019,10.9,10.9,,0.41705955280264606,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,Emissions,Emissions,country,DE,2022,9.3,9.3,,0.32403038139550977,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,ResourceProductivity,DMC,country,DE,2020,1105261.6,13.289711552979412,tonnes per resident,0.7796732039498745,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,Renewable,Renewable_Total,country,DE,2022,20.796,20.796,,0.12600723871371333,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,Recycling,Recycling,country,DE,2022,69.2,69.2,,1.0,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,EnergyProductivity,EnergyProductivity,country,DE,2022,12.21,12.21,,0.37268255769958386,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.7126952800338731,0.6464633948670679,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,Participation,Participation,region,DE11,2019,63.616,63.616,,0.6464633948670679,Empowerment,Governance and democracy,0.7126952800338731,0.6464633948670679,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.7126952800338731,0.6464633948670679,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.7126952800338731,0.7857142857142857,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,Corruption,CPI,country,DE,2023,78.0,78.0,,0.7857142857142857,Empowerment,Crime and corruption,0.7126952800338731,0.7857142857142857,0.6634926727689794,22,15,7,9,4
+DE11,Stuttgart,Deutschland,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.7126952800338731,0.7857142857142857,0.6634926727689794,22,15,7,9,4

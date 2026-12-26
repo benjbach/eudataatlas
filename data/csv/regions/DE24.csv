@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+DE24,Oberfranken,Deutschland,GDP,GDPc,region,DE24,2022,38800.0,38800.0,,0.6185069581805169,Productivity,Economic opportunities,0.6081433335297239,0.8160940670402296,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,Employment_20_64,Emp_2064_T,region,DE24,2023,557.9,87.66678137674089,% aged 20-64,0.9969694266480486,Productivity,Economic opportunities,0.6081433335297239,0.8160940670402296,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,HHIncome,HHIncPc,region,DE24,2021,22100.0,22100.0,,0.8328058162921235,Productivity,Economic opportunities,0.6081433335297239,0.8160940670402296,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,GERD,GERD_c,region,DE24,2021,745.871,745.871,,0.7101475231148905,Productivity,Innovation,0.6081433335297239,0.45208172092728244,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,Patent,Patent,region,DE24,2012,208.018,208.018,,0.35244684601616316,Productivity,Innovation,0.6081433335297239,0.45208172092728244,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,EmpTech,EmpTech,region,DE24,2023,3.8,3.8,,0.29365079365079366,Productivity,Innovation,0.6081433335297239,0.45208172092728244,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,LifeExp,LifeExpT,region,DE24,2022,80.0,80.0,,0.5968992248062015,Equity,Social wellbeing,0.6176773282264296,0.676921834625323,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,InfMort,InfMort,region,DE24,2018,3.5,3.5,,0.7569444444444444,Equity,Social wellbeing,0.6176773282264296,0.676921834625323,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.6176773282264296,0.676921834625323,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,AROP,AROP,region,DE24,2019,15.905748,15.905748,,0.6414091428571429,Equity,Social inclusion,0.6176773282264296,0.845168808053058,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,MatDepr,MatDepr,region,DE24,2019,2.7942529,2.7942529,,0.9287293159340659,Equity,Social inclusion,0.6176773282264296,0.845168808053058,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,LTUnemp,LTUnemp_T,region,DE24,2017,1.1,1.1,,0.9653679653679653,Equity,Social inclusion,0.6176773282264296,0.845168808053058,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,Education,TertT,region,DE24,2023,26.7,26.7,,0.23421926910299004,Equity,Human capital,0.6176773282264296,0.40590100523591305,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,EarlyLeave,EarlyLeave_T,region,DE24,2019,7.8,7.8,,0.8473451327433629,Equity,Human capital,0.6176773282264296,0.40590100523591305,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,AdultLearn,AdultLearn_T,region,DE24,2023,6.4,6.4,,0.13613861386138615,Equity,Human capital,0.6176773282264296,0.40590100523591305,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,AirPollution,AirPollutionB,country,DE,2019,10.9,10.9,,0.41705955280264606,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,Emissions,Emissions,country,DE,2022,9.3,9.3,,0.32403038139550977,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,ResourceProductivity,DMC,country,DE,2020,1105261.6,13.289711552979412,tonnes per resident,0.7796732039498745,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,Renewable,Renewable_Total,country,DE,2022,20.796,20.796,,0.12600723871371333,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,Recycling,Recycling,country,DE,2022,69.2,69.2,,1.0,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,EnergyProductivity,EnergyProductivity,country,DE,2022,12.21,12.21,,0.37268255769958386,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.6735492937287535,0.5773388176279572,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,Participation,Participation,region,DE24,2019,58.137722,58.137722,,0.5773388176279572,Empowerment,Governance and democracy,0.6735492937287535,0.5773388176279572,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.6735492937287535,0.5773388176279572,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.6735492937287535,0.7857142857142857,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,Corruption,CPI,country,DE,2023,78.0,78.0,,0.7857142857142857,Empowerment,Crime and corruption,0.6735492937287535,0.7857142857142857,0.5975301632510414,22,15,7,9,4
+DE24,Oberfranken,Deutschland,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.6735492937287535,0.7857142857142857,0.5975301632510414,22,15,7,9,4

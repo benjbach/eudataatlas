@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,GDP,GDPc,region,RS12,2019,12300.0,12300.0,,0.16134931136370678,Productivity,Economic opportunities,0.3736222583693266,0.3927015724565776,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,Employment_20_64,Emp_2064_T,region,RS12,2023,709.7,69.72903241019574,% aged 20-64,0.6240538335494484,Productivity,Economic opportunities,0.3736222583693266,0.3927015724565776,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.3736222583693266,0.3927015724565776,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,GERD,GERD_c,region,RS12,2021,105.053,105.053,,0.37760427158697424,Productivity,Innovation,0.3736222583693266,0.3554688024601538,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,Patent,Patent,missing,,,,,,,Productivity,Innovation,0.3736222583693266,0.3554688024601538,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,EmpTech,EmpTech,region,RS12,2023,4.3,4.3,,0.33333333333333337,Productivity,Innovation,0.3736222583693266,0.3554688024601538,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,LifeExp,LifeExpT,region,RS12,2022,74.5,74.5,,0.17054263565891487,Equity,Social wellbeing,0.5358423009696667,0.453326873385013,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,InfMort,InfMort,region,RS12,2018,3.8,3.8,,0.7361111111111112,Equity,Social wellbeing,0.5358423009696667,0.453326873385013,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.5358423009696667,0.453326873385013,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.5358423009696667,0.9004329004329004,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.5358423009696667,0.9004329004329004,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,LTUnemp,LTUnemp_T,region,RS12,2023,2.6,2.6,,0.9004329004329004,Equity,Social inclusion,0.5358423009696667,0.9004329004329004,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,Education,TertT,region,RS12,2023,23.6,23.6,,0.18272425249169438,Equity,Human capital,0.5358423009696667,0.3892106046814366,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,EarlyLeave,EarlyLeave_T,region,RS12,2023,7.4,7.4,,0.8561946902654867,Equity,Human capital,0.5358423009696667,0.3892106046814366,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,AdultLearn,AdultLearn_T,region,RS12,2023,6.1,6.1,,0.1287128712871287,Equity,Human capital,0.5358423009696667,0.3892106046814366,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,AirPollution,AirPollutionB,missing,,,,,,,Sustainability,Environmental impact,0.3351881995971375,0.5562744695129902,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,Emissions,Emissions,missing,,,,,,,Sustainability,Environmental impact,0.3351881995971375,0.5562744695129902,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,ResourceProductivity,DMC,country,RS,2020,131373.02,18.966163565504807,tonnes per resident,0.5562744695129902,Sustainability,Environmental impact,0.3351881995971375,0.5562744695129902,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,Renewable,Renewable_Total,country,RS,2022,24.67,24.67,,0.18370842580318447,Sustainability,Green transition,0.3351881995971375,0.1958316889750745,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,Recycling,Recycling,country,RS,2022,17.6,17.6,,0.2543352601156069,Sustainability,Green transition,0.3351881995971375,0.1958316889750745,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,EnergyProductivity,EnergyProductivity,country,RS,2022,6.31,6.31,,0.14945138100643207,Sustainability,Green transition,0.3351881995971375,0.1958316889750745,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.0357142857142857,,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,Participation,Participation,missing,,,,,,,Empowerment,Governance and democracy,0.0357142857142857,,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.0357142857142857,,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.0357142857142857,0.03571428571428571,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,Corruption,CPI,country,RS,2023,36.0,36.0,,0.03571428571428571,Empowerment,Crime and corruption,0.0357142857142857,0.03571428571428571,0.2702717209515223,15,10,5,8,4
+RS12,Autonomous Province of Vojvodina,Srbija/Сpбија,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.0357142857142857,0.03571428571428571,0.2702717209515223,15,10,5,8,4

@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+PL12,Mazowieckie,Polska,GDP,GDPc,missing,,,,,,,Productivity,Economic opportunities,0.3330808422275571,,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,Employment_20_64,Emp_2064_T,missing,,,,,% aged 20-64,,Productivity,Economic opportunities,0.3330808422275571,,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.3330808422275571,,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,GERD,GERD_c,region,PL12,2015,460.9,460.9,,0.6284793066279188,Productivity,Innovation,0.3330808422275571,0.3330808422275571,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,Patent,Patent,region,PL12,2012,22.312,22.312,,0.03768237782719532,Productivity,Innovation,0.3330808422275571,0.3330808422275571,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,EmpTech,EmpTech,missing,,,,,,,Productivity,Innovation,0.3330808422275571,0.3330808422275571,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,LifeExp,LifeExpT,missing,,,,,,,Equity,Social wellbeing,,,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,InfMort,InfMort,missing,,,,,,,Equity,Social wellbeing,,,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,,,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,AROP,AROP,missing,,,,,,,Equity,Social inclusion,,,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,,,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,LTUnemp,LTUnemp_T,missing,,,,,,,Equity,Social inclusion,,,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,Education,TertT,missing,,,,,,,Equity,Human capital,,,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,EarlyLeave,EarlyLeave_T,missing,,,,,,,Equity,Human capital,,,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,AdultLearn,AdultLearn_T,missing,,,,,,,Equity,Human capital,,,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,AirPollution,AirPollutionB,country,PL,2019,19.3,19.3,,0.010963338328561778,Sustainability,Environmental impact,0.32017444419037466,0.3221672312215351,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,Emissions,Emissions,country,PL,2022,9.4,9.4,,0.3213926168992224,Sustainability,Environmental impact,0.32017444419037466,0.3221672312215351,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,ResourceProductivity,DMC,country,PL,2020,644813.6,16.987492906000817,tonnes per resident,0.6341457384368212,Sustainability,Environmental impact,0.32017444419037466,0.3221672312215351,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,Renewable,Renewable_Total,country,PL,2022,16.879,16.879,,0.06766558929981085,Sustainability,Green transition,0.32017444419037466,0.31819398344254407,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,Recycling,Recycling,country,PL,2022,40.9,40.9,,0.5910404624277457,Sustainability,Green transition,0.32017444419037466,0.31819398344254407,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,EnergyProductivity,EnergyProductivity,country,PL,2022,10.18,10.18,,0.2958758986000757,Sustainability,Green transition,0.32017444419037466,0.31819398344254407,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.3571428571428572,,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,Participation,Participation,missing,,,,,,,Empowerment,Governance and democracy,0.3571428571428572,,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.3571428571428572,,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.3571428571428572,0.35714285714285715,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,Corruption,CPI,country,PL,2023,54.0,54.0,,0.35714285714285715,Empowerment,Crime and corruption,0.3571428571428572,0.35714285714285715,0.3364520567538274,9,2,7,4,3
+PL12,Mazowieckie,Polska,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.3571428571428572,0.35714285714285715,0.3364520567538274,9,2,7,4,3

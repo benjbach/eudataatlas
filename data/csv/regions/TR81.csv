@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,GDP,GDPc,region,TR81,2022,18700.0,18700.0,,0.32805450930065494,Productivity,Economic opportunities,0.0931211450277557,0.30773275219792506,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,Employment_20_64,Emp_2064_T,region,TR81,2023,350.5,53.536052445474944,% aged 20-64,0.2874109950951952,Productivity,Economic opportunities,0.0931211450277557,0.30773275219792506,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.0931211450277557,0.30773275219792506,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.0931211450277557,0.004106393307625884,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,Patent,Patent,region,TR81,2010,0.243,0.243,,0.0002762786787438303,Productivity,Innovation,0.0931211450277557,0.004106393307625884,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,EmpTech,EmpTech,region,TR81,2023,0.2,0.2,,0.007936507936507938,Productivity,Innovation,0.0931211450277557,0.004106393307625884,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,LifeExp,LifeExpT,region,TR81,2019,79.1,79.1,,0.5271317829457359,Equity,Social wellbeing,0.4939460876249808,0.43370478036175686,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,InfMort,InfMort,region,TR81,2018,9.5,9.5,,0.3402777777777778,Equity,Social wellbeing,0.4939460876249808,0.43370478036175686,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.4939460876249808,0.43370478036175686,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.4939460876249808,0.8831168831168831,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.4939460876249808,0.8831168831168831,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,LTUnemp,LTUnemp_T,region,TR81,2023,3.0,3.0,,0.8831168831168831,Equity,Social inclusion,0.4939460876249808,0.8831168831168831,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,Education,TertT,region,TR81,2023,20.3,20.3,,0.12790697674418608,Equity,Human capital,0.4939460876249808,0.3230030761874294,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,EarlyLeave,EarlyLeave_T,region,TR81,2023,13.9,13.9,,0.7123893805309734,Equity,Human capital,0.4939460876249808,0.3230030761874294,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,AdultLearn,AdultLearn_T,region,TR81,2023,6.1,6.1,,0.1287128712871287,Equity,Human capital,0.4939460876249808,0.3230030761874294,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,AirPollution,AirPollutionB,missing,,,,,,,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,Emissions,Emissions,country,TR,2018,5.4,5.4,,0.4581015139280854,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,ResourceProductivity,DMC,country,TR,2019,878875.0,10.717480423670674,tonnes per resident,0.8809042506844845,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,Renewable,Renewable_Total,missing,,,,,,,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,Recycling,Recycling,country,TR,2021,12.3,12.3,,0.1777456647398844,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,EnergyProductivity,EnergyProductivity,country,TR,2022,11.94,11.94,,0.36246689368142265,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.6695497896332085,0.9443206316197021,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,Participation,Participation,region,TR81,2018,87.221855,87.221855,,0.9443206316197021,Empowerment,Governance and democracy,0.6695497896332085,0.9443206316197021,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.6695497896332085,0.9443206316197021,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,Crimes,Crimes,region,TR81,2022,587.0,56.40531881977395,"per 100,000 residents",0.9504581421249784,Empowerment,Crime and corruption,0.6695497896332085,0.4752290710624892,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,Corruption,CPI,country,TR,2023,34.0,34.0,,0.0,Empowerment,Crime and corruption,0.6695497896332085,0.4752290710624892,0.3716121023834147,17,12,5,9,4
+TR81,"Zonguldak, Karabük, Bartın",Türkiye,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.6695497896332085,0.4752290710624892,0.3716121023834147,17,12,5,9,4

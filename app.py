@@ -30,26 +30,59 @@ def measure_color(hue):
 
 @app.get("/")
 def index():
-    schemes = {key: defaultdict(list) for key in ("Ben test", "Eurostats", "SPES")}
+    schemes = {key: defaultdict(list) for key in ("Eurostats", "SPES")}
     meta = Path(__file__).parent / "data/meta"
     with (meta / "measures.csv").open(newline="", encoding="utf-8-sig") as source:
         colors = {row["measure"]: measure_color(float(row["color_hue"])) for row in csv.DictReader(source)}
-    with (meta / "categories.csv").open(
-        encoding="utf-8-sig", newline=""
-    ) as source:
+    domains = {}
+    with (meta / "classification.csv").open(encoding="utf-8-sig", newline="") as source:
         next(source)  # Group headings above the CSV field names
         for row in csv.DictReader(source):
             name = row["measure"]
             label = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", name.replace("_", " "))
             measure = (name, label, row["description (from meta data)"])
             for key, groups in schemes.items():
-                category = row[key].strip()
-                if key == "Ben test":
-                    category = category.capitalize().replace("Demograhy", "Demography")
-                groups[category].append(measure)
+                groups[row[key].strip()].append(measure)
+
+            domain, dimension = row["SPES-Domain"], row["SPES-Dimension"]
+            if domain and dimension:
+                domains.setdefault(domain, {}).setdefault(dimension, []).append(name)
 
     trees = {key: radial_tree(groups) for key, groups in schemes.items()}
-    return render_template("index.html", trees=trees, colors=colors)
+    return render_template("index.html", trees=trees, colors=colors, domains=domains,
+                           indicators=SPES_INDICATORS)
+
+
+# Public indicator labels and non-default columns for the two-level SPES view.
+SPES_INDICATORS = {
+    "GDP": ("GDP per capita", "GDPc"),
+    "Employment_20_64": ("Employment (ages 20–64)", "Emp_2064_T"),
+    "HHIncome": ("Disposable income", "HHIncPc"),
+    "GERD": ("R&D expenditure", None),
+    "Patent": ("Patent applications", None),
+    "EmpTech": ("Knowledge-intensive employment", None),
+    "LifeExp": ("Life expectancy", None),
+    "InfMort": ("Infant mortality", None),
+    "UnmetHealth": ("Access to healthcare", None),
+    "AROP": ("Poverty risk", None),
+    "MatDepr": ("Material deprivation", None),
+    "LTUnemp": ("Long-term unemployment", None),
+    "Education": ("Tertiary education", "TertT"),
+    "EarlyLeave": ("Early school leaving", None),
+    "AdultLearn": ("Lifelong learning", None),
+    "AirPollution": ("PM2.5 concentration", "AirPollutionB"),
+    "Emissions": ("Greenhouse gas emissions", None),
+    "ResourceProductivity": ("Resource consumption", "DMC"),
+    "Renewable": ("Renewable energy", None),
+    "Recycling": ("Recycling", None),
+    "EnergyProductivity": ("Energy efficiency", None),
+    "QualityGov": ("Government quality", None),
+    "Participation": ("Electoral participation", "Participation"),
+    "Dim4": ("Institutional impartiality", "EQI_Impart"),
+    "Crimes": ("Recorded crimes", None),
+    "Corruption": ("Perceived corruption", None),
+    "OECD_Regional": ("Personal safety (homicide rate)", "HOMIC_RA"),
+}
 
 
 def radial_tree(groups):
@@ -112,6 +145,8 @@ def data_coverage():
         return cells
 
     for path in csv_files:
+        if path.stem not in metadata:
+            continue
         row = metadata[path.stem]
         badges = []
         if row.get("EU27", "").strip():
@@ -171,6 +206,11 @@ def measure_data(measure_name, extension):
 @app.get("/mds.html")
 def mds_page():
     return redirect(url_for("static", filename="js/mds.html", level=request.args.get("level")))
+
+
+@app.get("/data/nuts2regions.csv")
+def nuts2_regions():
+    return send_from_directory(Path(__file__).parent / "data/csv", "nuts2regions.csv")
 
 
 @app.get("/data/mds/<filename>")

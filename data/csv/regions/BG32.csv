@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+BG32,Severen tsentralen,България,GDP,GDPc,region,BG32,2022,14800.0,14800.0,,0.23497864868167068,Productivity,Economic opportunities,0.22730153786860785,0.37266243075356237,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,Employment_20_64,Emp_2064_T,region,BG32,2023,282.1,73.42224165573532,% aged 20-64,0.7008335520529395,Productivity,Economic opportunities,0.22730153786860785,0.37266243075356237,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,HHIncome,HHIncPc,region,BG32,2021,8800.0,8800.0,,0.18217509152607697,Productivity,Economic opportunities,0.22730153786860785,0.37266243075356237,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,GERD,GERD_c,region,BG32,2021,29.293,29.293,,0.1609321060350807,Productivity,Innovation,0.22730153786860785,0.13496961985374858,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,Patent,Patent,region,BG32,2012,3.55,3.55,,0.00588151543092694,Productivity,Innovation,0.22730153786860785,0.13496961985374858,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,EmpTech,EmpTech,region,BG32,2023,3.1,3.1,,0.2380952380952381,Productivity,Innovation,0.22730153786860785,0.13496961985374858,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,LifeExp,LifeExpT,region,BG32,2022,73.2,73.2,,0.06976744186046553,Equity,Social wellbeing,0.4684120397167406,0.5387444674077978,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,InfMort,InfMort,region,BG32,2018,5.4,5.4,,0.625,Equity,Social wellbeing,0.4684120397167406,0.5387444674077978,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,UnmetHealth,UnmetHealth,region,BG32,2023,2.5,2.5,,0.9214659603629278,Equity,Social wellbeing,0.4684120397167406,0.5387444674077978,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,AROP,AROP,region,BG32,2023,24.5,24.5,,0.4181818181818182,Equity,Social inclusion,0.4684120397167406,0.5525086025086026,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,MatDepr,MatDepr,region,BG32,2020,21.9,21.9,,0.40384615384615385,Equity,Social inclusion,0.4684120397167406,0.5525086025086026,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,LTUnemp,LTUnemp_T,region,BG32,2023,4.1,4.1,,0.8354978354978355,Equity,Social inclusion,0.4684120397167406,0.5525086025086026,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,Education,TertT,region,BG32,2023,26.4,26.4,,0.2292358803986711,Equity,Human capital,0.4684120397167406,0.34263614892345085,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,EarlyLeave,EarlyLeave_T,region,BG32,2021,10.0,10.0,,0.7986725663716814,Equity,Human capital,0.4684120397167406,0.34263614892345085,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,AdultLearn,AdultLearn_T,region,BG32,2023,0.9,0.9,,0.0,Equity,Human capital,0.4684120397167406,0.34263614892345085,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,AirPollution,AirPollutionB,country,BG,2019,19.6,19.6,,0.0,Sustainability,Environmental impact,0.24247432458018692,0.2750556574991841,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,Emissions,Emissions,country,BG,2022,7.7,7.7,,0.3705924044457991,Sustainability,Environmental impact,0.24247432458018692,0.2750556574991841,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,ResourceProductivity,DMC,country,BG,2020,141569.9,21.550308062914095,tonnes per resident,0.4545745680517532,Sustainability,Environmental impact,0.24247432458018692,0.2750556574991841,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,Renewable,Renewable_Total,country,BG,2022,19.095,19.095,,0.1006717407170199,Sustainability,Green transition,0.24247432458018692,0.21372669876782857,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,Recycling,Recycling,country,BG,2022,24.6,24.6,,0.3554913294797688,Sustainability,Green transition,0.24247432458018692,0.21372669876782857,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,EnergyProductivity,EnergyProductivity,country,BG,2022,7.25,7.25,,0.18501702610669696,Sustainability,Green transition,0.24247432458018692,0.21372669876782857,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,QualityGov,EQI_Qual,region,BG32,2024,-1.392,-1.392,,0.2523580365736285,Empowerment,Governance and democracy,0.41817908761819544,0.31141703834534523,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,Participation,Participation,region,BG32,2019,31.013304,31.013304,,0.2350845678241094,Empowerment,Governance and democracy,0.41817908761819544,0.31141703834534523,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,Dim4,EQI_Impart,region,BG32,2024,-0.1,-0.1,,0.4468085106382979,Empowerment,Governance and democracy,0.41817908761819544,0.31141703834534523,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,Crimes,Crimes,region,BG32,2022,600.0,86.33441347277301,"per 100,000 residents",0.9227149872468506,Empowerment,Crime and corruption,0.41817908761819544,0.5595717793377111,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,Corruption,CPI,country,BG,2023,45.0,45.0,,0.19642857142857142,Empowerment,Crime and corruption,0.41817908761819544,0.5595717793377111,0.32302204245642896,26,19,7,9,4
+BG32,Severen tsentralen,България,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.41817908761819544,0.5595717793377111,0.32302204245642896,26,19,7,9,4

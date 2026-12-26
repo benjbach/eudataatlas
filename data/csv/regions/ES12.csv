@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+ES12,Principado de Asturias,España,GDP,GDPc,region,ES12,2022,27600.0,27600.0,,0.4829680518401708,Productivity,Economic opportunities,0.38207653291108523,0.5583051371947346,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,Employment_20_64,Emp_2064_T,region,ES12,2023,382.8,65.50588235294117,% aged 20-64,0.5362569471462154,Productivity,Economic opportunities,0.38207653291108523,0.5583051371947346,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,HHIncome,HHIncPc,region,ES12,2021,17200.0,17200.0,,0.6556904125978178,Productivity,Economic opportunities,0.38207653291108523,0.5583051371947346,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,GERD,GERD_c,region,ES12,2021,178.566,178.566,,0.46760635034185605,Productivity,Innovation,0.38207653291108523,0.2588926337219085,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,Patent,Patent,region,ES12,2012,9.178,9.178,,0.015420757173075884,Productivity,Innovation,0.38207653291108523,0.2588926337219085,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,EmpTech,EmpTech,region,ES12,2023,3.8,3.8,,0.29365079365079366,Productivity,Innovation,0.38207653291108523,0.2588926337219085,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,LifeExp,LifeExpT,region,ES12,2022,82.5,82.5,,0.7906976744186045,Equity,Social wellbeing,0.6960110960140841,0.8120155038759689,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,InfMort,InfMort,region,ES12,2018,2.4,2.4,,0.8333333333333334,Equity,Social wellbeing,0.6960110960140841,0.8120155038759689,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.6960110960140841,0.8120155038759689,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,AROP,AROP,region,ES12,2023,18.6,18.6,,0.5714285714285714,Equity,Social inclusion,0.6960110960140841,0.7398434898434898,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,MatDepr,MatDepr,region,ES12,2020,4.5,4.5,,0.8818681318681318,Equity,Social inclusion,0.6960110960140841,0.7398434898434898,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,LTUnemp,LTUnemp_T,region,ES12,2023,5.7,5.7,,0.7662337662337662,Equity,Social inclusion,0.6960110960140841,0.7398434898434898,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,Education,TertT,region,ES12,2023,43.6,43.6,,0.5149501661129569,Equity,Human capital,0.6960110960140841,0.5595994697814533,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,EarlyLeave,EarlyLeave_T,region,ES12,2023,10.5,10.5,,0.7876106194690266,Equity,Human capital,0.6960110960140841,0.5595994697814533,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,AdultLearn,AdultLearn_T,region,ES12,2023,16.1,16.1,,0.3762376237623763,Equity,Human capital,0.6960110960140841,0.5595994697814533,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,AirPollution,AirPollutionB,country,ES,2019,11.8,11.8,,0.36066892617740187,Sustainability,Environmental impact,0.452092160524864,0.5878770953685558,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,Emissions,Emissions,country,ES,2022,5.5,5.5,,0.4535760910070138,Sustainability,Environmental impact,0.452092160524864,0.5878770953685558,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,ResourceProductivity,DMC,country,ES,2020,424792.4,8.977386008087823,tonnes per resident,0.9493862689212519,Sustainability,Environmental impact,0.452092160524864,0.5878770953685558,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,Renewable,Renewable_Total,country,ES,2022,22.116,22.116,,0.1456679426264913,Sustainability,Green transition,0.452092160524864,0.3468627744779676,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,Recycling,Recycling,country,ES,2022,38.6,38.6,,0.5578034682080925,Sustainability,Green transition,0.452092160524864,0.3468627744779676,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,EnergyProductivity,EnergyProductivity,country,ES,2022,11.27,11.27,,0.337116912599319,Sustainability,Green transition,0.452092160524864,0.3468627744779676,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,QualityGov,EQI_Qual,region,ES12,2024,0.642,0.642,,0.6438883541867179,Empowerment,Governance and democracy,0.6179276840762954,0.5342372769940692,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,Participation,Participation,region,ES12,2019,57.552593,57.552593,,0.5699556956404744,Empowerment,Governance and democracy,0.6179276840762954,0.5342372769940692,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,Dim4,EQI_Impart,region,ES12,2024,-0.405,-0.405,,0.3888677811550152,Empowerment,Governance and democracy,0.6179276840762954,0.5342372769940692,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,Crimes,Crimes,region,ES12,2022,1400.0,139.30902722496418,"per 100,000 residents",0.8736094953843107,Empowerment,Crime and corruption,0.6179276840762954,0.7146121154152573,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,Corruption,CPI,country,ES,2023,60.0,60.0,,0.4642857142857143,Empowerment,Crime and corruption,0.6179276840762954,0.7146121154152573,0.5225238076757616,26,19,7,9,4
+ES12,Principado de Asturias,España,OECD_Regional,HOMIC_RA,region,ES12,2018,0.7,0.7,,0.8059411365757467,Empowerment,Crime and corruption,0.6179276840762954,0.7146121154152573,0.5225238076757616,26,19,7,9,4

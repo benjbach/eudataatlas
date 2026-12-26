@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+SE12,Östra Mellansverige,Sverige,GDP,GDPc,region,SE12,2022,36500.0,36500.0,,0.5941898683265778,Productivity,Economic opportunities,0.6150898546100942,0.6939777514069819,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,Employment_20_64,Emp_2064_T,region,SE12,2023,779.1,79.34115576773847,% aged 20-64,0.823884408138281,Productivity,Economic opportunities,0.6150898546100942,0.6939777514069819,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,HHIncome,HHIncPc,region,SE12,2021,17400.0,17400.0,,0.6638589777560873,Productivity,Economic opportunities,0.6150898546100942,0.6939777514069819,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,GERD,GERD_c,region,SE12,2021,1021.595,1021.595,,0.7635162487657877,Productivity,Innovation,0.6150898546100942,0.5451259600318242,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,Patent,Patent,region,SE12,2012,214.79,214.79,,0.3639251233931768,Productivity,Innovation,0.6150898546100942,0.5451259600318242,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,EmpTech,EmpTech,region,SE12,2023,6.5,6.5,,0.507936507936508,Productivity,Innovation,0.6150898546100942,0.5451259600318242,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,LifeExp,LifeExpT,region,SE12,2022,82.9,82.9,,0.8217054263565895,Equity,Social wellbeing,0.8050727975542932,0.8134233247040132,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,InfMort,InfMort,region,SE12,2018,2.1,2.1,,0.8541666666666666,Equity,Social wellbeing,0.8050727975542932,0.8134233247040132,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,UnmetHealth,UnmetHealth,region,SE12,2023,5.5,5.5,,0.7643978810887834,Equity,Social wellbeing,0.8050727975542932,0.8134233247040132,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,AROP,AROP,region,SE12,2023,17.1,17.1,,0.6103896103896104,Equity,Social inclusion,0.8050727975542932,0.8263680763680763,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,MatDepr,MatDepr,region,SE12,2020,2.3,2.3,,0.9423076923076923,Equity,Social inclusion,0.8050727975542932,0.8263680763680763,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,LTUnemp,LTUnemp_T,region,SE12,2023,2.0,2.0,,0.9264069264069263,Equity,Social inclusion,0.8050727975542932,0.8263680763680763,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,Education,TertT,region,SE12,2023,45.7,45.7,,0.5498338870431895,Equity,Human capital,0.8050727975542932,0.7762567292509689,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,EarlyLeave,EarlyLeave_T,region,SE12,2023,7.2,7.2,,0.8606194690265487,Equity,Human capital,0.8050727975542932,0.7762567292509689,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,AdultLearn,AdultLearn_T,region,SE12,2023,38.0,38.0,,0.9183168316831684,Equity,Human capital,0.8050727975542932,0.7762567292509689,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,AirPollution,AirPollutionB,country,SE,2019,5.8,5.8,,0.8654913897067176,Sustainability,Environmental impact,0.6314550966104309,0.7319155726607716,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,Emissions,Emissions,country,SE,2022,0.6,0.6,,1.0,Sustainability,Environmental impact,0.6314550966104309,0.7319155726607716,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,ResourceProductivity,DMC,country,SE,2020,255186.45,24.709198826560584,tonnes per resident,0.3302553282755971,Sustainability,Environmental impact,0.6314550966104309,0.7319155726607716,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,Renewable,Renewable_Total,country,SE,2022,66.002,66.002,,0.7993267698357139,Sustainability,Green transition,0.6314550966104309,0.54469772038468,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,Recycling,Recycling,country,SE,2022,39.7,39.7,,0.573699421965318,Sustainability,Green transition,0.6314550966104309,0.54469772038468,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,EnergyProductivity,EnergyProductivity,country,SE,2022,9.26,9.26,,0.26106696935300794,Sustainability,Green transition,0.6314550966104309,0.54469772038468,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,QualityGov,EQI_Qual,region,SE12,2024,1.056,1.056,,0.7235803657362848,Empowerment,Governance and democracy,0.6559114380191757,0.632563851218932,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,Participation,Participation,region,SE12,2019,53.838013,53.838013,,0.5230853520542496,Empowerment,Governance and democracy,0.6559114380191757,0.632563851218932,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,Dim4,EQI_Impart,region,SE12,2024,0.975,0.975,,0.6510258358662615,Empowerment,Governance and democracy,0.6559114380191757,0.632563851218932,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,Crimes,Crimes,region,SE12,2022,10700.0,610.6295190864525,"per 100,000 residents",0.436712971966141,Empowerment,Crime and corruption,0.6559114380191757,0.6801204362165493,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,Corruption,CPI,country,SE,2023,82.0,82.0,,0.8571428571428571,Empowerment,Crime and corruption,0.6559114380191757,0.6801204362165493,0.672476456056806,27,20,7,9,4
+SE12,Östra Mellansverige,Sverige,OECD_Regional,HOMIC_RA,region,SE12,2014,1.0,1.0,,0.7465054795406497,Empowerment,Crime and corruption,0.6559114380191757,0.6801204362165493,0.672476456056806,27,20,7,9,4

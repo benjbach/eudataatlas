@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+PL92,Mazowiecki regionalny,Polska,GDP,GDPc,region,PL92,2022,25900.0,25900.0,,0.45767012127948414,Productivity,Economic opportunities,0.35478465643596857,0.5751238720557973,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,Employment_20_64,Emp_2064_T,region,PL92,2023,1000.8,76.38971578262822,% aged 20-64,0.76252565043713,Productivity,Economic opportunities,0.35478465643596857,0.5751238720557973,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,HHIncome,HHIncPc,region,PL92,2021,13900.0,13900.0,,0.5051758444507776,Productivity,Economic opportunities,0.35478465643596857,0.5751238720557973,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,GERD,GERD_c,region,PL92,2021,63.319,63.319,,0.2917102337074005,Productivity,Innovation,0.35478465643596857,0.21331543431401773,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,Patent,Patent,missing,,,,,,,Productivity,Innovation,0.35478465643596857,0.21331543431401773,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,EmpTech,EmpTech,region,PL92,2023,1.8,1.8,,0.1349206349206349,Productivity,Innovation,0.35478465643596857,0.21331543431401773,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,LifeExp,LifeExpT,region,PL92,2022,76.3,76.3,,0.31007751937984485,Equity,Social wellbeing,0.6153345260283476,0.6378268294408547,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,InfMort,InfMort,region,PL92,2018,3.6,3.6,,0.75,Equity,Social wellbeing,0.6153345260283476,0.6378268294408547,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,UnmetHealth,UnmetHealth,region,PL92,2023,3.800003,3.800003,,0.8534029689427193,Equity,Social wellbeing,0.6153345260283476,0.6378268294408547,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,AROP,AROP,region,PL92,2023,16.3,16.3,,0.6311688311688312,Equity,Social inclusion,0.6153345260283476,0.8504717504717504,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,MatDepr,MatDepr,region,PL92,2020,2.0,2.0,,0.9505494505494505,Equity,Social inclusion,0.6153345260283476,0.8504717504717504,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,LTUnemp,LTUnemp_T,region,PL92,2023,1.0,1.0,,0.9696969696969697,Equity,Social inclusion,0.6153345260283476,0.8504717504717504,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,Education,TertT,region,PL92,2023,32.2,32.2,,0.32558139534883723,Equity,Human capital,0.6153345260283476,0.42779025278531146,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,EarlyLeave,EarlyLeave_T,region,PL92,2020,6.5,6.5,,0.8761061946902655,Equity,Human capital,0.6153345260283476,0.42779025278531146,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,AdultLearn,AdultLearn_T,region,PL92,2023,4.2,4.2,,0.08168316831683169,Equity,Human capital,0.6153345260283476,0.42779025278531146,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,AirPollution,AirPollutionB,country,PL,2019,19.3,19.3,,0.010963338328561778,Sustainability,Environmental impact,0.32017444419037466,0.3221672312215351,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,Emissions,Emissions,country,PL,2022,9.4,9.4,,0.3213926168992224,Sustainability,Environmental impact,0.32017444419037466,0.3221672312215351,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,ResourceProductivity,DMC,country,PL,2020,644813.6,16.987492906000817,tonnes per resident,0.6341457384368212,Sustainability,Environmental impact,0.32017444419037466,0.3221672312215351,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,Renewable,Renewable_Total,country,PL,2022,16.879,16.879,,0.06766558929981085,Sustainability,Green transition,0.32017444419037466,0.31819398344254407,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,Recycling,Recycling,country,PL,2022,40.9,40.9,,0.5910404624277457,Sustainability,Green transition,0.32017444419037466,0.31819398344254407,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,EnergyProductivity,EnergyProductivity,country,PL,2022,10.18,10.18,,0.2958758986000757,Sustainability,Green transition,0.32017444419037466,0.31819398344254407,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,QualityGov,EQI_Qual,region,PL92,2024,-0.832,-0.832,,0.36015399422521654,Empowerment,Governance and democracy,0.4447282540772174,0.40337568876058283,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,Participation,Participation,region,PL92,2019,58.666874,58.666874,,0.5840156252480213,Empowerment,Governance and democracy,0.4447282540772174,0.40337568876058283,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,Dim4,EQI_Impart,region,PL92,2024,-1.052,-1.052,,0.26595744680851063,Empowerment,Governance and democracy,0.4447282540772174,0.40337568876058283,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.4447282540772174,0.49029764795594133,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,Corruption,CPI,country,PL,2023,54.0,54.0,,0.35714285714285715,Empowerment,Crime and corruption,0.4447282540772174,0.49029764795594133,0.4191811317307067,25,18,7,9,4
+PL92,Mazowiecki regionalny,Polska,OECD_Regional,HOMIC_RA,region,PL92,2018,1.8,1.8,,0.6234524387690255,Empowerment,Crime and corruption,0.4447282540772174,0.49029764795594133,0.4191811317307067,25,18,7,9,4

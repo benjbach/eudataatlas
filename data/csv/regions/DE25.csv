@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+DE25,Mittelfranken,Deutschland,GDP,GDPc,region,DE25,2022,45400.0,45400.0,,0.6810195213326576,Productivity,Economic opportunities,0.7768211495689241,0.8473431117771865,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,Employment_20_64,Emp_2064_T,region,DE25,2023,954.0,87.81255609096056,% aged 20-64,1.0,Productivity,Economic opportunities,0.7768211495689241,0.8473431117771865,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,HHIncome,HHIncPc,region,DE25,2021,23000.0,23000.0,,0.8610098139989015,Productivity,Economic opportunities,0.7768211495689241,0.8473431117771865,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,GERD,GERD_c,region,DE25,2021,1293.804,1293.804,,0.8035929732803996,Productivity,Innovation,0.7768211495689241,0.7122018338576,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,Patent,Patent,region,DE25,2012,468.132,468.132,,0.7933299886098607,Productivity,Innovation,0.7768211495689241,0.7122018338576,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,EmpTech,EmpTech,region,DE25,2023,6.9,6.9,,0.5396825396825398,Productivity,Innovation,0.7768211495689241,0.7122018338576,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,LifeExp,LifeExpT,region,DE25,2022,80.8,80.8,,0.6589147286821703,Equity,Social wellbeing,0.6398044137992742,0.7079295865633073,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,InfMort,InfMort,region,DE25,2018,3.5,3.5,,0.7569444444444444,Equity,Social wellbeing,0.6398044137992742,0.7079295865633073,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.6398044137992742,0.7079295865633073,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,AROP,AROP,region,DE25,2019,15.650575,15.650575,,0.648037012987013,Equity,Social inclusion,0.6398044137992742,0.8550036153846153,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,MatDepr,MatDepr,region,DE25,2019,2.7494252,2.7494252,,0.9299608461538461,Equity,Social inclusion,0.6398044137992742,0.8550036153846153,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,LTUnemp,LTUnemp_T,region,DE25,2019,0.6,0.6,,0.987012987012987,Equity,Social inclusion,0.6398044137992742,0.8550036153846153,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,Education,TertT,region,DE25,2023,35.8,35.8,,0.3853820598006644,Equity,Human capital,0.6398044137992742,0.42633007530900385,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,EarlyLeave,EarlyLeave_T,region,DE25,2023,14.1,14.1,,0.7079646017699115,Equity,Human capital,0.6398044137992742,0.42633007530900385,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,AdultLearn,AdultLearn_T,region,DE25,2023,8.4,8.4,,0.18564356435643564,Equity,Human capital,0.6398044137992742,0.42633007530900385,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,AirPollution,AirPollutionB,country,DE,2019,10.9,10.9,,0.41705955280264606,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,Emissions,Emissions,country,DE,2022,9.3,9.3,,0.32403038139550977,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,ResourceProductivity,DMC,country,DE,2020,1105261.6,13.289711552979412,tonnes per resident,0.7796732039498745,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,Renewable,Renewable_Total,country,DE,2022,20.796,20.796,,0.12600723871371333,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,Recycling,Recycling,country,DE,2022,69.2,69.2,,1.0,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,EnergyProductivity,EnergyProductivity,country,DE,2022,12.21,12.21,,0.37268255769958386,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.6944208804805969,0.6137228716521169,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,Participation,Participation,region,DE25,2019,61.02124,61.02124,,0.6137228716521169,Empowerment,Governance and democracy,0.6944208804805969,0.6137228716521169,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.6944208804805969,0.6137228716521169,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.6944208804805969,0.7857142857142857,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,Corruption,CPI,country,DE,2023,78.0,78.0,,0.7857142857142857,Empowerment,Crime and corruption,0.6944208804805969,0.7857142857142857,0.6460890778072771,22,15,7,9,4
+DE25,Mittelfranken,Deutschland,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.6944208804805969,0.7857142857142857,0.6460890778072771,22,15,7,9,4

@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+LT00,Lietuva,Lietuva,GDP,GDPc,missing,,,,,,,Productivity,Economic opportunities,0.21973545121311722,,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,Employment_20_64,Emp_2064_T,missing,,,,,% aged 20-64,,Productivity,Economic opportunities,0.21973545121311722,,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.21973545121311722,,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,GERD,GERD_c,region,LT00,2014,172.9,172.9,,0.46213576856671923,Productivity,Innovation,0.21973545121311722,0.21973545121311724,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,Patent,Patent,region,LT00,2012,8.653,8.653,,0.014530902532950049,Productivity,Innovation,0.21973545121311722,0.21973545121311724,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,EmpTech,EmpTech,region,LT00,2012,2.4,2.4,,0.18253968253968253,Productivity,Innovation,0.21973545121311722,0.21973545121311724,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,LifeExp,LifeExpT,missing,,,,,,,Equity,Social wellbeing,0.5713445855899896,,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,InfMort,InfMort,missing,,,,,,,Equity,Social wellbeing,0.5713445855899896,,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.5713445855899896,,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.5713445855899896,0.7272727272727273,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.5713445855899896,0.7272727272727273,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,LTUnemp,LTUnemp_T,region,LT00,2012,6.6,6.6,,0.7272727272727273,Equity,Social inclusion,0.5713445855899896,0.7272727272727273,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,Education,TertT,region,LT00,2012,34.1,34.1,,0.35714285714285715,Equity,Human capital,0.5713445855899896,0.4482117301489947,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,EarlyLeave,EarlyLeave_T,region,LT00,2012,6.5,6.5,,0.8761061946902655,Equity,Human capital,0.5713445855899896,0.4482117301489947,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,AdultLearn,AdultLearn_T,region,LT00,2012,5.4,5.4,,0.11138613861386139,Equity,Human capital,0.5713445855899896,0.4482117301489947,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,AirPollution,AirPollutionB,country,LT,2019,11.1,11.1,,0.4041360026580667,Sustainability,Environmental impact,0.4585303415696962,0.4733110205530792,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,Emissions,Emissions,country,LT,2022,4.6,4.6,,0.4976466019562915,Sustainability,Environmental impact,0.4585303415696962,0.4733110205530792,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,ResourceProductivity,DMC,country,LT,2020,56016.543,19.93487597941193,tonnes per resident,0.5181504570448795,Sustainability,Environmental impact,0.4585303415696962,0.4733110205530792,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,Renewable,Renewable_Total,country,LT,2022,29.599,29.599,,0.2571232815502167,Sustainability,Green transition,0.4585303415696962,0.44421100863570223,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,Recycling,Recycling,country,LT,2022,48.4,48.4,,0.699421965317919,Sustainability,Green transition,0.4585303415696962,0.44421100863570223,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,EnergyProductivity,EnergyProductivity,country,LT,2022,12.3,12.3,,0.3760877790389709,Sustainability,Green transition,0.4585303415696962,0.44421100863570223,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.4821428571428572,,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,Participation,Participation,missing,,,,,,,Empowerment,Governance and democracy,0.4821428571428572,,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.4821428571428572,,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.4821428571428572,0.48214285714285715,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,Corruption,CPI,country,LT,2023,61.0,61.0,,0.48214285714285715,Empowerment,Crime and corruption,0.4821428571428572,0.48214285714285715,0.41350578375110714,14,7,7,6,4
+LT00,Lietuva,Lietuva,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.4821428571428572,0.48214285714285715,0.41350578375110714,14,7,7,6,4

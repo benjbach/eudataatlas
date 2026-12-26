@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+HU10,Közép-Magyarország,Magyarország,GDP,GDPc,missing,,,,,,,Productivity,Economic opportunities,0.4278683442053035,,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,Employment_20_64,Emp_2064_T,missing,,,,,% aged 20-64,,Productivity,Economic opportunities,0.4278683442053035,,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.4278683442053035,,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,GERD,GERD_c,region,HU10,2016,425.8,425.8,,0.6150405205624224,Productivity,Innovation,0.4278683442053035,0.4278683442053035,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,Patent,Patent,region,HU10,2012,38.659,38.659,,0.06538990887888486,Productivity,Innovation,0.4278683442053035,0.4278683442053035,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,EmpTech,EmpTech,region,HU10,2012,7.7,7.7,,0.6031746031746033,Productivity,Innovation,0.4278683442053035,0.4278683442053035,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,LifeExp,LifeExpT,missing,,,,,,,Equity,Social wellbeing,0.6129697633626239,0.7434553919848578,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,InfMort,InfMort,missing,,,,,,,Equity,Social wellbeing,0.6129697633626239,0.7434553919848578,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,UnmetHealth,UnmetHealth,region,HU10,2017,5.9000015,5.9000015,,0.7434553919848578,Equity,Social wellbeing,0.6129697633626239,0.7434553919848578,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,AROP,AROP,region,HU10,2017,11.7,11.7,,0.7506493506493507,Equity,Social inclusion,0.6129697633626239,0.7471639471639472,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,MatDepr,MatDepr,region,HU10,2017,11.8,11.8,,0.6813186813186813,Equity,Social inclusion,0.6129697633626239,0.7471639471639472,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,LTUnemp,LTUnemp_T,region,HU10,2012,4.7,4.7,,0.8095238095238095,Equity,Social inclusion,0.6129697633626239,0.7471639471639472,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,Education,TertT,region,HU10,2012,32.4,32.4,,0.3289036544850498,Equity,Human capital,0.6129697633626239,0.4061604430222225,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,EarlyLeave,EarlyLeave_T,region,HU10,2012,8.8,8.8,,0.8252212389380531,Equity,Human capital,0.6129697633626239,0.4061604430222225,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,AdultLearn,AdultLearn_T,region,HU10,2012,3.5,3.5,,0.06435643564356436,Equity,Human capital,0.6129697633626239,0.4061604430222225,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,AirPollution,AirPollutionB,country,HU,2019,14.4,14.4,,0.21913310743845937,Sustainability,Environmental impact,0.355938308921914,0.4681054373598017,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,Emissions,Emissions,country,HU,2022,5.6,5.6,,0.44913221169039996,Sustainability,Environmental impact,0.355938308921914,0.4681054373598017,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,ResourceProductivity,DMC,country,HU,2020,139508.9,14.398130488485533,tonnes per resident,0.7360509929505459,Sustainability,Environmental impact,0.355938308921914,0.4681054373598017,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,Renewable,Renewable_Total,country,HU,2022,15.19,15.19,,0.04250882497505175,Sustainability,Green transition,0.355938308921914,0.26990821913176527,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,Recycling,Recycling,country,HU,2022,32.8,32.8,,0.4739884393063583,Sustainability,Green transition,0.355938308921914,0.26990821913176527,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,EnergyProductivity,EnergyProductivity,country,HU,2022,10.11,10.11,,0.29322739311388574,Sustainability,Green transition,0.355938308921914,0.26990821913176527,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.1428571428571428,,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,Participation,Participation,missing,,,,,,,Empowerment,Governance and democracy,0.1428571428571428,,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.1428571428571428,,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.1428571428571428,0.14285714285714285,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,Corruption,CPI,country,HU,2023,42.0,42.0,,0.14285714285714285,Empowerment,Crime and corruption,0.1428571428571428,0.14285714285714285,0.3496217812814454,17,10,7,7,4
+HU10,Közép-Magyarország,Magyarország,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.1428571428571428,0.14285714285714285,0.3496217812814454,17,10,7,7,4

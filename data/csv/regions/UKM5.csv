@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+UKM5,North Eastern Scotland,United Kingdom,GDP,GDPc,missing,,,,,,,Productivity,Economic opportunities,0.5653531129053749,0.7900338675916064,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,Employment_20_64,Emp_2064_T,region,UKM5,2019,236.9,77.7128985697415,% aged 20-64,0.7900338675916064,Productivity,Economic opportunities,0.5653531129053749,0.7900338675916064,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.5653531129053749,0.7900338675916064,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,GERD,GERD_c,region,UKM5,2018,547.1,547.1,,0.6575671417408109,Productivity,Innovation,0.5653531129053749,0.4025703094201664,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,Patent,Patent,region,UKM5,2012,165.454,165.454,,0.28030251667841843,Productivity,Innovation,0.5653531129053749,0.4025703094201664,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,EmpTech,EmpTech,region,UKM5,2019,3.5,3.5,,0.2698412698412698,Productivity,Innovation,0.5653531129053749,0.4025703094201664,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,LifeExp,LifeExpT,region,UKM5,2018,80.3,80.3,,0.6201550387596897,Equity,Social wellbeing,0.6969482916400835,0.7406330749354004,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,InfMort,InfMort,region,UKM5,2018,2.0,2.0,,0.8611111111111112,Equity,Social wellbeing,0.6969482916400835,0.7406330749354004,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.6969482916400835,0.7406330749354004,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,AROP,AROP,region,UKM5,2019,11.817638,11.817638,,0.7475938181818181,Equity,Social inclusion,0.6969482916400835,0.7475938181818181,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.6969482916400835,0.7475938181818181,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,LTUnemp,LTUnemp_T,missing,,,,,,,Equity,Social inclusion,0.6969482916400835,0.7475938181818181,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,Education,TertT,region,UKM5,2019,55.8,55.8,,0.7176079734219268,Equity,Human capital,0.6969482916400835,0.6108767721213952,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,EarlyLeave,EarlyLeave_T,region,UKM5,2017,11.7,11.7,,0.7610619469026549,Equity,Human capital,0.6969482916400835,0.6108767721213952,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,AdultLearn,AdultLearn_T,region,UKM5,2019,15.2,15.2,,0.35396039603960394,Equity,Human capital,0.6969482916400835,0.6108767721213952,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,AirPollution,AirPollutionB,country,UK,2019,10.2,10.2,,0.46423733732695394,Sustainability,Environmental impact,0.4473100442208052,0.6020189106236313,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,Emissions,Emissions,country,UK,2018,7.6,7.6,,0.37381635400663327,Sustainability,Environmental impact,0.4473100442208052,0.6020189106236313,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,ResourceProductivity,DMC,country,UK,2019,566789.9,8.504342993886967,tonnes per resident,0.9680030405373068,Sustainability,Environmental impact,0.4473100442208052,0.6020189106236313,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,Renewable,Renewable_Total,country,UK,2019,12.336,12.336,,0.0,Sustainability,Green transition,0.4473100442208052,0.33110601530782224,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,Recycling,Recycling,country,UK,2018,44.1,44.1,,0.6372832369942196,Sustainability,Green transition,0.4473100442208052,0.33110601530782224,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,EnergyProductivity,EnergyProductivity,country,UK,2019,11.77,11.77,,0.3560348089292471,Sustainability,Green transition,0.4473100442208052,0.33110601530782224,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.7450148583766173,0.6964089194393306,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,Participation,Participation,region,UKM5,2019,67.574295,67.574295,,0.6964089194393306,Empowerment,Governance and democracy,0.7450148583766173,0.6964089194393306,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.7450148583766173,0.6964089194393306,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.7450148583766173,0.797018252571569,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,Corruption,CPI,country,UK,2023,71.0,71.0,,0.6607142857142857,Empowerment,Crime and corruption,0.7450148583766173,0.797018252571569,0.6027738780171402,19,12,7,9,4
+UKM5,North Eastern Scotland,United Kingdom,OECD_Regional,HOMIC_RA,region,UKM5,2015,0.2,0.2,,0.9333222194288523,Empowerment,Crime and corruption,0.7450148583766173,0.797018252571569,0.6027738780171402,19,12,7,9,4

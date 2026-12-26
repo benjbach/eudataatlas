@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,GDP,GDPc,region,TR21,2022,29700.0,29700.0,,0.5121492321123364,Productivity,Economic opportunities,0.2186027474351201,0.4995382108379742,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,Employment_20_64,Emp_2064_T,region,TR21,2023,769.4,63.13305369017376,% aged 20-64,0.4869271895636119,Productivity,Economic opportunities,0.2186027474351201,0.4995382108379742,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.2186027474351201,0.4995382108379742,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.2186027474351201,0.07639396032047358,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,Patent,Patent,region,TR21,2012,5.939,5.939,,0.009930777783804308,Productivity,Innovation,0.2186027474351201,0.07639396032047358,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,EmpTech,EmpTech,region,TR21,2023,1.9,1.9,,0.14285714285714285,Productivity,Innovation,0.2186027474351201,0.07639396032047358,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,LifeExp,LifeExpT,region,TR21,2019,78.4,78.4,,0.472868217054264,Equity,Social wellbeing,0.509029741099909,0.4968507751937986,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,InfMort,InfMort,region,TR21,2018,6.9,6.9,,0.5208333333333333,Equity,Social wellbeing,0.509029741099909,0.4968507751937986,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.509029741099909,0.4968507751937986,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.509029741099909,0.9696969696969697,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.509029741099909,0.9696969696969697,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,LTUnemp,LTUnemp_T,region,TR21,2023,1.0,1.0,,0.9696969696969697,Equity,Social inclusion,0.509029741099909,0.9696969696969697,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,Education,TertT,region,TR21,2023,22.8,22.8,,0.16943521594684388,Equity,Human capital,0.509029741099909,0.2765636881801843,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,EarlyLeave,EarlyLeave_T,region,TR21,2023,24.2,24.2,,0.4845132743362832,Equity,Human capital,0.509029741099909,0.2765636881801843,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,AdultLearn,AdultLearn_T,region,TR21,2023,8.0,8.0,,0.17574257425742573,Equity,Human capital,0.509029741099909,0.2765636881801843,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,AirPollution,AirPollutionB,missing,,,,,,,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,Emissions,Emissions,country,TR,2018,5.4,5.4,,0.4581015139280854,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,ResourceProductivity,DMC,country,TR,2019,878875.0,10.717480423670674,tonnes per resident,0.8809042506844845,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,Renewable,Renewable_Total,missing,,,,,,,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,Recycling,Recycling,country,TR,2021,12.3,12.3,,0.1777456647398844,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,EnergyProductivity,EnergyProductivity,country,TR,2022,11.94,11.94,,0.36246689368142265,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.6489025462438678,0.9810544801468466,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,Participation,Participation,region,TR21,2018,90.133095,90.133095,,0.9810544801468466,Empowerment,Governance and democracy,0.6489025462438678,0.9810544801468466,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.6489025462438678,0.9810544801468466,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,Crimes,Crimes,region,TR21,2022,2890.0,152.75826453925677,"per 100,000 residents",0.8611425538303092,Empowerment,Crime and corruption,0.6489025462438678,0.4305712769151546,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,Corruption,CPI,country,TR,2023,34.0,34.0,,0.0,Empowerment,Crime and corruption,0.6489025462438678,0.4305712769151546,0.4252136959625573,17,12,5,9,4
+TR21,"Tekirdağ, Edirne, Kırklareli",Türkiye,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.6489025462438678,0.4305712769151546,0.4252136959625573,17,12,5,9,4

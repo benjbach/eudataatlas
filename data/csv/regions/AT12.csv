@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+AT12,Niederösterreich,Österreich,GDP,GDPc,region,AT12,2022,37300.0,37300.0,,0.6028175529501646,Productivity,Economic opportunities,0.5627138576964801,0.7515697035611546,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,Employment_20_64,Emp_2064_T,region,AT12,2023,793.1,77.60623276585835,% aged 20-64,0.7878163462296669,Productivity,Economic opportunities,0.5627138576964801,0.7515697035611546,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,HHIncome,HHIncPc,region,AT12,2021,23100.0,23100.0,,0.8640752115036322,Productivity,Economic opportunities,0.5627138576964801,0.7515697035611546,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,GERD,GERD_c,region,AT12,2021,473.532,473.532,,0.633066568229623,Productivity,Innovation,0.5627138576964801,0.4200887683475007,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,Patent,Patent,region,AT12,2012,145.362,145.362,,0.24624735586049792,Productivity,Innovation,0.5627138576964801,0.4200887683475007,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,EmpTech,EmpTech,region,AT12,2023,4.9,4.9,,0.38095238095238104,Productivity,Innovation,0.5627138576964801,0.4200887683475007,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,LifeExp,LifeExpT,region,AT12,2022,81.1,81.1,,0.6821705426356584,Equity,Social wellbeing,0.7206774424143867,0.7716408268733848,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,InfMort,InfMort,region,AT12,2018,2.0,2.0,,0.8611111111111112,Equity,Social wellbeing,0.7206774424143867,0.7716408268733848,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.7206774424143867,0.7716408268733848,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,AROP,AROP,region,AT12,2023,10.3,10.3,,0.7870129870129869,Equity,Social inclusion,0.7206774424143867,0.8986180486180486,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,MatDepr,MatDepr,region,AT12,2018,2.1,2.1,,0.9478021978021978,Equity,Social inclusion,0.7206774424143867,0.8986180486180486,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,LTUnemp,LTUnemp_T,region,AT12,2023,1.2,1.2,,0.961038961038961,Equity,Social inclusion,0.7206774424143867,0.8986180486180486,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,Education,TertT,region,AT12,2023,36.0,36.0,,0.38870431893687707,Equity,Human capital,0.7206774424143867,0.5370274363160892,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,EarlyLeave,EarlyLeave_T,region,AT12,2023,6.4,6.4,,0.8783185840707964,Equity,Human capital,0.7206774424143867,0.5370274363160892,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,AdultLearn,AdultLearn_T,region,AT12,2023,14.8,14.8,,0.3440594059405941,Equity,Human capital,0.7206774424143867,0.5370274363160892,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,AirPollution,AirPollutionB,country,AT,2019,12.0,12.0,,0.34872283528801495,Sustainability,Environmental impact,0.4741920256513238,0.42182653150040944,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,Emissions,Emissions,country,AT,2022,7.8,7.8,,0.36741005539605887,Sustainability,Environmental impact,0.4741920256513238,0.42182653150040944,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,ResourceProductivity,DMC,country,AT,2020,170385.9,19.14219468593867,tonnes per resident,0.5493467038171544,Sustainability,Environmental impact,0.4741920256513238,0.42182653150040944,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,Renewable,Renewable_Total,country,AT,2022,33.758,33.758,,0.3190693933481286,Sustainability,Green transition,0.4741920256513238,0.5330082446635166,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,Recycling,Recycling,country,AT,2022,62.6,62.6,,0.9046242774566474,Sustainability,Green transition,0.4741920256513238,0.5330082446635166,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,EnergyProductivity,EnergyProductivity,country,AT,2022,12.28,12.28,,0.37533106318577375,Sustainability,Green transition,0.4741920256513238,0.5330082446635166,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,QualityGov,EQI_Qual,region,AT12,2024,0.798,0.798,,0.673917228103946,Empowerment,Governance and democracy,0.7847551163053048,0.7502866506517409,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,Participation,Participation,region,AT12,2019,79.455055,79.455055,,0.8463196235473252,Empowerment,Governance and democracy,0.7847551163053048,0.7502866506517409,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,Dim4,EQI_Impart,region,AT12,2024,1.394,1.394,,0.7306231003039515,Empowerment,Governance and democracy,0.7847551163053048,0.7502866506517409,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,Crimes,Crimes,region,AT12,2022,1429.0,84.11839914857346,"per 100,000 residents",0.9247691499043321,Empowerment,Crime and corruption,0.7847551163053048,0.8208101316156645,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,Corruption,CPI,country,AT,2023,71.0,71.0,,0.6607142857142857,Empowerment,Crime and corruption,0.7847551163053048,0.8208101316156645,0.6236829304630718,26,19,7,9,4
+AT12,Niederösterreich,Österreich,OECD_Regional,HOMIC_RA,region,AT12,2018,0.4,0.4,,0.8769469592283756,Empowerment,Crime and corruption,0.7847551163053048,0.8208101316156645,0.6236829304630718,26,19,7,9,4

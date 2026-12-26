@@ -32,7 +32,7 @@ def national_values(path, field, year):
 def collect():
     region_codes = set(json.loads((DATA / "geo/region_codes.json").read_text()))
     metadata, regional, national = [], [], []
-    for path in sorted((DATA / "csv").rglob("*.csv"), key=lambda p: p.stem.lower()):
+    for path in sorted((path for folder in ("measures", "nuts") for path in (DATA / "csv" / folder).glob("*.csv")), key=lambda p: p.stem.lower()):
         column, level, year, values = snapshot(path)
         # Keep NUTS 2 distinct from overlapping NUTS 1 totals.
         regions = {k: float(v) for k, v in values.items() if k in region_codes and len(k) == 4}

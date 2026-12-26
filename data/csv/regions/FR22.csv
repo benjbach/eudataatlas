@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+FR22,Picardie,France,GDP,GDPc,missing,,,,,,,Productivity,Economic opportunities,0.31493643796665705,,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,Employment_20_64,Emp_2064_T,missing,,,,,% aged 20-64,,Productivity,Economic opportunities,0.31493643796665705,,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.31493643796665705,,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,GERD,GERD_c,region,FR22,2013,274.6,274.6,,0.5406196080480834,Productivity,Innovation,0.31493643796665705,0.3149364379666571,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,Patent,Patent,region,FR22,2012,52.738,52.738,,0.0892532678852308,Productivity,Innovation,0.31493643796665705,0.3149364379666571,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,EmpTech,EmpTech,missing,,,,,,,Productivity,Innovation,0.31493643796665705,0.3149364379666571,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,LifeExp,LifeExpT,missing,,,,,,,Equity,Social wellbeing,,,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,InfMort,InfMort,missing,,,,,,,Equity,Social wellbeing,,,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,,,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,AROP,AROP,missing,,,,,,,Equity,Social inclusion,,,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,,,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,LTUnemp,LTUnemp_T,missing,,,,,,,Equity,Social inclusion,,,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,Education,TertT,missing,,,,,,,Equity,Human capital,,,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,EarlyLeave,EarlyLeave_T,missing,,,,,,,Equity,Human capital,,,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,AdultLearn,AdultLearn_T,missing,,,,,,,Equity,Human capital,,,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,AirPollution,AirPollutionB,country,FR,2019,10.4,10.4,,0.4504354342177952,Sustainability,Environmental impact,0.45570184890911536,0.5973049605187016,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,Emissions,Emissions,country,FR,2022,5.7,5.7,,0.4447669892487748,Sustainability,Environmental impact,0.45570184890911536,0.5973049605187016,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,ResourceProductivity,DMC,country,FR,2020,696044.8,10.315801645297066,tonnes per resident,0.896712458089535,Sustainability,Environmental impact,0.45570184890911536,0.5973049605187016,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,Renewable,Renewable_Total,country,FR,2022,20.259,20.259,,0.1180089068946514,Sustainability,Green transition,0.45570184890911536,0.3467619593397206,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,Recycling,Recycling,country,FR,2022,41.2,41.2,,0.5953757225433526,Sustainability,Green transition,0.45570184890911536,0.3467619593397206,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,EnergyProductivity,EnergyProductivity,country,FR,2022,11.0,11.0,,0.3269012485811578,Sustainability,Green transition,0.45570184890911536,0.3467619593397206,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.6607142857142857,,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,Participation,Participation,missing,,,,,,,Empowerment,Governance and democracy,0.6607142857142857,,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.6607142857142857,,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.6607142857142857,0.6607142857142857,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,Corruption,CPI,country,FR,2023,71.0,71.0,,0.6607142857142857,Empowerment,Crime and corruption,0.6607142857142857,0.6607142857142857,0.45649930147848605,9,2,7,4,3
+FR22,Picardie,France,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.6607142857142857,0.6607142857142857,0.45649930147848605,9,2,7,4,3

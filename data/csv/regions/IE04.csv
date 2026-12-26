@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+IE04,Northern and Western,Éire/Ireland,GDP,GDPc,region,IE04,2022,37300.0,37300.0,,0.6028175529501646,Productivity,Economic opportunities,0.5984624908036259,0.6636134454807746,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,Employment_20_64,Emp_2064_T,region,IE04,2023,416.1,79.13866097613858,% aged 20-64,0.8196746566555455,Productivity,Economic opportunities,0.5984624908036259,0.6636134454807746,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,HHIncome,HHIncPc,region,IE04,2021,15200.0,15200.0,,0.5683481268366137,Productivity,Economic opportunities,0.5984624908036259,0.6636134454807746,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.5984624908036259,0.5396825396825398,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,Patent,Patent,missing,,,,,,,Productivity,Innovation,0.5984624908036259,0.5396825396825398,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,EmpTech,EmpTech,region,IE04,2023,6.9,6.9,,0.5396825396825398,Productivity,Innovation,0.5984624908036259,0.5396825396825398,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,LifeExp,LifeExpT,region,IE04,2022,82.5,82.5,,0.7906976744186045,Equity,Social wellbeing,0.7530736000533929,0.8554798190729304,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,InfMort,InfMort,region,IE04,2018,2.4,2.4,,0.8333333333333334,Equity,Social wellbeing,0.7530736000533929,0.8554798190729304,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,UnmetHealth,UnmetHealth,region,IE04,2023,2.0999985,2.0999985,,0.9424084494668533,Equity,Social wellbeing,0.7530736000533929,0.8554798190729304,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,AROP,AROP,region,IE04,2023,17.1,17.1,,0.6103896103896104,Equity,Social inclusion,0.7530736000533929,0.8241758241758242,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,MatDepr,MatDepr,region,IE04,2020,3.8,3.8,,0.9010989010989011,Equity,Social inclusion,0.7530736000533929,0.8241758241758242,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,LTUnemp,LTUnemp_T,region,IE04,2023,1.2,1.2,,0.961038961038961,Equity,Social inclusion,0.7530736000533929,0.8241758241758242,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,Education,TertT,region,IE04,2023,52.0,52.0,,0.6544850498338871,Equity,Human capital,0.7530736000533929,0.6031685467961726,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,EarlyLeave,EarlyLeave_T,region,IE04,2019,6.2,6.2,,0.8827433628318584,Equity,Human capital,0.7530736000533929,0.6031685467961726,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,AdultLearn,AdultLearn_T,region,IE04,2023,11.9,11.9,,0.2722772277227723,Equity,Human capital,0.7530736000533929,0.6031685467961726,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,AirPollution,AirPollutionB,country,IE,2019,8.8,8.8,,0.56917341423692,Sustainability,Environmental impact,0.468776186334785,0.41169729599861044,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,Emissions,Emissions,country,IE,2022,13.0,13.0,,0.2414258319257725,Sustainability,Environmental impact,0.468776186334785,0.41169729599861044,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,ResourceProductivity,DMC,country,IE,2020,111854.54,22.31467501895224,tonnes per resident,0.42449264183313873,Sustainability,Environmental impact,0.468776186334785,0.41169729599861044,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,Renewable,Renewable_Total,country,IE,2022,13.107,13.107,,0.011483638421781663,Sustainability,Green transition,0.468776186334785,0.533693004714775,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,Recycling,Recycling,country,IE,2020,40.8,40.8,,0.5895953757225433,Sustainability,Green transition,0.468776186334785,0.533693004714775,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,EnergyProductivity,EnergyProductivity,country,IE,2022,28.79,28.79,,1.0,Sustainability,Green transition,0.468776186334785,0.533693004714775,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,QualityGov,EQI_Qual,region,IE04,2024,1.034,1.034,,0.7193455245428296,Empowerment,Governance and democracy,0.7277082852453114,0.6539629325370561,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,Participation,Participation,region,IE04,2020,62.679012,62.679012,,0.6346405375060286,Empowerment,Governance and democracy,0.7277082852453114,0.6539629325370561,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,Dim4,EQI_Impart,region,IE04,2024,0.748,0.748,,0.6079027355623101,Empowerment,Governance and democracy,0.7277082852453114,0.6539629325370561,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.7277082852453114,0.8097861771250656,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,Corruption,CPI,country,IE,2023,77.0,77.0,,0.7678571428571429,Empowerment,Crime and corruption,0.7277082852453114,0.8097861771250656,0.6271004702340821,24,17,7,9,4
+IE04,Northern and Western,Éire/Ireland,OECD_Regional,HOMIC_RA,region,IE04,2018,0.5,0.5,,0.8517152113929882,Empowerment,Crime and corruption,0.7277082852453114,0.8097861771250656,0.6271004702340821,24,17,7,9,4

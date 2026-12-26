@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+SI01,Vzhodna Slovenija,Slovenija,GDP,GDPc,missing,,,,,,,Productivity,Economic opportunities,0.1484535012410345,,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,Employment_20_64,Emp_2064_T,missing,,,,,% aged 20-64,,Productivity,Economic opportunities,0.1484535012410345,,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.1484535012410345,,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.1484535012410345,0.14845350124103449,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,Patent,Patent,region,SI01,2012,34.778,34.778,,0.05881176438683084,Productivity,Innovation,0.1484535012410345,0.14845350124103449,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,EmpTech,EmpTech,region,SI01,2009,3.1,3.1,,0.2380952380952381,Productivity,Innovation,0.1484535012410345,0.14845350124103449,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,LifeExp,LifeExpT,missing,,,,,,,Equity,Social wellbeing,0.6769500453605038,0.8534029689427193,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,InfMort,InfMort,missing,,,,,,,Equity,Social wellbeing,0.6769500453605038,0.8534029689427193,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,UnmetHealth,UnmetHealth,region,SI01,2017,3.800003,3.800003,,0.8534029689427193,Equity,Social wellbeing,0.6769500453605038,0.8534029689427193,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,AROP,AROP,region,SI01,2017,14.8,14.8,,0.6701298701298701,Equity,Social inclusion,0.6769500453605038,0.8095127095127096,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,MatDepr,MatDepr,region,SI01,2017,6.0,6.0,,0.8406593406593407,Equity,Social inclusion,0.6769500453605038,0.8095127095127096,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,LTUnemp,LTUnemp_T,region,SI01,2009,2.2,2.2,,0.9177489177489178,Equity,Social inclusion,0.6769500453605038,0.8095127095127096,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,Education,TertT,region,SI01,2009,19.1,19.1,,0.10797342192691034,Equity,Human capital,0.6769500453605038,0.437799020545338,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,EarlyLeave,EarlyLeave_T,region,SI01,2009,5.6,5.6,,0.8960176991150443,Equity,Human capital,0.6769500453605038,0.437799020545338,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,AdultLearn,AdultLearn_T,region,SI01,2009,13.4,13.4,,0.3094059405940594,Equity,Human capital,0.6769500453605038,0.437799020545338,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,AirPollution,AirPollutionB,country,SI,2019,15.3,15.3,,0.1760426008613757,Sustainability,Environmental impact,0.4580876897612707,0.44853505624029705,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,Emissions,Emissions,country,SI,2022,7.3,7.3,,0.38374905055307407,Sustainability,Environmental impact,0.4580876897612707,0.44853505624029705,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,ResourceProductivity,DMC,country,SI,2020,27526.387,13.133689209351193,tonnes per resident,0.7858135173064414,Sustainability,Environmental impact,0.4580876897612707,0.44853505624029705,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,Renewable,Renewable_Total,country,SI,2022,25.002,25.002,,0.18865339072670131,Sustainability,Green transition,0.4580876897612707,0.46784372266472324,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,Recycling,Recycling,country,SI,2022,62.6,62.6,,0.9046242774566474,Sustainability,Green transition,0.4580876897612707,0.46784372266472324,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,EnergyProductivity,EnergyProductivity,country,SI,2022,10.56,10.56,,0.31025349981082107,Sustainability,Green transition,0.4580876897612707,0.46784372266472324,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.3928571428571428,,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,Participation,Participation,missing,,,,,,,Empowerment,Governance and democracy,0.3928571428571428,,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.3928571428571428,,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.3928571428571428,0.39285714285714285,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,Corruption,CPI,country,SI,2023,56.0,56.0,,0.39285714285714285,Empowerment,Crime and corruption,0.3928571428571428,0.39285714285714285,0.37871068049771994,16,9,7,7,4
+SI01,Vzhodna Slovenija,Slovenija,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.3928571428571428,0.39285714285714285,0.37871068049771994,16,9,7,7,4

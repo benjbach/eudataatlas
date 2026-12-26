@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+IE06,Eastern and Midland,Éire/Ireland,GDP,GDPc,region,IE06,2022,87600.0,87600.0,,0.9425707155752726,Productivity,Economic opportunities,0.8604553588633113,0.8183426867652216,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,Employment_20_64,Emp_2064_T,region,IE06,2023,1264.8,80.33516175009719,% aged 20-64,0.8445492268480419,Productivity,Economic opportunities,0.8604553588633113,0.8183426867652216,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,HHIncome,HHIncPc,region,IE06,2021,17500.0,17500.0,,0.6679081178723506,Productivity,Economic opportunities,0.8604553588633113,0.8183426867652216,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.8604553588633113,0.9047619047619048,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,Patent,Patent,missing,,,,,,,Productivity,Innovation,0.8604553588633113,0.9047619047619048,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,EmpTech,EmpTech,region,IE06,2023,11.5,11.5,,0.9047619047619048,Productivity,Innovation,0.8604553588633113,0.9047619047619048,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,LifeExp,LifeExpT,region,IE06,2022,83.0,83.0,,0.8294573643410851,Equity,Social wellbeing,0.7831127757658783,0.8271571481316385,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,InfMort,InfMort,region,IE06,2018,2.9,2.9,,0.7986111111111112,Equity,Social wellbeing,0.7831127757658783,0.8271571481316385,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,UnmetHealth,UnmetHealth,region,IE06,2023,3.800003,3.800003,,0.8534029689427193,Equity,Social wellbeing,0.7831127757658783,0.8271571481316385,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,AROP,AROP,region,IE06,2023,10.9,10.9,,0.7714285714285714,Equity,Social inclusion,0.7831127757658783,0.8719724719724719,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,MatDepr,MatDepr,region,IE06,2020,4.6,4.6,,0.8791208791208791,Equity,Social inclusion,0.7831127757658783,0.8719724719724719,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,LTUnemp,LTUnemp_T,region,IE06,2023,1.1,1.1,,0.9653679653679653,Equity,Social inclusion,0.7831127757658783,0.8719724719724719,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,Education,TertT,region,IE06,2023,58.0,58.0,,0.7541528239202658,Equity,Human capital,0.7831127757658783,0.6647287064284002,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,EarlyLeave,EarlyLeave_T,region,IE06,2023,3.7,3.7,,0.9380530973451328,Equity,Human capital,0.7831127757658783,0.6647287064284002,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,AdultLearn,AdultLearn_T,region,IE06,2023,13.1,13.1,,0.30198019801980197,Equity,Human capital,0.7831127757658783,0.6647287064284002,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,AirPollution,AirPollutionB,country,IE,2019,8.8,8.8,,0.56917341423692,Sustainability,Environmental impact,0.468776186334785,0.41169729599861044,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,Emissions,Emissions,country,IE,2022,13.0,13.0,,0.2414258319257725,Sustainability,Environmental impact,0.468776186334785,0.41169729599861044,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,ResourceProductivity,DMC,country,IE,2020,111854.54,22.31467501895224,tonnes per resident,0.42449264183313873,Sustainability,Environmental impact,0.468776186334785,0.41169729599861044,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,Renewable,Renewable_Total,country,IE,2022,13.107,13.107,,0.011483638421781663,Sustainability,Green transition,0.468776186334785,0.533693004714775,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,Recycling,Recycling,country,IE,2020,40.8,40.8,,0.5895953757225433,Sustainability,Green transition,0.468776186334785,0.533693004714775,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,EnergyProductivity,EnergyProductivity,country,IE,2022,28.79,28.79,,1.0,Sustainability,Green transition,0.468776186334785,0.533693004714775,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,QualityGov,EQI_Qual,region,IE06,2024,1.032,1.032,,0.7189605389797882,Empowerment,Governance and democracy,0.7025724486225393,0.6596741212600438,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,Participation,Participation,region,IE06,2020,61.056293,61.056293,,0.6141651682653889,Empowerment,Governance and democracy,0.7025724486225393,0.6596741212600438,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,Dim4,EQI_Impart,region,IE06,2024,0.948,0.948,,0.6458966565349544,Empowerment,Governance and democracy,0.7025724486225393,0.6596741212600438,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.7025724486225393,0.7482596567392534,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,Corruption,CPI,country,IE,2023,77.0,77.0,,0.7678571428571429,Empowerment,Crime and corruption,0.7025724486225393,0.7482596567392534,0.6891129773542068,24,17,7,9,4
+IE06,Eastern and Midland,Éire/Ireland,OECD_Regional,HOMIC_RA,region,IE06,2018,1.1,1.1,,0.7286621706213638,Empowerment,Crime and corruption,0.7025724486225393,0.7482596567392534,0.6891129773542068,24,17,7,9,4

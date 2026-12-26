@@ -182,3 +182,25 @@
   transform-origin: left;
   transform: scaleX(0);
 }
+
+.spes:has([data-tree="SPES2"]:not([hidden])) .tree-controls {
+  position: static;
+  flex-flow: row wrap;
+  align-items: center;
+  gap: .6rem;
+  margin-right: 31%;
+}
+.spes svg.level-tree { min-width: 760px; font-size: 16px; }
+.level-tree .level-category {
+  font-weight: 600;
+  paint-order: stroke;
+  stroke: var(--canvas);
+  stroke-width: 8px;
+  stroke-linejoin: round;
+}
+.level-tree .spes-stem { stroke-width: 1.6; }
+.level-tree a:hover text, .level-tree a:focus-visible text { fill: var(--accent); }
+.level-tree a.match text { font-size: 17px; }
+.spes-levels section { margin-left: 1rem; }
+.spes-levels a { display: block; color: var(--text); }
+.spes-levels a.match { color: var(--accent); font-weight: bold; }

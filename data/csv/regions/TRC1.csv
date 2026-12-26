@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,GDP,GDPc,region,TRC1,2022,17400.0,17400.0,,0.29938187397344385,Productivity,Economic opportunities,0.0975219566716492,0.25691528431990435,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,Employment_20_64,Emp_2064_T,region,TRC1,2023,800.5,50.026466219167794,% aged 20-64,0.21444869466636482,Productivity,Economic opportunities,0.0975219566716492,0.25691528431990435,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.0975219566716492,0.25691528431990435,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.0975219566716492,0.023809523809523815,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,Patent,Patent,missing,,,,,,,Productivity,Innovation,0.0975219566716492,0.023809523809523815,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,EmpTech,EmpTech,region,TRC1,2023,0.4,0.4,,0.023809523809523815,Productivity,Innovation,0.0975219566716492,0.023809523809523815,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,LifeExp,LifeExpT,region,TRC1,2019,77.8,77.8,,0.42635658914728664,Equity,Social wellbeing,0.33754692273209175,0.21317829457364332,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,InfMort,InfMort,region,TRC1,2018,14.4,14.4,,0.0,Equity,Social wellbeing,0.33754692273209175,0.21317829457364332,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.33754692273209175,0.21317829457364332,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.33754692273209175,0.922077922077922,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.33754692273209175,0.922077922077922,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,LTUnemp,LTUnemp_T,region,TRC1,2023,2.1,2.1,,0.922077922077922,Equity,Social inclusion,0.33754692273209175,0.922077922077922,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,Education,TertT,region,TRC1,2023,19.8,19.8,,0.1196013289036545,Equity,Human capital,0.33754692273209175,0.20153947156100963,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,EarlyLeave,EarlyLeave_T,region,TRC1,2023,29.1,29.1,,0.3761061946902655,Equity,Human capital,0.33754692273209175,0.20153947156100963,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,AdultLearn,AdultLearn_T,region,TRC1,2023,5.3,5.3,,0.1089108910891089,Equity,Human capital,0.33754692273209175,0.20153947156100963,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,AirPollution,AirPollutionB,missing,,,,,,,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,Emissions,Emissions,country,TR,2018,5.4,5.4,,0.4581015139280854,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,ResourceProductivity,DMC,country,TR,2019,878875.0,10.717480423670674,tonnes per resident,0.8809042506844845,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,Renewable,Renewable_Total,missing,,,,,,,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,Recycling,Recycling,country,TR,2021,12.3,12.3,,0.1777456647398844,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,EnergyProductivity,EnergyProductivity,country,TR,2022,11.94,11.94,,0.36246689368142265,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.6046502318085114,0.937892674991192,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,Participation,Participation,region,TRC1,2018,86.712425,86.712425,,0.937892674991192,Empowerment,Governance and democracy,0.6046502318085114,0.937892674991192,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.6046502318085114,0.937892674991192,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,Crimes,Crimes,region,TRC1,2022,7177.0,246.76747331699906,"per 100,000 residents",0.7739995222976197,Empowerment,Crime and corruption,0.6046502318085114,0.38699976114880985,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,Corruption,CPI,country,TR,2023,34.0,34.0,,0.0,Empowerment,Crime and corruption,0.6046502318085114,0.38699976114880985,0.32363772796551704,16,11,5,9,4
+TRC1,"Gaziantep, Adıyaman, Kilis",Türkiye,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.6046502318085114,0.38699976114880985,0.32363772796551704,16,11,5,9,4

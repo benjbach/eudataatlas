@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+RS11,City of Belgrade,Srbija/Сpбија,GDP,GDPc,region,RS11,2019,22100.0,22100.0,,0.39453140455474855,Productivity,Economic opportunities,0.6272121615877351,0.5700892798559253,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,Employment_20_64,Emp_2064_T,region,RS11,2023,760.7,75.57783712464432,% aged 20-64,0.745647155157102,Productivity,Economic opportunities,0.6272121615877351,0.5700892798559253,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.6272121615877351,0.5700892798559253,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,GERD,GERD_c,region,RS11,2021,343.274,343.274,,0.5784894102545761,Productivity,Innovation,0.6272121615877351,0.6900383559209389,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,Patent,Patent,missing,,,,,,,Productivity,Innovation,0.6272121615877351,0.6900383559209389,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,EmpTech,EmpTech,region,RS11,2023,10.2,10.2,,0.8015873015873016,Productivity,Innovation,0.6272121615877351,0.6900383559209389,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,LifeExp,LifeExpT,region,RS11,2022,76.3,76.3,,0.31007751937984485,Equity,Social wellbeing,0.6213606154876326,0.5126776485788114,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,InfMort,InfMort,region,RS11,2018,4.1,4.1,,0.7152777777777778,Equity,Social wellbeing,0.6213606154876326,0.5126776485788114,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.6213606154876326,0.5126776485788114,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.6213606154876326,0.9090909090909091,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.6213606154876326,0.9090909090909091,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,LTUnemp,LTUnemp_T,region,RS11,2023,2.4,2.4,,0.9090909090909091,Equity,Social inclusion,0.6213606154876326,0.9090909090909091,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,Education,TertT,region,RS11,2023,42.2,42.2,,0.4916943521594685,Equity,Human capital,0.6213606154876326,0.5258902900550838,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,EarlyLeave,EarlyLeave_T,region,RS11,2023,6.3,6.3,,0.8805309734513275,Equity,Human capital,0.6213606154876326,0.5258902900550838,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,AdultLearn,AdultLearn_T,region,RS11,2023,9.2,9.2,,0.20544554455445543,Equity,Human capital,0.6213606154876326,0.5258902900550838,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,AirPollution,AirPollutionB,missing,,,,,,,Sustainability,Environmental impact,0.3351881995971375,0.5562744695129902,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,Emissions,Emissions,missing,,,,,,,Sustainability,Environmental impact,0.3351881995971375,0.5562744695129902,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,ResourceProductivity,DMC,country,RS,2020,131373.02,18.966163565504807,tonnes per resident,0.5562744695129902,Sustainability,Environmental impact,0.3351881995971375,0.5562744695129902,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,Renewable,Renewable_Total,country,RS,2022,24.67,24.67,,0.18370842580318447,Sustainability,Green transition,0.3351881995971375,0.1958316889750745,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,Recycling,Recycling,country,RS,2022,17.6,17.6,,0.2543352601156069,Sustainability,Green transition,0.3351881995971375,0.1958316889750745,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,EnergyProductivity,EnergyProductivity,country,RS,2022,6.31,6.31,,0.14945138100643207,Sustainability,Green transition,0.3351881995971375,0.1958316889750745,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.0357142857142857,,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,Participation,Participation,missing,,,,,,,Empowerment,Governance and democracy,0.0357142857142857,,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.0357142857142857,,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.0357142857142857,0.03571428571428571,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,Corruption,CPI,country,RS,2023,36.0,36.0,,0.03571428571428571,Empowerment,Crime and corruption,0.0357142857142857,0.03571428571428571,0.33558076258635794,15,10,5,8,4
+RS11,City of Belgrade,Srbija/Сpбија,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.0357142857142857,0.03571428571428571,0.33558076258635794,15,10,5,8,4

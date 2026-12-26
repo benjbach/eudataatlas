@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+IE01,"Border, Midland and Western",Éire/Ireland,GDP,GDPc,missing,,,,,,,Productivity,Economic opportunities,0.3553304184606836,,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,Employment_20_64,Emp_2064_T,missing,,,,,% aged 20-64,,Productivity,Economic opportunities,0.3553304184606836,,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.3553304184606836,,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,GERD,GERD_c,region,IE01,2017,308.9,308.9,,0.5605886337559383,Productivity,Innovation,0.3553304184606836,0.3553304184606836,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,Patent,Patent,region,IE01,2012,54.774,54.774,,0.09270420892769975,Productivity,Innovation,0.3553304184606836,0.3553304184606836,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,EmpTech,EmpTech,region,IE01,2011,5.3,5.3,,0.41269841269841273,Productivity,Innovation,0.3553304184606836,0.3553304184606836,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,LifeExp,LifeExpT,missing,,,,,,,Equity,Social wellbeing,0.6323215703337861,0.9476439735752852,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,InfMort,InfMort,missing,,,,,,,Equity,Social wellbeing,0.6323215703337861,0.9476439735752852,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,UnmetHealth,UnmetHealth,region,IE01,2011,2.0,2.0,,0.9476439735752852,Equity,Social wellbeing,0.6323215703337861,0.9476439735752852,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,AROP,AROP,region,IE01,2011,19.9,19.9,,0.5376623376623377,Equity,Social inclusion,0.6323215703337861,0.6574092574092574,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,MatDepr,MatDepr,region,IE01,2011,6.6,6.6,,0.8241758241758241,Equity,Social inclusion,0.6323215703337861,0.6574092574092574,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,LTUnemp,LTUnemp_T,region,IE01,2011,9.3,9.3,,0.6103896103896104,Equity,Social inclusion,0.6323215703337861,0.6574092574092574,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,Education,TertT,region,IE01,2011,34.4,34.4,,0.36212624584717606,Equity,Human capital,0.6323215703337861,0.4059755496321102,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,EarlyLeave,EarlyLeave_T,region,IE01,2011,12.9,12.9,,0.7345132743362832,Equity,Human capital,0.6323215703337861,0.4059755496321102,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,AdultLearn,AdultLearn_T,region,IE01,2011,5.8,5.8,,0.12128712871287128,Equity,Human capital,0.6323215703337861,0.4059755496321102,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,AirPollution,AirPollutionB,country,IE,2019,8.8,8.8,,0.56917341423692,Sustainability,Environmental impact,0.468776186334785,0.41169729599861044,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,Emissions,Emissions,country,IE,2022,13.0,13.0,,0.2414258319257725,Sustainability,Environmental impact,0.468776186334785,0.41169729599861044,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,ResourceProductivity,DMC,country,IE,2020,111854.54,22.31467501895224,tonnes per resident,0.42449264183313873,Sustainability,Environmental impact,0.468776186334785,0.41169729599861044,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,Renewable,Renewable_Total,country,IE,2022,13.107,13.107,,0.011483638421781663,Sustainability,Green transition,0.468776186334785,0.533693004714775,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,Recycling,Recycling,country,IE,2020,40.8,40.8,,0.5895953757225433,Sustainability,Green transition,0.468776186334785,0.533693004714775,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,EnergyProductivity,EnergyProductivity,country,IE,2022,28.79,28.79,,1.0,Sustainability,Green transition,0.468776186334785,0.533693004714775,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.7678571428571429,,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,Participation,Participation,missing,,,,,,,Empowerment,Governance and democracy,0.7678571428571429,,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.7678571428571429,,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.7678571428571429,0.7678571428571429,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,Corruption,CPI,country,IE,2023,77.0,77.0,,0.7678571428571429,Empowerment,Crime and corruption,0.7678571428571429,0.7678571428571429,0.5342053610264097,17,10,7,7,4
+IE01,"Border, Midland and Western",Éire/Ireland,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.7678571428571429,0.7678571428571429,0.5342053610264097,17,10,7,7,4

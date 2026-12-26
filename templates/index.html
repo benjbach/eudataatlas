@@ -21,9 +21,9 @@
         <section class="spes" aria-label="Measure classifications">
           <div class="tree-controls" role="group" aria-label="Classification">
             {% for scheme in trees %}
-            <label><input type="radio" name="classification" value="{{ scheme }}"
-              {% if scheme == 'SPES' %}checked{% endif %}> {{ scheme }}</label>
+            <label><input type="radio" name="classification" value="{{ scheme }}"> {{ scheme }}</label>
             {% endfor %}
+            <label><input type="radio" name="classification" value="SPES2" checked> SPES · 2 levels</label>
             <button type="button" aria-pressed="false" class="tree-auto">Automate<span></span></button>
           </div>
           <div class="tree-search">
@@ -40,7 +40,7 @@
           {% endmacro %}
           <div class="spes-scroll">
             {% for scheme, branches in trees.items() %}
-            <div data-tree="{{ scheme }}" {% if scheme != 'SPES' %}hidden{% endif %}>
+            <div data-tree="{{ scheme }}" hidden>
             <svg class="radial-tree" viewBox="-730 -730 1460 1460" aria-label="Measures by {{ scheme }}">
               {% for pillar, angle, leaves in branches %}
               <g class="spes-branch" style="--branch: var(--pillar-{{ loop.index }}, hsl({{ loop.index * 137 % 360 }} 65% var(--tree-lightness)))">
@@ -67,7 +67,27 @@
             </svg>
             </div>
             {% endfor %}
+            <div data-tree="SPES2">
+              <div class="spes-levels" data-label="SPES">
+                {% for domain in ['Productivity', 'Equity', 'Sustainability', 'Empowerment'] %}
+                <section data-label="{{ domain }}">
+                  <h3>{{ domain }}</h3>
+                  {% for dimension, measures in domains[domain].items() %}
+                  <section data-label="{{ dimension }}">
+                    <h4>{{ dimension }}</h4>
+                    {% for name in measures %}
+                    {% set label, column = indicators.get(name, (name, none)) %}
+                    <a data-label="{{ label }}" data-name="{{ name }}" data-color="{{ colors[name] }}"
+                       href="{{ url_for('static', filename='measures.html', measure=name, column=column) }}">{{ label }}</a>
+                    {% endfor %}
+                  </section>
+                  {% endfor %}
+                </section>
+                {% endfor %}
+              </div>
+            </div>
           </div>
+          <script defer src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
           <script defer src="{{ url_for('static', filename='js/classification.js') }}"></script>
         </section>
         <nav class="atlas-cards" aria-label="Atlas visualizations">

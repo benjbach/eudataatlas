@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+BG42,Yuzhen tsentralen,България,GDP,GDPc,region,BG42,2022,15400.0,15400.0,,0.2507927706190288,Productivity,Economic opportunities,0.24553352489975588,0.3550976024344936,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,Employment_20_64,Emp_2064_T,region,BG42,2023,555.2,74.22668283467853,% aged 20-64,0.7175574263761915,Productivity,Economic opportunities,0.24553352489975588,0.3550976024344936,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,HHIncome,HHIncPc,region,BG42,2021,7800.0,7800.0,,0.09694261030826062,Productivity,Economic opportunities,0.24553352489975588,0.3550976024344936,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,GERD,GERD_c,region,BG42,2021,42.197,42.197,,0.22285712636171798,Productivity,Innovation,0.24553352489975588,0.16833879296378448,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,Patent,Patent,region,BG42,2012,2.665,2.665,,0.004381474751857678,Productivity,Innovation,0.24553352489975588,0.16833879296378448,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,EmpTech,EmpTech,region,BG42,2023,3.6,3.6,,0.2777777777777778,Productivity,Innovation,0.24553352489975588,0.16833879296378448,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,LifeExp,LifeExpT,region,BG42,2022,74.6,74.6,,0.17829457364341056,Equity,Social wellbeing,0.47583700209704904,0.5460395052571907,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,InfMort,InfMort,region,BG42,2018,7.1,7.1,,0.5069444444444444,Equity,Social wellbeing,0.47583700209704904,0.5460395052571907,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,UnmetHealth,UnmetHealth,region,BG42,2023,1.9000015,1.9000015,,0.952879497683717,Equity,Social wellbeing,0.47583700209704904,0.5460395052571907,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,AROP,AROP,region,BG42,2023,25.8,25.8,,0.38441558441558443,Equity,Social inclusion,0.47583700209704904,0.5628149628149628,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,MatDepr,MatDepr,region,BG42,2020,23.8,23.8,,0.3516483516483516,Equity,Social inclusion,0.47583700209704904,0.5628149628149628,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,LTUnemp,LTUnemp_T,region,BG42,2023,1.4,1.4,,0.9523809523809523,Equity,Social inclusion,0.47583700209704904,0.5628149628149628,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,Education,TertT,region,BG42,2023,24.9,24.9,,0.20431893687707642,Equity,Human capital,0.47583700209704904,0.3478676955103266,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,EarlyLeave,EarlyLeave_T,region,BG42,2023,8.5,8.5,,0.831858407079646,Equity,Human capital,0.47583700209704904,0.3478676955103266,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,AdultLearn,AdultLearn_T,region,BG42,2023,1.2,1.2,,0.0074257425742574245,Equity,Human capital,0.47583700209704904,0.3478676955103266,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,AirPollution,AirPollutionB,country,BG,2019,19.6,19.6,,0.0,Sustainability,Environmental impact,0.24247432458018692,0.2750556574991841,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,Emissions,Emissions,country,BG,2022,7.7,7.7,,0.3705924044457991,Sustainability,Environmental impact,0.24247432458018692,0.2750556574991841,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,ResourceProductivity,DMC,country,BG,2020,141569.9,21.550308062914095,tonnes per resident,0.4545745680517532,Sustainability,Environmental impact,0.24247432458018692,0.2750556574991841,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,Renewable,Renewable_Total,country,BG,2022,19.095,19.095,,0.1006717407170199,Sustainability,Green transition,0.24247432458018692,0.21372669876782857,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,Recycling,Recycling,country,BG,2022,24.6,24.6,,0.3554913294797688,Sustainability,Green transition,0.24247432458018692,0.21372669876782857,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,EnergyProductivity,EnergyProductivity,country,BG,2022,7.25,7.25,,0.18501702610669696,Sustainability,Green transition,0.24247432458018692,0.21372669876782857,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,QualityGov,EQI_Qual,region,BG42,2024,-2.694,-2.694,,0.0017324350336862168,Empowerment,Governance and democracy,0.25371282058899336,0.08930981256461563,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,Participation,Participation,region,BG42,2019,31.085207,31.085207,,0.23599183548690847,Empowerment,Governance and democracy,0.25371282058899336,0.08930981256461563,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,Dim4,EQI_Impart,region,BG42,2024,-2.293,-2.293,,0.030205167173252247,Empowerment,Governance and democracy,0.25371282058899336,0.08930981256461563,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,Crimes,Crimes,region,BG42,2022,640.0,49.01604126537974,"per 100,000 residents",0.9573077269188335,Empowerment,Crime and corruption,0.25371282058899336,0.5768681491737024,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,Corruption,CPI,country,BG,2023,45.0,45.0,,0.19642857142857142,Empowerment,Crime and corruption,0.25371282058899336,0.5768681491737024,0.2897292499140982,26,19,7,9,4
+BG42,Yuzhen tsentralen,България,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.25371282058899336,0.5768681491737024,0.2897292499140982,26,19,7,9,4

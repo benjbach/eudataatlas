@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,GDP,GDPc,region,TRC3,2022,12200.0,12200.0,,0.15810083319940277,Productivity,Economic opportunities,0.023724644431340147,0.08332096904760748,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,Employment_20_64,Emp_2064_T,region,TRC3,2023,499.1,40.12203013774614,% aged 20-64,0.00854110489581219,Productivity,Economic opportunities,0.023724644431340147,0.08332096904760748,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.023724644431340147,0.08332096904760748,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.023724644431340147,0.0,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,Patent,Patent,missing,,,,,,,Productivity,Innovation,0.023724644431340147,0.0,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,EmpTech,EmpTech,region,TRC3,2023,0.1,0.1,,0.0,Productivity,Innovation,0.023724644431340147,0.0,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,LifeExp,LifeExpT,region,TRC3,2019,80.1,80.1,,0.6046511627906972,Equity,Social wellbeing,0.3731043058296051,0.3335755813953486,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,InfMort,InfMort,region,TRC3,2018,13.5,13.5,,0.0625,Equity,Social wellbeing,0.3731043058296051,0.3335755813953486,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.3731043058296051,0.3335755813953486,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.3731043058296051,0.8917748917748918,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.3731043058296051,0.8917748917748918,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,LTUnemp,LTUnemp_T,region,TRC3,2023,2.8,2.8,,0.8917748917748918,Equity,Social inclusion,0.3731043058296051,0.8917748917748918,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,Education,TertT,region,TRC3,2023,15.0,15.0,,0.039867109634551506,Equity,Human capital,0.3731043058296051,0.16851407232276458,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,EarlyLeave,EarlyLeave_T,region,TRC3,2023,32.1,32.1,,0.3097345132743362,Equity,Human capital,0.3731043058296051,0.16851407232276458,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,AdultLearn,AdultLearn_T,region,TRC3,2023,7.2,7.2,,0.15594059405940594,Equity,Human capital,0.3731043058296051,0.16851407232276458,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,AirPollution,AirPollutionB,missing,,,,,,,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,Emissions,Emissions,country,TR,2018,5.4,5.4,,0.4581015139280854,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,ResourceProductivity,DMC,country,TR,2019,878875.0,10.717480423670674,tonnes per resident,0.8809042506844845,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,Renewable,Renewable_Total,missing,,,,,,,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,Recycling,Recycling,country,TR,2021,12.3,12.3,,0.1777456647398844,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,EnergyProductivity,EnergyProductivity,country,TR,2022,11.94,11.94,,0.36246689368142265,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.6514004403063476,0.9192891012830098,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,Participation,Participation,region,TRC3,2018,85.23805,85.23805,,0.9192891012830098,Empowerment,Governance and democracy,0.6514004403063476,0.9192891012830098,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.6514004403063476,0.9192891012830098,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,Crimes,Crimes,region,TRC3,2022,2059.0,86.96405077619322,"per 100,000 residents",0.9221313369417425,Empowerment,Crime and corruption,0.6514004403063476,0.46106566847087127,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,Corruption,CPI,country,TR,2023,34.0,34.0,,0.0,Empowerment,Crime and corruption,0.6514004403063476,0.46106566847087127,0.304541351179771,16,11,5,9,4
+TRC3,"Mardin, Batman, Şırnak, Siirt",Türkiye,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.6514004403063476,0.46106566847087127,0.304541351179771,16,11,5,9,4

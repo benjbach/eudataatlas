@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+BE33,Prov. Liège,Belgique/België,GDP,GDPc,region,BE33,2022,30300.0,30300.0,,0.5201082247245319,Productivity,Economic opportunities,0.46494401498224147,0.5716812054689917,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,Employment_20_64,Emp_2064_T,region,BE33,2023,403.4,62.0884753077489,% aged 20-64,0.46521099943594013,Productivity,Economic opportunities,0.46494401498224147,0.5716812054689917,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,HHIncome,HHIncPc,region,BE33,2022,19100.0,19100.0,,0.7297243922465031,Productivity,Economic opportunities,0.46494401498224147,0.5716812054689917,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,GERD,GERD_c,region,BE33,2021,555.663,555.663,,0.6602019870484263,Productivity,Innovation,0.46494401498224147,0.3777952903591168,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,Patent,Patent,region,BE33,2012,87.272,87.272,,0.14778705863209854,Productivity,Innovation,0.46494401498224147,0.3777952903591168,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,EmpTech,EmpTech,region,BE33,2023,4.2,4.2,,0.32539682539682546,Productivity,Innovation,0.46494401498224147,0.3777952903591168,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,LifeExp,LifeExpT,region,BE33,2022,80.0,80.0,,0.5968992248062015,Equity,Social wellbeing,0.6548289364827384,0.6699773901808785,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,InfMort,InfMort,region,BE33,2018,3.7,3.7,,0.7430555555555556,Equity,Social wellbeing,0.6548289364827384,0.6699773901808785,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.6548289364827384,0.6699773901808785,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.6548289364827384,0.8268398268398268,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.6548289364827384,0.8268398268398268,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,LTUnemp,LTUnemp_T,region,BE33,2023,4.3,4.3,,0.8268398268398268,Equity,Social inclusion,0.6548289364827384,0.8268398268398268,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,Education,TertT,region,BE33,2023,38.6,38.6,,0.43189368770764125,Equity,Human capital,0.6548289364827384,0.5063072127634367,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,EarlyLeave,EarlyLeave_T,region,BE33,2023,6.7,6.7,,0.8716814159292036,Equity,Human capital,0.6548289364827384,0.5063072127634367,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,AdultLearn,AdultLearn_T,region,BE33,2023,9.6,9.6,,0.21534653465346534,Equity,Human capital,0.6548289364827384,0.5063072127634367,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,AirPollution,AirPollutionB,country,BE,2019,11.1,11.1,,0.4041360026580667,Sustainability,Environmental impact,0.4165715570728725,0.5027314920497351,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,Emissions,Emissions,country,BE,2022,9.3,9.3,,0.32403038139550977,Sustainability,Environmental impact,0.4165715570728725,0.5027314920497351,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,ResourceProductivity,DMC,country,BE,2020,153026.0,13.280694019669445,tonnes per resident,0.7800280920956288,Sustainability,Environmental impact,0.4165715570728725,0.5027314920497351,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,Renewable,Renewable_Total,country,BE,2022,13.759,13.759,,0.0211948345968811,Sustainability,Green transition,0.4165715570728725,0.3449628130118992,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,Recycling,Recycling,country,BE,2022,54.7,54.7,,0.7904624277456648,Sustainability,Green transition,0.4165715570728725,0.3449628130118992,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,EnergyProductivity,EnergyProductivity,country,BE,2022,8.26,8.26,,0.22323117669315173,Sustainability,Green transition,0.4165715570728725,0.3449628130118992,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.6619141197800567,0.8272770717438092,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,Participation,Participation,region,BE33,2019,77.94589,77.94589,,0.8272770717438092,Empowerment,Governance and democracy,0.6619141197800567,0.8272770717438092,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.6619141197800567,0.8272770717438092,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,Crimes,Crimes,region,BE33,2022,7711.0,690.8959606195574,"per 100,000 residents",0.362308973289022,Empowerment,Crime and corruption,0.6619141197800567,0.5293687723587968,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,Corruption,CPI,country,BE,2023,73.0,73.0,,0.6964285714285714,Empowerment,Crime and corruption,0.6619141197800567,0.5293687723587968,0.5386288737236729,21,14,7,9,4
+BE33,Prov. Liège,Belgique/België,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.6619141197800567,0.5293687723587968,0.5386288737236729,21,14,7,9,4

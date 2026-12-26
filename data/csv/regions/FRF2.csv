@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+FRF2,Champagne-Ardenne,France,GDP,GDPc,region,FRF2,2022,31600.0,31600.0,,0.536825295881985,Productivity,Economic opportunities,0.25534836454234977,0.6354043598008281,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,Employment_20_64,Emp_2064_T,region,FRF2,2023,501.2,70.47987343997188,% aged 20-64,0.6396633912739962,Productivity,Economic opportunities,0.25534836454234977,0.6354043598008281,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,HHIncome,HHIncPc,region,FRF2,2021,19100.0,19100.0,,0.7297243922465031,Productivity,Economic opportunities,0.25534836454234977,0.6354043598008281,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.25534836454234977,0.07142857142857144,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,Patent,Patent,missing,,,,,,,Productivity,Innovation,0.25534836454234977,0.07142857142857144,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,EmpTech,EmpTech,region,FRF2,2023,1.0,1.0,,0.07142857142857144,Productivity,Innovation,0.25534836454234977,0.07142857142857144,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,LifeExp,LifeExpT,region,FRF2,2022,81.4,81.4,,0.7054263565891477,Equity,Social wellbeing,0.6671516857309294,0.7277131782945738,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,InfMort,InfMort,region,FRF2,2018,3.6,3.6,,0.75,Equity,Social wellbeing,0.6671516857309294,0.7277131782945738,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.6671516857309294,0.7277131782945738,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.6671516857309294,0.9134199134199135,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.6671516857309294,0.9134199134199135,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,LTUnemp,LTUnemp_T,region,FRF2,2023,2.3,2.3,,0.9134199134199135,Equity,Social inclusion,0.6671516857309294,0.9134199134199135,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,Education,TertT,region,FRF2,2023,30.1,30.1,,0.29069767441860467,Equity,Human capital,0.6671516857309294,0.44152085511082495,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,EarlyLeave,EarlyLeave_T,region,FRF2,2023,11.9,11.9,,0.7566371681415929,Equity,Human capital,0.6671516857309294,0.44152085511082495,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,AdultLearn,AdultLearn_T,region,FRF2,2023,12.1,12.1,,0.2772277227722772,Equity,Human capital,0.6671516857309294,0.44152085511082495,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,AirPollution,AirPollutionB,country,FR,2019,10.4,10.4,,0.4504354342177952,Sustainability,Environmental impact,0.45570184890911536,0.5973049605187016,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,Emissions,Emissions,country,FR,2022,5.7,5.7,,0.4447669892487748,Sustainability,Environmental impact,0.45570184890911536,0.5973049605187016,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,ResourceProductivity,DMC,country,FR,2020,696044.8,10.315801645297066,tonnes per resident,0.896712458089535,Sustainability,Environmental impact,0.45570184890911536,0.5973049605187016,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,Renewable,Renewable_Total,country,FR,2022,20.259,20.259,,0.1180089068946514,Sustainability,Green transition,0.45570184890911536,0.3467619593397206,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,Recycling,Recycling,country,FR,2022,41.2,41.2,,0.5953757225433526,Sustainability,Green transition,0.45570184890911536,0.3467619593397206,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,EnergyProductivity,EnergyProductivity,country,FR,2022,11.0,11.0,,0.3269012485811578,Sustainability,Green transition,0.45570184890911536,0.3467619593397206,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,QualityGov,EQI_Qual,region,FRF2,2024,0.299,0.299,,0.5778633301251203,Empowerment,Governance and democracy,0.5894447148274531,0.4984123866219374,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,Participation,Participation,region,FRF2,2019,49.31435,49.31435,,0.46600604858567657,Empowerment,Governance and democracy,0.5894447148274531,0.4984123866219374,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,Dim4,EQI_Impart,region,FRF2,2024,-0.076,-0.076,,0.45136778115501525,Empowerment,Governance and democracy,0.5894447148274531,0.4984123866219374,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.5894447148274531,0.6968781662440817,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,Corruption,CPI,country,FR,2023,71.0,71.0,,0.6607142857142857,Empowerment,Crime and corruption,0.5894447148274531,0.6968781662440817,0.467704842419675,21,14,7,9,4
+FRF2,Champagne-Ardenne,France,OECD_Regional,HOMIC_RA,region,FRF2,2019,1.075,1.075,,0.7330420467738777,Empowerment,Crime and corruption,0.5894447148274531,0.6968781662440817,0.467704842419675,21,14,7,9,4

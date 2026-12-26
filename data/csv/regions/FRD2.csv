@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+FRD2,Haute-Normandie,France,GDP,GDPc,region,FRD2,2022,31000.0,31000.0,,0.5291968891435798,Productivity,Economic opportunities,0.3708189999909227,0.639361718387096,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,Employment_20_64,Emp_2064_T,region,FRD2,2023,740.4,73.24557845606552,% aged 20-64,0.6971608246663298,Productivity,Economic opportunities,0.3708189999909227,0.639361718387096,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,HHIncome,HHIncPc,region,FRD2,2021,18100.0,18100.0,,0.6917274413513782,Productivity,Economic opportunities,0.3708189999909227,0.639361718387096,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.3708189999909227,0.20634920634920637,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,Patent,Patent,missing,,,,,,,Productivity,Innovation,0.3708189999909227,0.20634920634920637,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,EmpTech,EmpTech,region,FRD2,2023,2.7,2.7,,0.20634920634920637,Productivity,Innovation,0.3708189999909227,0.20634920634920637,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,LifeExp,LifeExpT,region,FRD2,2022,81.0,81.0,,0.6744186046511628,Equity,Social wellbeing,0.692883173324137,0.7260981912144703,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,InfMort,InfMort,region,FRD2,2018,3.2,3.2,,0.7777777777777778,Equity,Social wellbeing,0.692883173324137,0.7260981912144703,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.692883173324137,0.7260981912144703,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.692883173324137,0.948051948051948,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.692883173324137,0.948051948051948,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,LTUnemp,LTUnemp_T,region,FRD2,2023,1.5,1.5,,0.948051948051948,Equity,Social inclusion,0.692883173324137,0.948051948051948,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,Education,TertT,region,FRD2,2023,35.0,35.0,,0.37209302325581395,Equity,Human capital,0.692883173324137,0.48310253437362666,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,EarlyLeave,EarlyLeave_T,region,FRD2,2023,10.5,10.5,,0.7876106194690266,Equity,Human capital,0.692883173324137,0.48310253437362666,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,AdultLearn,AdultLearn_T,region,FRD2,2023,12.6,12.6,,0.2896039603960396,Equity,Human capital,0.692883173324137,0.48310253437362666,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,AirPollution,AirPollutionB,country,FR,2019,10.4,10.4,,0.4504354342177952,Sustainability,Environmental impact,0.45570184890911536,0.5973049605187016,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,Emissions,Emissions,country,FR,2022,5.7,5.7,,0.4447669892487748,Sustainability,Environmental impact,0.45570184890911536,0.5973049605187016,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,ResourceProductivity,DMC,country,FR,2020,696044.8,10.315801645297066,tonnes per resident,0.896712458089535,Sustainability,Environmental impact,0.45570184890911536,0.5973049605187016,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,Renewable,Renewable_Total,country,FR,2022,20.259,20.259,,0.1180089068946514,Sustainability,Green transition,0.45570184890911536,0.3467619593397206,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,Recycling,Recycling,country,FR,2022,41.2,41.2,,0.5953757225433526,Sustainability,Green transition,0.45570184890911536,0.3467619593397206,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,EnergyProductivity,EnergyProductivity,country,FR,2022,11.0,11.0,,0.3269012485811578,Sustainability,Green transition,0.45570184890911536,0.3467619593397206,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,QualityGov,EQI_Qual,region,FRD2,2024,0.229,0.229,,0.5643888354186718,Empowerment,Governance and democracy,0.6111373894399561,0.5307386416259623,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,Participation,Participation,region,FRD2,2019,50.97687,50.97687,,0.48698362441362225,Empowerment,Governance and democracy,0.6111373894399561,0.5307386416259623,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,Dim4,EQI_Impart,region,FRD2,2024,0.395,0.395,,0.5408434650455928,Empowerment,Governance and democracy,0.6111373894399561,0.5307386416259623,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.6111373894399561,0.7036098826274677,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,Corruption,CPI,country,FR,2023,71.0,71.0,,0.6607142857142857,Empowerment,Crime and corruption,0.6111373894399561,0.7036098826274677,0.5178184279453606,21,14,7,9,4
+FRD2,Haute-Normandie,France,OECD_Regional,HOMIC_RA,region,FRD2,2019,1.0,1.0,,0.7465054795406497,Empowerment,Crime and corruption,0.6111373894399561,0.7036098826274677,0.5178184279453606,21,14,7,9,4

@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+UKI2,Outer London,United Kingdom,GDP,GDPc,missing,,,,,,,Productivity,Economic opportunities,0.27385199200451815,,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,Employment_20_64,Emp_2064_T,missing,,,,,% aged 20-64,,Productivity,Economic opportunities,0.27385199200451815,,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.27385199200451815,,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.27385199200451815,0.2738519920045182,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,Patent,Patent,region,UKI2,2012,32.907,32.907,,0.05564049194554429,Productivity,Innovation,0.27385199200451815,0.2738519920045182,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,EmpTech,EmpTech,region,UKI2,2009,6.3,6.3,,0.4920634920634921,Productivity,Innovation,0.27385199200451815,0.2738519920045182,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,LifeExp,LifeExpT,missing,,,,,,,Equity,Social wellbeing,0.732423697538268,,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,InfMort,InfMort,missing,,,,,,,Equity,Social wellbeing,0.732423697538268,,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.732423697538268,,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.732423697538268,0.922077922077922,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.732423697538268,0.922077922077922,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,LTUnemp,LTUnemp_T,region,UKI2,2009,2.1,2.1,,0.922077922077922,Equity,Social inclusion,0.732423697538268,0.922077922077922,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,Education,TertT,region,UKI2,2009,38.0,38.0,,0.4219269102990033,Equity,Human capital,0.732423697538268,0.582572558405401,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,EarlyLeave,EarlyLeave_T,region,UKI2,2009,10.9,10.9,,0.7787610619469026,Equity,Human capital,0.732423697538268,0.582572558405401,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,AdultLearn,AdultLearn_T,region,UKI2,2009,23.0,23.0,,0.5470297029702971,Equity,Human capital,0.732423697538268,0.582572558405401,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,AirPollution,AirPollutionB,country,UK,2019,10.2,10.2,,0.46423733732695394,Sustainability,Environmental impact,0.4473100442208052,0.6020189106236313,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,Emissions,Emissions,country,UK,2018,7.6,7.6,,0.37381635400663327,Sustainability,Environmental impact,0.4473100442208052,0.6020189106236313,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,ResourceProductivity,DMC,country,UK,2019,566789.9,8.504342993886967,tonnes per resident,0.9680030405373068,Sustainability,Environmental impact,0.4473100442208052,0.6020189106236313,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,Renewable,Renewable_Total,country,UK,2019,12.336,12.336,,0.0,Sustainability,Green transition,0.4473100442208052,0.33110601530782224,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,Recycling,Recycling,country,UK,2018,44.1,44.1,,0.6372832369942196,Sustainability,Green transition,0.4473100442208052,0.33110601530782224,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,EnergyProductivity,EnergyProductivity,country,UK,2019,11.77,11.77,,0.3560348089292471,Sustainability,Green transition,0.4473100442208052,0.33110601530782224,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.6607142857142857,,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,Participation,Participation,missing,,,,,,,Empowerment,Governance and democracy,0.6607142857142857,,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.6607142857142857,,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.6607142857142857,0.6607142857142857,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,Corruption,CPI,country,UK,2023,71.0,71.0,,0.6607142857142857,Empowerment,Crime and corruption,0.6607142857142857,0.6607142857142857,0.49861056797489756,13,6,7,6,4
+UKI2,Outer London,United Kingdom,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.6607142857142857,0.6607142857142857,0.49861056797489756,13,6,7,6,4

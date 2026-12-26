@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+HU22,Nyugat-Dunántúl,Magyarország,GDP,GDPc,region,HU22,2022,24100.0,24100.0,,0.4290063159338619,Productivity,Economic opportunities,0.3944952532399596,0.5726410058762946,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,Employment_20_64,Emp_2064_T,region,HU22,2023,497.5,83.85217745986051,% aged 20-64,0.9176659820099965,Productivity,Economic opportunities,0.3944952532399596,0.5726410058762946,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,HHIncome,HHIncPc,region,HU22,2021,11500.0,11500.0,,0.3712507196850255,Productivity,Economic opportunities,0.3944952532399596,0.5726410058762946,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,GERD,GERD_c,region,HU22,2021,198.033,198.033,,0.4851617113833652,Productivity,Innovation,0.3944952532399596,0.2692636536849014,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,Patent,Patent,region,HU22,2012,7.812,7.812,,0.013105440147529427,Productivity,Innovation,0.3944952532399596,0.2692636536849014,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,EmpTech,EmpTech,region,HU22,2023,4.0,4.0,,0.30952380952380953,Productivity,Innovation,0.3944952532399596,0.2692636536849014,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,LifeExp,LifeExpT,region,HU22,2022,76.9,76.9,,0.35658914728682223,Equity,Social wellbeing,0.6408206830872252,0.7021963824289408,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,InfMort,InfMort,region,HU22,2018,3.6,3.6,,0.75,Equity,Social wellbeing,0.6408206830872252,0.7021963824289408,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,UnmetHealth,UnmetHealth,region,HU22,2023,1.0,1.0,,1.0,Equity,Social wellbeing,0.6408206830872252,0.7021963824289408,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,AROP,AROP,region,HU22,2023,7.3,7.3,,0.8649350649350649,Equity,Social inclusion,0.6408206830872252,0.9129648129648129,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,MatDepr,MatDepr,region,HU22,2020,4.0,4.0,,0.8956043956043956,Equity,Social inclusion,0.6408206830872252,0.9129648129648129,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,LTUnemp,LTUnemp_T,region,HU22,2023,0.8,0.8,,0.9783549783549783,Equity,Social inclusion,0.6408206830872252,0.9129648129648129,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,Education,TertT,region,HU22,2023,23.1,23.1,,0.17441860465116282,Equity,Human capital,0.6408206830872252,0.4041411704455072,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,EarlyLeave,EarlyLeave_T,region,HU22,2023,5.0,5.0,,0.9092920353982301,Equity,Human capital,0.6408206830872252,0.4041411704455072,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,AdultLearn,AdultLearn_T,region,HU22,2023,6.1,6.1,,0.1287128712871287,Equity,Human capital,0.6408206830872252,0.4041411704455072,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,AirPollution,AirPollutionB,country,HU,2019,14.4,14.4,,0.21913310743845937,Sustainability,Environmental impact,0.355938308921914,0.4681054373598017,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,Emissions,Emissions,country,HU,2022,5.6,5.6,,0.44913221169039996,Sustainability,Environmental impact,0.355938308921914,0.4681054373598017,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,ResourceProductivity,DMC,country,HU,2020,139508.9,14.398130488485533,tonnes per resident,0.7360509929505459,Sustainability,Environmental impact,0.355938308921914,0.4681054373598017,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,Renewable,Renewable_Total,country,HU,2022,15.19,15.19,,0.04250882497505175,Sustainability,Green transition,0.355938308921914,0.26990821913176527,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,Recycling,Recycling,country,HU,2022,32.8,32.8,,0.4739884393063583,Sustainability,Green transition,0.355938308921914,0.26990821913176527,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,EnergyProductivity,EnergyProductivity,country,HU,2022,10.11,10.11,,0.29322739311388574,Sustainability,Green transition,0.355938308921914,0.26990821913176527,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,QualityGov,EQI_Qual,region,HU22,2024,-0.986,-0.986,,0.3305101058710298,Empowerment,Governance and democracy,0.4741416825357312,0.3403491214391927,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,Participation,Participation,region,HU22,2019,46.302227,46.302227,,0.4279992645255758,Empowerment,Governance and democracy,0.4741416825357312,0.3403491214391927,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,Dim4,EQI_Impart,region,HU22,2024,-1.07,-1.07,,0.26253799392097266,Empowerment,Governance and democracy,0.4741416825357312,0.3403491214391927,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,Crimes,Crimes,region,HU22,2022,29.0,2.9599568866969332,"per 100,000 residents",1.0,Empowerment,Crime and corruption,0.4741416825357312,0.6569898768112189,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,Corruption,CPI,country,HU,2023,42.0,42.0,,0.14285714285714285,Empowerment,Crime and corruption,0.4741416825357312,0.6569898768112189,0.4537900662504063,27,20,7,9,4
+HU22,Nyugat-Dunántúl,Magyarország,OECD_Regional,HOMIC_RA,region,HU22,2019,0.6,0.6,,0.8281124875765138,Empowerment,Crime and corruption,0.4741416825357312,0.6569898768112189,0.4537900662504063,27,20,7,9,4

@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,GDP,GDPc,region,CH05,2018,41800.0,41800.0,,0.648143703889122,Productivity,Economic opportunities,0.6028989892958458,0.7980725789275678,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,Employment_20_64,Emp_2064_T,region,CH05,2023,625.2,85.31135506143865,% aged 20-64,0.9480014539660135,Productivity,Economic opportunities,0.6028989892958458,0.7980725789275678,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.6028989892958458,0.7980725789275678,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.6028989892958458,0.45448404950018556,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,Patent,Patent,region,CH05,2012,302.236,302.236,,0.5121427021749743,Productivity,Innovation,0.6028989892958458,0.45448404950018556,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,EmpTech,EmpTech,region,CH05,2023,5.1,5.1,,0.39682539682539686,Productivity,Innovation,0.6028989892958458,0.45448404950018556,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,LifeExp,LifeExpT,region,CH05,2022,83.2,83.2,,0.8449612403100776,Equity,Social wellbeing,0.7917365313578781,0.8382030415221334,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,InfMort,InfMort,region,CH05,2018,3.4,3.4,,0.7638888888888888,Equity,Social wellbeing,0.7917365313578781,0.8382030415221334,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,UnmetHealth,UnmetHealth,region,CH05,2023,2.800003,2.800003,,0.9057589953674341,Equity,Social wellbeing,0.7917365313578781,0.8382030415221334,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,AROP,AROP,region,CH05,2023,13.9,13.9,,0.6935064935064935,Equity,Social inclusion,0.7917365313578781,0.8851259851259851,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,MatDepr,MatDepr,region,CH05,2020,0.8,0.8,,0.9835164835164835,Equity,Social inclusion,0.7917365313578781,0.8851259851259851,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,LTUnemp,LTUnemp_T,region,CH05,2023,0.8,0.8,,0.9783549783549783,Equity,Social inclusion,0.7917365313578781,0.8851259851259851,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,Education,TertT,region,CH05,2023,40.1,40.1,,0.45681063122923593,Equity,Human capital,0.7917365313578781,0.6676620150769378,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,EarlyLeave,EarlyLeave_T,region,CH05,2023,3.4,3.4,,0.9446902654867256,Equity,Human capital,0.7917365313578781,0.6676620150769378,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,AdultLearn,AdultLearn_T,region,CH05,2023,25.2,25.2,,0.6014851485148516,Equity,Human capital,0.7917365313578781,0.6676620150769378,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,AirPollution,AirPollutionB,country,CH,2019,9.2,9.2,,0.5375781826291874,Sustainability,Environmental impact,0.689053930596161,0.6294165153028235,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,Emissions,Emissions,country,CH,2022,5.3,5.3,,0.4627115290741113,Sustainability,Environmental impact,0.689053930596161,0.6294165153028235,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,ResourceProductivity,DMC,country,CH,2020,90692.11,10.53820151514641,tonnes per resident,0.8879598342051719,Sustainability,Environmental impact,0.689053930596161,0.6294165153028235,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,Renewable,Renewable_Total,missing,,,,,,,Sustainability,Green transition,0.689053930596161,0.7543352601156069,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,Recycling,Recycling,country,CH,2022,52.2,52.2,,0.7543352601156069,Sustainability,Green transition,0.689053930596161,0.7543352601156069,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,EnergyProductivity,EnergyProductivity,missing,,,,,,,Sustainability,Green transition,0.689053930596161,0.7543352601156069,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.5557869805064446,0.3798187120147989,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,Participation,Participation,region,CH05,2019,42.48381,42.48381,,0.3798187120147989,Empowerment,Governance and democracy,0.5557869805064446,0.3798187120147989,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.5557869805064446,0.3798187120147989,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,Crimes,Crimes,region,CH05,2022,4450.0,369.68883830474823,"per 100,000 residents",0.6600559999083024,Empowerment,Crime and corruption,0.5557869805064446,0.8070827448753883,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,Corruption,CPI,country,CH,2023,82.0,82.0,,0.8571428571428571,Empowerment,Crime and corruption,0.5557869805064446,0.8070827448753883,0.6536374954818174,21,16,5,9,4
+CH05,Ostschweiz,Schweiz/Suisse/Svizzera,OECD_Regional,HOMIC_RA,region,CH05,2017,0.3,0.3,,0.9040493775750055,Empowerment,Crime and corruption,0.5557869805064446,0.8070827448753883,0.6536374954818174,21,16,5,9,4

@@ -74,7 +74,7 @@ def main():
     output = DATA / "mds"
     output.mkdir(exist_ok=True)
     names = names_by_edition()
-    paths = sorted((DATA / "csv").rglob("*.csv"))
+    paths = sorted((path for folder in ("measures", "nuts") for path in (DATA / "csv" / folder).glob("*.csv")))
     if len({p.stem.lower() for p in paths}) != len(paths):
         raise ValueError("Measure names must be unique ignoring case")
     for path in paths:

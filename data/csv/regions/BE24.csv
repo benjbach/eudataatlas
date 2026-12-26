@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+BE24,Prov. Vlaams-Brabant,Belgique/België,GDP,GDPc,region,BE24,2022,48100.0,48100.0,,0.7040083338312615,Productivity,Economic opportunities,0.6829468823689406,0.7744585931534581,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,Employment_20_64,Emp_2064_T,region,BE24,2023,500.3,73.62831754217109,% aged 20-64,0.7051177524594031,Productivity,Economic opportunities,0.6829468823689406,0.7744585931534581,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,HHIncome,HHIncPc,region,BE24,2022,24800.0,24800.0,,0.9142496931697097,Productivity,Economic opportunities,0.6829468823689406,0.7744585931534581,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,GERD,GERD_c,region,BE24,2021,1686.062,1686.062,,0.8485197482146744,Productivity,Innovation,0.6829468823689406,0.6022261489113762,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,Patent,Patent,region,BE24,2012,232.927,232.927,,0.3946666350273906,Productivity,Innovation,0.6829468823689406,0.6022261489113762,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,EmpTech,EmpTech,region,BE24,2023,7.2,7.2,,0.5634920634920636,Productivity,Innovation,0.6829468823689406,0.6022261489113762,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,LifeExp,LifeExpT,region,BE24,2022,83.2,83.2,,0.8449612403100776,Equity,Social wellbeing,0.7540683604041749,0.8044250645994833,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,InfMort,InfMort,region,BE24,2018,3.4,3.4,,0.7638888888888888,Equity,Social wellbeing,0.7540683604041749,0.8044250645994833,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.7540683604041749,0.8044250645994833,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.7540683604041749,0.922077922077922,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.7540683604041749,0.922077922077922,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,LTUnemp,LTUnemp_T,region,BE24,2023,2.1,2.1,,0.922077922077922,Equity,Social inclusion,0.7540683604041749,0.922077922077922,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,Education,TertT,region,BE24,2023,50.0,50.0,,0.6212624584717609,Equity,Human capital,0.7540683604041749,0.5758409544244344,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,EarlyLeave,EarlyLeave_T,region,BE24,2023,4.6,4.6,,0.918141592920354,Equity,Human capital,0.7540683604041749,0.5758409544244344,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,AdultLearn,AdultLearn_T,region,BE24,2023,8.5,8.5,,0.18811881188118812,Equity,Human capital,0.7540683604041749,0.5758409544244344,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,AirPollution,AirPollutionB,country,BE,2019,11.1,11.1,,0.4041360026580667,Sustainability,Environmental impact,0.4165715570728725,0.5027314920497351,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,Emissions,Emissions,country,BE,2022,9.3,9.3,,0.32403038139550977,Sustainability,Environmental impact,0.4165715570728725,0.5027314920497351,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,ResourceProductivity,DMC,country,BE,2020,153026.0,13.280694019669445,tonnes per resident,0.7800280920956288,Sustainability,Environmental impact,0.4165715570728725,0.5027314920497351,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,Renewable,Renewable_Total,country,BE,2022,13.759,13.759,,0.0211948345968811,Sustainability,Green transition,0.4165715570728725,0.3449628130118992,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,Recycling,Recycling,country,BE,2022,54.7,54.7,,0.7904624277456648,Sustainability,Green transition,0.4165715570728725,0.3449628130118992,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,EnergyProductivity,EnergyProductivity,country,BE,2022,8.26,8.26,,0.22323117669315173,Sustainability,Green transition,0.4165715570728725,0.3449628130118992,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.7440312730065215,0.8897385192086544,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,Participation,Participation,region,BE24,2019,82.8961,82.8961,,0.8897385192086544,Empowerment,Governance and democracy,0.7440312730065215,0.8897385192086544,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.7440312730065215,0.8897385192086544,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,Crimes,Crimes,region,BE24,2022,5752.0,489.9672560130022,"per 100,000 residents",0.5485623911084165,Empowerment,Crime and corruption,0.7440312730065215,0.622495481268494,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,Corruption,CPI,country,BE,2023,73.0,73.0,,0.6964285714285714,Empowerment,Crime and corruption,0.7440312730065215,0.622495481268494,0.6357388594289843,21,14,7,9,4
+BE24,Prov. Vlaams-Brabant,Belgique/België,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.7440312730065215,0.622495481268494,0.6357388594289843,21,14,7,9,4

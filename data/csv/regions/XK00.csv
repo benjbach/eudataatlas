@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+XK00,Kosovë/Kosovo,Kosovo*,GDP,GDPc,missing,,,,,,,Productivity,Economic opportunities,,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,Employment_20_64,Emp_2064_T,missing,,,,,% aged 20-64,,Productivity,Economic opportunities,,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,Patent,Patent,missing,,,,,,,Productivity,Innovation,,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,EmpTech,EmpTech,missing,,,,,,,Productivity,Innovation,,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,LifeExp,LifeExpT,missing,,,,,,,Equity,Social wellbeing,,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,InfMort,InfMort,missing,,,,,,,Equity,Social wellbeing,,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,AROP,AROP,missing,,,,,,,Equity,Social inclusion,,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,LTUnemp,LTUnemp_T,missing,,,,,,,Equity,Social inclusion,,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,Education,TertT,missing,,,,,,,Equity,Human capital,,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,EarlyLeave,EarlyLeave_T,missing,,,,,,,Equity,Human capital,,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,AdultLearn,AdultLearn_T,missing,,,,,,,Equity,Human capital,,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,AirPollution,AirPollutionB,missing,,,,,,,Sustainability,Environmental impact,0.06676867084567117,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,Emissions,Emissions,missing,,,,,,,Sustainability,Environmental impact,0.06676867084567117,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,ResourceProductivity,DMC,missing,,,,,tonnes per resident,,Sustainability,Environmental impact,0.06676867084567117,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,Renewable,Renewable_Total,country,XK,2022,18.779,18.779,,0.09596508735608215,Sustainability,Green transition,0.06676867084567117,0.06676867084567113,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,Recycling,Recycling,country,XK,2022,2.6,2.6,,0.03757225433526012,Sustainability,Green transition,0.06676867084567117,0.06676867084567113,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,EnergyProductivity,EnergyProductivity,missing,,,,,,,Sustainability,Green transition,0.06676867084567117,0.06676867084567113,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,Participation,Participation,missing,,,,,,,Empowerment,Governance and democracy,,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,Corruption,CPI,missing,,,,,,,Empowerment,Crime and corruption,,,0.06676867084567117,2,0,2,1,1
+XK00,Kosovë/Kosovo,Kosovo*,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,,,0.06676867084567117,2,0,2,1,1

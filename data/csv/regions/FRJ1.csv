@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+FRJ1,Languedoc-Roussillon,France,GDP,GDPc,region,FRJ1,2022,26800.0,26800.0,,0.4712631972727573,Productivity,Economic opportunities,0.4368028367180188,0.5580868965310322,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,Employment_20_64,Emp_2064_T,region,FRJ1,2023,1060.7,67.44954002427853,% aged 20-64,0.5766644840472638,Productivity,Economic opportunities,0.4368028367180188,0.5580868965310322,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,HHIncome,HHIncPc,region,FRJ1,2021,16500.0,16500.0,,0.6263330082730755,Productivity,Economic opportunities,0.4368028367180188,0.5580868965310322,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.4368028367180188,0.34126984126984133,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,Patent,Patent,missing,,,,,,,Productivity,Innovation,0.4368028367180188,0.34126984126984133,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,EmpTech,EmpTech,region,FRJ1,2023,4.4,4.4,,0.34126984126984133,Productivity,Innovation,0.4368028367180188,0.34126984126984133,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,LifeExp,LifeExpT,region,FRJ1,2022,82.1,82.1,,0.7596899224806196,Equity,Social wellbeing,0.7323545216725561,0.7756782945736431,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,InfMort,InfMort,region,FRJ1,2018,3.0,3.0,,0.7916666666666667,Equity,Social wellbeing,0.7323545216725561,0.7756782945736431,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.7323545216725561,0.7756782945736431,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.7323545216725561,0.9307359307359307,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.7323545216725561,0.9307359307359307,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,LTUnemp,LTUnemp_T,region,FRJ1,2023,1.9,1.9,,0.9307359307359307,Equity,Social inclusion,0.7323545216725561,0.9307359307359307,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,Education,TertT,region,FRJ1,2023,38.9,38.9,,0.4368770764119601,Equity,Human capital,0.7323545216725561,0.542410060839677,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,EarlyLeave,EarlyLeave_T,region,FRJ1,2023,7.4,7.4,,0.8561946902654867,Equity,Human capital,0.7323545216725561,0.542410060839677,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,AdultLearn,AdultLearn_T,region,FRJ1,2023,14.4,14.4,,0.3341584158415842,Equity,Human capital,0.7323545216725561,0.542410060839677,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,AirPollution,AirPollutionB,country,FR,2019,10.4,10.4,,0.4504354342177952,Sustainability,Environmental impact,0.45570184890911536,0.5973049605187016,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,Emissions,Emissions,country,FR,2022,5.7,5.7,,0.4447669892487748,Sustainability,Environmental impact,0.45570184890911536,0.5973049605187016,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,ResourceProductivity,DMC,country,FR,2020,696044.8,10.315801645297066,tonnes per resident,0.896712458089535,Sustainability,Environmental impact,0.45570184890911536,0.5973049605187016,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,Renewable,Renewable_Total,country,FR,2022,20.259,20.259,,0.1180089068946514,Sustainability,Green transition,0.45570184890911536,0.3467619593397206,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,Recycling,Recycling,country,FR,2022,41.2,41.2,,0.5953757225433526,Sustainability,Green transition,0.45570184890911536,0.3467619593397206,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,EnergyProductivity,EnergyProductivity,country,FR,2022,11.0,11.0,,0.3269012485811578,Sustainability,Green transition,0.45570184890911536,0.3467619593397206,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,QualityGov,EQI_Qual,region,FRJ1,2024,0.162,0.162,,0.5514918190567853,Empowerment,Governance and democracy,0.5735473652439218,0.5122900587371011,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,Participation,Participation,region,FRJ1,2019,50.87976,50.87976,,0.4857582963642443,Empowerment,Governance and democracy,0.5735473652439218,0.5122900587371011,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,Dim4,EQI_Impart,region,FRJ1,2024,0.178,0.178,,0.4996200607902736,Empowerment,Governance and democracy,0.5735473652439218,0.5122900587371011,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.5735473652439218,0.6420833557110255,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,Corruption,CPI,country,FR,2023,71.0,71.0,,0.6607142857142857,Empowerment,Crime and corruption,0.5735473652439218,0.6420833557110255,0.5369721267681216,21,14,7,9,4
+FRJ1,Languedoc-Roussillon,France,OECD_Regional,HOMIC_RA,region,FRJ1,2019,1.8000001,1.8000001,,0.6234524257077654,Empowerment,Crime and corruption,0.5735473652439218,0.6420833557110255,0.5369721267681216,21,14,7,9,4

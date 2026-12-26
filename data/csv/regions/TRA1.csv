@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,GDP,GDPc,region,TRA1,2022,13900.0,13900.0,,0.21001278144703778,Productivity,Economic opportunities,0.07767814425264774,0.24133074928282064,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,Employment_20_64,Emp_2064_T,region,TRA1,2023,332.4,52.82596672790495,% aged 20-64,0.2726487171186035,Productivity,Economic opportunities,0.07767814425264774,0.24133074928282064,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.07767814425264774,0.24133074928282064,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.07767814425264774,0.008129733515506688,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,Patent,Patent,region,TRA1,2012,0.308,0.308,,0.00038645115799750506,Productivity,Innovation,0.07767814425264774,0.008129733515506688,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,EmpTech,EmpTech,region,TRA1,2023,0.3,0.3,,0.015873015873015872,Productivity,Innovation,0.07767814425264774,0.008129733515506688,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,LifeExp,LifeExpT,region,TRA1,2019,79.1,79.1,,0.5271317829457359,Equity,Social wellbeing,0.5121566264842037,0.4232881136950902,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,InfMort,InfMort,region,TRA1,2018,9.8,9.8,,0.3194444444444444,Equity,Social wellbeing,0.5121566264842037,0.4232881136950902,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.5121566264842037,0.4232881136950902,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.5121566264842037,0.9090909090909091,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.5121566264842037,0.9090909090909091,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,LTUnemp,LTUnemp_T,region,TRA1,2023,2.4,2.4,,0.9090909090909091,Equity,Social inclusion,0.5121566264842037,0.9090909090909091,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,Education,TertT,region,TRA1,2023,22.7,22.7,,0.16777408637873756,Equity,Human capital,0.5121566264842037,0.36281888045329985,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,EarlyLeave,EarlyLeave_T,region,TRA1,2023,13.1,13.1,,0.7300884955752213,Equity,Human capital,0.5121566264842037,0.36281888045329985,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,AdultLearn,AdultLearn_T,region,TRA1,2023,8.6,8.6,,0.1905940594059406,Equity,Human capital,0.5121566264842037,0.36281888045329985,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,AirPollution,AirPollutionB,missing,,,,,,,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,Emissions,Emissions,country,TR,2018,5.4,5.4,,0.4581015139280854,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,ResourceProductivity,DMC,country,TR,2019,878875.0,10.717480423670674,tonnes per resident,0.8809042506844845,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,Renewable,Renewable_Total,missing,,,,,,,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,Recycling,Recycling,country,TR,2021,12.3,12.3,,0.1777456647398844,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,EnergyProductivity,EnergyProductivity,country,TR,2022,11.94,11.94,,0.36246689368142265,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.682276421209888,0.9667001235523345,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,Participation,Participation,region,TRA1,2018,88.99548,88.99548,,0.9667001235523345,Empowerment,Governance and democracy,0.682276421209888,0.9667001235523345,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.682276421209888,0.9667001235523345,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,Crimes,Crimes,region,TRA1,2022,420.0,38.91461577376154,"per 100,000 residents",0.9666713717317831,Empowerment,Crime and corruption,0.682276421209888,0.48333568586589154,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,Corruption,CPI,country,TR,2023,34.0,34.0,,0.0,Empowerment,Crime and corruption,0.682276421209888,0.48333568586589154,0.37057706811183877,17,12,5,9,4
+TRA1,"Erzurum, Erzincan, Bayburt",Türkiye,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.682276421209888,0.48333568586589154,0.37057706811183877,17,12,5,9,4

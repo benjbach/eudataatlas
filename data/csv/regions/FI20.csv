@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+FI20,Åland,Suomi/Finland,GDP,GDPc,region,FI20,2022,40100.0,40100.0,,0.6316213839266731,Productivity,Economic opportunities,0.4563753965237982,0.6995411391615569,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,Employment_20_64,Emp_2064_T,region,FI20,2023,12.9,77.9550398839739,% aged 20-64,0.795067847718046,Productivity,Economic opportunities,0.4563753965237982,0.6995411391615569,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,HHIncome,HHIncPc,region,FI20,2021,17600.0,17600.0,,0.6719341858399518,Productivity,Economic opportunities,0.4563753965237982,0.6995411391615569,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,GERD,GERD_c,region,FI20,2021,107.812,107.812,,0.38200246575982183,Productivity,Innovation,0.4563753965237982,0.29315485060513735,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,Patent,Patent,region,FI20,2012,120.618,120.618,,0.2043072354504529,Productivity,Innovation,0.4563753965237982,0.29315485060513735,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,EmpTech,EmpTech,missing,,,,,,,Productivity,Innovation,0.4563753965237982,0.29315485060513735,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,LifeExp,LifeExpT,region,FI20,2022,83.1,83.1,,0.8372093023255808,Equity,Social wellbeing,0.6431712165428767,0.9186046511627903,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,InfMort,InfMort,region,FI20,2018,0.0,0.0,,1.0,Equity,Social wellbeing,0.6431712165428767,0.9186046511627903,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.6431712165428767,0.9186046511627903,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.6431712165428767,,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.6431712165428767,,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,LTUnemp,LTUnemp_T,missing,,,,,,,Equity,Social inclusion,0.6431712165428767,,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,Education,TertT,region,FI20,2023,32.3,32.3,,0.3272425249169435,Equity,Human capital,0.6431712165428767,0.4495123515673827,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,EarlyLeave,EarlyLeave_T,missing,,,,,,,Equity,Human capital,0.6431712165428767,0.4495123515673827,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,AdultLearn,AdultLearn_T,region,FI20,2023,24.0,24.0,,0.5717821782178218,Equity,Human capital,0.6431712165428767,0.4495123515673827,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,AirPollution,AirPollutionB,country,FI,2019,5.1,5.1,,0.9569094934229164,Sustainability,Environmental impact,0.4335508314418193,0.4269799582728087,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,Emissions,Emissions,country,FI,2022,9.3,9.3,,0.32403038139550977,Sustainability,Environmental impact,0.4335508314418193,0.4269799582728087,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,ResourceProductivity,DMC,country,FI,2020,182891.72,33.10082435462235,tonnes per resident,0.0,Sustainability,Environmental impact,0.4335508314418193,0.4269799582728087,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,Renewable,Renewable_Total,country,FI,2022,47.886,47.886,,0.5294985031054976,Sustainability,Green transition,0.4335508314418193,0.4402228127678338,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,Recycling,Recycling,country,FI,2022,43.7,43.7,,0.6315028901734104,Sustainability,Green transition,0.4335508314418193,0.4402228127678338,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,EnergyProductivity,EnergyProductivity,country,FI,2022,6.58,6.58,,0.15966704502459328,Sustainability,Green transition,0.4335508314418193,0.4402228127678338,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,QualityGov,EQI_Qual,region,FI20,2024,2.492,2.492,,1.0,Empowerment,Governance and democracy,0.7488372980878995,0.8133917870289759,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,Participation,Participation,region,FI20,2019,47.26721,47.26721,,0.44017536108692734,Empowerment,Governance and democracy,0.7488372980878995,0.8133917870289759,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,Dim4,EQI_Impart,region,FI20,2024,2.812,2.812,,1.0,Empowerment,Governance and democracy,0.7488372980878995,0.8133917870289759,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,Crimes,Crimes,region,FI20,2022,44.0,145.00395465330874,"per 100,000 residents",0.8683305099857854,Empowerment,Crime and corruption,0.7488372980878995,0.6894178672912358,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,Corruption,CPI,country,FI,2023,87.0,87.0,,0.9464285714285714,Empowerment,Crime and corruption,0.7488372980878995,0.6894178672912358,0.5554544263044634,21,14,7,8,4
+FI20,Åland,Suomi/Finland,OECD_Regional,HOMIC_RA,region,FI20,2018,6.7,6.7,,0.2534945204593503,Empowerment,Crime and corruption,0.7488372980878995,0.6894178672912358,0.5554544263044634,21,14,7,8,4

@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+DE91,Braunschweig,Deutschland,GDP,GDPc,region,DE91,2022,46300.0,46300.0,,0.688830954897901,Productivity,Economic opportunities,0.639506555811304,0.7658468725079842,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,Employment_20_64,Emp_2064_T,region,DE91,2023,735.3,78.12715824548057,% aged 20-64,0.7986460905055959,Productivity,Economic opportunities,0.639506555811304,0.7658468725079842,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,HHIncome,HHIncPc,region,DE91,2021,21400.0,21400.0,,0.8100635721204559,Productivity,Economic opportunities,0.639506555811304,0.7658468725079842,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,GERD,GERD_c,region,DE91,2021,2244.527,2244.527,,0.8970585719522991,Productivity,Innovation,0.639506555811304,0.5338417381566014,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,Patent,Patent,region,DE91,2012,176.901,176.901,,0.2997047377556002,Productivity,Innovation,0.639506555811304,0.5338417381566014,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,EmpTech,EmpTech,region,DE91,2023,5.2,5.2,,0.4047619047619048,Productivity,Innovation,0.639506555811304,0.5338417381566014,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,LifeExp,LifeExpT,region,DE91,2022,80.0,80.0,,0.5968992248062015,Equity,Social wellbeing,0.6112418704753239,0.6491440568475452,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,InfMort,InfMort,region,DE91,2018,4.3,4.3,,0.7013888888888888,Equity,Social wellbeing,0.6112418704753239,0.6491440568475452,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.6112418704753239,0.6491440568475452,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,AROP,AROP,region,DE91,2019,15.395403,15.395403,,0.6546648571428572,Equity,Social inclusion,0.6112418704753239,0.844636392024642,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,MatDepr,MatDepr,region,DE91,2019,2.7045977,2.7045977,,0.9311923708791209,Equity,Social inclusion,0.6112418704753239,0.844636392024642,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,LTUnemp,LTUnemp_T,region,DE91,2021,1.5,1.5,,0.948051948051948,Equity,Social inclusion,0.6112418704753239,0.844636392024642,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,Education,TertT,region,DE91,2023,34.8,34.8,,0.3687707641196013,Equity,Human capital,0.6112418704753239,0.41290723242200444,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,EarlyLeave,EarlyLeave_T,region,DE91,2023,16.4,16.4,,0.6570796460176992,Equity,Human capital,0.6112418704753239,0.41290723242200444,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,AdultLearn,AdultLearn_T,region,DE91,2023,9.5,9.5,,0.21287128712871287,Equity,Human capital,0.6112418704753239,0.41290723242200444,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,AirPollution,AirPollutionB,country,DE,2019,10.9,10.9,,0.41705955280264606,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,Emissions,Emissions,country,DE,2022,9.3,9.3,,0.32403038139550977,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,ResourceProductivity,DMC,country,DE,2020,1105261.6,13.289711552979412,tonnes per resident,0.7796732039498745,Sustainability,Environmental impact,0.5032287089001026,0.5069210460493435,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,Renewable,Renewable_Total,country,DE,2022,20.796,20.796,,0.12600723871371333,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,Recycling,Recycling,country,DE,2022,69.2,69.2,,1.0,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,EnergyProductivity,EnergyProductivity,country,DE,2022,12.21,12.21,,0.37268255769958386,Sustainability,Green transition,0.5032287089001026,0.4995632654710991,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.6840659311650017,0.5955384784930889,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,Participation,Participation,region,DE91,2019,59.580086,59.580086,,0.5955384784930889,Empowerment,Governance and democracy,0.6840659311650017,0.5955384784930889,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.6840659311650017,0.5955384784930889,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.6840659311650017,0.7857142857142857,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,Corruption,CPI,country,DE,2023,78.0,78.0,,0.7857142857142857,Empowerment,Crime and corruption,0.6840659311650017,0.7857142857142857,0.605919308869362,22,15,7,9,4
+DE91,Braunschweig,Deutschland,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.6840659311650017,0.7857142857142857,0.605919308869362,22,15,7,9,4

@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+FR52,Bretagne,France,GDP,GDPc,missing,,,,,,,Productivity,Economic opportunities,0.40469746193288825,,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,Employment_20_64,Emp_2064_T,missing,,,,,% aged 20-64,,Productivity,Economic opportunities,0.40469746193288825,,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.40469746193288825,,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,GERD,GERD_c,region,FR52,2013,431.0,431.0,,0.6170998785764126,Productivity,Innovation,0.40469746193288825,0.4046974619328882,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,Patent,Patent,region,FR52,2012,113.531,113.531,,0.1922950452893638,Productivity,Innovation,0.40469746193288825,0.4046974619328882,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,EmpTech,EmpTech,missing,,,,,,,Productivity,Innovation,0.40469746193288825,0.4046974619328882,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,LifeExp,LifeExpT,missing,,,,,,,Equity,Social wellbeing,,,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,InfMort,InfMort,missing,,,,,,,Equity,Social wellbeing,,,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,,,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,AROP,AROP,missing,,,,,,,Equity,Social inclusion,,,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,,,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,LTUnemp,LTUnemp_T,missing,,,,,,,Equity,Social inclusion,,,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,Education,TertT,missing,,,,,,,Equity,Human capital,,,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,EarlyLeave,EarlyLeave_T,missing,,,,,,,Equity,Human capital,,,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,AdultLearn,AdultLearn_T,missing,,,,,,,Equity,Human capital,,,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,AirPollution,AirPollutionB,country,FR,2019,10.4,10.4,,0.4504354342177952,Sustainability,Environmental impact,0.45570184890911536,0.5973049605187016,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,Emissions,Emissions,country,FR,2022,5.7,5.7,,0.4447669892487748,Sustainability,Environmental impact,0.45570184890911536,0.5973049605187016,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,ResourceProductivity,DMC,country,FR,2020,696044.8,10.315801645297066,tonnes per resident,0.896712458089535,Sustainability,Environmental impact,0.45570184890911536,0.5973049605187016,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,Renewable,Renewable_Total,country,FR,2022,20.259,20.259,,0.1180089068946514,Sustainability,Green transition,0.45570184890911536,0.3467619593397206,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,Recycling,Recycling,country,FR,2022,41.2,41.2,,0.5953757225433526,Sustainability,Green transition,0.45570184890911536,0.3467619593397206,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,EnergyProductivity,EnergyProductivity,country,FR,2022,11.0,11.0,,0.3269012485811578,Sustainability,Green transition,0.45570184890911536,0.3467619593397206,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.6607142857142857,,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,Participation,Participation,missing,,,,,,,Empowerment,Governance and democracy,0.6607142857142857,,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.6607142857142857,,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.6607142857142857,0.6607142857142857,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,Corruption,CPI,country,FR,2023,71.0,71.0,,0.6607142857142857,Empowerment,Crime and corruption,0.6607142857142857,0.6607142857142857,0.4950893868054398,9,2,7,4,3
+FR52,Bretagne,France,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.6607142857142857,0.6607142857142857,0.4950893868054398,9,2,7,4,3

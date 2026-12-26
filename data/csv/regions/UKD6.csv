@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+UKD6,Cheshire,United Kingdom,GDP,GDPc,missing,,,,,,,Productivity,Economic opportunities,0.59439471900007,0.818681597654753,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,Employment_20_64,Emp_2064_T,region,UKD6,2019,414.6,79.090893482918,% aged 20-64,0.818681597654753,Productivity,Economic opportunities,0.59439471900007,0.818681597654753,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.59439471900007,0.818681597654753,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,GERD,GERD_c,region,UKD6,2018,834.9,834.9,,0.729277964446155,Productivity,Innovation,0.59439471900007,0.4299948626198546,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,Patent,Patent,region,UKD6,2012,59.308,59.308,,0.10038916309594838,Productivity,Innovation,0.59439471900007,0.4299948626198546,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,EmpTech,EmpTech,region,UKD6,2019,5.9,5.9,,0.4603174603174604,Productivity,Innovation,0.59439471900007,0.4299948626198546,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,LifeExp,LifeExpT,region,UKD6,2018,81.9,81.9,,0.7441860465116282,Equity,Social wellbeing,0.6775764477839153,0.7644541343669252,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,InfMort,InfMort,region,UKD6,2018,3.1,3.1,,0.7847222222222222,Equity,Social wellbeing,0.6775764477839153,0.7644541343669252,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.6775764477839153,0.7644541343669252,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,AROP,AROP,region,UKD6,2019,17.091625,17.091625,,0.6106071428571429,Equity,Social inclusion,0.6775764477839153,0.7901520562770563,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.6775764477839153,0.7901520562770563,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,LTUnemp,LTUnemp_T,region,UKD6,2015,1.0,1.0,,0.9696969696969697,Equity,Social inclusion,0.6775764477839153,0.7901520562770563,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,Education,TertT,region,UKD6,2019,45.5,45.5,,0.5465116279069767,Equity,Human capital,0.6775764477839153,0.5111448117439857,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,EarlyLeave,EarlyLeave_T,region,UKD6,2019,15.7,15.7,,0.672566371681416,Equity,Human capital,0.6775764477839153,0.5111448117439857,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,AdultLearn,AdultLearn_T,region,UKD6,2019,13.6,13.6,,0.31435643564356436,Equity,Human capital,0.6775764477839153,0.5111448117439857,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,AirPollution,AirPollutionB,country,UK,2019,10.2,10.2,,0.46423733732695394,Sustainability,Environmental impact,0.4473100442208052,0.6020189106236313,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,Emissions,Emissions,country,UK,2018,7.6,7.6,,0.37381635400663327,Sustainability,Environmental impact,0.4473100442208052,0.6020189106236313,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,ResourceProductivity,DMC,country,UK,2019,566789.9,8.504342993886967,tonnes per resident,0.9680030405373068,Sustainability,Environmental impact,0.4473100442208052,0.6020189106236313,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,Renewable,Renewable_Total,country,UK,2019,12.336,12.336,,0.0,Sustainability,Green transition,0.4473100442208052,0.33110601530782224,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,Recycling,Recycling,country,UK,2018,44.1,44.1,,0.6372832369942196,Sustainability,Green transition,0.4473100442208052,0.33110601530782224,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,EnergyProductivity,EnergyProductivity,country,UK,2019,11.77,11.77,,0.3560348089292471,Sustainability,Green transition,0.4473100442208052,0.33110601530782224,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.7549668520544888,0.7285129811967727,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,Participation,Participation,region,UKD6,2019,70.118614,70.118614,,0.7285129811967727,Empowerment,Governance and democracy,0.7549668520544888,0.7285129811967727,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.7549668520544888,0.7285129811967727,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.7549668520544888,0.7823818316446456,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,Corruption,CPI,country,UK,2023,71.0,71.0,,0.6607142857142857,Empowerment,Crime and corruption,0.7549668520544888,0.7823818316446456,0.6082246482700638,20,13,7,9,4
+UKD6,Cheshire,United Kingdom,OECD_Regional,HOMIC_RA,region,UKD6,2017,0.3,0.3,,0.9040493775750055,Empowerment,Crime and corruption,0.7549668520544888,0.7823818316446456,0.6082246482700638,20,13,7,9,4

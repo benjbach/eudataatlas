@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+HR03,Jadranska Hrvatska,Hrvatska,GDP,GDPc,region,HR03,2022,24900.0,24900.0,,0.4420013111440947,Productivity,Economic opportunities,0.3095911047696571,0.48765261034372526,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,Employment_20_64,Emp_2064_T,region,HR03,2023,524.5,70.66866434203364,% aged 20-64,0.6435882466917682,Productivity,Economic opportunities,0.3095911047696571,0.48765261034372526,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,HHIncome,HHIncPc,region,HR03,2021,11600.0,11600.0,,0.37736827319531296,Productivity,Economic opportunities,0.3095911047696571,0.48765261034372526,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,GERD,GERD_c,region,HR03,2021,95.524,95.524,,0.36147198656500873,Productivity,Innovation,0.3095911047696571,0.1926751863207098,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,Patent,Patent,region,HR03,2012,1.418,1.418,,0.002267858111406411,Productivity,Innovation,0.3095911047696571,0.1926751863207098,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,EmpTech,EmpTech,region,HR03,2023,2.8,2.8,,0.21428571428571427,Productivity,Innovation,0.3095911047696571,0.1926751863207098,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,LifeExp,LifeExpT,region,HR03,2022,78.6,78.6,,0.4883720930232554,Equity,Social wellbeing,0.6232147034633121,0.6717591366588973,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,InfMort,InfMort,region,HR03,2018,4.4,4.4,,0.6944444444444444,Equity,Social wellbeing,0.6232147034633121,0.6717591366588973,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,UnmetHealth,UnmetHealth,region,HR03,2023,4.199997,4.199997,,0.8324608725089919,Equity,Social wellbeing,0.6232147034633121,0.6717591366588973,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,AROP,AROP,region,HR03,2023,17.5,17.5,,0.6,Equity,Social inclusion,0.6232147034633121,0.7708458208458208,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,MatDepr,MatDepr,region,HR03,2020,8.3,8.3,,0.7774725274725274,Equity,Social inclusion,0.6232147034633121,0.7708458208458208,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,LTUnemp,LTUnemp_T,region,HR03,2023,1.8,1.8,,0.935064935064935,Equity,Social inclusion,0.6232147034633121,0.7708458208458208,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,Education,TertT,region,HR03,2023,28.8,28.8,,0.26910299003322263,Equity,Human capital,0.6232147034633121,0.46463893294924413,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,EarlyLeave,EarlyLeave_T,region,HR03,2022,1.3,1.3,,0.9911504424778761,Equity,Human capital,0.6232147034633121,0.46463893294924413,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,AdultLearn,AdultLearn_T,region,HR03,2023,6.3,6.3,,0.13366336633663364,Equity,Human capital,0.6232147034633121,0.46463893294924413,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,AirPollution,AirPollutionB,country,HR,2019,16.0,16.0,,0.1442454156576305,Sustainability,Environmental impact,0.4254197120053659,0.4896408226507085,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,Emissions,Emissions,country,HR,2022,5.5,5.5,,0.4535760910070138,Sustainability,Environmental impact,0.4254197120053659,0.4896408226507085,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,ResourceProductivity,DMC,country,HR,2020,43137.152,10.96657718765754,tonnes per resident,0.8711009612874812,Sustainability,Environmental impact,0.4254197120053659,0.4896408226507085,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,Renewable,Renewable_Total,country,HR,2022,29.354,29.354,,0.25347413574822386,Sustainability,Green transition,0.4254197120053659,0.3695490836341477,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,Recycling,Recycling,country,HR,2022,34.2,34.2,,0.49421965317919075,Sustainability,Green transition,0.4254197120053659,0.3695490836341477,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,EnergyProductivity,EnergyProductivity,country,HR,2022,11.9,11.9,,0.3609534619750284,Sustainability,Green transition,0.4254197120053659,0.3695490836341477,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,QualityGov,EQI_Qual,region,HR03,2024,-0.789,-0.789,,0.3684311838306063,Empowerment,Governance and democracy,0.3193155229845538,0.35684156649588444,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,Participation,Participation,region,HR03,2020,43.98115,43.98115,,0.39871205669048165,Empowerment,Governance and democracy,0.3193155229845538,0.35684156649588444,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,Dim4,EQI_Impart,region,HR03,2024,-0.855,-0.855,,0.3033814589665654,Empowerment,Governance and democracy,0.3193155229845538,0.35684156649588444,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.3193155229845538,0.2857142857142857,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,Corruption,CPI,country,HR,2023,50.0,50.0,,0.2857142857142857,Empowerment,Crime and corruption,0.3193155229845538,0.2857142857142857,0.4012495697426849,25,18,7,9,4
+HR03,Jadranska Hrvatska,Hrvatska,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.3193155229845538,0.2857142857142857,0.4012495697426849,25,18,7,9,4

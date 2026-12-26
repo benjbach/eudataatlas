@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+HR02,Panonska Hrvatska,Hrvatska,GDP,GDPc,region,HR02,2022,16400.0,16400.0,,0.2758284696280388,Productivity,Economic opportunities,0.23316507282758103,0.2811595870944059,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,Employment_20_64,Emp_2064_T,missing,,,,,% aged 20-64,,Productivity,Economic opportunities,0.23316507282758103,0.2811595870944059,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,HHIncome,HHIncPc,region,HR02,2021,10200.0,10200.0,,0.286490704560773,Productivity,Economic opportunities,0.23316507282758103,0.2811595870944059,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,GERD,GERD_c,region,HR02,2021,47.698,47.698,,0.24364699382564803,Productivity,Innovation,0.23316507282758103,0.19325206834139544,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,Patent,Patent,missing,,,,,,,Productivity,Innovation,0.23316507282758103,0.19325206834139544,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,EmpTech,EmpTech,region,HR02,2023,1.9,1.9,,0.14285714285714285,Productivity,Innovation,0.23316507282758103,0.19325206834139544,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,LifeExp,LifeExpT,missing,,,,,,,Equity,Social wellbeing,0.6696534579393176,,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,InfMort,InfMort,missing,,,,,,,Equity,Social wellbeing,0.6696534579393176,,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.6696534579393176,,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.6696534579393176,0.8701298701298701,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.6696534579393176,0.8701298701298701,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,LTUnemp,LTUnemp_T,region,HR02,2023,3.3,3.3,,0.8701298701298701,Equity,Social inclusion,0.6696534579393176,0.8701298701298701,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,Education,TertT,missing,,,,,,,Equity,Human capital,0.6696534579393176,0.5151362481380881,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,EarlyLeave,EarlyLeave_T,region,HR02,2023,3.0,3.0,,0.9535398230088495,Equity,Human capital,0.6696534579393176,0.5151362481380881,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,AdultLearn,AdultLearn_T,region,HR02,2023,4.0,4.0,,0.07673267326732673,Equity,Human capital,0.6696534579393176,0.5151362481380881,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,AirPollution,AirPollutionB,country,HR,2019,16.0,16.0,,0.1442454156576305,Sustainability,Environmental impact,0.4254197120053659,0.4896408226507085,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,Emissions,Emissions,country,HR,2022,5.5,5.5,,0.4535760910070138,Sustainability,Environmental impact,0.4254197120053659,0.4896408226507085,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,ResourceProductivity,DMC,country,HR,2020,43137.152,10.96657718765754,tonnes per resident,0.8711009612874812,Sustainability,Environmental impact,0.4254197120053659,0.4896408226507085,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,Renewable,Renewable_Total,country,HR,2022,29.354,29.354,,0.25347413574822386,Sustainability,Green transition,0.4254197120053659,0.3695490836341477,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,Recycling,Recycling,country,HR,2022,34.2,34.2,,0.49421965317919075,Sustainability,Green transition,0.4254197120053659,0.3695490836341477,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,EnergyProductivity,EnergyProductivity,country,HR,2022,11.9,11.9,,0.3609534619750284,Sustainability,Green transition,0.4254197120053659,0.3695490836341477,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,QualityGov,EQI_Qual,region,HR02,2024,-0.746,-0.746,,0.3767083734359961,Empowerment,Governance and democracy,0.3024635767778209,0.32019309249307404,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,Participation,Participation,missing,,,,,,,Empowerment,Governance and democracy,0.3024635767778209,0.32019309249307404,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,Dim4,EQI_Impart,region,HR02,2024,-1.064,-1.064,,0.26367781155015196,Empowerment,Governance and democracy,0.3024635767778209,0.32019309249307404,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.3024635767778209,0.2857142857142857,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,Corruption,CPI,country,HR,2023,50.0,50.0,,0.2857142857142857,Empowerment,Crime and corruption,0.3024635767778209,0.2857142857142857,0.3760555940301088,16,9,7,8,4
+HR02,Panonska Hrvatska,Hrvatska,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.3024635767778209,0.2857142857142857,0.3760555940301088,16,9,7,8,4

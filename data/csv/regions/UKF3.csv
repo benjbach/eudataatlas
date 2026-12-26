@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+UKF3,Lincolnshire,United Kingdom,GDP,GDPc,missing,,,,,,,Productivity,Economic opportunities,0.3915651874702287,0.7238895245199977,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,Employment_20_64,Emp_2064_T,region,UKF3,2019,310.1,74.5312653971596,% aged 20-64,0.7238895245199977,Productivity,Economic opportunities,0.3915651874702287,0.7238895245199977,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.3915651874702287,0.7238895245199977,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,GERD,GERD_c,region,UKF3,2018,87.8,87.8,,0.347167154620436,Productivity,Innovation,0.3915651874702287,0.19815174785790757,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,Patent,Patent,region,UKF3,2012,66.375,66.375,,0.11236745403265175,Productivity,Innovation,0.3915651874702287,0.19815174785790757,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,EmpTech,EmpTech,region,UKF3,2019,1.8,1.8,,0.1349206349206349,Productivity,Innovation,0.3915651874702287,0.19815174785790757,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,LifeExp,LifeExpT,region,UKF3,2018,81.0,81.0,,0.6744186046511628,Equity,Social wellbeing,0.6520403332834181,0.7712370801033592,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,InfMort,InfMort,region,UKF3,2018,1.9,1.9,,0.8680555555555556,Equity,Social wellbeing,0.6520403332834181,0.7712370801033592,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.6520403332834181,0.7712370801033592,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,AROP,AROP,region,UKF3,2019,22.17028,22.17028,,0.478694025974026,Equity,Social inclusion,0.6520403332834181,0.7198664935064936,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.6520403332834181,0.7198664935064936,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,LTUnemp,LTUnemp_T,region,UKF3,2015,1.2,1.2,,0.961038961038961,Equity,Social inclusion,0.6520403332834181,0.7198664935064936,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,Education,TertT,region,UKF3,2019,34.4,34.4,,0.36212624584717606,Equity,Human capital,0.6520403332834181,0.4962308140966097,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,EarlyLeave,EarlyLeave_T,region,UKF3,2019,9.5,9.5,,0.8097345132743363,Equity,Human capital,0.6520403332834181,0.4962308140966097,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,AdultLearn,AdultLearn_T,region,UKF3,2019,13.7,13.7,,0.31683168316831684,Equity,Human capital,0.6520403332834181,0.4962308140966097,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,AirPollution,AirPollutionB,country,UK,2019,10.2,10.2,,0.46423733732695394,Sustainability,Environmental impact,0.4473100442208052,0.6020189106236313,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,Emissions,Emissions,country,UK,2018,7.6,7.6,,0.37381635400663327,Sustainability,Environmental impact,0.4473100442208052,0.6020189106236313,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,ResourceProductivity,DMC,country,UK,2019,566789.9,8.504342993886967,tonnes per resident,0.9680030405373068,Sustainability,Environmental impact,0.4473100442208052,0.6020189106236313,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,Renewable,Renewable_Total,country,UK,2019,12.336,12.336,,0.0,Sustainability,Green transition,0.4473100442208052,0.33110601530782224,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,Recycling,Recycling,country,UK,2018,44.1,44.1,,0.6372832369942196,Sustainability,Green transition,0.4473100442208052,0.33110601530782224,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,EnergyProductivity,EnergyProductivity,country,UK,2019,11.77,11.77,,0.3560348089292471,Sustainability,Green transition,0.4473100442208052,0.33110601530782224,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.7025812145874879,0.6828563066843557,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,Participation,Participation,region,UKF3,2019,66.50022,66.50022,,0.6828563066843557,Empowerment,Governance and democracy,0.7025812145874879,0.6828563066843557,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.7025812145874879,0.6828563066843557,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.7025812145874879,0.722875858268063,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,Corruption,CPI,country,UK,2023,71.0,71.0,,0.6607142857142857,Empowerment,Crime and corruption,0.7025812145874879,0.722875858268063,0.5327681245509488,20,13,7,9,4
+UKF3,Lincolnshire,United Kingdom,OECD_Regional,HOMIC_RA,region,UKF3,2017,0.8,0.8,,0.7850374308218404,Empowerment,Crime and corruption,0.7025812145874879,0.722875858268063,0.5327681245509488,20,13,7,9,4

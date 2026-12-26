@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+TR52,"Konya, Karaman",Türkiye,GDP,GDPc,region,TR52,2022,19100.0,19100.0,,0.3364767573380081,Productivity,Economic opportunities,0.11461372463600861,0.3367654828833526,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,Employment_20_64,Emp_2064_T,region,TR52,2023,845.7,55.923958757650944,% aged 20-64,0.3370542084286971,Productivity,Economic opportunities,0.11461372463600861,0.3367654828833526,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.11461372463600861,0.3367654828833526,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.11461372463600861,0.01712559221406919,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,Patent,Patent,region,TR52,2011,1.558,1.558,,0.002505152682106634,Productivity,Innovation,0.11461372463600861,0.01712559221406919,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,EmpTech,EmpTech,region,TR52,2023,0.5,0.5,,0.03174603174603175,Productivity,Innovation,0.11461372463600861,0.01712559221406919,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,LifeExp,LifeExpT,region,TR52,2019,79.2,79.2,,0.5348837209302327,Equity,Social wellbeing,0.46651467723992335,0.44799741602067195,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,InfMort,InfMort,region,TR52,2018,9.2,9.2,,0.36111111111111116,Equity,Social wellbeing,0.46651467723992335,0.44799741602067195,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.46651467723992335,0.44799741602067195,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.46651467723992335,0.974025974025974,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.46651467723992335,0.974025974025974,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,LTUnemp,LTUnemp_T,region,TR52,2023,0.9,0.9,,0.974025974025974,Equity,Social inclusion,0.46651467723992335,0.974025974025974,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,Education,TertT,region,TR52,2023,21.9,21.9,,0.15448504983388703,Equity,Human capital,0.46651467723992335,0.2328306280485456,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,EarlyLeave,EarlyLeave_T,region,TR52,2023,28.0,28.0,,0.4004424778761062,Equity,Human capital,0.46651467723992335,0.2328306280485456,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,AdultLearn,AdultLearn_T,region,TR52,2023,6.7,6.7,,0.14356435643564355,Equity,Human capital,0.46651467723992335,0.2328306280485456,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,AirPollution,AirPollutionB,missing,,,,,,,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,Emissions,Emissions,country,TR,2018,5.4,5.4,,0.4581015139280854,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,ResourceProductivity,DMC,country,TR,2019,878875.0,10.717480423670674,tonnes per resident,0.8809042506844845,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,Renewable,Renewable_Total,missing,,,,,,,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,Recycling,Recycling,country,TR,2021,12.3,12.3,,0.1777456647398844,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,EnergyProductivity,EnergyProductivity,country,TR,2022,11.94,11.94,,0.36246689368142265,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.6532628776811136,0.9809508237785464,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,Participation,Participation,region,TR52,2018,90.12488,90.12488,,0.9809508237785464,Empowerment,Governance and democracy,0.6532628776811136,0.9809508237785464,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.6532628776811136,0.9809508237785464,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,Crimes,Crimes,region,TR52,2022,3542.0,139.67675596593654,"per 100,000 residents",0.8732686245516905,Empowerment,Crime and corruption,0.6532628776811136,0.43663431227584526,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,Corruption,CPI,country,TR,2023,34.0,34.0,,0.0,Empowerment,Crime and corruption,0.6532628776811136,0.43663431227584526,0.3723833366556879,17,12,5,9,4
+TR52,"Konya, Karaman",Türkiye,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.6532628776811136,0.43663431227584526,0.3723833366556879,17,12,5,9,4

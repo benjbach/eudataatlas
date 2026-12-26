@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+CH04,Zürich,Schweiz/Suisse/Svizzera,GDP,GDPc,region,CH04,2018,60100.0,60100.0,,0.7926397710590276,Productivity,Economic opportunities,0.7685098091419349,0.8693515923961641,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,Employment_20_64,Emp_2064_T,region,CH04,2023,847.6,85.21813268129463,% aged 20-64,0.9460634137333006,Productivity,Economic opportunities,0.7685098091419349,0.8693515923961641,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.7685098091419349,0.8693515923961641,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.7685098091419349,0.6794826047475273,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,Patent,Patent,region,CH04,2012,385.113,385.113,,0.6526160031458481,Productivity,Innovation,0.7685098091419349,0.6794826047475273,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,EmpTech,EmpTech,region,CH04,2023,9.0,9.0,,0.7063492063492064,Productivity,Innovation,0.7685098091419349,0.6794826047475273,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,LifeExp,LifeExpT,region,CH04,2022,83.9,83.9,,0.8992248062015507,Equity,Social wellbeing,0.8409245718289022,0.8359908183410981,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,InfMort,InfMort,region,CH04,2018,3.9,3.9,,0.7291666666666667,Equity,Social wellbeing,0.8409245718289022,0.8359908183410981,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,UnmetHealth,UnmetHealth,region,CH04,2023,3.300003,3.300003,,0.8795809821550766,Equity,Social wellbeing,0.8409245718289022,0.8359908183410981,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,AROP,AROP,region,CH04,2023,13.1,13.1,,0.7142857142857143,Equity,Social inclusion,0.8409245718289022,0.891913641913642,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,MatDepr,MatDepr,region,CH04,2020,0.5,0.5,,0.9917582417582418,Equity,Social inclusion,0.8409245718289022,0.891913641913642,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,LTUnemp,LTUnemp_T,region,CH04,2023,1.0,1.0,,0.9696969696969697,Equity,Social inclusion,0.8409245718289022,0.891913641913642,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,Education,TertT,region,CH04,2023,56.8,56.8,,0.7342192691029901,Equity,Human capital,0.8409245718289022,0.7976107514317716,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,EarlyLeave,EarlyLeave_T,region,CH04,2023,3.8,3.8,,0.9358407079646018,Equity,Human capital,0.8409245718289022,0.7976107514317716,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,AdultLearn,AdultLearn_T,region,CH04,2023,30.1,30.1,,0.7227722772277229,Equity,Human capital,0.8409245718289022,0.7976107514317716,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,AirPollution,AirPollutionB,country,CH,2019,9.2,9.2,,0.5375781826291874,Sustainability,Environmental impact,0.689053930596161,0.6294165153028235,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,Emissions,Emissions,country,CH,2022,5.3,5.3,,0.4627115290741113,Sustainability,Environmental impact,0.689053930596161,0.6294165153028235,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,ResourceProductivity,DMC,country,CH,2020,90692.11,10.53820151514641,tonnes per resident,0.8879598342051719,Sustainability,Environmental impact,0.689053930596161,0.6294165153028235,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,Renewable,Renewable_Total,missing,,,,,,,Sustainability,Green transition,0.689053930596161,0.7543352601156069,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,Recycling,Recycling,country,CH,2022,52.2,52.2,,0.7543352601156069,Sustainability,Green transition,0.689053930596161,0.7543352601156069,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,EnergyProductivity,EnergyProductivity,missing,,,,,,,Sustainability,Green transition,0.689053930596161,0.7543352601156069,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.554378992206713,0.40386131138794484,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,Participation,Participation,region,CH04,2019,44.38924,44.38924,,0.40386131138794484,Empowerment,Governance and democracy,0.554378992206713,0.40386131138794484,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.554378992206713,0.40386131138794484,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,Crimes,Crimes,region,CH04,2022,7389.0,472.24256740433395,"per 100,000 residents",0.5649925166079728,Empowerment,Crime and corruption,0.554378992206713,0.7579501950479394,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,Corruption,CPI,country,CH,2023,82.0,82.0,,0.8571428571428571,Empowerment,Crime and corruption,0.554378992206713,0.7579501950479394,0.7054106308064342,21,16,5,9,4
+CH04,Zürich,Schweiz/Suisse/Svizzera,OECD_Regional,HOMIC_RA,region,CH04,2017,0.5,0.5,,0.8517152113929882,Empowerment,Crime and corruption,0.554378992206713,0.7579501950479394,0.7054106308064342,21,16,5,9,4

@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+FR26,Bourgogne,France,GDP,GDPc,missing,,,,,,,Productivity,Economic opportunities,0.30011365009776036,,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,Employment_20_64,Emp_2064_T,missing,,,,,% aged 20-64,,Productivity,Economic opportunities,0.30011365009776036,,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.30011365009776036,,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,GERD,GERD_c,region,FR26,2013,210.3,210.3,,0.4953583545969959,Productivity,Innovation,0.30011365009776036,0.3001136500977603,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,Patent,Patent,region,FR26,2012,61.951,61.951,,0.10486894559852472,Productivity,Innovation,0.30011365009776036,0.3001136500977603,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,EmpTech,EmpTech,missing,,,,,,,Productivity,Innovation,0.30011365009776036,0.3001136500977603,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,LifeExp,LifeExpT,missing,,,,,,,Equity,Social wellbeing,,,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,InfMort,InfMort,missing,,,,,,,Equity,Social wellbeing,,,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,,,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,AROP,AROP,missing,,,,,,,Equity,Social inclusion,,,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,,,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,LTUnemp,LTUnemp_T,missing,,,,,,,Equity,Social inclusion,,,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,Education,TertT,missing,,,,,,,Equity,Human capital,,,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,EarlyLeave,EarlyLeave_T,missing,,,,,,,Equity,Human capital,,,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,AdultLearn,AdultLearn_T,missing,,,,,,,Equity,Human capital,,,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,AirPollution,AirPollutionB,country,FR,2019,10.4,10.4,,0.4504354342177952,Sustainability,Environmental impact,0.45570184890911536,0.5973049605187016,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,Emissions,Emissions,country,FR,2022,5.7,5.7,,0.4447669892487748,Sustainability,Environmental impact,0.45570184890911536,0.5973049605187016,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,ResourceProductivity,DMC,country,FR,2020,696044.8,10.315801645297066,tonnes per resident,0.896712458089535,Sustainability,Environmental impact,0.45570184890911536,0.5973049605187016,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,Renewable,Renewable_Total,country,FR,2022,20.259,20.259,,0.1180089068946514,Sustainability,Green transition,0.45570184890911536,0.3467619593397206,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,Recycling,Recycling,country,FR,2022,41.2,41.2,,0.5953757225433526,Sustainability,Green transition,0.45570184890911536,0.3467619593397206,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,EnergyProductivity,EnergyProductivity,country,FR,2022,11.0,11.0,,0.3269012485811578,Sustainability,Green transition,0.45570184890911536,0.3467619593397206,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.6607142857142857,,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,Participation,Participation,missing,,,,,,,Empowerment,Governance and democracy,0.6607142857142857,,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.6607142857142857,,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.6607142857142857,0.6607142857142857,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,Corruption,CPI,country,FR,2023,71.0,71.0,,0.6607142857142857,Empowerment,Crime and corruption,0.6607142857142857,0.6607142857142857,0.4496870307847147,9,2,7,4,3
+FR26,Bourgogne,France,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.6607142857142857,0.6607142857142857,0.4496870307847147,9,2,7,4,3

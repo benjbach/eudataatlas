@@ -25,7 +25,7 @@ def main():
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
     csv_files = sorted(
-        (path for path in DATA_DIR.rglob("*.csv") if path.stem and not path.name.startswith(".")),
+        (path for folder in ("measures", "nuts") for path in (DATA_DIR / folder).glob("*.csv") if not path.name.startswith(".")),
         key=lambda path: (path.stem.casefold(), path.as_posix().casefold()),
     )
     stems = [path.stem for path in csv_files]

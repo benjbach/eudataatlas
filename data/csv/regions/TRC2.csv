@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,GDP,GDPc,region,TRC2,2022,9100.0,9100.0,,0.041441196245083634,Productivity,Economic opportunities,0.02916618651273939,0.051423489630966095,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,Employment_20_64,Emp_2064_T,region,TRC2,2023,852.0,42.66489330271343,% aged 20-64,0.061405783016848556,Productivity,Economic opportunities,0.02916618651273939,0.051423489630966095,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.02916618651273939,0.051423489630966095,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.02916618651273939,0.015873015873015872,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,Patent,Patent,missing,,,,,,,Productivity,Innovation,0.02916618651273939,0.015873015873015872,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,EmpTech,EmpTech,region,TRC2,2023,0.3,0.3,,0.015873015873015872,Productivity,Innovation,0.02916618651273939,0.015873015873015872,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,LifeExp,LifeExpT,region,TRC2,2019,78.7,78.7,,0.49612403100775215,Equity,Social wellbeing,0.29079083871207767,0.32792312661498724,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,InfMort,InfMort,region,TRC2,2018,12.1,12.1,,0.15972222222222232,Equity,Social wellbeing,0.29079083871207767,0.32792312661498724,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,UnmetHealth,UnmetHealth,missing,,,,,,,Equity,Social wellbeing,0.29079083871207767,0.32792312661498724,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,AROP,AROP,missing,,,,,,,Equity,Social inclusion,0.29079083871207767,0.9134199134199135,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,MatDepr,MatDepr,missing,,,,,,,Equity,Social inclusion,0.29079083871207767,0.9134199134199135,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,LTUnemp,LTUnemp_T,region,TRC2,2023,2.3,2.3,,0.9134199134199135,Equity,Social inclusion,0.29079083871207767,0.9134199134199135,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,Education,TertT,region,TRC2,2023,14.8,14.8,,0.03654485049833889,Equity,Human capital,0.29079083871207767,0.027033101981294484,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,EarlyLeave,EarlyLeave_T,region,TRC2,2023,46.1,46.1,,0.0,Equity,Human capital,0.29079083871207767,0.027033101981294484,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,AdultLearn,AdultLearn_T,region,TRC2,2023,2.7,2.7,,0.04455445544554456,Equity,Human capital,0.29079083871207767,0.027033101981294484,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,AirPollution,AirPollutionB,missing,,,,,,,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,Emissions,Emissions,country,TR,2018,5.4,5.4,,0.4581015139280854,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,ResourceProductivity,DMC,country,TR,2019,878875.0,10.717480423670674,tonnes per resident,0.8809042506844845,Sustainability,Environmental impact,0.42918169151562213,0.669502882306285,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,Renewable,Renewable_Total,missing,,,,,,,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,Recycling,Recycling,country,TR,2021,12.3,12.3,,0.1777456647398844,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,EnergyProductivity,EnergyProductivity,country,TR,2022,11.94,11.94,,0.36246689368142265,Sustainability,Green transition,0.42918169151562213,0.27010627921065355,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.625833723904078,0.8861612704326386,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,Participation,Participation,region,TRC2,2018,82.612595,82.612595,,0.8861612704326386,Empowerment,Governance and democracy,0.625833723904078,0.8861612704326386,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.625833723904078,0.8861612704326386,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,Crimes,Crimes,region,TRC2,2022,5161.0,131.17652456173036,"per 100,000 residents",0.8811480221439323,Empowerment,Crime and corruption,0.625833723904078,0.44057401107196614,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,Corruption,CPI,country,TR,2023,34.0,34.0,,0.0,Empowerment,Crime and corruption,0.625833723904078,0.44057401107196614,0.2799538376259254,16,11,5,9,4
+TRC2,"Şanlıurfa, Diyarbakır",Türkiye,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.625833723904078,0.44057401107196614,0.2799538376259254,16,11,5,9,4

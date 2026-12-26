@@ -1,0 +1,28 @@
+NUTS_ID,NUTS_NAME,country,measure,column,Source level,Source ID,Year,Raw value,Input,Conversion,Normalized,Domain,Dimension,SPES Domain,SPES Dimension,SPES SDHD,Inputs used,Regional inputs,Country inputs,Dimensions used,Domains used
+AL02,Qender,Shqipëria,GDP,GDPc,region,AL02,2021,12300.0,12300.0,,0.16134931136370678,Productivity,Economic opportunities,0.16134931136370678,0.16134931136370678,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,Employment_20_64,Emp_2064_T,missing,,,,,% aged 20-64,,Productivity,Economic opportunities,0.16134931136370678,0.16134931136370678,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,HHIncome,HHIncPc,missing,,,,,,,Productivity,Economic opportunities,0.16134931136370678,0.16134931136370678,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,GERD,GERD_c,missing,,,,,,,Productivity,Innovation,0.16134931136370678,,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,Patent,Patent,missing,,,,,,,Productivity,Innovation,0.16134931136370678,,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,EmpTech,EmpTech,missing,,,,,,,Productivity,Innovation,0.16134931136370678,,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,LifeExp,LifeExpT,region,AL02,2020,78.9,78.9,,0.5116279069767447,Equity,Social wellbeing,0.3404632001563438,0.424796543172413,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,InfMort,InfMort,region,AL02,2018,9.9,9.9,,0.3125,Equity,Social wellbeing,0.3404632001563438,0.424796543172413,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,UnmetHealth,UnmetHealth,region,AL02,2021,11.5,11.5,,0.45026172254049446,Equity,Social wellbeing,0.3404632001563438,0.424796543172413,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,AROP,AROP,region,AL02,2021,21.2,21.2,,0.503896103896104,Equity,Social inclusion,0.3404632001563438,0.27255244755244756,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,MatDepr,MatDepr,region,AL02,2020,35.1,35.1,,0.04120879120879117,Equity,Social inclusion,0.3404632001563438,0.27255244755244756,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,LTUnemp,LTUnemp_T,missing,,,,,,,Equity,Social inclusion,0.3404632001563438,0.27255244755244756,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,Education,TertT,missing,,,,,,,Equity,Human capital,0.3404632001563438,,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,EarlyLeave,EarlyLeave_T,missing,,,,,,,Equity,Human capital,0.3404632001563438,,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,AdultLearn,AdultLearn_T,missing,,,,,,,Equity,Human capital,0.3404632001563438,,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,AirPollution,AirPollutionB,missing,,,,,,,Sustainability,Environmental impact,0.6356627232605341,0.9943423447914779,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,Emissions,Emissions,missing,,,,,,,Sustainability,Environmental impact,0.6356627232605341,0.9943423447914779,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,ResourceProductivity,DMC,country,AL,2019,22427.328,7.835074221980159,tonnes per resident,0.9943423447914779,Sustainability,Environmental impact,0.6356627232605341,0.9943423447914779,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,Renewable,Renewable_Total,country,AL,2022,44.076,44.076,,0.47275056226634304,Sustainability,Green transition,0.6356627232605341,0.4081649088989205,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,Recycling,Recycling,country,AL,2022,18.9,18.9,,0.273121387283237,Sustainability,Green transition,0.6356627232605341,0.4081649088989205,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,EnergyProductivity,EnergyProductivity,country,AL,2022,15.01,15.01,,0.47862277714718127,Sustainability,Green transition,0.6356627232605341,0.4081649088989205,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,QualityGov,EQI_Qual,missing,,,,,,,Empowerment,Governance and democracy,0.0535714285714286,,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,Participation,Participation,missing,,,,,,,Empowerment,Governance and democracy,0.0535714285714286,,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,Dim4,EQI_Impart,missing,,,,,,,Empowerment,Governance and democracy,0.0535714285714286,,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,Crimes,Crimes,missing,,,,,"per 100,000 residents",,Empowerment,Crime and corruption,0.0535714285714286,0.05357142857142857,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,Corruption,CPI,country,AL,2023,37.0,37.0,,0.05357142857142857,Empowerment,Crime and corruption,0.0535714285714286,0.05357142857142857,0.22959346211886145,11,6,5,6,4
+AL02,Qender,Shqipëria,OECD_Regional,HOMIC_RA,missing,,,,,,,Empowerment,Crime and corruption,0.0535714285714286,0.05357142857142857,0.22959346211886145,11,6,5,6,4
