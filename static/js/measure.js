@@ -429,16 +429,19 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
 
       function renderCsv(measureByCode, symbolMaximum, mapSvg, nutsRows, selectedYear, countryOnly, outlineSource, onCountryHover, onCountryLeave, snapshot = null) {
         const mode = document.querySelector('input[name="map-mode"]:checked')?.value;
-        const glyphs = mode === 'glyphs' && !!snapshot?.drawMapGlyph;
+        document.body.classList.toggle('showing-sdhd', !!snapshot?.sdhd);
+        const stripes = mode === 'stripes' && !!snapshot?.domainHatch;
         const circles = mode === 'circle';
-        const useSymbols = circles || glyphs;
         const legend = document.querySelector('.map-legend');
-        legend.classList.toggle('has-glyphs', glyphs);
-        if (glyphs) snapshot.drawGlyphKey(legend.querySelector('.glyph-key'));
+        legend.classList.toggle('has-stripes', stripes);
+        if (stripes) snapshot.drawStripeKey(legend.querySelector('.stripe-key'), snapshot.previewMeasure);
         const mapCaption = document.querySelector('.map-caption');
         if (mapCaption) mapCaption.textContent =
-          (glyphs ? 'Each square’s area shows its domain score from 0 to 1.' : circles ? 'Circle color shows the value and area shows its magnitude.' : 'Fill color shows the value on the map scale.') +
+          (stripes ? 'Each stripe’s thickness shows its domain score from 0 to 1.' : circles ? 'Circle color shows the value and area shows its magnitude.' : 'Fill color shows the value on the map scale.') +
           ' Hatching marks missing data.';
+        if (mapCaption && snapshot?.rankCount) mapCaption.textContent = stripes
+          ? 'Thicker stripes indicate better domain ranks.'
+          : (circles ? 'Larger circles' : 'Stronger colors') + ' indicate better ranks. Hatching marks missing data.';
         const maxRadius = countryOnly ? 15 : 6;
         const start = snapshot?.min ?? VALUE_MIN;
         const end = snapshot?.max ?? VALUE_MAX;
@@ -451,6 +454,11 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
 
         if (!snapshot) COLOR_SCALE = scale;
         const color = snapshot ? scale : valueColor;
+        function regionFill(item, defs, code, pitch, missingId) {
+          if (!item) return `url(#${missingId})`;
+          if (stripes) return snapshot.domainHatch(defs, 'spes-stripes-' + code, item, pitch);
+          return circles ? 'transparent' : color(item.value);
+        }
         const legendGradient = document.querySelector('.map-legend-gradient');
         const cap = snapshot ? 0 : legendCap() * 100;
         const innerStops = Array.from({ length: 101 }, (_, index) => {
@@ -462,8 +470,8 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           ? 'linear-gradient(90deg, var(--scale-low), var(--scale-high))'
           : `linear-gradient(90deg, #000 0%, #000 ${cap}%, ${innerStops.join(', ')}, #000 ${100 - cap}%, #000 100%)`;
         if (snapshot) legendGradient.style.background = `linear-gradient(90deg, ${innerStops.join(', ')})`;
-        const startLabel = formatNumber(start);
-        const endLabel = formatNumber(end);
+        const startLabel = snapshot?.rankCount ? format(start) : formatNumber(start);
+        const endLabel = snapshot?.rankCount ? format(end) : formatNumber(end);
         document.querySelector('#legend-below').textContent = snapshot ? '' : `< ${startLabel}`;
         document.querySelector('#legend-min').textContent = startLabel;
         document.querySelector('#legend-max').textContent = endLabel;
@@ -474,14 +482,17 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         if (snapshot) rangeNote = snapshot.unit
           ? `Latest available values · ${snapshot.unit}`
           : 'Latest available inputs. Coverage varies by region.';
-        if (glyphs) rangeNote = 'Square area shows each domain score (0–1). Empty quadrants indicate zero or missing scores.';
+        if (stripes) rangeNote = 'Stripe width shows each domain score (0–1). Zero or missing scores are omitted.';
         if (circles) rangeNote += start < 0
           ? ' Circle area shows absolute value. Color shows signed value.'
           : ' Circle area is proportional to the value.';
+        if (snapshot?.rankCount) rangeNote = stripes
+          ? 'Thicker stripes indicate better domain ranks.'
+          : `Rank among ${snapshot.rankCount} regions. First is best.` + (circles ? ' Larger circles indicate better ranks.' : '');
         document.querySelector('.map-legend-labels').nextElementSibling.textContent = rangeNote;
         document.querySelector('.map-legend').setAttribute(
           'aria-label',
-          glyphs ? `SDHD domains. ${rangeNote}` : `${mapLabel} legend for ${selectedYear}. ${startLabel} to ${endLabel}. ${rangeNote}`,
+          stripes ? `SDHD domains. ${rangeNote}` : `${mapLabel} legend for ${selectedYear}. ${startLabel} to ${endLabel}. ${rangeNote}`,
         );
 
         const nameHeaders = nutsRows[0];
@@ -509,18 +520,15 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           region.dataset.regionName = regionName;
           region.dataset.countryName = countryName;
           region.dataset.measureValue = item ? String(item.value) : 'No data';
-          region.setAttribute('fill', item ? (useSymbols ? 'transparent' : color(item.value)) : `url(#${region.dataset.hatchId})`);
+          const inset = region.ownerSVGElement;
+          const box = inset.viewBox.baseVal;
+          const defs = inset.querySelector('defs');
+          defs.querySelector('.domain-hatch')?.remove();
+          region.setAttribute('fill', regionFill(item, defs, 'inset-' + code, box.width / 12, region.dataset.hatchId));
           regionSymbols.get(region)?.remove();
-          if (useSymbols && item) {
-            const box = region.ownerSVGElement.viewBox.baseVal;
-            const x = box.x + box.width / 2;
-            const y = box.y + box.height / 2;
-            if (glyphs) {
-              regionSymbols.set(region, snapshot.drawMapGlyph(region.parentNode, region, item, x, y, box.width * .16));
-            } else {
-              drawSymbol(region.parentNode, region, item.value, x, y,
-                maxRadius * box.width * 9 / 386.5, symbolMaximum, color, format);
-            }
+          if (circles && item) {
+            drawSymbol(region.parentNode, region, item.value, box.x + box.width / 2, box.y + box.height / 2,
+              maxRadius * box.width * 9 / 386.5, symbolMaximum, color, format);
           }
           region.setAttribute('aria-label', `${regionName}, ${countryName}. ${mapLabel}: ${item ? format(item.value) : 'no data'}`);
           const remoteTooltipLabel = remoteTooltipElements.get(code)?.querySelector('.map-tooltip-label');
@@ -558,8 +566,8 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           mappedCountries.add(countryCode);
           const regionName = regionNames.get(region.id) || region.id;
           const countryName = countryNames.get(countryCode) || countryCode;
-          region.setAttribute('fill', item ? (useSymbols ? 'transparent' : color(item.value)) : 'url(#no-data-hatch)');
-          region.dataset.baseStroke = countryOnly ? 'var(--country-boundary)' : useSymbols ? 'var(--axis)' : 'var(--canvas)';
+          region.setAttribute('fill', regionFill(item, defs, region.id, 4, 'no-data-hatch'));
+          region.dataset.baseStroke = countryOnly ? 'var(--country-boundary)' : circles ? 'var(--axis)' : 'var(--canvas)';
           region.setAttribute('stroke', region.dataset.baseStroke);
           region.dataset.baseStrokeWidth = region.getAttribute('stroke-width') || '0.05';
           region.setAttribute('tabindex', '0');
@@ -591,7 +599,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         }
         const regions = new Map([...svg.querySelectorAll('path[id]')].map(path => [path.id, path]));
         const symbols = svg.cloneNode(false);
-        if (useSymbols) {
+        if (circles) {
           symbols.setAttribute('class', 'map-symbols');
           mapContentElement.append(symbols);
         }
@@ -601,10 +609,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         items.forEach(region => {
           const item = measureByCode.get(region.id);
           const { cx, cy } = region.dataset;
-          if (glyphs) {
-            regionSymbols.set(region, snapshot.drawMapGlyph(symbols, region, item, cx, cy, 3.5));
-            return;
-          }
+          if (stripes) return;
           if (circles) {
             drawSymbol(symbols, region, item.value, cx, cy, maxRadius, symbolMaximum, color, format);
             return;
@@ -1151,6 +1156,9 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         const currentUrl = new URL(window.location.href);
         const requestedRegion = currentUrl.searchParams.get('region')?.trim().toUpperCase();
         const selectedParameter = currentUrl.searchParams.get('measure');
+        const requestedProfile = currentUrl.searchParams.get('profileMeasure');
+        const startWithSdhd = currentUrl.searchParams.get('sdhd') === '1' ||
+          (!selectedParameter && !requestedProfile && currentUrl.searchParams.get('sdhd') !== '0');
         const { scoreNames } = await import('./region-profile.js');
         const requestedScore = scoreNames.has(selectedParameter) ? selectedParameter : null;
         const baseMeasure = currentUrl.searchParams.get('baseMeasure');
@@ -1159,8 +1167,8 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           : selectedParameter || catalog[0]?.name || '';
         let pinnedMap = null;
         const modeSelector = document.querySelector('#map-mode-selector');
-        const glyphRadio = modeSelector.querySelector('input[value="glyphs"]');
-        const requestedGlyphs = currentUrl.searchParams.get('mapMode') === 'glyphs';
+        const stripeRadio = modeSelector.querySelector('input[value="stripes"]');
+        const requestedStripes = ['stripes', 'glyphs'].includes(currentUrl.searchParams.get('mapMode'));
         let mapMode = currentUrl.searchParams.get('mapMode') === 'circle' ? 'circle' : 'choropleth';
         if (modeSelector) modeSelector.querySelector(`input[value="${mapMode}"]`).checked = true;
 
@@ -1178,15 +1186,17 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
             url.searchParams.set('measure', measureName);
             url.searchParams.delete('baseMeasure');
           }
-          url.searchParams.set('mapMode', glyphRadio.checked ? 'glyphs' : mapMode);
+          if (active === 'SDHD') url.searchParams.set('sdhd', '1');
+          else url.searchParams.delete('sdhd');
+          url.searchParams.set('mapMode', stripeRadio.checked ? 'stripes' : mapMode);
           window.history.replaceState(window.history.state, '', url);
         }
-        updateAddress(requestedScore);
+        updateAddress(requestedScore || (startWithSdhd ? 'SDHD' : null));
         const selectedIndex = catalog.findIndex(measure => measure.name === measureName);
         const menuList = document.querySelector('.measure-page-list');
         const pageUrl = name => atlasUrl(`static/measures.html?${new URLSearchParams({ measure: name, mapMode })}`);
         modeSelector?.addEventListener('change', event => {
-          if (!glyphRadio.checked) mapMode = event.target.value;
+          if (!stripeRadio.checked) mapMode = event.target.value;
           updateAddress();
           document.querySelectorAll('.measure-page-name').forEach(link => {
             link.href = pageUrl(link.dataset.measureTarget);
@@ -1445,7 +1455,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           const value = region.dataset.measureValue;
           const valueElement = tooltipElement.querySelector('.remote-tooltip-value');
           valueElement.textContent = value === 'No data' ? 'No data' : formatMapValue(value);
-          valueElement.style.color = value === 'No data' ? 'var(--muted)' : activePreview ? 'var(--accent)' : valueTextColor(Number(value));
+          valueElement.style.color = value === 'No data' ? 'var(--muted)' : activePreview ? '' : valueTextColor(Number(value));
           const shell = tooltipElement.parentElement;
           const rect = shell.getBoundingClientRect();
           const x = event.clientX - rect.left;
@@ -1578,8 +1588,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
               showRemoteTooltip(code, event);
             });
             shell.addEventListener('click', event => {
-              if (event.target.dataset.scoreId) previewMeasure(event.target.dataset.scoreId, true);
-              else handleMapClick(feature.contains(event.target) ? code : null);
+              handleMapClick(feature.contains(event.target) ? code : null);
             });
             feature.addEventListener('pointermove', event => showRemoteTooltip(code, event));
             feature.addEventListener('pointerleave', () => {
@@ -1606,6 +1615,8 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         }
         const scoresUrl = atlasUrl(staticAtlas ? 'data/csv/nuts2regions.csv' : 'data/nuts2regions.csv');
         let profileRequest;
+        let showRanks = false;
+        let refreshProfileMap;
         async function loadProfile(panel, code) {
           swarmRegionCode = null;
           profileRequest?.abort();
@@ -1618,7 +1629,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
             const { renderProfile } = await import('./region-profile.js');
             if (signal.aborted) return;
             signal.addEventListener('abort', () => previewMeasure(null), { once: true });
-            const compare = await renderProfile(container, code, scoresUrl, packSwarm, signal, highlightSwarmRegion, previewMeasure, openRegionPage);
+            const compare = await renderProfile(container, code, scoresUrl, packSwarm, signal, highlightSwarmRegion, previewMeasure, openRegionPage, showRanks);
             if (!signal.aborted) {
               compareProfile = compare;
               updateComparison(hoveredRegionCode);
@@ -1641,7 +1652,8 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
             if (mapCurrentYear.textContent !== 'Latest') url.searchParams.set('year', mapCurrentYear.textContent);
             if (valueColumnName) url.searchParams.set('column', valueColumnName);
           } else {
-            for (const key of ['region', 'year', 'sdhd', 'profileMeasure']) url.searchParams.delete(key);
+            for (const key of ['region', 'year', 'profileMeasure']) url.searchParams.delete(key);
+            if (pinnedMap !== 'SDHD') url.searchParams.delete('sdhd');
           }
           window.history.replaceState(window.history.state, '', url);
         }
@@ -1686,9 +1698,34 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
             subtitle.textContent = 'compared to';
             arrow.append(subtitle);
             const otherTitle = title.cloneNode(false);
+            const toolbar = document.createElement('div');
+            toolbar.className = 'region-toolbar';
+            const key = document.createElement('div');
+            key.className = 'region-hover-legend';
+            for (const [color, result] of [['green', 'better'], ['red', 'worse']]) {
+              const line = document.createElement('span');
+              line.className = color;
+              line.textContent = `${color} = this region scores ${result}`;
+              key.append(line);
+            }
             const otherCountry = country.cloneNode(false);
             header.append(title, country, arrow, otherTitle, otherCountry);
-            panel.append(header, container);
+            const ranksButton = document.createElement('button');
+            ranksButton.type = 'button';
+            ranksButton.className = 'region-rank-toggle';
+            ranksButton.textContent = 'Show ranks';
+            ranksButton.setAttribute('aria-pressed', 'false');
+            ranksButton.addEventListener('click', () => {
+              showRanks = !showRanks;
+              ranksButton.setAttribute('aria-pressed', String(showRanks));
+              ranksButton.textContent = showRanks ? 'Show values' : 'Show ranks';
+              container.setAttribute('aria-label', showRanks ? 'Regional rankings' : 'SDHD scores across all regions');
+              const selected = panel.dataset.region;
+              loadProfile(panel, remoteRegionDataCodes.get(selected) || selected);
+              if (pinnedMap) refreshProfileMap();
+            });
+            toolbar.append(ranksButton, key);
+            panel.append(header, toolbar, container);
             panel.showComparison = (name, place) => {
               if (otherTitle.textContent === name && otherCountry.textContent === place) return;
               header.classList.toggle('has-comparison', Boolean(name));
@@ -1730,6 +1767,10 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           compareProfile = null;
           window.removeEventListener('resize', regionInfoPanel.alignToMapHeadings);
           regionInfoPanel.remove();
+          if (showRanks) {
+            showRanks = false;
+            if (pinnedMap) refreshProfileMap();
+          }
           selectedRegionCode = null;
           crossHighlightRegion(null);
           updateRegionAddress(null);
@@ -1812,7 +1853,6 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
             startY: event.clientY,
             moved: false,
             regionCode: hit?.id || null,
-            scoreId: event.target.dataset?.scoreId,
           };
           viewport.setPointerCapture(event.pointerId);
         });
@@ -1843,10 +1883,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         viewport.addEventListener('pointerleave', () => showTooltip(null));
         viewport.addEventListener('pointerdown', () => showTooltip(null));
         viewport.addEventListener('pointerup', () => {
-          if (drag && !drag.moved) {
-            if (drag.scoreId) previewMeasure(drag.scoreId, true);
-            else handleMapClick(drag.regionCode);
-          }
+          if (drag && !drag.moved) handleMapClick(drag.regionCode);
           drag = null;
         });
         viewport.addEventListener('pointercancel', () => { drag = null; });
@@ -1972,7 +2009,10 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           const sdhdEdition = editions.find(e => e.year === 2021);
           const loadRegional = countryOnly ? createMapLoader(false, countryEdition) : loadMap;
           let hoveredMap = null;
-          const sdhdStyle = { name: 'SDHD', min: 0, max: 1, color: '#18b899', format: d3.format('.3f') };
+          const sdhdStyle = {
+            sdhd: true, name: 'SDHD', min: 0, max: 1, format: d3.format('.3f'),
+            get color() { return getComputedStyle(document.documentElement).getPropertyValue('--sdhd-color').trim(); },
+          };
           let requestId = 0;
           const selectYear = async year => {
             if (!years.includes(year)) return;
@@ -1982,15 +2022,24 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
             const snapshotId = hoveredMap || pinnedMap;
             if (snapshotId) {
               try {
-                const { loadScores, profileMap, drawMapGlyph, drawGlyphKey } = await import('./region-profile.js');
-                const scores = await loadScores(scoresUrl);
+                const { loadScores, profileMap, domainHatch, drawStripeKey, rankedRows, positionLabel } = await import('./region-profile.js');
+                const source = await loadScores(scoresUrl);
+                const scores = showRanks ? rankedRows(source) : source;
                 if (request !== requestId) return;
                 const sdhd = snapshotId === 'SDHD';
                 const snapshot = sdhd
-                  ? { ...sdhdStyle, drawMapGlyph, drawGlyphKey, values: new Map(scores.map(row => [row.code, row])) }
+                  ? { ...sdhdStyle, domainHatch, drawStripeKey, previewMeasure, values: new Map(scores.map(row => [row.code, row])) }
                   : profileMap(snapshotId, scores);
                 if (!snapshot || !scores.length) throw new Error('Regional map unavailable');
-                const isScore = sdhd || scoreNames.has(snapshotId);
+                if (showRanks) {
+                  const count = scores[0].rankCounts[snapshot.name];
+                  snapshot.rankCount = count;
+                  snapshot.format = value => positionLabel(value, count);
+                  snapshot.name += ' rank';
+                  snapshot.min = 0;
+                  snapshot.max = 1;
+                }
+                const isScore = sdhd || scoreNames.has(snapshotId) || showRanks;
                 const edition = isScore || countryOnly ? sdhdEdition : mapForYear(year);
                 const [svg, outlines, names] = await loadRegional(edition);
                 if (request !== requestId) return;
@@ -2067,13 +2116,12 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
             const previous = hoveredMap || pinnedMap;
             hoveredMap = pin ? null : id;
             if (pin) {
-              const scoreChanged = scoreNames.has(pinnedMap) || scoreNames.has(id);
               pinnedMap = id;
-              glyphRadio.parentElement.hidden = id !== 'SDHD';
-              if (id !== 'SDHD' && glyphRadio.checked) {
+              stripeRadio.parentElement.hidden = id !== 'SDHD';
+              if (id !== 'SDHD' && stripeRadio.checked) {
                 modeSelector.querySelector(`input[value="${mapMode}"]`).checked = true;
-                updateAddress();
-              } else if (scoreChanged) updateAddress();
+              }
+              updateAddress();
               toggle.setAttribute('aria-pressed', String(id === 'SDHD'));
               toggle.textContent = id === 'SDHD' ? 'Show measure' : 'Show SDHD';
               const panel = document.querySelector('.region-info');
@@ -2091,12 +2139,12 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           await selectYear(requestedRegion && years.includes(requestedYear) ? requestedYear : latestYear);
           toggle.disabled = false;
           toggle.addEventListener('click', () => previewMeasure(pinnedMap === 'SDHD' ? null : 'SDHD', true));
-          const refreshColors = () => {
+          refreshProfileMap = () => {
             selectYear(selectedYear);
             alignMapYear();
           };
-          window.addEventListener('themechange', refreshColors);
-          modeSelector?.addEventListener('change', refreshColors);
+          window.addEventListener('themechange', refreshProfileMap);
+          modeSelector?.addEventListener('change', refreshProfileMap);
 
           const onRegionHover = code => crossHighlightRegion(code);
           const onRegionLeave = () => crossHighlightRegion(null);
@@ -2229,14 +2277,11 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           alignMapYear();
           if (requestedScore) {
             await previewMeasure(requestedScore, true);
-          } else if (requestedGlyphs) {
-            glyphRadio.checked = true;
-            updateAddress();
+          } else if (requestedStripes || startWithSdhd) {
+            if (requestedStripes) stripeRadio.checked = true;
             await previewMeasure('SDHD', true);
-          } else if (requestedRegion) {
-            const requestedMap = currentUrl.searchParams.get('sdhd') === '1'
-              ? 'SDHD' : currentUrl.searchParams.get('profileMeasure');
-            if (requestedMap) await previewMeasure(requestedMap, true);
+          } else if (requestedRegion && requestedProfile) {
+            await previewMeasure(requestedProfile, true);
           }
           if (requestedRegion) {
             // A swarm can include regions absent from the current map edition.
