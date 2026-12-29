@@ -331,6 +331,11 @@ function comparisonColor(selected, other, name) {
   return rank < base ? 'var(--lower)' : 'var(--higher)';
 }
 
+function measureRange(regions, name) {
+  const [min, max] = d3.extent(regions.values(), row => row.scoresByName[name]);
+  return min || max ? [Math.min(0, min), Math.max(0, max)] : [0, 1];
+}
+
 function drawDomainBars(host, selected, regions, expandAll, expanded, preview) {
   const values = selected?.scoresByName || {};
   const rankCounts = regions.values().next().value?.rankCounts;
@@ -350,9 +355,8 @@ function drawDomainBars(host, selected, regions, expandAll, expanded, preview) {
     const track = parent.append('div').attr('class', 'sdhd-track');
     const scale = d3.scaleLinear().range([0, 100]);
     if (unit && !rankCounts) {
-      const [min, max] = d3.extent(regions.values(), row => row.scoresByName[name]);
-      if (min || max) scale.domain([Math.min(0, min), Math.max(0, max)]);
-      if (min < 0) track.append('b').style('left', scale(0) + '%');
+      scale.domain(measureRange(regions, name));
+      if (scale.domain()[0] < 0) track.append('b').style('left', scale(0) + '%');
     }
     if (value == null) track.classed('no-score', true);
     else track.append('div')
@@ -433,38 +437,55 @@ function drawDomainBars(host, selected, regions, expandAll, expanded, preview) {
 const swarmHeight = 94;
 const swarmAxisSpace = 32;
 
-function drawParallelCoordinates(host, regions, selectedCode, signal, highlightRegion, selectRegion) {
+function drawParallelCoordinates(host, regions, selectedCode, signal, highlightRegion, selectRegion, baseMeasures = false) {
   const rows = [...regions.values()];
   const current = regions.get(selectedCode);
   const top = 6;
   const barWidth = 7;
-  const y = d3.scaleLinear().range([swarmHeight, top]);
+  const scales = new Map();
   const bars = [];
-  const names = Object.values(dimensions).flat();
+  const dimensionsInOrder = Object.values(dimensions).flat();
+  const names = baseMeasures
+    ? dimensionsInOrder.flatMap(dimension => Object.values(measures[dimension]))
+    : dimensionsInOrder;
   const ranks = Boolean(rows[0].rankCounts);
-  const height = swarmHeight + swarmAxisSpace;
+  const raw = baseMeasures && !ranks;
+  const height = swarmHeight + (baseMeasures ? 170 : swarmAxisSpace);
+  const subject = baseMeasures ? '27 SPES base measures' : 'nine SPES dimensions';
   const svg = host.append('svg').attr('role', 'group')
-    .attr('aria-label', `Regional ${ranks ? 'ranks' : 'scores'} across nine SPES dimensions. Higher is better. Gaps indicate missing data.`);
+    .attr('aria-label', `Regional ${ranks ? 'ranks' : 'values'} across ${subject}. Gaps indicate missing data.`);
   const markerLayer = svg.append('g').attr('pointer-events', 'none');
   const axes = svg.append('g').selectAll('g').data(names).join('g');
   axes.each(function(name) {
     const axis = colorPlot(d3.select(this), name);
     const value = current?.scoresByName[name];
+    const y = d3.scaleLinear().range([swarmHeight, top]);
+    if (raw) y.domain(measureRange(regions, name));
+    scales.set(name, y);
     const bar = axis.append('g').attr('transform', `translate(${-barWidth / 2},0)`);
-    const reading = ranks ? rankLabel(current, name) : formatReading(value);
+    const reading = ranks ? rankLabel(current, name) : formatReading(value, measureUnits.get(name));
     bar.append('title').text(`${name}: ${reading}`);
     bar.append('rect').attr('width', barWidth).attr('y', top)
-      .attr('height', y(0) - top).attr('fill', 'var(--track)');
+      .attr('height', swarmHeight - top).attr('fill', 'var(--track)');
     if (value != null) {
-      bar.append('rect').attr('width', barWidth).attr('y', y(value))
-        .attr('height', y(0) - y(value)).attr('fill', 'var(--plot-color)');
+      bar.append('rect').attr('width', barWidth).attr('y', Math.min(y(0), y(value)))
+        .attr('height', Math.abs(y(0) - y(value))).attr('fill', 'var(--plot-color)');
     } else {
       bar.append('text').attr('x', barWidth + 3).attr('y', top + 8).text('N/A');
+    }
+    if (y(0) < swarmHeight) {
+      bar.append('rect').attr('width', barWidth).attr('height', 1).attr('y', y(0)).attr('fill', 'var(--heading)');
     }
     const difference = bar.append('rect').attr('width', barWidth);
     const marker = markerLayer.append('circle').attr('class', 'pcp-marker')
       .attr('r', 5).attr('display', 'none');
-    bars.push({ name, value, difference, marker });
+    bars.push({ name, value, difference, marker, y });
+    if (baseMeasures) {
+      const label = axis.append('text').attr('text-anchor', 'end')
+        .attr('transform', `translate(3,${swarmHeight + 9}) rotate(-65)`).text(name);
+      label.append('title').text(`${name}: ${reading}`);
+      return;
+    }
     const label = axis.append('text').attr('text-anchor', 'middle');
     const words = name.replace(' and ', ' & ').split(' ');
     label.append('tspan').attr('x', 0).attr('y', swarmHeight + 13).text(words[0]);
@@ -472,8 +493,8 @@ function drawParallelCoordinates(host, regions, selectedCode, signal, highlightR
     axis.append('title').text(name);
   });
   const ends = svg.append('g').attr('class', 'pcp-scale');
-  ends.append('text').attr('y', top + 8).text(ranks ? '1st' : '1');
-  ends.append('text').attr('y', swarmHeight).text(ranks ? 'Last' : '0');
+  ends.append('text').attr('y', top + 8).text(ranks ? '1st' : raw ? 'Max' : '1');
+  ends.append('text').attr('y', swarmHeight).text(ranks ? 'Last' : raw ? 'Min' : '0');
 
   const lines = svg.append('g').selectAll('path').data(rows).join('path')
     .attr('class', 'pcp-region').attr('data-region-code', row => row.code)
@@ -493,7 +514,7 @@ function drawParallelCoordinates(host, regions, selectedCode, signal, highlightR
     comparison.attr('d', paths.get(code) ?? null);
     const other = regions.get(code);
     svg.classed('comparing', Boolean(other));
-    for (const { name, value, difference, marker } of bars) {
+    for (const { name, value, difference, marker, y } of bars) {
       const score = other?.scoresByName[name];
       const color = comparisonColor(current, other, name);
       marker.attr('display', score == null ? 'none' : null);
@@ -513,7 +534,7 @@ function drawParallelCoordinates(host, regions, selectedCode, signal, highlightR
     const width = svg.node().clientWidth;
     if (!width) return;
     svg.attr('viewBox', `0 0 ${width} ${height}`);
-    const x = d3.scalePoint().domain(names).range([44, width - 38]);
+    const x = d3.scalePoint().domain(names).range(baseMeasures ? [80, width - 22] : [44, width - 38]);
     for (const { name, marker } of bars) marker.attr('cx', x(name));
     axes.attr('transform', name => `translate(${x(name)},0)`);
     lines.attr('d', row => {
@@ -521,6 +542,7 @@ function drawParallelCoordinates(host, regions, selectedCode, signal, highlightR
       let connected = false;
       names.forEach((name, i) => {
         const value = row.scoresByName[name];
+        const y = scales.get(name);
         if (value == null) {
           connected = false;
           return;
@@ -564,6 +586,8 @@ export async function renderProfile(container, code, url, packSwarm, signal, hig
   const detail = panel.append('p');
   const pcp = panel.append('div').attr('class', 'sdhd-pcp');
   const compareLines = drawParallelCoordinates(pcp, regions, code, signal, highlightRegion, selectRegion);
+  const measurePcp = panel.append('div').attr('class', 'sdhd-pcp sdhd-pcp-measures');
+  const compareMeasureLines = drawParallelCoordinates(measurePcp, regions, code, signal, highlightRegion, selectRegion, true);
   const controls = panel.append('div').attr('class', 'sdhd-view-controls');
   const explanation = controls.append('span');
   const toggle = controls.append('button').attr('type', 'button');
@@ -577,7 +601,7 @@ export async function renderProfile(container, code, url, packSwarm, signal, hig
   const buttons = new Map();
   const groups = new Map();
   const caption = ranks
-    ? 'Larger squares and longer bars indicate better ranks. First place is on the right. Percentages show rank divided by the number of ranked regions for each indicator.'
+    ? ''
     : rows.some(p => p.code === code)
     ? `Highlighted among ${rows.length} regions. SDHD, domains and dimensions use a 0–1 scale. Measures use their original units. N/A marks missing values.`
     : `No SDHD score for ${code}. Showing all ${rows.length} scored regions.`;
@@ -618,6 +642,7 @@ export async function renderProfile(container, code, url, packSwarm, signal, hig
     compareGlyph(other || null);
     compareBars(hovered);
     compareLines(hovered);
+    compareMeasureLines(hovered);
     for (const update of comparisons.values()) update(hovered);
     detail.text(other
       ? `${other.name} · ${other.code} · SDHD ${rankLabel(other, 'SDHD')} ${rankPercent(other, 'SDHD', regions.size)}${ranks ? '' : ' · ' + format(other.value)}. ${container.dataset.view === 'bars' ? 'Circles mark the hovered region’s position. ' : ''}`

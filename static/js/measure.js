@@ -1710,21 +1710,30 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
             }
             const otherCountry = country.cloneNode(false);
             header.append(title, country, arrow, otherTitle, otherCountry);
-            const ranksButton = document.createElement('button');
-            ranksButton.type = 'button';
-            ranksButton.className = 'region-rank-toggle';
-            ranksButton.textContent = 'Show ranks';
-            ranksButton.setAttribute('aria-pressed', 'false');
-            ranksButton.addEventListener('click', () => {
-              showRanks = !showRanks;
-              ranksButton.setAttribute('aria-pressed', String(showRanks));
-              ranksButton.textContent = showRanks ? 'Show values' : 'Show ranks';
+            const rankToggle = document.createElement('div');
+            rankToggle.className = 'region-rank-toggle';
+            rankToggle.setAttribute('role', 'radiogroup');
+            rankToggle.setAttribute('aria-label', 'Region chart display');
+            for (const mode of ['Values', 'Ranks']) {
+              const label = document.createElement('label');
+              const input = document.createElement('input');
+              input.type = 'radio';
+              input.name = 'region-display';
+              input.value = mode;
+              input.checked = (mode === 'Ranks') === showRanks;
+              const text = document.createElement('span');
+              text.textContent = mode;
+              label.append(input, text);
+              rankToggle.append(label);
+            }
+            rankToggle.addEventListener('change', event => {
+              showRanks = event.target.value === 'Ranks';
               container.setAttribute('aria-label', showRanks ? 'Regional rankings' : 'SDHD scores across all regions');
               const selected = panel.dataset.region;
               loadProfile(panel, remoteRegionDataCodes.get(selected) || selected);
               if (pinnedMap) refreshProfileMap();
             });
-            toolbar.append(ranksButton, key);
+            toolbar.append(rankToggle, key);
             panel.append(header, toolbar, container);
             panel.showComparison = (name, place) => {
               if (otherTitle.textContent === name && otherCountry.textContent === place) return;
