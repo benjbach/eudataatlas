@@ -419,10 +419,11 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         if (!stamp) {
           const name = document.createElement('span');
           name.className = 'widget-measure';
-          name.textContent = ' ' + formatMeasureName(measureName);
+          name.textContent = formatMeasureName(measureName);
           stamp = document.createElement('span');
           stamp.className = 'widget-year';
-          title.append(name, stamp);
+          if (title.closest('.measure-description-widget')) title.append(' ', name, stamp);
+          else title.append(stamp, name);
         }
         stamp.textContent = ' ' + year;
       }
@@ -680,7 +681,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
             track.append(tick);
           });
           const flag = document.createElement('img');
-          const flagCode = item.code === 'EL' ? 'gr' : item.code.toLowerCase();
+          const flagCode = ({ EL: 'gr', UK: 'gb' })[item.code] || item.code.toLowerCase();
           flag.className = 'bar-flag';
           flag.src = atlasUrl(`${staticAtlas ? "data/" : ""}flags/${flagCode}.svg`);
           flag.alt = `${countryNames.get(item.code) || item.code} flag`;
@@ -917,7 +918,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         const yearNote = chartYear === selectedYear ? '' : ' (latest shared year)';
         status.textContent = `${points.length} ${currentCountryMode ? 'countries' : 'regions'} in ${chartYear}${yearNote}. Each dot pairs the current measure (horizontal) with the selected measure (vertical).`;
         const width = element.clientWidth || 500;
-        const height = 300;
+        const height = 240;
         const fit = scatterFit(points);
         const margin = { top: 10, right: 12, bottom: 42, left: 48 };
         const innerWidth = width - margin.left - margin.right;
@@ -994,7 +995,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           values: chartYears.map(year => ({ year, value: yearValues.has(year) ? yearValues.get(year) : null })),
         }));
         const width = chartElement.clientWidth || 720;
-        const height = 300;
+        const height = 240;
         const margin = { top: 10, right: 10, bottom: 30, left: 42 };
         const innerWidth = width - margin.left - margin.right;
         const innerHeight = height - margin.top - margin.bottom;
@@ -1348,6 +1349,8 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
               window.open(target, '_blank', 'noopener,noreferrer');
               const dropdown = button.closest('details');
               if (dropdown) dropdown.open = false;
+            } else if (button.dataset.measureDirection) {
+              window.location.assign(target);
             } else {
               switchMeasure(target);
             }
@@ -1750,7 +1753,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
               const panelBounds = panel.getBoundingClientRect();
               panel.style.paddingTop = `${Math.max(0, mapTitleBounds.top - panelBounds.top)}px`;
               const titleBounds = title.getBoundingClientRect();
-              header.style.rowGap = `${Math.max(0, mapYearBounds.top - titleBounds.bottom)}px`;
+              header.style.rowGap = `${Math.max(0, mapYearBounds.top - titleBounds.bottom - panel.scrollTop)}px`;
             };
             window.addEventListener('resize', alignPanel);
             panel.alignToMapHeadings = alignPanel;

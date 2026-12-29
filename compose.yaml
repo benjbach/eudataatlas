@@ -21,6 +21,7 @@ services:
       - ./app.py:/app/app.py:ro
       - ./templates:/app/templates:ro
       - ./static:/app/static:ro
+      - ./docs:/app/docs:ro
       - ./data:/app/data:ro
     command:
       - flask

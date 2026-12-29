@@ -28,6 +28,13 @@ def measure_color(hue):
     return f"hsl({hue:g}, 72%, 62%)"
 
 
+@app.get("/docs/<any('data-flow', 'data-workflow'):document>.<extension>")
+def data_flow(document, extension):
+    if extension not in {"html", "svg"}:
+        abort(404)
+    return send_from_directory(Path(__file__).parent / "docs", f"{document}.{extension}")
+
+
 @app.get("/")
 def index():
     schemes = {key: defaultdict(list) for key in ("Eurostats", "SPES")}
@@ -206,6 +213,11 @@ def measure_data(measure_name, extension):
 @app.get("/mds.html")
 def mds_page():
     return redirect(url_for("static", filename="js/mds.html", level=request.args.get("level")))
+
+
+@app.get("/data/meta/classification.csv")
+def classification_csv():
+    return send_from_directory(Path(__file__).parent / "data/meta", "classification.csv")
 
 
 @app.get("/data/nuts2regions.csv")

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="economic-opportunity" viewBox="0 0 24 24">
+    <path d="M3 20V4M3 20H21M6 15L11 10L14 13L21 5M15 5H21V11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="innovation" viewBox="0 0 24 24">
+    <path d="M9 17C9 13 5 13 5 8A7 7 0 0 1 19 8C19 13 15 13 15 17ZM9 20H15M11 23H13M12 17V11L9 8M12 11L15 8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="social-wellbeing" viewBox="0 0 24 24">
+    <path d="M12 21L3 12C-2 5 7 -1 12 6C17 -1 26 5 21 12ZM3 12H8L10 9L13 15L15 12H21" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="social-inclusion" viewBox="0 0 24 24">
+    <path d="M9 7A3 3 0 1 0 15 7A3 3 0 1 0 9 7M6 20V18A6 5 0 0 1 18 18V20M5 5A3 3 0 0 0 5 11M19 5A3 3 0 0 1 19 11M1 19V17Q1 14 5 14M23 19V17Q23 14 19 14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="human-capital" viewBox="0 0 24 24">
+    <path d="M1 9L12 3L23 9L12 15ZM5 12V17Q12 23 19 17V12M23 9V17" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="environmental-impact" viewBox="0 0 24 24">
+    <path d="M3 21V10L9 6V11L15 7V12H21V21ZM17 12L18 3H20L21 12M7 16V17M12 16V17M17 16V17" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="green-transition" viewBox="0 0 24 24">
+    <path d="M5 18C-1 6 13 6 21 2C21 14 18 23 5 18ZM3 22Q7 14 16 9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="governance-and-democracy" viewBox="0 0 24 24">
+    <path d="M2 9L12 2L22 9ZM5 12V18M10 12V18M14 12V18M19 12V18M2 21H22" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="crime-and-corruption" viewBox="0 0 24 24">
+    <path d="M12 2V21M7 21H17M3 6H21M6 6L1 15H11L6 6M18 6L13 15H23L18 6M1 15Q6 21 11 15M13 15Q18 21 23 15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="productivity" viewBox="0 0 24 24">
+    <path d="M10 2H14L15 5L18 4L21 7L19 10L22 11V14L19 15L20 18L17 21L14 19L13 22H10L9 19L6 20L3 17L5 14L2 13V10L5 9L4 6L7 3L10 5ZM16 12A4 4 0 1 1 8 12A4 4 0 1 1 16 12Z" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="equity" viewBox="0 0 24 24">
+    <path d="M4 8H20M4 16H20" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="sustainability" viewBox="0 0 24 24">
+    <path d="M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12ZM12 2C5 7 5 17 12 22C19 17 19 7 12 2ZM2 12H22" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="empowerment" viewBox="0 0 24 24">
+    <path d="M2 9H8L19 3V19L8 14H2ZM8 9V14L11 21H6L4 14M22 9V13" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>

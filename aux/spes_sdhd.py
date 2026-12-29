@@ -186,9 +186,9 @@ def calculate_sdhd(regions, framework=FRAMEWORK, reference_bounds=None,
 def main():
     """Update the region directory from the latest tagged atlas observations."""
     if __package__:
-        from . import generate_spes_regions as atlas
+        from . import calculate_SPES_indices as atlas
     else:
-        import generate_spes_regions as atlas
+        import aux.calculate_SPES_indices as atlas
 
     regions, observations, tags, _ = atlas.load_inputs()
     results = atlas.scores(observations, tags, calculate_sdhd)

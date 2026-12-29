@@ -5,9 +5,9 @@ import xml.etree.ElementTree as ET
 from zipfile import ZipFile
 
 if __package__:
-    from .compare_nuts2 import shape
+    from .compare_nuts2_changes import shape
 else:
-    from compare_nuts2 import shape
+    from aux.compare_nuts2_changes import shape
 
 GEO = Path(__file__).resolve().parents[1] / "data/geo"
 TARGET = GEO / "geo-temporal"

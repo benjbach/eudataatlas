@@ -73,7 +73,7 @@
 }
 .atlas-card .preview-similarity { object-position: center 69%; }
 .atlas-card .preview-data-coverage { object-position: center 82%; }
-.atlas-card .preview-nuts-changes { object-position: center top; }
+.atlas-card .preview-nuts-changes, .atlas-card .preview-data-flow { object-position: center top; }
 .atlas-card p { margin: 0; color: var(--muted); font-size: .95rem; line-height: 1.45; }
 @media (max-width: 1050px) { .atlas-layout { grid-template-columns: 1fr; } }
 @media (max-width: 660px) { .atlas-card { flex-basis: 100%; } }

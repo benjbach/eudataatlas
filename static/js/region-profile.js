@@ -5,6 +5,42 @@ const dimensions = {
   Sustainability: ['Environmental impact', 'Green transition'],
   Empowerment: ['Governance and democracy', 'Crime and corruption'],
 };
+const iconLinks = new Map();
+const atlasRoot = new URL('../../', import.meta.url);
+
+async function loadIconLinks() {
+  const csv = await d3.text(new URL('data/meta/classification.csv', atlasRoot));
+  // The first row contains group headings, followed by the column names.
+  const rows = d3.csvParse(csv.slice(csv.indexOf('\n') + 1));
+  for (const row of rows) {
+    for (const field of ['SPES-Domain', 'SPES-Dimension']) {
+      const name = row[field] === 'Economic opportunities' ? 'Economic opportunity' : row[field];
+      const link = row[field + '-Icon'];
+      if (name && link && !iconLinks.has(name)) iconLinks.set(name, new URL(link, atlasRoot).href);
+    }
+  }
+}
+
+function appendIcon(parent, name, size, stroke, weight) {
+  return parent.append('use').attr('href', iconLinks.get(name) ?? null)
+    .attr('width', size).attr('height', size).attr('aria-hidden', 'true')
+    .attr('stroke', stroke).attr('stroke-width', weight);
+}
+
+function domainBadge(parent, name) {
+  const icon = parent.append('g').attr('class', 'domain-badge').attr('aria-hidden', 'true');
+  icon.append('rect').attr('width', 32).attr('height', 32).attr('rx', 16);
+  appendIcon(icon, name, 24, '#10171d', name === 'Equity' ? 3.5 : 2.2)
+    .attr('x', 4).attr('y', 4);
+  return icon;
+}
+
+function domainLabel(parent, name) {
+  const label = parent.append('span').attr('class', 'domain-label');
+  domainBadge(label.append('svg').attr('viewBox', '0 0 32 32').attr('aria-hidden', 'true'), name);
+  label.append('span').text(name);
+}
+
 const measures = {
   'Economic opportunity': { GDP: 'GDP per capita', Employment_20_64: 'Employment (ages 20–64)', HHIncome: 'Disposable income' },
   Innovation: { GERD: 'R&D expenditure', Patent: 'Patent applications', EmpTech: 'Knowledge-intensive employment' },
@@ -71,7 +107,10 @@ function parseScore(row) {
 
 export function loadScores(url) {
   // Share the same score snapshot between selections, even during a pending load.
-  scores ??= d3.csv(url, parseScore).catch(error => {
+  scores ??= Promise.all([
+    d3.csv(url, parseScore),
+    loadIconLinks().catch(error => console.warn('SPES icons unavailable', error)),
+  ]).then(([rows]) => rows).catch(error => {
     scores = null;
     throw error;
   });
@@ -171,9 +210,10 @@ const sideFor = score => Math.sqrt(Math.max(0, Math.min(1, score)));
 export function drawStripeKey(key, preview) {
   key.replaceChildren();
   for (const name of domains) {
-    colorPlot(d3.select(key).append('button'), name)
+    const button = colorPlot(d3.select(key).append('button'), name)
       .attr('type', 'button').attr('title', 'Show ' + name + ' on the map')
-      .on('click', () => preview(scoreIds.get(name), true)).text(name);
+      .on('click', () => preview(scoreIds.get(name), true));
+    domainLabel(button, name);
   }
 }
 
@@ -214,7 +254,7 @@ function scoreControl(element, name, preview) {
 function drawDomainGlyph(svg, region, total, preview) {
   const differences = [];
   const labels = [];
-  svg.attr('viewBox', '-101 -139 202 278').attr('role', 'group');
+  svg.attr('viewBox', '-101 -151 202 302').attr('role', 'group');
   for (const [name, dx, dy] of quadrants) {
     const score = region?.scoresByName[name];
     const rank = rankLabel(region, name);
@@ -222,9 +262,10 @@ function drawDomainGlyph(svg, region, total, preview) {
     const label = [region?.rankCounts ? name : name + ': ' + formatReading(score), rank, percent].filter(Boolean).join(' ');
     labels.push(label);
     const band = colorPlot(svg.append('g'), name)
-      .attr('transform', `translate(${dx < 0 ? -101 : 1} ${dy < 0 ? -139 : 103})`);
-    band.append('rect').attr('width', 100).attr('height', 36).attr('fill', 'var(--canvas)');
-    band.append('text').attr('x', 4).attr('y', dy < 0 ? 28 : 19)
+      .attr('transform', `translate(${dx < 0 ? -101 : 1} ${dy < 0 ? -151 : 103})`);
+    band.append('rect').attr('width', 100).attr('height', 48).attr('fill', 'var(--canvas)');
+    domainBadge(band, name).attr('transform', `translate(39,${dy < 0 ? 4 : 22}) scale(.6875)`);
+    band.append('text').attr('x', 50).attr('text-anchor', 'middle').attr('y', dy < 0 ? 42 : 15)
       .attr('font-size', 13).attr('font-weight', 700)
       .attr('fill', 'var(--plot-color)').text(name);
     // Mirror each quadrant around the common inner corner, with a small central gap.
@@ -379,14 +420,20 @@ function drawDomainBars(host, selected, regions, expandAll, expanded, preview) {
     const column = colorPlot(host.append('section'), domain);
     const domainWidget = column.append('div').attr('class', 'score-widget');
     scoreControl(domainWidget, domain, preview);
-    showReading(domainWidget.append('h3').text(domain).append('span'), selected, domain, values[domain], regions.size);
+    const title = domainWidget.append('h3');
+    domainLabel(title, domain);
+    showReading(title.append('span'), selected, domain, values[domain], regions.size);
     addBar(domainWidget, domain);
     for (const dimension of dimensions[domain]) {
       const group = colorPlot(column.append('section').attr('class', 'sdhd-dimension'), dimension);
       const listId = 'sdhd-measures-' + dimension.toLowerCase().replaceAll(' ', '-');
       const widget = group.append('div').attr('class', 'score-widget');
       scoreControl(widget, dimension, preview);
-      const heading = widget.append('h4').text(dimension);
+      const heading = widget.append('h4');
+      const label = heading.append('span').attr('class', 'dimension-label');
+      const icon = label.append('svg').attr('viewBox', '0 0 24 24').attr('aria-hidden', 'true');
+      appendIcon(icon, dimension, 24, 'var(--plot-color)', 2);
+      label.node().append(dimension);
       showReading(heading.append('span'), selected, dimension, values[dimension], regions.size);
       addBar(widget, dimension);
       const toggle = group.append('button').attr('type', 'button')
@@ -486,10 +533,12 @@ function drawParallelCoordinates(host, regions, selectedCode, signal, highlightR
       label.append('title').text(`${name}: ${reading}`);
       return;
     }
-    const label = axis.append('text').attr('text-anchor', 'middle');
+    const caption = axis.append('g').attr('class', 'pcp-dimension-label');
+    appendIcon(caption, name, 16, 'var(--plot-color)', 2).attr('y', -8);
+    const label = caption.append('text').attr('x', 19);
     const words = name.replace(' and ', ' & ').split(' ');
-    label.append('tspan').attr('x', 0).attr('y', swarmHeight + 13).text(words[0]);
-    label.append('tspan').attr('x', 0).attr('y', swarmHeight + 25).text(words.slice(1).join(' '));
+    label.append('tspan').attr('x', 19).attr('y', words.length > 1 ? -2 : 3).text(words[0]);
+    if (words.length > 1) label.append('tspan').attr('x', 19).attr('y', 9).text(words.slice(1).join(' '));
     axis.append('title').text(name);
   });
   const ends = svg.append('g').attr('class', 'pcp-scale');
@@ -537,6 +586,13 @@ function drawParallelCoordinates(host, regions, selectedCode, signal, highlightR
     const x = d3.scalePoint().domain(names).range(baseMeasures ? [80, width - 22] : [44, width - 38]);
     for (const { name, marker } of bars) marker.attr('cx', x(name));
     axes.attr('transform', name => `translate(${x(name)},0)`);
+    if (!baseMeasures) {
+      axes.select('.pcp-dimension-label').attr('transform', function() {
+        const width = this.getBBox().width;
+        const scale = Math.min(1, (x.step() - 5) / width);
+        return `translate(${-width * scale / 2},${swarmHeight + 17}) scale(${scale})`;
+      });
+    }
     lines.attr('d', row => {
       let path = '';
       let connected = false;
@@ -666,7 +722,9 @@ export async function renderProfile(container, code, url, packSwarm, signal, hig
         .attr('aria-pressed', 'false').attr('title', (domain ? 'Show dimensions for ' : 'Show measures for ') + name)
         .on('click', () => domain ? showDimensions(name) : showMeasures(name));
       buttons.set(name, button);
-      showReading(button.text(name).append('span'), selected, name, selected?.value, regions.size);
+      if (domain) domainLabel(button, name);
+      else button.text(name);
+      showReading(button.append('span'), selected, name, selected?.value, regions.size);
     } else {
       showReading(heading.text(name).append('span'), selected, name, selected?.value, regions.size);
     }

@@ -1,5 +1,27 @@
 #!/usr/bin/env python3
-"""Build a region directory from measure coverage and local NUTS editions."""
+"""Build the atlas's NUTS 2 region directory from local measure coverage.
+
+Run from the repository root with python3 aux/generate_nuts2regions.py.
+
+Region selection
+    Collect the four-character keys in region_missing_fraction_by_code across
+    all rows of data/meta/measures.csv. A region can appear in just one measure.
+    The missing fraction itself does not affect inclusion. Intersect these keys
+    with data/geo/region_codes.json to exclude aggregates such as EU28.
+
+Names and historical coverage
+    Read the local NUTS attribute tables in data/geo/geo-temporal/ref-*/.
+    Keep historical IDs, including retired ones, and use the latest nonempty
+    name for each ID. Prefer NAME_LATN over NUTS_NAME. Historical GR codes
+    keep their original region IDs but use EL for the country name lookup.
+    Validate region and country names before opening the output for writing.
+
+Output and rebuild order
+    Replace data/csv/nuts2regions.csv with one row per ID, sorted by NUTS_ID.
+    The three columns are NUTS_ID, NUTS_NAME and country (the country name).
+    This rebuild removes any previously calculated scores and ranks. Run
+    python3 aux/generate_spes_regions.py next to restore those columns.
+"""
 
 import csv
 import json

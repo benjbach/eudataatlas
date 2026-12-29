@@ -3,6 +3,13 @@
 A small web app that serves a CSV-backed JSON API and a browser UI for filtering,
 viewing, and charting the data.
 
+## Atlas data flow
+
+Open the [interactive diagram](docs/data-flow.html) and hover over or select a
+file to highlight its connections. Two-way arrows indicate dependencies in both
+directions. The [standalone SVG](docs/data-flow.svg) shows the same graph.
+Use the [workflow explorer](docs/data-workflow.html) to search and filter the detailed steps.
+
 ## Run with Docker
 
 ```sh
