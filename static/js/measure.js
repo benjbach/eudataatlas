@@ -1,5 +1,3 @@
-if (document.body.hasAttribute('data-measure')) import('./theme.js');
-// Set per-measure endpoint colors with any CSS color string (hex, rgb(), or a named color).
       const atlasRoot = new URL('../../', document.currentScript.src);
       const atlasUrl = path => new URL(path, atlasRoot).href;
       let measureName = '';
@@ -1255,7 +1253,6 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
 
         const selectedMeasure = catalog[selectedIndex];
         document.body.style.setProperty('--measure-original-color', selectedMeasure.colorHigh);
-        document.body.dataset.measure = measureName;
         document.title = formatMeasureName(measureName);
         document.querySelector('meta[name="description"]').content = `Explore ${formatMeasureName(measureName)} values by country or region over time.`;
         document.querySelector('#map-measure-title').textContent = `${selectedIndex + 1}. ${formatMeasureName(measureName)}`;
@@ -1295,14 +1292,6 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         }
         const suffixFor = name => name === 'Biowaste' ? ' kg/capita' : ['Activity', 'AdultLearn'].includes(name) ? '%' : '';
         VALUE_SUFFIX = suffixFor(measureName);
-        const badges = document.querySelector('.measure-title-badges');
-        if (badges) badges.replaceChildren();
-        if (badges && selectedMeasure.hasEu) {
-          const badge = document.createElement('span');
-          badge.className = 'level-badge level-badge--eu';
-          badge.textContent = 'EU27';
-          badges.append(badge);
-        }
 
         const viewport = document.querySelector('#map-viewport');
         const mapContent = document.querySelector('#map-content');

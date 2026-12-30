@@ -7,9 +7,16 @@ trees and coverage table from the catalog and CSV metadata.
 ## Atlas data flow
 
 Open the [interactive diagram](docs/data-flow.html) and hover over or select a
-file to highlight its connections. Two-way arrows indicate dependencies in both
-directions. The [standalone SVG](docs/data-flow.svg) shows the same graph.
+file to highlight its connections. Arrows run from left to right. When a script updates a file in
+place, the arrow points to the updated file. The workflow explorer lists both
+its read and write operations. The [standalone SVG](docs/data-flow.svg) shows the same graph.
 Use the [workflow explorer](docs/data-workflow.html) to search and filter the detailed steps.
+
+Regenerate both pages and their SVG previews with
+`python3 aux/create_workflow_docs.py`. The script uses the Python standard
+library. Edit `STEPS` to change the documented dependencies. The graph
+layout updates automatically. Run `python3 aux/create_workflow_docs.py --check` to
+verify that the four outputs match the generator without writing files.
 
 ## Preview locally
 

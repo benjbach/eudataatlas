@@ -188,7 +188,7 @@ def main():
     if __package__:
         from .spes_calculation import calculate_SPES_indices as atlas
     else:
-        from spes_calculation import calculate_SPES_indices as atlas
+        import aux.spes_calculation.calculate_SPES_indices as atlas
 
     regions, observations, tags, _ = atlas.load_inputs()
     results = atlas.scores(observations, tags, calculate_sdhd)

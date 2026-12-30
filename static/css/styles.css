@@ -19,8 +19,6 @@
   --lower: #5ed28a;
   --contrast: #fff;
 
-  --atlas-subtitle-background: #fff;
-  --atlas-subtitle-highlight-color: #000;
   --badge-region-color: #222;
   --badge-country-color: #222;
   --badge-eu-color: #000;
@@ -54,18 +52,12 @@
   --higher: #b62932;
   --lower: #087640;
   --contrast: #11171c;
-  --atlas-subtitle-background: #172936;
-  --atlas-subtitle-highlight-color: #fff;
   --badge-region-color: var(--panel);
   --badge-country-color: var(--panel);
   --badge-eu-color: var(--track);
   --badge-region-text-color: var(--text);
   --badge-country-text-color: var(--text);
   --badge-eu-text-color: var(--text);
-}
-
-:root[data-theme="bright"] .atlas-spoke-label {
-  fill: color-mix(in srgb, var(--spoke-color) 55%, black);
 }
 
 /* Desaturate remaining accents, including embedded regional maps. */
@@ -145,19 +137,6 @@ body:not(.measure-page) > .page { width: min(100% - 2rem, 1600px); }
   line-height: 1.05;
 }
 
-.page-subtitle {
-  margin: .75rem 0 0;
-  color: var(--muted);
-  font-size: clamp(1.4rem, 7vw, 2.5rem);
-  font-weight: 100;
-}
-
-.page-subtitle span {
-  padding: .08em .12em;
-  color: var(--atlas-subtitle-highlight-color);
-  background: var(--atlas-subtitle-background);
-}
-
 main section {
   margin-top: 2rem;
 }
@@ -199,50 +178,6 @@ a:focus-visible, button:focus-visible {
 @media (max-width: 600px) {
   .page { width: min(100% - 1.25rem, 1100px); }
   .page-header { margin-bottom: 1.25rem; }
-}
-
-.atlas-visual {
-  width: min(100%, 760px);
-  margin: 2rem auto 3rem;
-}
-
-.atlas-visual svg {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.atlas-visual-center {
-  fill: var(--canvas);
-}
-
-.atlas-spoke {
-  fill: none;
-  stroke: var(--spoke-color);
-  stroke-linecap: round;
-  stroke-width: 4;
-}
-
-.atlas-spoke-missing {
-  stroke: var(--border);
-}
-
-.atlas-spoke-difference {
-  display: none;
-  fill: none;
-  stroke-linecap: round;
-  stroke-width: 3;
-  pointer-events: none;
-}
-
-.atlas-spoke-difference.is-active { display: block; }
-.atlas-spoke-difference.is-higher { stroke: var(--higher); }
-.atlas-spoke-difference.is-lower { stroke: var(--lower); }
-
-.atlas-spoke-label {
-  fill: var(--spoke-color);
-  font: 7px Helvetica, Arial, sans-serif;
-  dominant-baseline: middle;
 }
 
 .measure-catalog { margin-top: 2rem; }
