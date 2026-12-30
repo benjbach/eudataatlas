@@ -9,7 +9,7 @@ const iconLinks = new Map();
 const atlasRoot = new URL('../../', import.meta.url);
 
 async function loadIconLinks() {
-  const csv = await d3.text(new URL('data/meta/classification.csv', atlasRoot));
+  const csv = await d3.text(new URL('data/manual/classification.csv', atlasRoot));
   // The first row contains group headings, followed by the column names.
   const rows = d3.csvParse(csv.slice(csv.indexOf('\n') + 1));
   for (const row of rows) {

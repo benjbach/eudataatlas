@@ -428,7 +428,7 @@ function renderHeatmap(data) {
   refreshPalette();
 }
 
-fetch('../heatmap.json')
+fetch('../../data/analysis/heatmap.json')
   .then(response => {
     if (!response.ok) throw new Error('Country data unavailable');
     return response.json();

@@ -1,10 +1,105 @@
-(() => {
+(async () => {
   const panel = document.querySelector('.spes');
   const chart = panel.querySelector('.spes-scroll');
   const trees = [...chart.querySelectorAll('[data-tree]')];
-  // The nested HTML remains usable when D3 is unavailable.
-  function renderLevels(source) {
-    const root = d3.hierarchy(source, el => el.querySelectorAll(':scope > [data-label]'));
+  const indicators = {
+    GDP: ["GDP per capita", "GDPc"],
+    Employment_20_64: ["Employment (ages 20–64)", "Emp_2064_T"],
+    HHIncome: ["Disposable income", "HHIncPc"],
+    GERD: ["R&D expenditure", null],
+    Patent: ["Patent applications", null],
+    EmpTech: ["Knowledge-intensive employment", null],
+    LifeExp: ["Life expectancy", null],
+    InfMort: ["Infant mortality", null],
+    UnmetHealth: ["Access to healthcare", null],
+    AROP: ["Poverty risk", null],
+    MatDepr: ["Material deprivation", null],
+    LTUnemp: ["Long-term unemployment", null],
+    Education: ["Tertiary education", "TertT"],
+    EarlyLeave: ["Early school leaving", null],
+    AdultLearn: ["Lifelong learning", null],
+    AirPollution: ["PM2.5 concentration", "AirPollutionB"],
+    Emissions: ["Greenhouse gas emissions", null],
+    ResourceProductivity: ["Resource consumption", "DMC"],
+    Renewable: ["Renewable energy", null],
+    Recycling: ["Recycling", null],
+    EnergyProductivity: ["Energy efficiency", null],
+    QualityGov: ["Government quality", null],
+    Participation: ["Electoral participation", "Participation"],
+    Dim4: ["Institutional impartiality", "EQI_Impart"],
+    Crimes: ["Recorded crimes", null],
+    Corruption: ["Perceived corruption", null],
+    OECD_Regional: ["Personal safety (homicide rate)", "HOMIC_RA"],
+  };
+  const [catalog, csv] = await Promise.all([
+    d3.json('data/meta/measure-catalog.json'),
+    d3.text('data/manual/classification.csv'),
+  ]);
+  const colors = new Map(catalog.map(item => [item.name, item.colorHigh]));
+  // The first line contains group headings, followed by the field names.
+  const rows = d3.csvParse(csv.slice(csv.indexOf('\n') + 1)).filter(row => colors.has(row.measure));
+
+  function measureUrl(name, column) {
+    const params = new URLSearchParams({ measure: name });
+    if (column) params.set('column', column);
+    return 'static/pages/measures.html?' + params;
+  }
+
+  function renderRadial(container) {
+    const scheme = container.dataset.tree;
+    const groups = d3.groups(rows, row => row[scheme].trim()).sort(([a], [b]) => d3.ascending(a, b));
+    const gap = groups.length <= 5 ? 2 : 5;
+    const step = 360 / (rows.length + gap * groups.length);
+    let slot = gap / 2;
+    const svg = d3.select(container).append('svg').attr('class', 'radial-tree')
+      .attr('viewBox', '-730 -730 1460 1460').attr('aria-label', 'Measures by ' + scheme);
+    const label = row => row.measure.replaceAll('_', ' ').replace(/([a-z])([A-Z])/g, '$1 $2');
+    groups.forEach(([pillar, leaves], i) => {
+      const angle = (slot + (leaves.length - 1) / 2) * step - 90;
+      const branch = svg.append('g').attr('class', 'spes-branch')
+        .style('--branch', `var(--pillar-${i+1}, hsl(${(i+1)*137%360} 65% var(--tree-lightness)))`);
+      const stem = branch.append('g').attr('transform', `rotate(${angle})`);
+      stem.append('path').attr('class', 'spes-stem').attr('d', 'M0,0 H215');
+      leaves.sort((a, b) => d3.ascending(label(a).toLowerCase(), label(b).toLowerCase()));
+      for (const row of leaves) {
+        const a = slot++ * step - 90;
+        const delta = (a - angle) * Math.PI / 180;
+        const x = Math.cos(delta), y = Math.sin(delta);
+        stem.append('path').attr('class', 'spes-link')
+          .attr('d', `M215,0 C352,0 ${352*x},${352*y} ${490*x},${490*y}`);
+        const link = branch.append('a').attr('href', measureUrl(row.measure)).attr('data-name', row.measure)
+          .attr('transform', `rotate(${a}) translate(490)${a > 90 ? ' rotate(180)' : ''}`);
+        link.append('title').text([row.measure, row['description (from meta data)']].filter(Boolean).join(' — '));
+        link.append('circle').attr('r', 4.55).attr('fill', colors.get(row.measure));
+        const text = link.append('text').attr('x', a > 90 ? -9 : 9).attr('dy', '.33em')
+          .attr('text-anchor', a > 90 ? 'end' : 'start').text(label(row));
+        if (label(row).length > 27) text.attr('textLength', 215).attr('lengthAdjust', 'spacingAndGlyphs');
+      }
+      stem.append('circle').attr('cx', 215).attr('r', 6);
+      const turn = scheme === 'SPES' ? -angle : angle > 90 ? 180 : 0;
+      const caption = branch.append('g').attr('class', 'spes-caption')
+        .attr('transform', `rotate(${angle}) translate(215) rotate(${turn})`);
+      const words = scheme === 'SPES' ? pillar.split(/ (.*)/, 2) : [pillar];
+      words.forEach((word, j) => caption.append('text').attr('y', j ? 13 : -8).text(word));
+      caption.append('text').attr('class', 'spes-count').attr('y', words.length > 1 ? 35 : 14)
+        .text(leaves.length + ' measures');
+      slot += gap;
+    });
+    svg.append('circle').attr('r', 57).attr('fill', 'var(--canvas)').attr('stroke', 'var(--border)');
+    svg.append('text').attr('class', 'spes-root').attr('dy', '.35em').text(scheme);
+  }
+
+  function renderLevels(container) {
+    const groups = d3.group(rows.filter(r => r['SPES-Dimension']), r => r['SPES-Domain'], r => r['SPES-Dimension']);
+    const domains = ['Productivity', 'Equity', 'Sustainability', 'Empowerment'];
+    const root = d3.hierarchy({ label: 'SPES', children: domains.map(label => ({
+      label, children: Array.from(groups.get(label), ([dimension, measures]) => ({
+        label: dimension, children: measures.map(({measure: name}) => {
+          const [title, column] = indicators[name] || [name];
+          return { name, label: title, href: measureUrl(name, column), color: colors.get(name) };
+        }),
+      })),
+    })) });
     d3.tree().size([456, 1]).separation((a, b) => a.parent === b.parent ? 1 : 1.15)(root);
     const columns = [35, 182, 420, 625];
     root.each(node => {
@@ -21,17 +116,20 @@
       .join('text').attr('class', 'level-category').attr('transform', translate)
       .attr('dy', '.35em').attr('text-anchor', 'middle')
       .attr('fill', d => d.depth === 1 ? `var(--pillar-${root.children.indexOf(d) + 1})` : 'var(--text)')
-      .text(d => d.data.dataset.label);
+      .text(d => d.data.label);
     const links = svg.selectAll('a').data(root.leaves()).join('a')
-      .attr('transform', translate).attr('href', d => d.data.getAttribute('href'))
-      .attr('data-name', d => d.data.dataset.name);
-    links.append('title').text(d => d.data.dataset.name);
-    links.append('circle').attr('r', 5).attr('fill', d => d.data.dataset.color);
-    links.append('text').attr('x', 11).attr('dy', '.35em').text(d => d.data.dataset.label);
-    source.replaceWith(svg.node());
+      .attr('transform', translate).attr('href', d => d.data.href)
+      .attr('data-name', d => d.data.name);
+    links.append('title').text(d => d.data.name);
+    links.append('circle').attr('r', 5).attr('fill', d => d.data.color);
+    links.append('text').attr('x', 11).attr('dy', '.35em').text(d => d.data.label);
+    container.replaceChildren(svg.node());
   }
 
-  if (window.d3) renderLevels(chart.querySelector('.spes-levels'));
+  for (const tree of trees) {
+    if (tree.dataset.tree === 'SPES2') renderLevels(tree);
+    else renderRadial(tree);
+  }
   const search = panel.querySelector('#measure-search');
   const results = panel.querySelector('.tree-search output');
   const normalize = value => value.toLowerCase().replace(/[\s_-]+/g, '');
@@ -124,4 +222,7 @@
   radios.forEach((radio, i) => { trees[i].hidden = !radio.checked; });
   highlightMeasures();
   setPlaying(false);
-})();
+})().catch(error => {
+  document.querySelector('.spes-scroll').textContent = 'Could not load classifications.';
+  console.error(error);
+});

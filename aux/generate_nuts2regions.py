@@ -20,7 +20,7 @@ Output and rebuild order
     Replace data/csv/nuts2regions.csv with one row per ID, sorted by NUTS_ID.
     The three columns are NUTS_ID, NUTS_NAME and country (the country name).
     This rebuild removes any previously calculated scores and ranks. Run
-    python3 aux/generate_spes_regions.py next to restore those columns.
+    python3 -m aux.spes_calculation.calculate_SPES_indices next to restore those columns.
 """
 
 import csv

@@ -2,7 +2,6 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
 // Set per-measure endpoint colors with any CSS color string (hex, rgb(), or a named color).
       const atlasRoot = new URL('../../', document.currentScript.src);
       const atlasUrl = path => new URL(path, atlasRoot).href;
-      let staticAtlas = false;
       let measureName = '';
       let COLOR_LOW;
       let COLOR_HIGH = '#9696f4';
@@ -215,7 +214,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
       }
 
       async function temporalText(file) {
-        const base = staticAtlas ? 'data/geo/geo-temporal/' : 'measure-map/temporal/';
+        const base = 'data/geo/geo-temporal/';
         const response = await fetch(atlasUrl(base + file));
         if (!response.ok) throw new Error(`Could not load ${file} (${response.status})`);
         return response.text();
@@ -683,7 +682,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           const flag = document.createElement('img');
           const flagCode = ({ EL: 'gr', UK: 'gb' })[item.code] || item.code.toLowerCase();
           flag.className = 'bar-flag';
-          flag.src = atlasUrl(`${staticAtlas ? "data/" : ""}flags/${flagCode}.svg`);
+          flag.src = atlasUrl(`data/flags/${flagCode}.svg`);
           flag.alt = `${countryNames.get(item.code) || item.code} flag`;
           const value = document.createElement('span');
           value.className = 'bar-value';
@@ -1141,7 +1140,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         const catalogStatus = document.querySelector('#load-status');
         let catalog;
         try {
-          const response = await fetch(atlasUrl('measure-catalog.json'));
+          const response = await fetch(atlasUrl('data/meta/measure-catalog.json'));
           if (!response.ok) throw new Error(`Measure list request failed (${response.status})`);
           catalog = await response.json();
         } catch (error) {
@@ -1149,11 +1148,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           return;
         }
 
-        // The Pages export points directly to CSVs already tracked in the repository.
-        staticAtlas = Boolean(catalog[0]?.csv);
-        const csvFor = name => atlasUrl(staticAtlas
-          ? catalog.find(item => item.name === name).csv
-          : `measure-data/${encodeURIComponent(name)}.csv`);
+        const csvFor = name => atlasUrl(catalog.find(item => item.name === name).csv);
         const currentUrl = new URL(window.location.href);
         const requestedRegion = currentUrl.searchParams.get('region')?.trim().toUpperCase();
         const selectedParameter = currentUrl.searchParams.get('measure');
@@ -1195,7 +1190,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
         updateAddress(requestedScore || (startWithSdhd ? 'SDHD' : null));
         const selectedIndex = catalog.findIndex(measure => measure.name === measureName);
         const menuList = document.querySelector('.measure-page-list');
-        const pageUrl = name => atlasUrl(`static/measures.html?${new URLSearchParams({ measure: name, mapMode })}`);
+        const pageUrl = name => atlasUrl(`static/pages/measures.html?${new URLSearchParams({ measure: name, mapMode })}`);
         modeSelector?.addEventListener('change', event => {
           if (!stripeRadio.checked) mapMode = event.target.value;
           updateAddress();
@@ -1616,7 +1611,7 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           mapContent.style.transform = `translate(${panX}px, ${panY}px) scale(${zoom})`;
           mapContent.classList.toggle('show-region-values', zoom >= 1.7);
         }
-        const scoresUrl = atlasUrl(staticAtlas ? 'data/csv/nuts2regions.csv' : 'data/nuts2regions.csv');
+        const scoresUrl = atlasUrl('data/csv/nuts2regions.csv');
         let profileRequest;
         let showRanks = false;
         let refreshProfileMap;
@@ -2003,9 +1998,18 @@ if (document.body.hasAttribute('data-measure')) import('./theme.js');
           }
           window.addEventListener('resize', refreshSwarm);
           const remoteMapAssets = new Map(await Promise.all(REMOTE_REGIONS.map(async ({ code }) => {
-            const response = await fetch(atlasUrl(staticAtlas ? `pages-data/${code}-map.json` : `measure-map/remote/${code}.json`));
-            if (!response.ok) throw new Error(`A regional detail map request failed (${response.status})`);
-            return [code, await response.json()];
+            async function loadLayer(layer) {
+              const file = `NUTS_${layer}_${code}.svg`;
+              const response = await fetch(atlasUrl(`data/geo/${file}`));
+              if (!response.ok) throw new Error(`Could not load ${file} (${response.status})`);
+              return response.text();
+            }
+            const [boundary, country, region] = await Promise.all([
+              loadLayer('BN_03M_2024_3035_LEVL_0'),
+              loadLayer('RG_03M_2024_3035_LEVL_0'),
+              loadLayer('RG_10M_2024_3035_LEVL_2'),
+            ]);
+            return [code, { boundary, country, region }];
           })));
           // Inset geometry and labels are independent of the timeline.
           buildRemoteMaps(remoteMapAssets, parseCsv(await temporalText(editions.at(-1).names)));

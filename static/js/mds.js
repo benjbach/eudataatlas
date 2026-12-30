@@ -1,4 +1,4 @@
-const get = id => document.getElementById(id);
+const get = id => document.getElementById('mds-' + id);
 const plot = get('plot');
 const tip = get('tip');
 const level = get('level');
@@ -6,9 +6,7 @@ const label = p => p.name === p.id ? p.id : p.id + ' · ' + p.name;
 const percent = value => (value * 100).toFixed(1) + '%';
 let atlas;
 let data;
-let next;
 let dots;
-let connector;
 let positions;
 let zoom = 1;
 let panX = 0;
@@ -21,21 +19,28 @@ let angle = 0;
 let centerX, centerY;
 let rotating = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 let lastTime = null;
+let visible = false;
+
+// Keep the two heatmaps responsive while the regional plot is off screen.
+new IntersectionObserver(([entry]) => {
+  visible = entry.isIntersecting;
+  updateRotation();
+}).observe(plot);
 
 function animate(time) {
   frame = null;
-  if (rotating && lastTime !== null) {
+  if (visible && rotating && lastTime !== null) {
     angle = (angle + (time - lastTime) * radiansPerMs) % (2 * Math.PI);
   }
   lastTime = time;
   positionPoints();
-  if (rotating) frame = requestAnimationFrame(animate);
+  if (visible && rotating) frame = requestAnimationFrame(animate);
 }
 
 function updateRotation() {
   lastTime = null;
   get('rotation').textContent = rotating ? 'Stop animation' : 'Start animation';
-  if (rotating && positions && frame == null) frame = requestAnimationFrame(animate);
+  if (visible && rotating && positions && frame == null) frame = requestAnimationFrame(animate);
 }
 get('rotation').onclick = () => {
   rotating = !rotating;
@@ -43,13 +48,6 @@ get('rotation').onclick = () => {
 };
 document.addEventListener('visibilitychange', () => { lastTime = null; });
 updateRotation();
-
-function updateConnector() {
-  for (const [end, id] of [[1, 'first'], [2, 'second']]) {
-    const dot = dots[get(id).value];
-    for (const axis of ['x', 'y']) connector.setAttribute(axis + end, dot.getAttribute('c' + axis));
-  }
-}
 
 function positionPoints() {
   if (!positions) return;
@@ -67,7 +65,6 @@ function positionPoints() {
       text.setAttribute('y', cy - 6);
     }
   });
-  updateConnector();
 }
 
 function changeView(factor, x, y, dx = 0, dy = 0) {
@@ -157,9 +154,10 @@ function drawLegend() {
     const button = document.createElement('button');
     button.type = 'button';
     button.dataset.country = code;
-    button.style.setProperty('--swatch', countryColors.get(code));
-    const name = countryName(code);
-    button.textContent = `${code === 'GR' ? 'EL/GR' : code} · ${name}`;
+    const flag = new Image();
+    flag.alt = '';
+    flag.src = `../../data/flags/${code === 'UK' ? 'gb' : code.toLowerCase()}.svg`;
+    button.append(flag, countryName(code));
     button.addEventListener('pointerenter', () => highlightCountry(code));
     button.addEventListener('pointerleave', () => highlightCountry(pinnedCountry));
     button.addEventListener('click', () => {
@@ -168,16 +166,6 @@ function drawLegend() {
     });
     return button;
   }));
-}
-
-function compare() {
-  const a = Number(get('first').value);
-  const b = Number(get('second').value);
-  get('distance').textContent = data.distances[a][b].toFixed(2);
-  get('coverage').textContent = `${data.points[a].id} and ${data.points[b].id} share data for ${data.sharedCounts[a][b]} of ${atlas.measures.length} measures before filling gaps.`;
-  dots.forEach((dot, i) => dot.classList.toggle('selected', i === a || i === b));
-  updateConnector();
-  plot.append(dots[a], dots[b]);
 }
 
 function svg(tag, attributes) {
@@ -206,9 +194,8 @@ function draw() {
   const scale = Math.max(1, Math.min(width, height) / 2 - 36) / (radius || 1);
   const x = value => width / 2 + (value - midX) * scale;
   const y = value => height / 2 - (value - midY) * scale;
-  connector = svg('line', { stroke: '#ffaf54', 'stroke-dasharray': '4 3', 'pointer-events': 'none' });
   positions = [];
-  dots = points.map((point, i) => {
+  dots = points.map(point => {
     const cx = x(point.x);
     const cy = y(point.y);
     const code = countryOf(point);
@@ -217,7 +204,7 @@ function draw() {
     const dot = svg('circle', {
       cx, cy, r: level.value === 'regions' ? 4.5 : 6,
       fill: countryColors.get(code), 'data-country': code,
-      role: 'button', tabindex: 0, 'aria-label': place,
+      role: 'img', tabindex: 0, 'aria-label': place,
     });
     const text = get('labels').checked ? svg('text', { 'data-country': code }) : null;
     if (text) text.textContent = point.id;
@@ -230,27 +217,14 @@ function draw() {
       tip.style.left = Math.max(0, Math.min(bounds.left - frame.left, frame.width - tip.offsetWidth)) + 'px';
       tip.style.top = bounds.top - frame.top - tip.offsetHeight - 6 + 'px';
     }
-    function choose() {
-      get(next).value = String(i);
-      next = next === 'first' ? 'second' : 'first';
-      compare();
-    }
     dot.addEventListener('pointerenter', show);
     dot.addEventListener('focus', show);
     dot.addEventListener('pointerleave', () => { tip.hidden = true; });
     dot.addEventListener('blur', () => { tip.hidden = true; });
-    dot.addEventListener('click', event => { if (!dragged || !event.detail) choose(); });
-    dot.addEventListener('keydown', event => {
-      if (event.key === 'Enter' || event.key === ' ') {
-        event.preventDefault();
-        choose();
-      }
-    });
     return dot;
   });
   positionPoints();
   updateRotation();
-  compare();
   highlightCountry(pinnedCountry);
 }
 
@@ -261,22 +235,9 @@ function showLevel() {
   data = atlas[level.value];
   pinnedCountry = null;
   drawLegend();
-  next = 'first';
   const years = atlas.measures.map(m => m.year);
   get('metadata').textContent = `${data.points.length} ${level.value} · ${atlas.measures.length} measures · Source years ${Math.min(...years)}–${Math.max(...years)}`;
   get('fit').textContent = percent(data.varianceExplained[0] + data.varianceExplained[1]) + ' of variation shown';
-  get('method').textContent = level.value === 'regions'
-    ? 'Regions use NUTS 2 codes from across the available editions. For national-only measures, regions share their country’s value.'
-    : 'Countries use published national values where available. For measures with no national series in the selected year, the country value is the unweighted mean of its reporting regions.';
-  const skipped = atlas.measures.filter(m => !data.activeMeasures.includes(m.measure));
-  get('excluded').textContent = 'Measures without enough variation to affect distances: ' + skipped.map(m => m.measure).join(', ') + '.';
-  const options = data.points.map((point, i) => [label(point), i]);
-  for (const id of ['first', 'second']) {
-    const select = get(id);
-    select.replaceChildren(...options.map(([name, i]) => new Option(name, i)));
-    select.value = id === 'first' ? '0' : '1';
-    select.onchange = compare;
-  }
   draw();
 }
 
@@ -295,12 +256,15 @@ async function start() {
   get('status').hidden = true;
   get('view').hidden = false;
   level.onchange = () => {
-    history.replaceState(null, '', '?level=' + level.value);
+    const url = new URL(location.href);
+    url.searchParams.set('level', level.value);
+    history.replaceState(null, '', url);
     showLevel();
   };
   get('labels').onchange = draw;
   window.addEventListener('resize', draw);
   showLevel();
+  if (location.hash === '#region-heading') document.getElementById('region-heading').scrollIntoView();
 }
 start().catch(error => {
   get('status').hidden = false;

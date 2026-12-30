@@ -14,7 +14,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA_DIR = ROOT / "data/csv"
+DATA_DIR = ROOT / "data/csv/measures"
 METADATA_FILE = ROOT / "data/meta/measures.csv"
 OUTPUT_COLUMNS = [
     "description",
@@ -187,8 +187,8 @@ def main():
     if not original_fields or "measure" not in original_fields:
         raise ValueError(f"{METADATA_FILE} must contain a measure column")
 
-    data_files = {path.stem: path for path in DATA_DIR.rglob("*.csv")}
-    if len(data_files) != len(list(DATA_DIR.rglob("*.csv"))):
+    data_files = {path.stem: path for path in DATA_DIR.glob("*.csv")}
+    if len(data_files) != len(list(DATA_DIR.glob("*.csv"))):
         raise ValueError(f"CSV basenames under {DATA_DIR} must be unique")
     output_fields = original_fields + [column for column in OUTPUT_COLUMNS if column not in original_fields]
     for row in rows:

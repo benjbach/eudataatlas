@@ -9,10 +9,11 @@ text{font:600 15px system-ui,sans-serif;fill:var(--ink);text-anchor:middle}
 .dim{opacity:.13}
 </style>
 <rect width="100%" height="100%" fill="#101921"/>
-<path class="edge" data-from="compare_nuts2_changes.py" data-to="changes" d="M268.2 50 C310.42499999999995 50 310.42499999999995 50 352.65 50" marker-start="url(#arrow)"/>
-<path class="edge" data-from="changes" data-to="nuts-multiples.js" d="M536.35 50 C594.5 50 594.5 50 652.65 50"/>
-<path class="edge" data-from="nuts-multiples.js" data-to="nuts-changes.html" d="M836.35 50 C922.0 50 922.0 50 1007.65 50"/>
-<path class="edge" data-from="nuts-multiples.js" data-to="nuts{0–3}-multiples.html" d="M836.35 50 C906.075 50 906.075 134 975.8 134"/>
+<path class="edge" data-from="zip" data-to="compare_nuts2_changes.py" d="M145 197 V72"/>
+<path class="edge" data-from="zip" data-to="nuts-changes.js" d="M211.0 218 C295.0 218 263.0 176.0 309.0 176.0 H581.0 C627.0 176.0 595.0 50 652.65 50"/>
+<path class="edge" data-from="compare_nuts2_changes.py" data-to="changes" d="M268.2 50 C305.875 50 305.875 50 343.55 50"/>
+<path class="edge" data-from="changes" data-to="nuts-changes.js" d="M545.45 50 C599.05 50 599.05 50 652.65 50"/>
+<path class="edge" data-from="nuts-changes.js" data-to="nuts-changes.html" d="M836.35 50 C922.0 50 922.0 50 1007.65 50"/>
 <path class="edge" data-from="downloadNUTS3.py" data-to="out" d="M1786.8 50 C1836.3249999999998 50 1836.3249999999998 50 1885.85 50"/>
 <path class="edge" data-from="downloadNUTS3.py" data-to="logs" d="M1786.8 50 C1815.85 50 1815.85 134 1844.9 134"/>
 <path class="edge" data-from="zip" data-to="prepare_measure_maps.py" d="M211.0 218 C268.175 218 268.175 218 325.35 218"/>
@@ -29,17 +30,17 @@ text{font:600 15px system-ui,sans-serif;fill:var(--ink);text-anchor:middle}
 <path class="edge" data-from="analyze_measure_data.py" data-to="meta" d="M563.65 638 C619.525 638 619.525 638 675.4 638" marker-start="url(#arrow)"/>
 <path class="edge" data-from="csv" data-to="analyze_measure_data.py" d="M671.85 470 C618.25 470 618.25 638 564.65 638"/>
 <path class="edge" data-from="txt" data-to="analyze_measure_data.py" d="M671.85 554 C618.25 554 618.25 638 564.65 638"/>
-<path class="edge" data-from="csv" data-to="generate_spes_regions.py" d="M818.15 470 C896.9749999999999 470 896.9749999999999 470 975.8 470"/>
+<path class="edge" data-from="csv" data-to="calculate_SPES_indices.py" d="M818.15 470 C894.7 470 894.7 470 971.25 470"/>
 <path class="edge" data-from="csv" data-to="spes_sdhd.py" d="M818.15 470 C924.2750000000001 470 924.2750000000001 554 1030.4 554"/>
-<path class="edge" data-from="tags" data-to="generate_spes_regions.py" d="M840.9 722 C908.3499999999999 722 908.3499999999999 470 975.8 470"/>
+<path class="edge" data-from="tags" data-to="calculate_SPES_indices.py" d="M840.9 722 C906.075 722 906.075 470 971.25 470"/>
 <path class="edge" data-from="tags" data-to="spes_sdhd.py" d="M840.9 722 C935.6500000000001 722 935.6500000000001 554 1030.4 554"/>
-<path class="edge" data-from="meta" data-to="generate_spes_regions.py" d="M813.6 638 C894.7 638 894.7 470 975.8 470"/>
+<path class="edge" data-from="meta" data-to="calculate_SPES_indices.py" d="M813.6 638 C892.425 638 892.425 470 971.25 470"/>
 <path class="edge" data-from="meta" data-to="spes_sdhd.py" d="M813.6 638 C922.0 638 922.0 554 1030.4 554"/>
-<path class="edge" data-from="generate_spes_regions.py" data-to="spes_sdhd.py" d="M1100 491V532" marker-start="url(#arrow)"/>
-<path class="edge" data-from="generate_spes_regions.py" data-to="nuts" d="M1223.2 470 C1287.7 470 1287.7 386 1352.2 386" marker-start="url(#arrow)"/>
+<path class="edge" data-from="calculate_SPES_indices.py" data-to="spes_sdhd.py" d="M1100 491V532" marker-start="url(#arrow)"/>
+<path class="edge" data-from="calculate_SPES_indices.py" data-to="nuts" d="M1227.75 470 C1289.975 470 1289.975 386 1352.2 386" marker-start="url(#arrow)"/>
 <path class="edge" data-from="spes_sdhd.py" data-to="nuts" d="M1168.6 554 C1292.4 554 1260.4 357.44 1306.4 357.44 H1233.6 C1279.6 357.44 1247.6 386 1352.2 386"/>
-<path class="edge" data-from="generate_spes_regions.py" data-to="detail" d="M1223.2 470 C1298.1 470 1298.1 470 1373.0 470"/>
-<path class="edge" data-from="generate_spes_regions.py" data-to="summary" d="M1223.2 470 C1289.975 470 1289.975 554 1356.75 554"/>
+<path class="edge" data-from="calculate_SPES_indices.py" data-to="detail" d="M1227.75 470 C1300.375 470 1300.375 470 1373.0 470"/>
+<path class="edge" data-from="calculate_SPES_indices.py" data-to="summary" d="M1227.75 470 C1292.25 470 1292.25 554 1356.75 554"/>
 <path class="edge" data-from="tags" data-to="region-profile.js" d="M840.9 722 C915.5 722 883.5 255.8 929.5 255.8 H1563.0 C1609.0 255.8 1577.0 302 1607.65 302"/>
 <path class="edge" data-from="nuts" data-to="region-profile.js" d="M1526.8 386 C1567.225 386 1567.225 302 1607.65 302"/>
 <path class="edge" data-from="icons" data-to="region-profile.js" d="M1700 239V280"/>
@@ -49,33 +50,26 @@ text{font:600 15px system-ui,sans-serif;fill:var(--ink);text-anchor:middle}
 <path class="edge" data-from="names" data-to="measure.js" d="M218.15 386 C285.20000000000005 386 253.20000000000005 338.12 299.20000000000005 338.12 H1565.8 C1611.8 338.12 1579.8 386 1633.0 386"/>
 <path class="edge" data-from="csv" data-to="measure.js" d="M818.15 470 C909.9 470 877.9 420.44 923.9 420.44 H1568.6 C1614.6 420.44 1582.6 386 1633.0 386"/>
 <path class="edge" data-from="txt" data-to="measure.js" d="M818.15 554 C932.3000000000001 554 900.3000000000001 433.88 946.3000000000001 433.88 H1546.2 C1592.2 433.88 1560.2 386 1633.0 386"/>
-<path class="edge" data-from="catalog" data-to="measure.js" d="M1595.0 554 H1580 V386 H1633.0"/>
-<path class="edge" data-from="insets" data-to="measure.js" d="M1700 449V408"/>
+<path class="edge" data-from="catalog" data-to="measure.js" d="M1595.0 554 H1563 V386 H1633.0"/>
+<path class="edge" data-from="remote" data-to="measure.js" d="M1700 449V408"/>
 <path class="edge" data-from="flags" data-to="measure.js" d="M1894.0 470 C1830.5 470 1830.5 386 1767.0 386"/>
 <path class="edge" data-from="measure.js" data-to="measures.html" d="M1766.0 386 C1825.925 386 1825.925 302 1885.85 302"/>
-<path class="edge" data-from="ids" data-to="app.py" d="M836.35 386 C934.675 386 934.675 638 1033.0 638"/>
-<path class="edge" data-from="csv" data-to="app.py" d="M818.15 470 C925.575 470 925.575 638 1033.0 638"/>
-<path class="edge" data-from="meta" data-to="app.py" d="M813.6 638 C923.3 638 923.3 638 1033.0 638"/>
-<path class="edge" data-from="tags" data-to="app.py" d="M840.9 722 C936.95 722 936.95 638 1033.0 638"/>
-<path class="edge" data-from="coverage" data-to="app.py" d="M886.4 806 C959.7 806 959.7 638 1033.0 638"/>
-<path class="edge" data-from="home" data-to="app.py" d="M550.0 806 C602.0000000000001 806 570.0000000000001 768.2 616.0000000000001 768.2 H901.4999999999999 C947.4999999999999 768.2 915.4999999999999 638 1033.0 638"/>
-<path class="edge" data-from="remote" data-to="app.py" d="M268.2 722 C300.6 722 268.6 683.36 314.6 683.36 H902.9 C948.9 683.36 916.9 638 1033.0 638"/>
-<path class="edge" data-from="app.py" data-to="build_pages.py" d="M1166.0 638 C1263.65 638 1263.65 638 1361.3 638"/>
-<path class="edge" data-from="csv" data-to="build_pages.py" d="M818.15 470 C922.5 470 890.5 596.0 936.5 596.0 H1256.0 C1302.0 596.0 1270.0 638 1361.3 638"/>
-<path class="edge" data-from="build_pages.py" data-to="catalog" d="M1517.7 638 C1555.85 638 1555.85 554 1594.0 554"/>
-<path class="edge" data-from="build_pages.py" data-to="insets" d="M1517.7 638 C1567.225 638 1567.225 470 1616.75 470"/>
-<path class="edge" data-from="build_pages.py" data-to="heat" d="M1517.7 638 C1574.0500000000002 638 1574.0500000000002 638 1630.4 638"/>
-<path class="edge" data-from="build_pages.py" data-to="profiles" d="M1440 659V700"/>
-<path class="edge" data-from="build_pages.py" data-to="marker" d="M1517.7 638 H1556 V806 H1507.0"/>
-<path class="edge" data-from="build_pages.py" data-to="table" d="M1517.7 638 H1556 V890 H1536.9"/>
+<path class="edge" data-from="meta" data-to="build_atlas_data.py" d="M813.6 638 C906.075 638 906.075 638 998.55 638"/>
+<path class="edge" data-from="csv" data-to="build_atlas_data.py" d="M818.15 470 C908.3499999999999 470 908.3499999999999 638 998.55 638"/>
+<path class="edge" data-from="build_atlas_data.py" data-to="catalog" d="M1200.45 638 C1260.2 638 1228.2 590.12 1274.2 590.12 H1565.8 C1611.8 590.12 1579.8 554 1594.0 554"/>
+<path class="edge" data-from="build_atlas_data.py" data-to="heat" d="M1200.45 638 C1415.4250000000002 638 1415.4250000000002 638 1630.4 638"/>
+<path class="edge" data-from="meta" data-to="coverage.js" d="M813.6 638 C923.3 638 923.3 806 1033.0 806"/>
+<path class="edge" data-from="catalog" data-to="coverage.js" d="M1595.0 554 C1563.0 554 1595.0 768.2 1549.0 768.2 H1291.0 C1245.0 768.2 1277.0 806 1167.0 806"/>
+<path class="edge" data-from="coverage.js" data-to="table" d="M1166.0 806 C1254.55 806 1254.55 890 1343.1 890"/>
+<path class="edge" data-from="tags" data-to="classification.js" d="M840.9 722 C921.1 722 889.1 847.16 935.1 847.16 H1557.3999999999999 C1603.3999999999999 847.16 1571.3999999999999 890 1607.65 890"/>
+<path class="edge" data-from="catalog" data-to="classification.js" d="M1595.0 554 H1563 V890 H1607.65"/>
 <path class="edge" data-from="heat" data-to="heatmap.js" d="M1700 659V700"/>
 <path class="edge" data-from="heatmap-mds.js" data-to="heatmap.js" d="M1700 785V744"/>
 <path class="edge" data-from="heatmap-order.js" data-to="heatmap.js" d="M1873.2 638 C1820.1 638 1820.1 722 1767.0 722"/>
 <path class="edge" data-from="measure-comparison.js" data-to="heatmap.js" d="M1850.45 806 C1808.725 806 1808.725 722 1767.0 722"/>
 <path class="edge" data-from="flags" data-to="heatmap.js" d="M1894.0 470 C1835.6 470 1867.6 676.64 1821.6 676.64 H1838.4 C1792.4 676.64 1824.4 722 1767.0 722"/>
 <path class="edge" data-from="heatmap.js" data-to="similarity.html" d="M1766.0 722 C1821.375 722 1821.375 722 1876.75 722"/>
-<path class="edge" data-from="build_pages.py" data-to="index" d="M1517.7 638 C1575.6 638 1543.6 851.3599999999999 1589.6 851.3599999999999 H1810.4 C1856.4 851.3599999999999 1824.4 890 1893.0 890"/>
-<path class="edge" data-from="questions" data-to="leader.js" d="M1508.6 974 C1570.8 974 1570.8 974 1633.0 974"/>
+<path class="edge" data-from="questions" data-to="leader.js" d="M1550 974 C1570.8 974 1570.8 974 1633.0 974"/>
 <path class="edge" data-from="classification.js" data-to="index" d="M1791.35 890 C1842.175 890 1842.175 890 1893.0 890"/>
 <path class="edge" data-from="leader.js" data-to="index" d="M1766.0 974 C1829.5 974 1829.5 890 1893.0 890"/>
 <path class="edge" data-from="images" data-to="index" d="M1960 953V912"/>
@@ -84,14 +78,14 @@ text{font:600 15px system-ui,sans-serif;fill:var(--ink);text-anchor:middle}
 <path class="edge" data-from="csv" data-to="generate_mds_regions_allmeasures.py" d="M818.15 470 H876 Q888 470 888 482 V993 Q888 1013 908 1013 H1044 V1036"/>
 <path class="edge" data-from="generate_mds_regions_allmeasures.py" data-to="all" d="M1273.25 1058 C1323.125 1058 1323.125 1058 1373.0 1058"/>
 <path class="edge" data-from="all" data-to="mds.js" d="M1506.0 1058 C1569.5 1058 1569.5 1058 1633.0 1058"/>
-<path class="edge" data-from="mds.js" data-to="mds.html" d="M1766.0 1058 C1829.5 1058 1829.5 1058 1893.0 1058"/>
+<path class="edge" data-from="flags" data-to="mds.js" d="M2026 470 H2070 V1095 H1700 V1080"/>
+<path class="edge" data-from="mds.js" data-to="similarity.html" d="M1766 1058 H1812 Q1824 1058 1824 1046 V752 Q1824 722 1854 722 H1877"/>
 <g class="node" data-key="compare_nuts2_changes.py" tabindex="0" style="--ink:#94ccff" transform="translate(145 50)"><title>aux/compare_nuts2_changes.py</title><rect x="-122.19999999999999" y="-20" width="244.39999999999998" height="40" rx="8" fill="#183653" stroke="#94ccff" stroke-opacity=".65"/><text y="5">compare_nuts2_changes.py</text></g>
-<g class="node" data-key="changes" tabindex="0" style="--ink:#e2eaf2" transform="translate(445 50)"><title>static/pages/maps/NUTS_RG_03M_*.svg</title><rect x="-90.35" y="-20" width="180.7" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">NUTS_RG_03M_*.svg</text></g>
-<g class="node" data-key="nuts-multiples.js" tabindex="0" style="--ink:#d0baff" transform="translate(745 50)"><title>static/pages/nuts-multiples.js</title><rect x="-90.35" y="-20" width="180.7" height="40" rx="8" fill="#312747" stroke="#d0baff" stroke-opacity=".65"/><text y="5">nuts-multiples.js</text></g>
-<g class="node" data-key="nuts-changes.html" tabindex="0" style="--ink:#76edd5" transform="translate(1100 50)"><title>nuts-changes.html</title><rect x="-90.35" y="-20" width="180.7" height="40" rx="8" fill="#153c3b" stroke="#76edd5" stroke-opacity=".65"/><text y="5">nuts-changes.html</text></g>
+<g class="node" data-key="changes" tabindex="0" style="--ink:#e2eaf2" transform="translate(445 50)"><title>data/analysis/region_changes.json</title><rect x="-99.45" y="-20" width="198.9" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">region_changes.json</text></g>
+<g class="node" data-key="nuts-changes.js" tabindex="0" style="--ink:#d0baff" transform="translate(745 50)"><title>static/js/nuts-changes.js</title><rect x="-90.35" y="-20" width="180.7" height="40" rx="8" fill="#312747" stroke="#d0baff" stroke-opacity=".65"/><text y="5">nuts-changes.js</text></g>
+<g class="node" data-key="nuts-changes.html" tabindex="0" style="--ink:#76edd5" transform="translate(1100 50)"><title>static/pages/nuts-changes.html</title><rect x="-90.35" y="-20" width="180.7" height="40" rx="8" fill="#153c3b" stroke="#76edd5" stroke-opacity=".65"/><text y="5">nuts-changes.html</text></g>
 <g class="node" data-key="downloadNUTS3.py" tabindex="0" style="--ink:#94ccff" transform="translate(1700 50)"><title>aux/downloadNUTS3.py</title><rect x="-85.8" y="-20" width="171.6" height="40" rx="8" fill="#183653" stroke="#94ccff" stroke-opacity=".65"/><text y="5">downloadNUTS3.py</text></g>
 <g class="node" data-key="out" tabindex="0" style="--ink:#e2eaf2" transform="translate(1960 50)"><title>EUROSTAT_NUTS3/{dataset}.csv</title><rect x="-72.15" y="-20" width="144.3" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">{dataset}.csv</text></g>
-<g class="node" data-key="nuts{0–3}-multiples.html" tabindex="0" style="--ink:#76edd5" transform="translate(1100 134)"><title>nuts{0–3}-multiples.html</title><rect x="-122.19999999999999" y="-20" width="244.39999999999998" height="40" rx="8" fill="#153c3b" stroke="#76edd5" stroke-opacity=".65"/><text y="5">nuts{0–3}-multiples.html</text></g>
 <g class="node" data-key="logs" tabindex="0" style="--ink:#e2eaf2" transform="translate(1960 134)"><title>EUROSTAT_NUTS3/{inventory,failed}.csv</title><rect x="-113.1" y="-20" width="226.2" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">{inventory,failed}.csv</text></g>
 <g class="node" data-key="zip" tabindex="0" style="--ink:#e2eaf2" transform="translate(145 218)"><title>data/geo/geo-temporal/**/*.svg.zip</title><rect x="-65.0" y="-20" width="130.0" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">*.svg.zip</text></g>
 <g class="node" data-key="prepare_measure_maps.py" tabindex="0" style="--ink:#94ccff" transform="translate(445 218)"><title>aux/prepare_measure_maps.py</title><rect x="-117.64999999999999" y="-20" width="235.29999999999998" height="40" rx="8" fill="#183653" stroke="#94ccff" stroke-opacity=".65"/><text y="5">prepare_measure_maps.py</text></g>
@@ -99,47 +93,41 @@ text{font:600 15px system-ui,sans-serif;fill:var(--ink);text-anchor:middle}
 <g class="node" data-key="icons" tabindex="0" style="--ink:#e2eaf2" transform="translate(1700 218)"><title>static/graphics/spes-icons.svg</title><rect x="-76.69999999999999" y="-20" width="153.39999999999998" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">spes-icons.svg</text></g>
 <g class="node" data-key="ed" tabindex="0" style="--ink:#e2eaf2" transform="translate(745 302)"><title>data/geo/geo-temporal/editions.json</title><rect x="-72.15" y="-20" width="144.3" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">editions.json</text></g>
 <g class="node" data-key="region-profile.js" tabindex="0" style="--ink:#d0baff" transform="translate(1700 302)"><title>static/js/region-profile.js</title><rect x="-90.35" y="-20" width="180.7" height="40" rx="8" fill="#312747" stroke="#d0baff" stroke-opacity=".65"/><text y="5">region-profile.js</text></g>
-<g class="node" data-key="measures.html" tabindex="0" style="--ink:#76edd5" transform="translate(1960 302)"><title>static/measures.html</title><rect x="-72.15" y="-20" width="144.3" height="40" rx="8" fill="#153c3b" stroke="#76edd5" stroke-opacity=".65"/><text y="5">measures.html</text></g>
+<g class="node" data-key="measures.html" tabindex="0" style="--ink:#76edd5" transform="translate(1960 302)"><title>static/pages/measures.html</title><rect x="-72.15" y="-20" width="144.3" height="40" rx="8" fill="#153c3b" stroke="#76edd5" stroke-opacity=".65"/><text y="5">measures.html</text></g>
 <g class="node" data-key="names" tabindex="0" style="--ink:#e2eaf2" transform="translate(145 386)"><title>data/geo/geo-temporal/ref-*/NUTS_AT_*.csv</title><rect x="-72.15" y="-20" width="144.3" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">NUTS_AT_*.csv</text></g>
 <g class="node" data-key="ids" tabindex="0" style="--ink:#e2eaf2" transform="translate(745 386)"><title>data/geo/region_codes.json</title><rect x="-90.35" y="-20" width="180.7" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">region_codes.json</text></g>
 <g class="node" data-key="generate_nuts2regions.py" tabindex="0" style="--ink:#94ccff" transform="translate(1100 386)"><title>aux/generate_nuts2regions.py</title><rect x="-122.19999999999999" y="-20" width="244.39999999999998" height="40" rx="8" fill="#183653" stroke="#94ccff" stroke-opacity=".65"/><text y="5">generate_nuts2regions.py</text></g>
 <g class="node" data-key="nuts" tabindex="0" style="--ink:#e2eaf2" transform="translate(1440 386)"><title>data/csv/nuts2regions.csv</title><rect x="-85.8" y="-20" width="171.6" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">nuts2regions.csv</text></g>
 <g class="node" data-key="measure.js" tabindex="0" style="--ink:#d0baff" transform="translate(1700 386)"><title>static/js/measure.js</title><rect x="-65.0" y="-20" width="130.0" height="40" rx="8" fill="#312747" stroke="#d0baff" stroke-opacity=".65"/><text y="5">measure.js</text></g>
-<g class="node" data-key="raw" tabindex="0" style="--ink:#e2eaf2" transform="translate(145 470)"><title>data/raw/**/*.dta</title><rect x="-65.0" y="-20" width="130.0" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">*.dta</text></g>
+<g class="node" data-key="raw" tabindex="0" style="--ink:#e2eaf2" transform="translate(145 470)"><title>data/raw/measures/*.dta</title><rect x="-65.0" y="-20" width="130.0" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">*.dta</text></g>
 <g class="node" data-key="unpack_dta2csv.py" tabindex="0" style="--ink:#94ccff" transform="translate(445 470)"><title>aux/unpack_dta2csv.py</title><rect x="-90.35" y="-20" width="180.7" height="40" rx="8" fill="#183653" stroke="#94ccff" stroke-opacity=".65"/><text y="5">unpack_dta2csv.py</text></g>
-<g class="node" data-key="csv" tabindex="0" style="--ink:#e2eaf2" transform="translate(745 470)"><title>data/csv/{measures,nuts}/*.csv</title><rect x="-72.15" y="-20" width="144.3" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">{measure}.csv</text></g>
-<g class="node" data-key="generate_spes_regions.py" tabindex="0" style="--ink:#94ccff" transform="translate(1100 470)"><title>aux/generate_spes_regions.py</title><rect x="-122.19999999999999" y="-20" width="244.39999999999998" height="40" rx="8" fill="#183653" stroke="#94ccff" stroke-opacity=".65"/><text y="5">generate_spes_regions.py</text></g>
+<g class="node" data-key="csv" tabindex="0" style="--ink:#e2eaf2" transform="translate(745 470)"><title>data/csv/measures/*.csv</title><rect x="-72.15" y="-20" width="144.3" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">{measure}.csv</text></g>
+<g class="node" data-key="calculate_SPES_indices.py" tabindex="0" style="--ink:#94ccff" transform="translate(1100 470)"><title>aux/spes_calculation/calculate_SPES_indices.py</title><rect x="-126.75" y="-20" width="253.5" height="40" rx="8" fill="#183653" stroke="#94ccff" stroke-opacity=".65"/><text y="5">calculate_SPES_indices.py</text></g>
 <g class="node" data-key="detail" tabindex="0" style="--ink:#e2eaf2" transform="translate(1440 470)"><title>data/csv/regions/{code}.csv</title><rect x="-65.0" y="-20" width="130.0" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">{code}.csv</text></g>
-<g class="node" data-key="insets" tabindex="0" style="--ink:#e2eaf2" transform="translate(1700 470)"><title>pages-data/{code}-map.json</title><rect x="-81.25" y="-20" width="162.5" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">{code}-map.json</text></g>
+<g class="node" data-key="remote" tabindex="0" style="--ink:#e2eaf2" transform="translate(1700 470)"><title>data/geo/NUTS_*_2024_*_{code}.svg</title><rect x="-122.19999999999999" y="-20" width="244.39999999999998" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">NUTS_*_2024_*_{code}.svg</text></g>
 <g class="node" data-key="flags" tabindex="0" style="--ink:#e2eaf2" transform="translate(1960 470)"><title>data/flags/*.svg</title><rect x="-65.0" y="-20" width="130.0" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">flags/*.svg</text></g>
-<g class="node" data-key="txt" tabindex="0" style="--ink:#e2eaf2" transform="translate(745 554)"><title>data/csv/{measures,nuts}/*.txt</title><rect x="-72.15" y="-20" width="144.3" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">{measure}.txt</text></g>
+<g class="node" data-key="txt" tabindex="0" style="--ink:#e2eaf2" transform="translate(745 554)"><title>data/csv/measures/*.txt</title><rect x="-72.15" y="-20" width="144.3" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">{measure}.txt</text></g>
 <g class="node" data-key="spes_sdhd.py" tabindex="0" style="--ink:#94ccff" transform="translate(1100 554)"><title>aux/spes_sdhd.py</title><rect x="-67.6" y="-20" width="135.2" height="40" rx="8" fill="#183653" stroke="#94ccff" stroke-opacity=".65"/><text y="5">spes_sdhd.py</text></g>
 <g class="node" data-key="summary" tabindex="0" style="--ink:#e2eaf2" transform="translate(1440 554)"><title>data/meta/spes_scores.csv</title><rect x="-81.25" y="-20" width="162.5" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">spes_scores.csv</text></g>
-<g class="node" data-key="catalog" tabindex="0" style="--ink:#e2eaf2" transform="translate(1700 554)"><title>measure-catalog.json</title><rect x="-104.0" y="-20" width="208.0" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">measure-catalog.json</text></g>
+<g class="node" data-key="catalog" tabindex="0" style="--ink:#e2eaf2" transform="translate(1700 554)"><title>data/meta/measure-catalog.json</title><rect x="-104.0" y="-20" width="208.0" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">measure-catalog.json</text></g>
 <g class="node" data-key="analyze_measure_data.py" tabindex="0" style="--ink:#94ccff" transform="translate(445 638)"><title>aux/analyze_measure_data.py</title><rect x="-117.64999999999999" y="-20" width="235.29999999999998" height="40" rx="8" fill="#183653" stroke="#94ccff" stroke-opacity=".65"/><text y="5">analyze_measure_data.py</text></g>
 <g class="node" data-key="meta" tabindex="0" style="--ink:#e2eaf2" transform="translate(745 638)"><title>data/meta/measures.csv</title><rect x="-67.6" y="-20" width="135.2" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">measures.csv</text></g>
-<g class="node" data-key="app.py" tabindex="0" style="--ink:#94ccff" transform="translate(1100 638)"><title>app.py</title><rect x="-65.0" y="-20" width="130.0" height="40" rx="8" fill="#183653" stroke="#94ccff" stroke-opacity=".65"/><text y="5">app.py</text></g>
-<g class="node" data-key="build_pages.py" tabindex="0" style="--ink:#94ccff" transform="translate(1440 638)"><title>build_pages.py</title><rect x="-76.69999999999999" y="-20" width="153.39999999999998" height="40" rx="8" fill="#183653" stroke="#94ccff" stroke-opacity=".65"/><text y="5">build_pages.py</text></g>
-<g class="node" data-key="heat" tabindex="0" style="--ink:#e2eaf2" transform="translate(1700 638)"><title>static/heatmap.json</title><rect x="-67.6" y="-20" width="135.2" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">heatmap.json</text></g>
+<g class="node" data-key="build_atlas_data.py" tabindex="0" style="--ink:#94ccff" transform="translate(1100 638)"><title>aux/build_atlas_data.py</title><rect x="-99.45" y="-20" width="198.9" height="40" rx="8" fill="#183653" stroke="#94ccff" stroke-opacity=".65"/><text y="5">build_atlas_data.py</text></g>
+<g class="node" data-key="heat" tabindex="0" style="--ink:#e2eaf2" transform="translate(1700 638)"><title>data/analysis/heatmap.json</title><rect x="-67.6" y="-20" width="135.2" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">heatmap.json</text></g>
 <g class="node" data-key="heatmap-order.js" tabindex="0" style="--ink:#d0baff" transform="translate(1960 638)"><title>static/js/heatmap-order.js</title><rect x="-85.8" y="-20" width="171.6" height="40" rx="8" fill="#312747" stroke="#d0baff" stroke-opacity=".65"/><text y="5">heatmap-order.js</text></g>
-<g class="node" data-key="remote" tabindex="0" style="--ink:#e2eaf2" transform="translate(145 722)"><title>data/geo/NUTS_*_2024_*_{code}.svg</title><rect x="-122.19999999999999" y="-20" width="244.39999999999998" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">NUTS_*_2024_*_{code}.svg</text></g>
-<g class="node" data-key="tags" tabindex="0" style="--ink:#e2eaf2" transform="translate(745 722)"><title>data/meta/classification.csv</title><rect x="-94.89999999999999" y="-20" width="189.79999999999998" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">classification.csv</text></g>
-<g class="node" data-key="profiles" tabindex="0" style="--ink:#e2eaf2" transform="translate(1440 722)"><title>pages-data/{code}.json</title><rect x="-65.0" y="-20" width="130.0" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">{code}.json</text></g>
+<g class="node" data-key="tags" tabindex="0" style="--ink:#e2eaf2" transform="translate(745 722)"><title>data/manual/classification.csv</title><rect x="-94.89999999999999" y="-20" width="189.79999999999998" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">classification.csv</text></g>
 <g class="node" data-key="heatmap.js" tabindex="0" style="--ink:#d0baff" transform="translate(1700 722)"><title>static/js/heatmap.js</title><rect x="-65.0" y="-20" width="130.0" height="40" rx="8" fill="#312747" stroke="#d0baff" stroke-opacity=".65"/><text y="5">heatmap.js</text></g>
 <g class="node" data-key="similarity.html" tabindex="0" style="--ink:#76edd5" transform="translate(1960 722)"><title>static/pages/similarity.html</title><rect x="-81.25" y="-20" width="162.5" height="40" rx="8" fill="#153c3b" stroke="#76edd5" stroke-opacity=".65"/><text y="5">similarity.html</text></g>
-<g class="node" data-key="home" tabindex="0" style="--ink:#76edd5" transform="translate(445 806)"><title>templates/index.html</title><rect x="-104.0" y="-20" width="208.0" height="40" rx="8" fill="#153c3b" stroke="#76edd5" stroke-opacity=".65"/><text y="5">templates/index.html</text></g>
-<g class="node" data-key="coverage" tabindex="0" style="--ink:#76edd5" transform="translate(745 806)"><title>templates/regionchanges.html</title><rect x="-140.39999999999998" y="-20" width="280.79999999999995" height="40" rx="8" fill="#153c3b" stroke="#76edd5" stroke-opacity=".65"/><text y="5">templates/regionchanges.html</text></g>
-<g class="node" data-key="marker" tabindex="0" style="--ink:#e2eaf2" transform="translate(1440 806)"><title>.nojekyll</title><rect x="-65.0" y="-20" width="130.0" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">.nojekyll</text></g>
+<g class="node" data-key="coverage.js" tabindex="0" style="--ink:#d0baff" transform="translate(1100 806)"><title>static/js/coverage.js</title><rect x="-65.0" y="-20" width="130.0" height="40" rx="8" fill="#312747" stroke="#d0baff" stroke-opacity=".65"/><text y="5">coverage.js</text></g>
 <g class="node" data-key="heatmap-mds.js" tabindex="0" style="--ink:#d0baff" transform="translate(1700 806)"><title>static/js/heatmap-mds.js</title><rect x="-76.69999999999999" y="-20" width="153.39999999999998" height="40" rx="8" fill="#312747" stroke="#d0baff" stroke-opacity=".65"/><text y="5">heatmap-mds.js</text></g>
 <g class="node" data-key="measure-comparison.js" tabindex="0" style="--ink:#d0baff" transform="translate(1960 806)"><title>static/js/measure-comparison.js</title><rect x="-108.55" y="-20" width="217.1" height="40" rx="8" fill="#312747" stroke="#d0baff" stroke-opacity=".65"/><text y="5">measure-comparison.js</text></g>
 <g class="node" data-key="table" tabindex="0" style="--ink:#76edd5" transform="translate(1440 890)"><title>static/pages/regionchanges.html</title><rect x="-94.89999999999999" y="-20" width="189.79999999999998" height="40" rx="8" fill="#153c3b" stroke="#76edd5" stroke-opacity=".65"/><text y="5">regionchanges.html</text></g>
 <g class="node" data-key="classification.js" tabindex="0" style="--ink:#d0baff" transform="translate(1700 890)"><title>static/js/classification.js</title><rect x="-90.35" y="-20" width="180.7" height="40" rx="8" fill="#312747" stroke="#d0baff" stroke-opacity=".65"/><text y="5">classification.js</text></g>
 <g class="node" data-key="index" tabindex="0" style="--ink:#76edd5" transform="translate(1960 890)"><title>index.html</title><rect x="-65.0" y="-20" width="130.0" height="40" rx="8" fill="#153c3b" stroke="#76edd5" stroke-opacity=".65"/><text y="5">index.html</text></g>
-<g class="node" data-key="questions" tabindex="0" style="--ink:#e2eaf2" transform="translate(1440 974)"><title>static/content.json</title><rect x="-67.6" y="-20" width="135.2" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">content.json</text></g>
+<g class="node" data-key="questions" tabindex="0" style="--ink:#e2eaf2" transform="translate(1440 974)"><title>data/manual/leader_questions.json</title><rect x="-109" y="-20" width="218" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">leader_questions.json</text></g>
 <g class="node" data-key="leader.js" tabindex="0" style="--ink:#d0baff" transform="translate(1700 974)"><title>static/js/leader.js</title><rect x="-65.0" y="-20" width="130.0" height="40" rx="8" fill="#312747" stroke="#d0baff" stroke-opacity=".65"/><text y="5">leader.js</text></g>
 <g class="node" data-key="images" tabindex="0" style="--ink:#e2eaf2" transform="translate(1960 974)"><title>static/graphics/page-*.png</title><rect x="-65.0" y="-20" width="130.0" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">page-*.png</text></g>
 <g class="node" data-key="generate_mds_regions_allmeasures.py" tabindex="0" style="--ink:#94ccff" transform="translate(1100 1058)"><title>aux/generate_mds_regions_allmeasures.py</title><rect x="-172.25" y="-20" width="344.5" height="40" rx="8" fill="#183653" stroke="#94ccff" stroke-opacity=".65"/><text y="5">generate_mds_regions_allmeasures.py</text></g>
 <g class="node" data-key="all" tabindex="0" style="--ink:#e2eaf2" transform="translate(1440 1058)"><title>data/mds/mds.json</title><rect x="-65.0" y="-20" width="130.0" height="40" rx="8" fill="#24313d" stroke="#e2eaf2" stroke-opacity=".65"/><text y="5">mds.json</text></g>
 <g class="node" data-key="mds.js" tabindex="0" style="--ink:#d0baff" transform="translate(1700 1058)"><title>static/js/mds.js</title><rect x="-65.0" y="-20" width="130.0" height="40" rx="8" fill="#312747" stroke="#d0baff" stroke-opacity=".65"/><text y="5">mds.js</text></g>
-<g class="node" data-key="mds.html" tabindex="0" style="--ink:#76edd5" transform="translate(1960 1058)"><title>static/js/mds.html</title><rect x="-65.0" y="-20" width="130.0" height="40" rx="8" fill="#153c3b" stroke="#76edd5" stroke-opacity=".65"/><text y="5">mds.html</text></g>
 </svg>

@@ -1,7 +1,7 @@
 """Generate separate regional and country MDS layouts across all measures.
 
-Read data/csv/measures and data/csv/nuts. Each CSV contributes the column
-and year chosen by generate_mds.snapshot, so years can differ by measure.
+Read data/csv/measures. Each CSV contributes the column
+and year chosen by snapshot, so years can differ by measure.
 
 The regional layout includes every observed four-character NUTS 2 code in
 data/geo/region_codes.json. For country-only measures, each region inherits
@@ -12,7 +12,7 @@ use each country's unweighted mean of available NUTS 2 values.
 Each layout includes the union of codes across measures. Standardize each
 measure separately and fill remaining gaps with its mean.
 
-Used in MDS.html.
+Used by the Region similarity widget in static/pages/similarity.html.
 """
 
 import csv
@@ -23,10 +23,53 @@ from statistics import fmean
 
 import numpy as np
 
-if __package__:
-    from .generate_mds_countries_allmeasures import DATA, names_by_edition, snapshot
-else:
-    from aux.generate_mds_countries_allmeasures import DATA, names_by_edition, snapshot
+from decimal import Decimal, InvalidOperation
+from pathlib import Path
+
+DATA = Path(__file__).resolve().parents[1] / "data"
+METADATA = set("nuts_id year nuts_level nuts_label nuts nuts_name country country_code cntr_code time_period".split())
+
+
+def names_by_edition():
+    names = {}
+    for file in sorted((DATA / "geo/geo-temporal").glob("ref-*/NUTS_AT_*.csv")):
+        with file.open(encoding="utf-8-sig", newline="") as stream:
+            names[int(file.stem[-4:])] = {
+                r["NUTS_ID"]: r.get("NAME_LATN") or r["NUTS_NAME"] for r in csv.DictReader(stream)
+            }
+    return names
+
+
+def snapshot(path):
+    with path.open(encoding="utf-8-sig", newline="") as stream:
+        reader = csv.reader(stream)
+        headers = next(reader)
+        code_idx, year_idx = headers.index("NUTS_ID"), headers.index("Year")
+        rows = list(reader)
+    for idx, column in enumerate(headers):
+        if column.lower().strip() in METADATA:
+            continue
+        regions, countries = defaultdict(dict), defaultdict(dict)
+        for row in rows:
+            if len(row) <= max(idx, year_idx, code_idx):
+                continue
+            code = row[code_idx].strip().upper()
+            if code.startswith(("EA", "EU")) or not re.fullmatch(r"[A-Z]{2}[A-Z0-9]{0,3}", code):
+                continue
+            try:
+                year = Decimal(row[year_idx])
+                value = Decimal(row[idx])
+            except InvalidOperation:
+                continue
+            if not (year.is_finite() and year == int(year) and value.is_finite()):
+                continue
+            series = countries if len(code) == 2 else regions
+            series[int(year)][code] = value
+        for level, series in (("regions", regions), ("countries", countries)):
+            if series:
+                year = max((y for y in series if len(series[y]) >= 2), default=max(series))
+                return column, level, year, series[year]
+    raise ValueError(f"No usable observations in {path}")
 
 
 def national_values(path, field, year):
@@ -48,7 +91,7 @@ def national_values(path, field, year):
 def collect():
     region_codes = set(json.loads((DATA / "geo/region_codes.json").read_text()))
     metadata, regional, national = [], [], []
-    for path in sorted((path for folder in ("measures", "nuts") for path in (DATA / "csv" / folder).glob("*.csv")), key=lambda p: p.stem.lower()):
+    for path in sorted((DATA / "csv/measures").glob("*.csv"), key=lambda p: p.stem.lower()):
         column, level, year, values = snapshot(path)
         # Keep NUTS 2 distinct from overlapping NUTS 1 totals.
         regions = {k: float(v) for k, v in values.items() if k in region_codes and len(k) == 4}
@@ -88,7 +131,6 @@ def layout(columns, names, measures):
         active.append(info["measure"])
 
     squared = np.array([np.sum((z - row) ** 2, axis=1) for row in z])
-    distances = np.sqrt(squared)
     # Double-center the squared distance matrix for classical metric MDS.
     means = squared.mean(axis=1)
     gram = -0.5 * (squared - means[:, None] - means[None, :] + means.mean())
@@ -100,9 +142,8 @@ def layout(columns, names, measures):
             axis *= -1
     points = [dict(id=code, name=names.get(code, code), x=float(x), y=float(y),
                    coverage=int(observed[i].sum())) for i, (code, (x, y)) in enumerate(zip(codes, coords))]
-    return dict(points=points, distances=distances.round(8).tolist(),
-                sharedCounts=observed.astype(int).dot(observed.T).tolist(),
-                activeMeasures=active, varianceExplained=(top / np.trace(gram)).tolist())
+    return dict(points=points, activeMeasures=active,
+                varianceExplained=(top / np.trace(gram)).tolist())
 
 
 def main():
