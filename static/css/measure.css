@@ -50,7 +50,7 @@
       }
       .measure-title-block { min-width: 0; }
       .coverage-overview { display: flex; min-width: 0; flex-wrap: wrap; gap: .35rem .75rem; margin: 0; padding: .6rem .7rem; border-radius: .25rem; background: var(--panel); }
-      .coverage-overview > :is(.coverage-overview-heading, .coverage-overview-regions, .coverage-explanation) { flex: 0 0 100%; }
+      .coverage-overview > :is(.widget-intro, .coverage-overview-regions, .coverage-explanation) { flex: 0 0 100%; }
       .coverage-explanation summary { width: fit-content; color: var(--secondary); font-size: .7rem; text-decoration: underline; cursor: pointer; list-style: none; }
       .coverage-explanation summary::-webkit-details-marker { display: none; }
       .coverage-explanation summary:hover { color: var(--link-hover); }
@@ -169,16 +169,6 @@
       .bar-track-no-data { background: repeating-linear-gradient(135deg, var(--track) 0 5px, var(--hatch) 5px 6px, var(--track) 6px 8px); }
       .bar-track { position: relative; }
       .bar-fill { position: absolute; width: 100%; min-height: 1px; border-radius: .15rem; }
-      .bar-region-tick {
-        position: absolute;
-        left: 50%;
-        width: 3px;
-        height: 3px;
-        border-radius: 50%;
-        transform: translate(-50%, 50%);
-        background: #fff;
-        opacity: .25;
-      }
       .bar-flag { display: block; width: 100%; max-width: 1.25rem; height: .8rem; justify-self: center; object-fit: cover; }
       .bar-value { overflow: hidden; text-align: center; white-space: nowrap; font-size: .58rem; }
       .measure-menu-bar { position: relative; z-index: 4; display: flex; width: 100%; align-items: center; justify-content: flex-start; gap: 1rem; margin: 0 0 1.5rem; }
@@ -224,10 +214,11 @@
         overflow-wrap: anywhere;
       }
       .widget-measure { color: var(--measure-original-color); }
-      .measure-info :is(.widget-title, .coverage-overview-heading) > .widget-measure:not(.measure-description-widget *) {
-        display: block;
-        font-size: .5em;
-      }
+      .widget-subtitle { margin: .35rem 0 .25rem; font-size: .82rem; font-weight: 600; line-height: 1.35; }
+      .widget-intro .widget-description { margin-bottom: .35rem; }
+      .measure-description-widget .measure-description { margin-top: .2rem; }
+      .region-info .domain-pcp .widget-measure { color: var(--secondary); }
+      .widget-level { color: var(--secondary); white-space: nowrap; }
       .widget-year { opacity: .4; font-variant-numeric: tabular-nums; white-space: nowrap; }
       :root[data-theme="bright"] .widget-year { opacity: .7; }
       .widget-description { margin: 0; color: var(--muted); font-size: .7rem; line-height: 1.35; }
@@ -685,3 +676,27 @@
 .info-spes-suffix { color: #888; font-size: .75em; font-weight: 500; }
 
 .country-pcps .pcp-region { cursor: default; }
+
+.info-selection:not([hidden]) { display: flex; align-items: center; flex-wrap: wrap; gap: .45rem 1rem; margin-top: .35rem; }
+.info-selection .info-measure-name { margin: 0; }
+.level-switch:not([hidden]) { display: inline-flex; gap: .15rem; background: var(--track); border-radius: .4rem; padding: .18rem; }
+.level-switch button { background: transparent; padding: .32rem .62rem; color: var(--secondary); border: none; border-radius: .28rem; font: 600 .8rem/1.3 system-ui, sans-serif; cursor: pointer; }
+.level-switch button:hover { color: var(--heading); }
+.level-switch button[aria-pressed="true"] { background: var(--heading); color: var(--canvas); }
+.distribution-row .bar-chart { overflow-x: auto; }
+.coverage-overview-block[hidden] { display: none; }
+
+.bar-region-tick {
+  position: absolute;
+  left: 50%;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  transform: translate(-50%, 50%);
+  background: #fff;
+  opacity: .25;
+}
+
+.sdhd-summary h2 .domain-label svg { color: inherit; width: 1.25em; height: 1.25em; }
+
+.spes-link .sdhd-icon { flex: none; width: max(1.25em, 20px); height: max(1.25em, 20px); }

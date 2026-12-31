@@ -7,16 +7,22 @@
     <script src="../js/theme.js"></script>
     <title>Regional indicator</title>
     <link rel="stylesheet" href="../css/styles.css?v=theme-logos">
-    <link rel="stylesheet" href="../css/measure.css">
+    <link rel="stylesheet" href="../css/measure.css?v=sdhd2">
     <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
     <script src="../js/formatting.js" defer></script>
-    <script src="../js/measures.js" defer></script>
+    <script src="../js/measures.js?v=sdhd2" defer></script>
   </head>
   <body class="measure-page">
     <main class="page">
       <header class="info-menu" aria-label="Current selection and display options">
         <div class="info-display-controls"></div>
-        <h1 class="info-measure-name"></h1>
+        <div class="info-selection">
+          <h1 class="info-measure-name"></h1>
+          <div class="level-switch" role="group" aria-label="Geographic level" hidden>
+            <button type="button" data-level="countries">Countries</button>
+            <button type="button" data-level="regions">Regions</button>
+          </div>
+        </div>
         <div class="info-region-names" hidden></div>
       </header>
       <section class="measure-map" aria-label="Interactive map">
@@ -71,15 +77,23 @@
       <div class="measure-info">
         <header class="measure-header">
           <div class="widget measure-title-block measure-description-widget">
-            <h2 class="widget-title">Description</h2>
+            <div class="widget-intro">
+              <h2 class="widget-title">Description</h2>
+            </div>
             <p class="measure-description" aria-live="polite"></p>
           </div>
           <section class="widget classification-widget" hidden>
-            <h2 class="widget-title" id="classification-title">Classification</h2>
+            <div class="widget-intro">
+              <h2 class="widget-title" id="classification-title">Classification</h2>
+              <p class="widget-description">Choose a name to open its page or a number to expand a branch.</p>
+            </div>
             <div class="tree-container"><nav class="spes-tree" aria-labelledby="classification-title"></nav></div>
           </section>
           <section class="coverage-overview" aria-label="Data coverage summary">
-            <h2 class="coverage-overview-heading">Data Coverage</h2>
+            <div class="widget-intro">
+              <h2 class="coverage-overview-heading">Data Coverage</h2>
+              <p class="widget-description">Green cells show complete coverage, while yellow to red indicates increasing gaps.</p>
+            </div>
             <div class="coverage-overview-block coverage-overview-years">
               <div class="coverage-overview-title">Years <span id="coverage-year-count"></span></div>
               <div id="coverage-year-cells" class="summary-heatmap" role="group" aria-label="Missing data fraction by year"></div>
@@ -100,32 +114,41 @@
         </header>
         <div class="measure-data distribution-row">
           <div class="widget bar-widget">
-            <h2 id="bar-chart-title" class="widget-title">Values by country</h2>
+            <div class="widget-intro">
+              <h2 id="bar-chart-title" class="widget-title">Values by country</h2>
+              <p class="widget-description bar-caption">Bars show national values and white dots show individual regions within each country.</p>
+            </div>
             <p id="load-status" role="status">Loading data…</p>
             <div id="measure-data"></div>
-            <p class="widget-description bar-caption">Bar height and color show the national value. <span>White dots mark regional values.</span></p>
           </div>
           <div class="widget swarm-widget">
-            <h2 class="widget-title" id="swarm-title">Value distribution</h2>
+            <div class="widget-intro">
+              <h2 class="widget-title" id="swarm-title">Value distribution</h2>
+              <p class="widget-description swarm-caption"></p>
+            </div>
             <p class="widget-description" id="swarm-summary"></p>
             <div id="beeswarm" role="group" aria-labelledby="swarm-title"></div>
-            <p class="widget-description swarm-caption"></p>
           </div>
         </div>
         <section class="trend-section">
           <div class="widget trend-widget trend-main">
-            <h2 class="widget-title">Temporal trends</h2>
+            <div class="widget-intro">
+              <h2 class="widget-title">Temporal trends</h2>
+              <p class="widget-description trend-description"></p>
+            </div>
             <div class="trend-hover-summary" aria-live="polite" hidden>
               <div class="trend-hover-place"><strong class="trend-hover-region"></strong><span class="trend-hover-country"></span></div>
               <div class="trend-hover-measure"><span class="trend-hover-label"></span><strong class="trend-hover-value"></strong></div>
             </div>
             <div id="trend-chart" class="trend-chart"></div>
             <div class="trend-widget-footer">
-              <p class="widget-description trend-description">Each line tracks one place over time. Height shows its value.</p>
             </div>
           </div>
           <div class="widget scatter-widget scatter-panel" role="group" aria-labelledby="scatter-title">
-            <h2 id="scatter-title" class="widget-title">Measure comparison</h2>
+            <div class="widget-intro">
+              <h2 id="scatter-title" class="widget-title">Measure comparison</h2>
+              <p class="widget-description scatter-caption"></p>
+            </div>
             <div class="scatter-controls">
               <label class="scatter-select-label" for="scatter-measure-select">Y-axis measure</label>
               <select id="scatter-measure-select" class="scatter-measure-select"></select>
@@ -135,15 +158,12 @@
             <p id="scatter-status" class="widget-description scatter-status" role="status">Each dot represents a region or country with values in both measures.</p>
           </div>
         </section>
-        <section hidden class="widget measure-pcps country-pcps" aria-labelledby="country-pcp-title">
-          <h2 class="widget-title" id="country-pcp-title">Country SPES profiles <span class="widget-year"></span></h2>
-          <div class="pcp-overview"></div>
-          <p class="widget-description">Each line represents a country. Hover over a line or a country bar to highlight its profile across all five plots.</p>
-        </section>
         <section hidden class="widget measure-pcps" aria-labelledby="pcp-title">
-          <h2 class="widget-title" id="pcp-title">Regional SPES profiles <span class="widget-year"></span></h2>
+          <div class="widget-intro">
+            <h2 class="widget-title" id="pcp-title">Regional SPES profiles</h2>
+            <p class="widget-description profile-caption"></p>
+          </div>
           <div class="pcp-overview"></div>
-          <p class="widget-description">Each line represents a region. Hover over a region on the map or a line to highlight its profile across all five plots.</p>
         </section>
       </div>
     </main>

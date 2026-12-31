@@ -4,12 +4,13 @@
   const trees = [...chart.querySelectorAll('[data-tree]')];
   const { indicators } = await import('./spes-indicators.js');
   const [catalog, csv] = await Promise.all([
-    d3.csv('data/aux/colors.csv'),
+    d3.csv('data/aux/colors.csv', {cache: 'no-cache'}),
     d3.text('data/manual/measure_classification.csv'),
   ]);
-  const colors = new Map(catalog.map(item => [item.name, item.color]));
+  const measuresById = new Map(catalog.filter(row => row.type === 'measure').map(row => [row.id, row]));
+  const indices = new Map(catalog.filter(row => row.type !== 'measure').map(row => [row.name, row]));
   // The first line contains group headings, followed by the field names.
-  const rows = d3.csvParse(csv.slice(csv.indexOf('\n') + 1)).filter(row => colors.has(row.measure));
+  const rows = d3.csvParse(csv.slice(csv.indexOf('\n') + 1)).filter(row => measuresById.has(row.measure));
 
   function measureUrl(name, column) {
     const params = new URLSearchParams({ measure: name });
@@ -20,16 +21,16 @@
   function renderLevels(container) {
     const groups = d3.group(rows.filter(r => r['SPES-Dimension']), r => r['SPES-Domain'], r => r['SPES-Dimension']);
     const domains = ['Productivity', 'Equity', 'Sustainability', 'Empowerment'];
-    const root = d3.hierarchy({ label: 'SPES', children: domains.map(label => ({
+    const root = d3.hierarchy({ label: 'SDHD', children: domains.map(label => ({
       label, children: Array.from(groups.get(label), ([dimension, measures]) => ({
         label: dimension, children: measures.map(({measure: name}) => {
           const [title, column] = indicators[name] || [name];
-          return { name, label: title, href: measureUrl(name, column), color: colors.get(name) };
+          return { name, label: title, href: measureUrl(name, column), color: measuresById.get(name).color };
         }),
       })),
     })) });
     d3.tree().size([456, 1]).separation((a, b) => a.parent === b.parent ? 1 : 1.15)(root);
-    const columns = [35, 182, 420, 625];
+    const columns = [57, 210, 448, 625];
     root.each(node => {
       node.y = columns[node.depth];
       node.x += 12;
@@ -43,17 +44,25 @@
     container.replaceChildren(svg.node());
     const categories = svg.selectAll('.category').data(root.descendants().filter(d => d.children))
       .join('a').attr('class','category').attr('transform', translate)
-      .attr('href', d => measureUrl(catalog.find(item => item.name === (d.depth ? d.data.label : 'SDHD')).id));
+      .attr('href', d => measureUrl(indices.get(d.data.label).id))
+      .style('color', d => indices.get(d.data.label).color);
     categories.append('text').attr('class','level-category')
-      .attr('dy','.35em').attr('text-anchor','middle')
-      .style('fill', d => colors.get(d.data.label) || 'var(--text)').text(d => d.data.label);
-    categories.filter(d => d.depth).append('use')
-      .attr('href', d => catalog.find(item => item.name === d.data.label).icon)
-      .attr('x', function() { return -this.parentNode.querySelector('text').getComputedTextLength()/2 - 22; })
-      .attr('y',-9).attr('width',18).attr('height',18).attr('stroke',d => colors.get(d.data.label));
+      .attr('dy','.35em').attr('text-anchor','middle').text(d => d.data.label);
+    categories.each(function(d) {
+      const row = indices.get(d.data.label);
+      const link = d3.select(this);
+      const x = -link.select('text').node().getComputedTextLength()/2 - (row.type === 'total' ? 19 : 15);
+      const domain = row.type === 'domain';
+      const size = row.type === 'total' ? 28 : domain ? 16 : 20;
+      link.append('circle').attr('cx', x).attr('r', 11)
+        .attr('fill', domain ? 'currentColor' : 'var(--canvas)');
+      link.append('use').attr('href', row.icon).attr('aria-hidden', 'true')
+        .attr('x', x - size/2).attr('y', -size/2).attr('width', size).attr('height', size)
+        .attr('stroke', domain ? '#10171d' : 'currentColor').attr('stroke-width', 2);
+    });
     const links = svg.selectAll('a.leaf').data(root.leaves()).join('a').attr('class','leaf')
       .attr('transform', translate).attr('href', d => d.data.href)
-      .attr('data-name', d => d.data.name);
+      .attr('data-name', d => d.data.name).style('color', d => d.data.color);
     links.append('title').text(d => d.data.name);
     links.append('circle').attr('r', 5).attr('fill', d => d.data.color);
     links.append('text').attr('x', 11).attr('dy', '.35em').text(d => d.data.label);

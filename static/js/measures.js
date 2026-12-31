@@ -13,7 +13,8 @@
       let VALUE_SUFFIX = '';
       const regionSymbols = new WeakMap();
       const originalRegionNextSiblings = new WeakMap();
-      let allCountryCodes = [];
+      let barCountries = [];
+      let barExtent;
       let countryOutlineElements = new Map();
       let remoteRegionElements = new Map();
       let remoteOutlineElements = new Map();
@@ -34,11 +35,11 @@
       ];
 
       function isCountryCode(code) {
-        return code !== 'NA' && /^[A-Za-z]{2}$/.test(code);
+        return !['NA', 'EU', 'EA'].includes(code) && /^[A-Za-z]{2}$/.test(code);
       }
 
       function isNutsRegionCode(code) {
-        return /^[A-Za-z]{2}[A-Za-z0-9]{1,3}$/.test(code);
+        return /^(?!EU|EA)[A-Za-z]{2}[A-Za-z0-9]{2}$/.test(code);
       }
 
       function findMeasureValueIndexes(rows) {
@@ -108,7 +109,7 @@
         return document.documentElement.dataset.theme === 'bright' ? 'var(--text)' : valueColor(value);
       }
 
-      function renderCoverageSummary(rows) {
+      function renderCoverageSummary(rows, countryOnly) {
         const headers = rows[0];
         const codeIndex = headers.indexOf('NUTS_ID');
         const yearIndex = headers.indexOf('Year');
@@ -126,8 +127,8 @@
           else if (isNutsRegionCode(code)) regions.add(code);
           else return;
           years.add(year);
-          const hasValue = values.some((value, i) => i !== yearIndex && i !== codeIndex &&
-            headers[i].toLowerCase() !== 'nuts_level' && value?.trim() && Number.isFinite(Number(value)));
+          const raw = values[valueColumnIndex]?.trim();
+          const hasValue = raw && Number.isFinite(Number(raw));
           if (hasValue) available.add(`${code}\u0000${year}`);
         });
         const orderedYears = [...years].sort((a, b) => Number(a) - Number(b));
@@ -149,7 +150,7 @@
         const yearCells = orderedYears.map(year => {
           const missing = allCodes.filter(code => !available.has(`${code}\u0000${year}`)).length;
           const fraction = allCodes.length ? missing / allCodes.length : 0;
-          return { fraction, label: `${year}: ${(fraction * 100).toFixed(1)}% missing across countries and regions` };
+          return { fraction, label: `${year}: ${(fraction * 100).toFixed(1)}% missing across ${countryOnly ? 'countries' : 'regions'}` };
         });
         appendCells('coverage-year-cells', yearCells);
         document.querySelector('#coverage-year-count').textContent = `(${orderedYears.length})`;
@@ -159,6 +160,8 @@
           const fraction = orderedYears.length ? missing / orderedYears.length : 0;
           return { fraction, label: `${code}: ${(fraction * 100).toFixed(1)}% of years missing` };
         });
+        document.querySelector('.coverage-overview-countries').hidden = !countryOnly;
+        document.querySelector('.coverage-overview-regions').hidden = countryOnly;
         const countryCells = entityCells(countries);
         const regionCells = entityCells(regions);
         appendCells('coverage-country-cells', countryCells);
@@ -233,17 +236,22 @@
       }
 
       function setWidgetYear(title, year) {
-        let stamp = title.querySelector('.widget-year');
-        if (!stamp) {
+        let subtitle = title.parentElement.querySelector('.widget-subtitle');
+        if (!subtitle) {
+          subtitle = document.createElement('p');
+          subtitle.className = 'widget-subtitle';
           const name = document.createElement('span');
           name.className = 'widget-measure';
-          name.textContent = (selectedMeasure.label || formatMeasureName(measureName));
-          stamp = document.createElement('span');
+          name.textContent = selectedMeasure.label || formatMeasureName(measureName);
+          const stamp = document.createElement('span');
           stamp.className = 'widget-year';
-          if (title.closest('.measure-description-widget')) title.append(' ', name, stamp);
-          else title.append(stamp, name);
+          const level = document.createElement('span');
+          level.className = 'widget-level';
+          subtitle.append(name, ' · ', level, ' · ', stamp);
+          title.after(subtitle);
         }
-        stamp.textContent = ' ' + year;
+        subtitle.querySelector('.widget-level').textContent = countryOnlyPage ? 'Country data' : 'Regional data';
+        subtitle.querySelector('.widget-year').textContent = year;
       }
 
       function renderCsv(measureByCode, symbolMaximum, mapSvg, nutsRows, selectedYear, countryOnly, outlineSource, onCountryHover, onCountryLeave, snapshot = null) {
@@ -300,7 +308,7 @@
           : 'Values outside the legend range are black.';
         if (snapshot) rangeNote = snapshot.unit
           ? `Observed values · ${snapshot.unit}`
-          : 'Annual inputs. Coverage varies by region.';
+          : 'Annual inputs. Coverage varies by ' + (countryOnly ? 'country.' : 'region.');
         if (stripes) rangeNote = 'Stripe width shows each domain score (0–1). Zero or missing scores are omitted.';
         if (circles) rangeNote += start < 0
           ? ' Circle area shows absolute value. Color shows signed value.'
@@ -376,13 +384,11 @@
         pattern.append(patternBase, hatch);
         defs.append(pattern);
         svg.prepend(defs);
-        const mappedCountries = new Set(remoteRegionCountries.values());
         svg.querySelectorAll('path[id]').forEach((region, index) => {
           originalRegionNextSiblings.set(region, region.nextSibling);
           region.dataset.originalOrder = String(index);
           const item = measureByCode.get(region.id);
           const countryCode = region.id.slice(0, 2);
-          mappedCountries.add(countryCode);
           const regionName = regionNames.get(region.id) || region.id;
           const countryName = countryNames.get(countryCode) || countryCode;
           region.setAttribute('fill', regionFill(item, defs, region.id, 4, 'no-data-hatch'));
@@ -443,31 +449,29 @@
         });
 
         if (snapshot) {
-          mapContentElement.setAttribute('aria-label', `Regional ${mapLabel}, latest available inputs`);
+          mapContentElement.setAttribute('aria-label', `${countryOnly ? 'Country' : 'Regional'} ${mapLabel}, ${selectedYear}`);
           return regions;
         }
 
-        const countryData = allCountryCodes
-          .filter(code => mappedCountries.has(code))
+        // Country bars always compare both levels, independent of the map selection.
+        const mappedCountries = new Set([...regions.keys()].map(code => code.slice(0, 2)));
+        for (const country of remoteRegionCountries.values()) mappedCountries.add(country);
+        const barData = barCountries.filter(code => mappedCountries.has(code))
           .map(code => measureByCode.get(code) || { code, year: selectedYear, value: null })
           .sort((a, b) => (a.value ?? Infinity) - (b.value ?? Infinity) || a.code.localeCompare(b.code));
-
-        // Keep bar heights comparable between years by scaling to the full
-        // measure range, calculated once from every year in the CSV.
+        const grouped = d3.group([...measureByCode.values()].filter(item => isNutsRegionCode(item.code)),
+          item => item.code.slice(0, 2).replace('GR', 'EL'));
+        const barColor = COLOR_SCALE.copy().domain(barExtent);
         const barPosition = d3.scaleLinear()
-          .domain([Math.min(VALUE_MIN, 0), Math.max(VALUE_MAX, 0)])
+          .domain([Math.min(barExtent[0], 0), Math.max(barExtent[1], 0)])
           .range([0, 100]);
         const zero = barPosition(0);
-        const regionsByCountry = d3.group(
-          [...measureByCode.values()].filter(item => isNutsRegionCode(item.code)),
-          item => item.code.slice(0, 2),
-        );
         const chart = document.createElement('div');
         chart.className = 'bar-chart';
-        chart.style.gridTemplateColumns = `repeat(${countryData.length}, minmax(10px, 1fr))`;
+        chart.style.gridTemplateColumns = `repeat(${barData.length}, minmax(10px, 1fr))`;
         chart.setAttribute('role', 'list');
         chart.setAttribute('aria-label', `${(selectedMeasure.label || formatMeasureName(valueColumnName))} values by country for ${selectedYear}`);
-        countryData.forEach(item => {
+        barData.forEach(item => {
           const line = document.createElement('div');
           line.className = 'bar-column';
           line.setAttribute('role', 'listitem');
@@ -485,32 +489,31 @@
             const position = barPosition(item.value);
             fill.style.bottom = `${Math.min(zero, position)}%`;
             fill.style.height = `${Math.abs(position - zero)}%`;
-            fill.style.backgroundColor = valueColor(item.value);
-            fill.title = `${item.code}: ${formatMeasureValue(item.value)} · ${item.year}`;
+            fill.style.backgroundColor = barColor(item.value);
+            fill.title = `${countryNames.get(item.code) || item.code} (${item.code}): ${formatMeasureValue(item.value)} · ${item.year}`;
             track.append(fill);
           }
-          const regionalValues = regionsByCountry.get(item.code) || [];
-          regionalValues.forEach(region => {
-            const tick = document.createElement('span');
-            tick.className = 'bar-region-tick';
-            tick.dataset.regionCode = region.code;
-            tick.style.bottom = `${barPosition(region.value)}%`;
-            tick.title = `${region.code}: ${formatMeasureValue(region.value)}`;
-            track.append(tick);
-          });
-          const flag = document.createElement('img');
-          const flagCode = ({ EL: 'gr', UK: 'gb' })[item.code] || item.code.toLowerCase();
-          flag.className = 'bar-flag';
-          flag.src = atlasUrl(`data/flags/${flagCode}.svg`);
-          flag.alt = `${countryNames.get(item.code) || item.code} flag`;
+          for (const region of grouped.get(item.code) || []) {
+            const dot = document.createElement('span');
+            dot.className = 'bar-region-tick';
+            dot.dataset.regionCode = region.code;
+            dot.style.bottom = `${barPosition(region.value)}%`;
+            dot.title = `${regionNames.get(region.code) || region.code}: ${formatMeasureValue(region.value)}`;
+            track.append(dot);
+          }
           const value = document.createElement('span');
           value.className = 'bar-value';
           value.textContent = hasValue ? formatMeasureValue(item.value) : '—';
           value.title = hasValue ? `${formatMeasureValue(item.value)} · ${item.year}` : `No data for ${selectedYear}`;
           line.setAttribute('aria-label', `${countryNames.get(item.code) || item.code}: ${hasValue ? formatMeasureValue(item.value) : 'No data'} for ${selectedYear}`);
           line.title = line.getAttribute('aria-label');
+          const flag = document.createElement('img');
+          const flagCode = ({ EL: 'gr', UK: 'gb' })[item.code] || item.code.toLowerCase();
+          flag.className = 'bar-flag';
+          flag.src = atlasUrl(`data/aux/flags/${flagCode}.svg`);
+          flag.alt = `${countryNames.get(item.code) || item.code} flag`;
           line.append(value, track, flag, code);
-          line.dataset.countryCode = item.code;
+          line.dataset.areaCode = item.code;
           d3.select(line).datum(item);
           line.addEventListener('pointerenter', () => onCountryHover(item.code));
           line.addEventListener('pointerleave', onCountryLeave);
@@ -518,8 +521,8 @@
         });
         document.querySelector('#measure-data').replaceChildren(chart);
         document.querySelector('#load-status').textContent = '';
-        document.querySelectorAll('.measure-info .widget-title, .coverage-overview-heading').forEach(title => {
-          if (!title.closest('.measure-pcps, .classification-widget')) setWidgetYear(title, selectedYear);
+        document.querySelectorAll('.measure-info .widget-intro > h2').forEach(title => {
+          setWidgetYear(title, selectedYear);
         });
         document.querySelector('#map-content').setAttribute('aria-label', `${countryOnly ? 'Country' : 'Regional'} map colored by ${(selectedMeasure.label || formatMeasureName(valueColumnName))} in ${selectedYear}`);
         return regions;
@@ -562,7 +565,8 @@
           return;
         }
         const bars = d3.selectAll('#measure-data .bar-column');
-        const x = d3.scaleLinear().domain(domain).range([22, width - 22]);
+        // Include the national reference line even when it falls outside the regional range.
+        const x = d3.scaleLinear().domain([Math.min(domain[0], barExtent[0]), Math.max(domain[1], barExtent[1])]).range([22, width - 22]);
         const svg = d3.select(container).append('svg').attr('height', height)
           .attr('viewBox', `0 0 ${width} ${height}`);
         svg.append('g').attr('transform', `translate(0,${height - 24})`)
@@ -655,7 +659,7 @@
         return { left, right, predict, r, rmse };
       }
 
-      function renderScatterChart(currentRows, comparisonRows, selectedYear, mapCodes, comparisonCountryOnly, onRegionHover, onRegionLeave, onCountryHover, onCountryLeave) {
+      function renderScatterChart(currentRows, comparisonRows, selectedYear, mapCodes, currentCountryMode, onRegionHover, onRegionLeave, onCountryHover, onCountryLeave) {
         const element = document.querySelector('#scatter-chart');
         const status = document.querySelector('#scatter-status');
         const stats = document.querySelector('#scatter-stats');
@@ -672,7 +676,6 @@
           if (!target.has(year)) target.set(year, new Map());
           target.get(year).set(code, value);
         };
-        const currentCountryMode = comparisonCountryOnly;
         const validScatterCode = code => currentCountryMode
           ? isCountryCode(code)
           : mapCodes.has(code) && code.length > 2;
@@ -711,7 +714,7 @@
           return;
         }
         const yearNote = chartYear === selectedYear ? '' : ' (latest shared year)';
-        status.textContent = `${points.length} ${currentCountryMode ? 'countries' : 'regions'} in ${chartYear}${yearNote}. Each dot pairs the current measure (horizontal) with the selected measure (vertical).`;
+        status.textContent = `${points.length} ${currentCountryMode ? 'countries' : 'regions'} in ${chartYear}${yearNote}.`;
         const width = element.clientWidth || 500;
         const height = 240;
         const fit = scatterFit(points);
@@ -737,7 +740,6 @@
           .attr('transform', 'rotate(-90)').attr('x', -innerHeight / 2).attr('y', -36)
           .attr('text-anchor', 'middle').text(formatMeasureName(otherHeaders[otherValueIndex]));
         if (fit) {
-          status.textContent += ' The dashed line shows the linear fit.';
           const { left, right, predict, r, rmse } = fit;
           const number = d3.format('.3~g');
           stats.textContent = `Pearson r = ${r === null ? '—' : r.toFixed(3)} · RMSE = ${number(rmse)}`;
@@ -928,7 +930,7 @@
         try {
           const [base, palette, tags] = await Promise.all([
             d3.csv(atlasUrl('data/meta/measure_catalog.csv')),
-            import('./region-profile.js').then(module => module.profileColors),
+            import('./region-profile.js?v=sdhd2').then(module => module.profileColors),
             d3.text(atlasUrl('data/manual/measure_classification.csv')),
           ]);
           const eu = new Set(d3.csvParse(tags.slice(tags.indexOf('\n')+1)).filter(r => r.EU27).map(r => r.measure));
@@ -951,7 +953,7 @@
         const selectedParameter = currentUrl.searchParams.get('measure');
         const requestedProfile = currentUrl.searchParams.get('profileMeasure');
         const { indicators } = await import('./spes-indicators.js');
-        const { scoreNames, displayLabels } = await import('./region-profile.js');
+        const { scoreNames, displayLabels } = await import('./region-profile.js?v=sdhd2');
         const requestedScore = scoreNames.has(selectedParameter) ? selectedParameter : null;
         const baseMeasure = currentUrl.searchParams.get('baseMeasure');
         measureName = requestedScore
@@ -987,7 +989,12 @@
         updateAddress(requestedScore);
         const selectedIndex = catalog.findIndex(measure => measure.name === measureName);
         const menuList = document.querySelector('.measure-page-list');
-        const pageUrl = name => atlasUrl(`static/pages/measures.html?${new URLSearchParams({ measure: name, mapMode })}`);
+        let requestedLevel = currentUrl.searchParams.get('level');
+        const pageUrl = name => {
+          const params = new URLSearchParams({measure: name, mapMode});
+          if (requestedLevel) params.set('level', requestedLevel);
+          return atlasUrl(`static/pages/measures.html?${params}`);
+        };
         function openMeasure(id) {
           const key = scoreNames.has(id) ? id.replaceAll('-', '_') : id;
           const target = new URL(pageUrl(key));
@@ -1015,6 +1022,7 @@
           if (row.icon) {
             d3.select(link).append('svg:svg').attr('aria-hidden', 'true')
               .classed('domain-icon', row.type === 'domain')
+              .classed('sdhd-icon', row.type === 'total')
               .append('use').attr('href', atlasUrl(row.icon))
               .attr('width', '100%').attr('height', '100%');
           }
@@ -1274,48 +1282,39 @@
         let compareProfile;
         let highlightOverview;
         let overviewRequest;
-        let highlightCountryProfile;
-        const overviews = [
-          {level: 'countries', title: 'country', widget: measureInfoPanel.querySelector('.country-pcps')},
-          {level: 'regions', title: 'regional', widget: measureInfoPanel.querySelector('.measure-pcps:not(.country-pcps)')},
-        ];
-        for (const {widget} of overviews) widget.hidden = !menuIndex;
-        async function renderOverview(year) {
+        const profileWidget = measureInfoPanel.querySelector('.measure-pcps');
+        profileWidget.hidden = !menuIndex;
+        async function renderOverview(year, countryOnly) {
           overviewRequest?.abort();
           overviewRequest = new AbortController();
           const { signal } = overviewRequest;
-          highlightOverview = highlightCountryProfile = null;
-          const { loadScores, drawProfilePlots } = await import('./region-profile.js');
-          if (signal.aborted) return;
-          for (const {level, title, widget} of overviews) {
-            const overview = widget.querySelector('.pcp-overview');
-            widget.querySelector('.widget-year').textContent = year;
-            overview.textContent = 'Loading ' + title + ' profiles…';
-            try {
-              const rows = await loadScores(year, level);
-              if (signal.aborted) return;
-              if (!rows.length) {
-                overview.textContent = 'No ' + title + ' SPES data for this year.';
-                continue;
-              }
-              overview.replaceChildren();
-              const countries = level === 'countries';
-              const update = drawProfilePlots(d3.select(overview), new Map(rows.map(row => [row.code, row])),
-                null, signal, countries ? highlightPlotCountry : highlightPlotRegion,
-                countries ? null : openRegionPage, previewMeasure, openMeasure);
-              const code = remoteRegionDataCodes.get(hoveredRegionCode) || hoveredRegionCode;
-              if (countries) {
-                highlightCountryProfile = update;
-                update(profileCountry(code));
-              } else {
-                highlightOverview = update;
-                update(code);
-              }
-            } catch (error) {
-              if (signal.aborted) return;
-              overview.textContent = 'Could not load ' + title + ' profiles.';
-              console.error(error);
+          highlightOverview = null;
+          const overview = profileWidget.querySelector('.pcp-overview');
+          const title = countryOnly ? 'Country' : 'Regional';
+          profileWidget.classList.toggle('country-pcps', countryOnly);
+          profileWidget.querySelector('h2').textContent = title + ' SPES profiles';
+          setWidgetYear(profileWidget.querySelector('h2'), year);
+          profileWidget.querySelector('.widget-description').textContent =
+            `Each line connects one ${countryOnly ? 'country' : 'region'}’s scores across the nine SPES dimensions.`;
+          overview.textContent = 'Loading profiles…';
+          try {
+            const { loadScores, drawProfilePlots } = await import('./region-profile.js?v=sdhd2');
+            const rows = await loadScores(year, countryOnly ? 'countries' : 'regions');
+            if (signal.aborted) return;
+            if (!rows.length) {
+              overview.textContent = `No ${title.toLowerCase()} SPES data for this year.`;
+              return;
             }
+            overview.replaceChildren();
+            highlightOverview = drawProfilePlots(d3.select(overview), new Map(rows.map(row => [row.code, row])),
+              null, signal, countryOnly ? highlightPlotCountry : highlightPlotRegion,
+              countryOnly ? null : openRegionPage, previewMeasure, openMeasure, year,
+              selectedMeasure.label || formatMeasureName(measureName));
+            highlightOverview(remoteRegionDataCodes.get(hoveredRegionCode) || hoveredRegionCode);
+          } catch (error) {
+            if (signal.aborted) return;
+            overview.textContent = 'Could not load profiles.';
+            console.error(error);
           }
         }
         function profileCountry(code) {
@@ -1376,10 +1375,10 @@
         }
 
         function highlightChartSeries(code) {
-          if (!measureInfoPanel.hidden) highlightCountryProfile?.(profileCountry(remoteRegionDataCodes.get(code) || code));
-          const countryCode = !code ? null : isCountryCode(code) ? code : code.slice(0, 2);
+          if (countryOnlyPage && !measureInfoPanel.hidden) highlightOverview?.(profileCountry(remoteRegionDataCodes.get(code) || code));
+          const area = profileCountry(code);
           document.querySelectorAll('#measure-data .bar-column').forEach(column => {
-            column.classList.toggle('is-highlighted', Boolean(countryCode) && column.dataset.countryCode === countryCode);
+            column.classList.toggle('is-highlighted', Boolean(area) && column.dataset.areaCode === area);
           });
           document.querySelectorAll('#beeswarm circle').forEach(dot => {
             const id = dot.dataset.regionCode;
@@ -1412,7 +1411,7 @@
         }
 
         function crossHighlightRegion(code) {
-          if (!measureInfoPanel.hidden && code !== hoveredRegionCode) {
+          if (!countryOnlyPage && !measureInfoPanel.hidden && code !== hoveredRegionCode) {
             highlightOverview?.(remoteRegionDataCodes.get(code) || code);
           }
           hoveredRegionCode = code;
@@ -1616,7 +1615,7 @@
           const container = panel.querySelector('.sdhd-swarm');
           container.textContent = 'Loading SDHD scores…';
           try {
-            const { renderProfile } = await import('./region-profile.js');
+            const { renderProfile } = await import('./region-profile.js?v=sdhd2');
             if (signal.aborted) return;
             signal.addEventListener('abort', () => previewMeasure(null), { once: true });
             const compare = await renderProfile(container, code, profileYear, packSwarm, signal, highlightPlotRegion, previewMeasure, openRegionPage, showRanks, openMeasure);
@@ -1646,6 +1645,7 @@
         }
 
         function handleMapClick(code) {
+          if (countryOnlyPage && code) return;
           const current = document.querySelector('.region-info')?.dataset.region;
           if (!code || code === current) restoreMeasureInfo();
           else openRegionPage(code);
@@ -1721,7 +1721,7 @@
               if (pinnedMap) refreshProfileMap();
             });
             toolbar.append(rankToggle, key);
-            menuMeasure.hidden = true;
+            menuMeasure.parentElement.hidden = true;
             menuRegions.replaceChildren(header, toolbar);
             menuRegions.hidden = false;
             panel.append(container);
@@ -1755,7 +1755,7 @@
           compareProfile = null;
           menuRegions.hidden = true;
           menuRegions.replaceChildren();
-          menuMeasure.hidden = false;
+          menuMeasure.parentElement.hidden = false;
           regionInfoPanel.remove();
           if (showRanks) {
             showRanks = false;
@@ -1766,7 +1766,6 @@
           updateRegionAddress(null);
           measureInfoPanel.hidden = false;
           highlightOverview?.(null);
-          highlightCountryProfile?.(null);
           window.dispatchEvent(new Event('resize'));
           mapMeasureTitle.classList.remove('is-region-toggle');
           mapMeasureTitle.removeAttribute('tabindex');
@@ -1915,48 +1914,77 @@
           loadDescriptions();
           const csvResponse = await fetch(csvUrl);
           if (!csvResponse.ok) throw new Error(`${measureName}.csv request failed (${csvResponse.status})`);
-          const rows = parseCsv(await csvResponse.text());
-          if (!rows.length) throw new Error('The CSV file is empty.');
-          renderCoverageSummary(rows);
-          const valueColumnIndexes = findMeasureValueIndexes(rows);
+          const sourceRows = parseCsv(await csvResponse.text());
+          if (!sourceRows.length) throw new Error('The CSV file is empty.');
+          const headers = sourceRows[0];
+          const codeIndex = headers.indexOf('NUTS_ID');
+          const yearIndex = headers.indexOf('Year');
+          if (codeIndex < 0 || yearIndex < 0) throw new Error('Expected NUTS_ID and Year columns.');
+          const valueColumnIndexes = findMeasureValueIndexes(sourceRows);
           const requestedColumn = currentUrl.searchParams.get('column');
-          valueColumnIndex = valueColumnIndexes.find(index => rows[0][index] === requestedColumn)
+          valueColumnIndex = valueColumnIndexes.find(index => headers[index] === requestedColumn)
             ?? valueColumnIndexes[0] ?? -1;
           if (valueColumnIndex < 0) throw new Error('The CSV does not contain a numeric measure column.');
-          valueColumnName = rows[0][valueColumnIndex];
+          valueColumnName = headers[valueColumnIndex];
           if (descriptions.size) updateDescription();
-          const allValues = rows.slice(1)
-            .filter(values => values[valueColumnIndex]?.trim())
-            .map(values => Number(values[valueColumnIndex]))
-            .filter(Number.isFinite);
-          if (!allValues.length) throw new Error('The CSV does not contain any numeric measure values.');
-          VALUE_MIN = d3.min(allValues);
-          VALUE_MAX = d3.max(allValues);
-          const codeIndex = rows[0].indexOf('NUTS_ID');
-          if (codeIndex < 0) throw new Error('The CSV is missing its NUTS_ID column.');
-          const sourceCodes = [...new Set(rows.slice(1).map(values => values[codeIndex]?.trim()).filter(Boolean))];
-          const hasRegionalCodes = sourceCodes.some(isNutsRegionCode);
-          const countryOnly = !hasRegionalCodes && sourceCodes.some(isCountryCode);
-          countryOnlyPage = countryOnly;
-          const yearIndex = rows[0].indexOf('Year');
-          if (yearIndex < 0) throw new Error(`The ${measureName} CSV is missing its Year column.`);
-          const years = [...new Set(rows.slice(1).filter(values => !selectedMeasure.label || values[valueColumnIndex]).map(values => values[yearIndex]?.trim() ? Number(values[yearIndex]) : NaN).filter(Number.isFinite))].sort((a, b) => a - b);
-          if (!years.length) throw new Error(`The ${measureName} CSV contains no years.`);
-          const latestYear = years[years.length - 1];
+          // Check actual observations per column, not empty placeholder rows in annual files.
+          const observed = (row, column) => row[yearIndex]?.trim() && row[column]?.trim()
+            && Number.isFinite(+row[yearIndex]) && Number.isFinite(+row[column]);
+          function levelsFor(column) {
+            const has = test => sourceRows.some(row => test(row[codeIndex]?.trim()) && observed(row, column));
+            return { countries: has(isCountryCode), regions: has(isNutsRegionCode) };
+          }
+          const switcher = document.querySelector('.level-switch');
           const editions = JSON.parse(await temporalText('editions.json'));
           const countryEdition = editions.find(edition => edition.year === 2016);
+          const loaders = {
+            countries: createMapLoader(true, countryEdition),
+            regions: createMapLoader(false, countryEdition),
+          };
+          let level, countryOnly, rows, years, mapCodes, byYear, domain;
           const mapForYear = year => countryOnly ? countryEdition : editionForYear(editions, year);
-          const loadMap = createMapLoader(countryOnly, countryEdition);
-          const codeField = countryOnly ? 'countryCodes' : 'regionCodes';
-          // Timeline series must also include IDs that only exist on older maps.
-          const usedEditions = new Set(years.map(mapForYear));
-          const mapCodes = new Set([...usedEditions].flatMap(edition => edition[codeField]));
-          function indexYearValues() {
+          const loadMap = edition => loaders[level](edition);
+
+          function configureLevel(preference) {
+            const levels = levelsFor(valueColumnIndex);
+            countryOnly = levels.countries && (!levels.regions || preference === 'countries');
+            countryOnlyPage = countryOnly;
+            level = countryOnly ? 'countries' : 'regions';
+            const matchesLevel = countryOnly ? isCountryCode : isNutsRegionCode;
+            rows = sourceRows.filter((row,i) => !i || matchesLevel(row[codeIndex]?.trim()));
+            const validRows = rows.slice(1).filter(row => observed(row, valueColumnIndex));
+            if (!validRows.length) throw new Error('No observations at this geographic level.');
+            [VALUE_MIN, VALUE_MAX] = d3.extent(validRows, row => +row[valueColumnIndex]);
+            const barRows = sourceRows.slice(1).filter(row => {
+              const code = row[codeIndex]?.trim();
+              return isCountryCode(code) || isNutsRegionCode(code);
+            });
+            barCountries = [...new Set(barRows.map(row => profileCountry(row[codeIndex].trim())))];
+            barExtent = d3.extent(barRows, row => observed(row, valueColumnIndex) ? +row[valueColumnIndex] : undefined);
+            years = [...new Set(validRows.map(row => +row[yearIndex]))].sort((a,b) => a-b);
+            const codeField = countryOnly ? 'countryCodes' : 'regionCodes';
+            const usedEditions = new Set(years.map(mapForYear));
+            mapCodes = new Set([...usedEditions].flatMap(edition => edition[codeField]));
+            byYear = indexYearValues(barRows);
+            domain = mappedExtent();
+            renderCoverageSummary(rows, countryOnly);
+            switcher.hidden = !(levels.countries && levels.regions);
+            for (const button of switcher.querySelectorAll('button')) {
+              button.setAttribute('aria-pressed', button.dataset.level === level);
+            }
+            const place = countryOnly ? 'country' : 'region';
+            trendDescription.textContent = `Each line follows one ${place} over time, and hovering selects the year shown in the other charts.`;
+            document.querySelector('.swarm-caption').textContent =
+              `Each dot represents one ${place}, and the dashed line marks the median.`;
+            document.querySelector('.scatter-caption').textContent =
+              `Each dot pairs two values for one ${place}, and the dashed line shows the linear fit.`;
+          }
+          function indexYearValues(observations) {
             const byYear = new Map(years.map(year => [year, new Map()]));
-            for (const row of rows.slice(1)) {
+            for (const row of observations) {
               const code = row[codeIndex]?.trim();
               const raw = row[valueColumnIndex]?.trim();
-              if (!raw || !row[yearIndex]?.trim() || (!isCountryCode(code) && !isNutsRegionCode(code))) continue;
+              if (!raw || !row[yearIndex]?.trim()) continue;
               const year = Number(row[yearIndex]);
               const value = Number(raw);
               if (!byYear.has(year) || !Number.isFinite(value)) continue;
@@ -1966,9 +1994,6 @@
             }
             return byYear;
           }
-          let byYear = indexYearValues();
-          // Keep the swarm scale fixed across years and include national values outside the regional range.
-          const swarmCodes = new Set([...mapCodes, ...countryEdition.countryCodes]);
           function mappedExtent(codes = mapCodes) {
             return d3.extent(rows.slice(1), row => {
               if (!codes.has(row[codeIndex]?.trim()) || !row[valueColumnIndex]?.trim()) return undefined;
@@ -1976,10 +2001,9 @@
               return Number.isFinite(value) ? value : undefined;
             });
           }
-          let domain = mappedExtent();
-          let swarmDomain = mappedExtent(swarmCodes);
+          configureLevel(requestedLevel);
           function refreshSwarm() {
-            renderBeeswarm(measureRegions, swarmDomain, countryOnly, selectedYear, crossHighlightRegion);
+            renderBeeswarm(measureRegions, domain, countryOnly, selectedYear, crossHighlightRegion);
           }
           window.addEventListener('resize', refreshSwarm);
           const remoteMapAssets = new Map(await Promise.all(REMOTE_REGIONS.map(async ({ code }) => {
@@ -1998,16 +2022,14 @@
           })));
           // Inset geometry and labels are independent of the timeline.
           buildRemoteMaps(remoteMapAssets, parseCsv(await temporalText(editions.at(-1).names)));
-          allCountryCodes = [...new Set(sourceCodes.map(code => isCountryCode(code) ? code : isNutsRegionCode(code) ? code.slice(0, 2) : '').filter(Boolean))];
           let refreshScatter = () => {};
-          let selectedYear = latestYear;
+          let selectedYear;
           const legend = legendGradient.closest('.map-legend');
           legend.setAttribute('role', 'group');
           const legendBadge = createTruncationBadge('legend-start-badge', 'Truncated Legend');
           legend.append(legendBadge);
           const measureTitle = mapMeasureTitle.textContent;
 
-          const loadRegional = countryOnly ? createMapLoader(false, countryEdition) : loadMap;
           let hoveredMap = null;
           const sdhdStyle = {
             sdhd: true, name: 'SDHD', min: 0, max: 1, format: d3.format('.3f'),
@@ -2019,7 +2041,7 @@
             const request = ++requestId;
             const yearChanged = selectedYear !== year;
             selectedYear = year;
-            if (menuIndex && profileYear !== year) renderOverview(year);
+            if (menuIndex && profileYear !== year) renderOverview(year, countryOnly);
             profileYear = year;
             if (yearChanged || !tree.childElementCount) renderClassification();
             const panel = document.querySelector('.region-info');
@@ -2030,8 +2052,8 @@
             const snapshotId = hoveredMap || pinnedMap || (isSdhdIndex && stripeRadio.checked ? 'SDHD' : null);
             if (snapshotId) {
               try {
-                const { loadScores, profileMap, domainHatch, drawStripeKey, rankedRows, positionLabel } = await import('./region-profile.js');
-                const source = await loadScores(profileYear);
+                const { loadScores, profileMap, domainHatch, drawStripeKey, rankedRows, positionLabel } = await import('./region-profile.js?v=sdhd2');
+                const source = await loadScores(profileYear, level);
                 const scores = showRanks ? rankedRows(source) : source;
                 if (request !== requestId) return;
                 const sdhd = snapshotId === 'SDHD';
@@ -2048,8 +2070,8 @@
                   snapshot.max = 1;
                 }
                 const isScore = sdhd || scoreNames.has(snapshotId) || showRanks;
-                const edition = editionForYear(editions, year);
-                const [svg, outlines, names] = await loadRegional(edition);
+                const edition = mapForYear(year);
+                const [svg, outlines, names] = await loadMap(edition);
                 if (request !== requestId) return;
                 if (!isScore) {
                   const [min, max] = d3.extent(snapshot.values.values(), row => row.value);
@@ -2058,7 +2080,7 @@
                   if (snapshot.min === snapshot.max) snapshot.max = 1;
                 }
                 // The timeline still drives the original charts while a score is pinned.
-                if (yearChanged) {
+                if (yearChanged || !measureRegions.size) {
                   const [map, borders, regionNames] = await loadMap(mapForYear(year));
                   if (request !== requestId) return;
                   const maximum = Math.max(...domain.map(Math.abs)) || 0;
@@ -2068,7 +2090,7 @@
                   refreshScatter();
                 }
                 activePreview = snapshot;
-                countryOnlyPage = false;
+                countryOnlyPage = countryOnly;
                 legendBadge.hidden = true;
                 mapMeasureTitle.textContent = snapshot.name;
                 mapCurrentYear.textContent = String(year);
@@ -2077,7 +2099,7 @@
                 tooltip.querySelector('.map-tooltip-label').textContent = snapshot.name;
                 document.querySelector('#measure-column-selector').hidden = true;
                 mapRegionElements = renderCsv(snapshot.values, Math.max(-snapshot.min, snapshot.max),
-                  svg, names, year, false, outlines, highlightCountryOutline, clearCountryOutlineHighlight, snapshot);
+                  svg, names, year, countryOnly, outlines, highlightCountryOutline, clearCountryOutlineHighlight, snapshot);
                 // A dot can receive pointerenter before the SDHD map finishes loading.
                 crossHighlightRegion(hoveredRegionCode);
                 alignMapYear();
@@ -2140,7 +2162,7 @@
             alignMapYear();
           };
           const requestedYear = Number(currentUrl.searchParams.get('year'));
-          await selectYear(years.includes(requestedYear) ? requestedYear : latestYear);
+          await selectYear(years.includes(requestedYear) ? requestedYear : years.at(-1));
           refreshProfileMap = () => {
             selectYear(selectedYear);
             alignMapYear();
@@ -2157,12 +2179,6 @@
               countryName: region.dataset.countryName,
             } : null;
           };
-          const place = countryOnly ? 'country' : 'region';
-          trendDescription.textContent = `Each line tracks one ${place} over time. Height shows the value. Hover to select a year.`;
-          document.querySelector('.bar-caption span')?.toggleAttribute('hidden', countryOnly);
-          const swarmCaption = document.querySelector('.swarm-caption');
-          if (swarmCaption) swarmCaption.textContent =
-            `Each dot is one ${place}. Higher values sit farther right. Colors match the map. The dashed line marks the median. Hover over a bar to see the country value as a solid line.`;
           const columnSelector = document.querySelector('#measure-column-selector');
           columnSelector.hidden = valueColumnIndexes.length <= 1;
           const columnOptions = columnSelector.querySelector('.measure-column-options');
@@ -2214,10 +2230,10 @@
             const year = selectedYear;
             renderScatterChart(
               rows,
-              comparison.rows,
+              comparison,
               year,
               new Set(measureRegions.keys()),
-              comparison.countryOnly,
+              countryOnly,
               onRegionHover,
               onRegionLeave,
               highlightCountryOutline,
@@ -2238,12 +2254,7 @@
                 const response = await fetch(csvFor(otherMeasure));
                 if (!response.ok) throw new Error(`Request failed (${response.status})`);
                 const comparisonRows = parseCsv(await response.text());
-                const codeIndex = comparisonRows[0].indexOf('NUTS_ID');
-                const codes = comparisonRows.slice(1).map(row => row[codeIndex]?.trim()).filter(Boolean);
-                scatterCache.set(otherMeasure, {
-                  rows: comparisonRows,
-                  countryOnly: !codes.some(isNutsRegionCode) && codes.some(isCountryCode),
-                });
+                scatterCache.set(otherMeasure, comparisonRows);
               }
               refreshScatter();
             } catch (error) {
@@ -2251,43 +2262,61 @@
             }
           };
           scatterSelect.addEventListener('change', loadScatterMeasure);
-          renderTrendChart(rows, years, mapCodes, countryOnly, selectYear, onRegionHover, onRegionLeave, getRegionDetails);
-          window.addEventListener('resize', () => renderTrendChart(rows, years, mapCodes, countryOnly, selectYear, onRegionHover, onRegionLeave, getRegionDetails));
+          const drawTrends = () => renderTrendChart(rows, years, mapCodes, countryOnly,
+            selectYear, onRegionHover, onRegionLeave, getRegionDetails);
+          drawTrends();
+          window.addEventListener('resize', drawTrends);
+          function switchView(preference, column) {
+            valueColumnIndex = column;
+            valueColumnName = headers[column];
+            configureLevel(preference);
+            requestedLevel = level;
+            const year = years.includes(selectedYear) ? selectedYear : years.at(-1);
+            const url = new URL(location.href);
+            url.searchParams.set('level', level);
+            url.searchParams.set('column', valueColumnName);
+            url.searchParams.set('year', year);
+            if (countryOnly) {
+              if (measureInfoPanel.hidden) restoreMeasureInfo();
+              url.searchParams.delete('region');
+              url.searchParams.delete('profileMeasure');
+            }
+            history.replaceState(history.state, '', url);
+            menuList.querySelectorAll('.measure-page-name').forEach(link => {
+              link.href = pageUrl(link.dataset.measureTarget);
+            });
+            // Stripe and preview maps also need fresh chart data when the year stays the same.
+            measureRegions = new Map();
+            profileYear = null;
+            document.querySelectorAll('[data-measure-label]').forEach(label => {
+              label.textContent = selectedMeasure.label || formatMeasureName(valueColumnName);
+            });
+            hoveredRegionCode = plotRegionCode = highlightedCode = null;
+            updateDescription();
+            selectYear(year);
+            renderClassification();
+            drawTrends();
+            alignMapYear();
+          }
+          switcher.addEventListener('click', event => {
+            const target = event.target.closest('button[data-level]');
+            if (target && target.dataset.level !== level) switchView(target.dataset.level, valueColumnIndex);
+          });
           columnOptions.addEventListener('change', event => {
             const radio = event.target.closest('input[name="measure-data-column"]');
-            if (!radio || !radio.checked) return;
-            const nextIndex = Number(radio.value);
-            const values = rows.slice(1)
-              .filter(row => row[nextIndex]?.trim())
-              .map(row => Number(row[nextIndex]))
-              .filter(Number.isFinite);
-            if (!values.length) return;
-            valueColumnIndex = nextIndex;
-            byYear = indexYearValues();
-            domain = mappedExtent();
-            swarmDomain = mappedExtent(swarmCodes);
-            valueColumnName = rows[0][valueColumnIndex];
-            renderClassification();
-            updateDescription();
-            VALUE_MIN = d3.min(values);
-            VALUE_MAX = d3.max(values);
-            document.querySelectorAll('[data-measure-label]').forEach(label => { label.textContent = (selectedMeasure.label || formatMeasureName(valueColumnName)); });
-            selectYear(selectedYear);
-            renderTrendChart(rows, years, mapCodes, countryOnly, selectYear, onRegionHover, onRegionLeave, getRegionDetails);
-            if (highlightedCode) crossHighlightRegion(highlightedCode);
-            alignMapYear();
+            if (radio?.checked) switchView(level, Number(radio.value));
           });
           alignMapYear();
           if (requestedScore) {
             await previewMeasure(requestedScore, true);
-          } else if (requestedRegion && requestedProfile) {
+          } else if (!countryOnly && requestedRegion && requestedProfile) {
             await previewMeasure(requestedProfile, true);
           }
-          if (requestedRegion) {
+          if (requestedRegion && !countryOnly) {
             // A swarm can include regions absent from the current map edition.
             let point;
             if (!mapRegionElements.has(requestedRegion) && !remoteRegionElements.has(requestedRegion)) {
-              const { loadScores } = await import('./region-profile.js');
+              const { loadScores } = await import('./region-profile.js?v=sdhd2');
               point = (await loadScores(profileYear)).find(row => row.code === requestedRegion);
             }
             openRegionPage(requestedRegion, point);
@@ -2295,7 +2324,7 @@
           }
           setupAutomation(nextButton, pageUrl, currentUrl.searchParams.get('automate') === '1');
           if (scatterMeasures.length) {
-            const defaultMeasure = countryOnly ? 'GDPAggregates' : 'GDP';
+            const defaultMeasure = measureName === 'GDP' ? 'LifeExp' : 'GDP';
             const defaultIndex = scatterMeasures.findIndex(name => name.toLowerCase() === defaultMeasure.toLowerCase());
             scatterSelect.selectedIndex = defaultIndex >= 0 ? defaultIndex : Math.floor(Math.random() * scatterMeasures.length);
             loadScatterMeasure();

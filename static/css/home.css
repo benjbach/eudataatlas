@@ -199,7 +199,7 @@
   stroke-linejoin: round;
 }
 .level-tree .spes-stem { stroke-width: 1.6; }
-.level-tree a:hover text, .level-tree a:focus-visible text { fill: var(--accent); }
+.spes .level-tree a:not(.match) text { fill: currentColor; }
 .level-tree a.match text { font-size: 17px; }
 .spes-levels section { margin-left: 1rem; }
 .spes-levels a { display: block; color: var(--text); }

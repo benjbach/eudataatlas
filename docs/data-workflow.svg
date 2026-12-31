@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1540 3947" width="1540" height="3947" aria-label="Atlas workflow"><rect width="100%" height="100%" fill="white"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1540 4039" width="1540" height="4039" aria-label="Atlas workflow"><rect width="100%" height="100%" fill="white"/>
 <rect x="0" y="0" width="1540" height="157" rx="0" fill="#102d40"/>
 <text x="42" y="36" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#7cdeca">EU DATA ATLAS     /     REPOSITORY GUIDE</text>
 <text x="40" y="91" font-family="Helvetica,Arial,sans-serif" font-size="44" font-weight="700" fill="white">How data reaches the atlas</text>
@@ -136,21 +136,22 @@
 <text x="43" y="126" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#176550">DATA FILES</text>
 <text x="575" y="126" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#176550">JAVASCRIPT</text>
 <text x="1058" y="126" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#176550">PAGE</text>
-<g class="flow" transform="translate(0 141)" data-height="163">
-<rect x="42" y="0" width="478" height="111" rx="9" fill="#eaf0f4"/>
+<g class="flow" transform="translate(0 141)" data-height="186">
+<rect x="42" y="0" width="478" height="134" rx="9" fill="#eaf0f4"/>
 <text x="58" y="26.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/manual/measure_classification.csv">data/manual/measure_classification.csv</text>
 <text x="58" y="49.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/aux/colors.csv">data/aux/colors.csv</text>
 <text x="58" y="72.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="static/graphics/spes-icons.svg">static/graphics/spes-icons.svg</text>
-<text x="58" y="95.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="static/js/spes-indicators.js">static/js/spes-indicators.js</text>
-<path d="M529 55.5h37m-8 -7 8 7-8 7" fill="none" stroke="#698394" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="576" y="0" width="426" height="111" rx="9" fill="#e2f5ee"/>
-<text x="592" y="60.5" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="600" fill="#176550" data-key="static/js/classification_treevis.js">static/js/classification_treevis.js</text>
-<path d="M1012 55.5h37m-8 -7 8 7-8 7" fill="none" stroke="#698394" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="1058" y="0" width="440" height="111" rx="9" fill="#e3f5ef"/>
-<text x="1074" y="60.5" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#165b49" data-key="index.html">index.html</text>
-<text x="45" y="136" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#425d6e">Classification tree · Link domains, dimensions and individual indicators to the explorer.</text>
+<text x="58" y="95.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="static/graphics/SPES-logo.svg">static/graphics/SPES-logo.svg</text>
+<text x="58" y="118.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="static/js/spes-indicators.js">static/js/spes-indicators.js</text>
+<path d="M529 67.0h37m-8 -7 8 7-8 7" fill="none" stroke="#698394" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="576" y="0" width="426" height="134" rx="9" fill="#e2f5ee"/>
+<text x="592" y="72.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="600" fill="#176550" data-key="static/js/classification_treevis.js">static/js/classification_treevis.js</text>
+<path d="M1012 67.0h37m-8 -7 8 7-8 7" fill="none" stroke="#698394" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1058" y="0" width="440" height="134" rx="9" fill="#e3f5ef"/>
+<text x="1074" y="72.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#165b49" data-key="index.html">index.html</text>
+<text x="45" y="159" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#425d6e">Classification tree · Link domains, dimensions and individual indicators to the explorer.</text>
 </g>
-<g class="flow" transform="translate(0 304)" data-height="103">
+<g class="flow" transform="translate(0 327)" data-height="103">
 <rect x="42" y="0" width="478" height="51" rx="9" fill="#eaf0f4"/>
 <text x="58" y="30.5" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/manual/leader_questions.json">data/manual/leader_questions.json</text>
 <path d="M529 25.5h37m-8 -7 8 7-8 7" fill="none" stroke="#698394" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -161,7 +162,7 @@
 <text x="1074" y="30.5" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#165b49" data-key="index.html">index.html</text>
 <text x="45" y="76" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#425d6e">Homepage questions · Cycle through the manually maintained questions.</text>
 </g>
-<g class="flow" transform="translate(0 407)" data-height="140">
+<g class="flow" transform="translate(0 430)" data-height="140">
 <rect x="42" y="0" width="478" height="88" rx="9" fill="#eaf0f4"/>
 <text x="58" y="26.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="static/graphics/page-*.png">static/graphics/page-*.png</text>
 <text x="58" y="49.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="docs/data-flow.{html,svg}">docs/data-flow.{html,svg}</text>
@@ -174,25 +175,27 @@
 <text x="1074" y="49.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#165b49" data-key="index.html">index.html</text>
 <text x="45" y="113" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#425d6e">Homepage cards · Link to the tools and documentation with screenshot and SVG previews.</text>
 </g>
-<g class="flow" transform="translate(0 547)" data-height="255">
-<rect x="42" y="0" width="478" height="203" rx="9" fill="#eaf0f4"/>
+<g class="flow" transform="translate(0 570)" data-height="301">
+<rect x="42" y="0" width="478" height="249" rx="9" fill="#eaf0f4"/>
 <text x="58" y="26.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/meta/measure_catalog.csv">data/meta/measure_catalog.csv</text>
 <text x="58" y="49.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/measures/measure_*.csv">data/measures/measure_*.csv</text>
 <text x="58" y="72.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/measures/measure_*.txt">data/measures/measure_*.txt</text>
 <text x="58" y="95.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/manual/measure_classification.csv">data/manual/measure_classification.csv</text>
 <text x="58" y="118.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/manual/classification-description.csv">data/manual/classification-description.csv</text>
 <text x="58" y="141.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/aux/colors.csv">data/aux/colors.csv</text>
-<text x="58" y="164.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/spes/spes_*.csv">data/spes/spes_*.csv</text>
-<text x="58" y="187.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="static/js/spes-indicators.js">static/js/spes-indicators.js</text>
-<path d="M529 101.5h37m-8 -7 8 7-8 7" fill="none" stroke="#698394" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="576" y="0" width="426" height="203" rx="9" fill="#e2f5ee"/>
-<text x="592" y="106.5" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="600" fill="#176550" data-key="static/js/measures.js">static/js/measures.js</text>
-<path d="M1012 101.5h37m-8 -7 8 7-8 7" fill="none" stroke="#698394" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="1058" y="0" width="440" height="203" rx="9" fill="#e3f5ef"/>
-<text x="1074" y="106.5" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#165b49" data-key="static/pages/measures.html">static/pages/measures.html</text>
-<text x="45" y="228" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#425d6e">Measure navigation · Follow the catalogue links to each ranked CSV and its description file. Show the SPES hierarchy and the manually written index descriptions.</text>
+<text x="58" y="164.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="static/graphics/spes-icons.svg">static/graphics/spes-icons.svg</text>
+<text x="58" y="187.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="static/graphics/SPES-logo.svg">static/graphics/SPES-logo.svg</text>
+<text x="58" y="210.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/spes/spes_*.csv">data/spes/spes_*.csv</text>
+<text x="58" y="233.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="static/js/spes-indicators.js">static/js/spes-indicators.js</text>
+<path d="M529 124.5h37m-8 -7 8 7-8 7" fill="none" stroke="#698394" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="576" y="0" width="426" height="249" rx="9" fill="#e2f5ee"/>
+<text x="592" y="129.5" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="600" fill="#176550" data-key="static/js/measures.js">static/js/measures.js</text>
+<path d="M1012 124.5h37m-8 -7 8 7-8 7" fill="none" stroke="#698394" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1058" y="0" width="440" height="249" rx="9" fill="#e3f5ef"/>
+<text x="1074" y="129.5" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#165b49" data-key="static/pages/measures.html">static/pages/measures.html</text>
+<text x="45" y="274" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#425d6e">Measure navigation · Follow the catalogue links to each ranked CSV and its description file. Show the SPES hierarchy and the manually written index descriptions.</text>
 </g>
-<g class="flow" transform="translate(0 802)" data-height="163">
+<g class="flow" transform="translate(0 871)" data-height="163">
 <rect x="42" y="0" width="478" height="111" rx="9" fill="#eaf0f4"/>
 <text x="58" y="26.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/measures/measure_*.csv">data/measures/measure_*.csv</text>
 <text x="58" y="49.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/geo/geo-temporal/editions.json">data/geo/geo-temporal/editions.json</text>
@@ -206,11 +209,11 @@
 <text x="1074" y="60.5" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#165b49" data-key="static/pages/measures.html">static/pages/measures.html</text>
 <text x="45" y="136" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#425d6e">Regional maps · Match the boundary edition to the selected year.</text>
 </g>
-<g class="flow" transform="translate(0 965)" data-height="140">
+<g class="flow" transform="translate(0 1034)" data-height="140">
 <rect x="42" y="0" width="478" height="88" rx="9" fill="#eaf0f4"/>
 <text x="58" y="26.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/measures/measure_*.csv">data/measures/measure_*.csv</text>
 <text x="58" y="49.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/geo/geo-temporal/editions.json">data/geo/geo-temporal/editions.json</text>
-<text x="58" y="72.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/flags/*.svg">data/flags/*.svg</text>
+<text x="58" y="72.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/aux/flags/*.svg">data/aux/flags/*.svg</text>
 <path d="M529 44.0h37m-8 -7 8 7-8 7" fill="none" stroke="#698394" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="576" y="0" width="426" height="88" rx="9" fill="#e2f5ee"/>
 <text x="592" y="49.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="600" fill="#176550" data-key="static/js/measures.js">static/js/measures.js</text>
@@ -219,7 +222,7 @@
 <text x="1074" y="49.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#165b49" data-key="static/pages/measures.html">static/pages/measures.html</text>
 <text x="45" y="113" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#425d6e">Country bars, beeswarm and timeline · Use the observations, country codes and local flags.</text>
 </g>
-<g class="flow" transform="translate(0 1105)" data-height="117">
+<g class="flow" transform="translate(0 1174)" data-height="117">
 <rect x="42" y="0" width="478" height="65" rx="9" fill="#eaf0f4"/>
 <text x="58" y="26.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/meta/measure_catalog.csv">data/meta/measure_catalog.csv</text>
 <text x="58" y="49.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/measures/measure_*.csv">data/measures/measure_*.csv</text>
@@ -231,7 +234,7 @@
 <text x="1074" y="37.5" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#165b49" data-key="static/pages/measures.html">static/pages/measures.html</text>
 <text x="45" y="90" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#425d6e">Scatterplot · Match the two measures by year and geography to calculate correlation.</text>
 </g>
-<g class="flow" transform="translate(0 1222)" data-height="140">
+<g class="flow" transform="translate(0 1291)" data-height="140">
 <rect x="42" y="0" width="478" height="88" rx="9" fill="#eaf0f4"/>
 <text x="58" y="26.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/geo/NUTS_*_2024_*_{code}.svg">data/geo/NUTS_*_2024_*_{code}.svg</text>
 <text x="58" y="49.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/geo/geo-temporal/ref-*/NUTS_AT_*.csv">data/geo/geo-temporal/ref-*/NUTS_AT_*.csv</text>
@@ -244,21 +247,22 @@
 <text x="1074" y="49.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#165b49" data-key="static/pages/measures.html">static/pages/measures.html</text>
 <text x="45" y="113" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#425d6e">Regional inset maps · Load three SVG layers per inset, local names and observed values.</text>
 </g>
-<g class="flow" transform="translate(0 1362)" data-height="163">
-<rect x="42" y="0" width="478" height="111" rx="9" fill="#eaf0f4"/>
+<g class="flow" transform="translate(0 1431)" data-height="186">
+<rect x="42" y="0" width="478" height="134" rx="9" fill="#eaf0f4"/>
 <text x="58" y="26.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/spes/spes_*.csv">data/spes/spes_*.csv</text>
 <text x="58" y="49.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/manual/measure_classification.csv">data/manual/measure_classification.csv</text>
 <text x="58" y="72.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/aux/colors.csv">data/aux/colors.csv</text>
 <text x="58" y="95.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="static/graphics/spes-icons.svg">static/graphics/spes-icons.svg</text>
-<path d="M529 55.5h37m-8 -7 8 7-8 7" fill="none" stroke="#698394" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="576" y="0" width="426" height="111" rx="9" fill="#e2f5ee"/>
-<text x="592" y="60.5" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="600" fill="#176550" data-key="static/js/region-profile.js">static/js/region-profile.js</text>
-<path d="M1012 55.5h37m-8 -7 8 7-8 7" fill="none" stroke="#698394" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="1058" y="0" width="440" height="111" rx="9" fill="#e3f5ef"/>
-<text x="1074" y="60.5" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#165b49" data-key="static/pages/measures.html">static/pages/measures.html</text>
-<text x="45" y="136" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#425d6e">Regional profiles · Link map hover to five parallel coordinate plots and show scores and ranks for selected regions.</text>
+<text x="58" y="118.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="static/graphics/SPES-logo.svg">static/graphics/SPES-logo.svg</text>
+<path d="M529 67.0h37m-8 -7 8 7-8 7" fill="none" stroke="#698394" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="576" y="0" width="426" height="134" rx="9" fill="#e2f5ee"/>
+<text x="592" y="72.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="600" fill="#176550" data-key="static/js/region-profile.js">static/js/region-profile.js</text>
+<path d="M1012 67.0h37m-8 -7 8 7-8 7" fill="none" stroke="#698394" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1058" y="0" width="440" height="134" rx="9" fill="#e3f5ef"/>
+<text x="1074" y="72.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#165b49" data-key="static/pages/measures.html">static/pages/measures.html</text>
+<text x="45" y="159" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#425d6e">Regional profiles · Link map hover to five parallel coordinate plots and show scores and ranks for selected regions.</text>
 </g>
-<g class="flow" transform="translate(0 1525)" data-height="163">
+<g class="flow" transform="translate(0 1617)" data-height="163">
 <rect x="42" y="0" width="478" height="111" rx="9" fill="#eaf0f4"/>
 <text x="58" y="26.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/spes/spes_*.csv">data/spes/spes_*.csv</text>
 <text x="58" y="49.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/geo/geo-temporal/editions.json">data/geo/geo-temporal/editions.json</text>
@@ -272,10 +276,10 @@
 <text x="1074" y="60.5" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#165b49" data-key="static/pages/measures.html">static/pages/measures.html</text>
 <text x="45" y="136" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#425d6e">SDHD and domain maps · Use annual files for scores, stripes and base-measure previews.</text>
 </g>
-<g class="flow" transform="translate(0 1688)" data-height="117">
+<g class="flow" transform="translate(0 1780)" data-height="117">
 <rect x="42" y="0" width="478" height="65" rx="9" fill="#eaf0f4"/>
 <text x="58" y="26.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/analysis/distances_and_mds.json">data/analysis/distances_and_mds.json</text>
-<text x="58" y="49.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/flags/*.svg">data/flags/*.svg</text>
+<text x="58" y="49.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/aux/flags/*.svg">data/aux/flags/*.svg</text>
 <path d="M529 32.5h37m-8 -7 8 7-8 7" fill="none" stroke="#698394" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="576" y="0" width="426" height="65" rx="9" fill="#e2f5ee"/>
 <text x="592" y="37.5" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="600" fill="#176550" data-key="static/js/similarity.js">static/js/similarity.js</text>
@@ -284,7 +288,7 @@
 <text x="1074" y="37.5" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#165b49" data-key="static/pages/similarity.html">static/pages/similarity.html</text>
 <text x="45" y="90" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#425d6e">Annual comparisons · Display precomputed matrices and aligned layouts. Order rows and columns and color heatmaps in the browser.</text>
 </g>
-<g class="flow" transform="translate(0 1805)" data-height="117">
+<g class="flow" transform="translate(0 1897)" data-height="117">
 <rect x="42" y="0" width="478" height="65" rx="9" fill="#eaf0f4"/>
 <text x="58" y="26.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/geo/geo-temporal/**/*.svg.zip">data/geo/geo-temporal/**/*.svg.zip</text>
 <text x="58" y="49.0" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/analysis/region_changes.json">data/analysis/region_changes.json</text>
@@ -296,7 +300,7 @@
 <text x="1074" y="37.5" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#165b49" data-key="static/pages/nuts-changes.html">static/pages/nuts-changes.html</text>
 <text x="45" y="90" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#425d6e">Boundary changes · Load the original zipped polygons and apply the chosen area-change threshold to the JSON results.</text>
 </g>
-<g class="flow" transform="translate(0 1922)" data-height="103">
+<g class="flow" transform="translate(0 2014)" data-height="103">
 <rect x="42" y="0" width="478" height="51" rx="9" fill="#eaf0f4"/>
 <text x="58" y="30.5" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#183f55" data-key="data/analysis/data_coverage.json">data/analysis/data_coverage.json</text>
 <path d="M529 25.5h37m-8 -7 8 7-8 7" fill="none" stroke="#698394" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -308,7 +312,7 @@
 <text x="45" y="76" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#425d6e">Data coverage · Show missing data by year, country and region for each catalog entry.</text>
 </g>
 </g>
-<g class="section" transform="translate(0 3625)">
+<g class="section" transform="translate(0 3717)">
 <rect x="42" y="28" width="47" height="37" rx="8" fill="#185499"/>
 <text x="55" y="53" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="white">04</text>
 <text x="104" y="55" font-family="Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#102d40">Optional download</text>
@@ -329,6 +333,6 @@
 <text x="45" y="90" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#425d6e">Request Eurostat datasets and write inventories. OUTPUT_DIR controls the location. Generating these docs performs no downloads.</text>
 </g>
 </g>
-<rect x="0" y="3883" width="1540" height="64" rx="0" fill="#102d40"/>
-<text x="43" y="3922" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#d7e8ee">Generated by aux/create_workflow_docs.py   •   Shared styles, fonts and vendor libraries omitted.</text>
+<rect x="0" y="3975" width="1540" height="64" rx="0" fill="#102d40"/>
+<text x="43" y="4014" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#d7e8ee">Generated by aux/create_workflow_docs.py   •   Shared styles, fonts and vendor libraries omitted.</text>
 </svg>

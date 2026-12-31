@@ -61,7 +61,7 @@ const units = {
 };
 const measureUnits = new Map();
 const domains = Object.keys(dimensions);
-export const profileColors = await d3.csv(new URL('data/aux/colors.csv', atlasRoot));
+export const profileColors = await d3.csv(new URL('data/aux/colors.csv', atlasRoot), {cache: 'no-cache'});
 const palette = new Map(profileColors.map(row => [row.id, row.color]));
 
 const fields = [...domains, ...Object.values(dimensions).flat()].map(name => [
@@ -85,7 +85,7 @@ async function annualScores() {
   const labels = new Map([...measureIds].map(([label,id]) => [id,label]));
   const indices = colors.filter(r => r.type !== 'measure');
   for (const row of indices) {
-    const name = scoreNames.get(row.id.replaceAll('_','-'));
+    const name = row.type === 'total' ? 'SDHD' : scoreNames.get(row.id.replaceAll('_','-'));
     if (row.icon) iconLinks.set(name, new URL(row.icon, atlasRoot).href);
   }
   const years = new Map();
@@ -605,7 +605,7 @@ function drawParallelCoordinates(host, regions, selectedCode, signal, highlightR
   return compare;
 }
 
-export function drawProfilePlots(panel, regions, code, signal, highlightRegion, selectRegion, previewMap, openMeasure) {
+export function drawProfilePlots(panel, regions, code, signal, highlightRegion, selectRegion, previewMap, openMeasure, year, measureLabel) {
   // Hover previews just the map. Activating a PCP control opens the full page.
   const preview = (id, activate) => activate ? openMeasure(id) : previewMap(id);
   const pcp = panel.append('div').attr('class', 'sdhd-pcp');
@@ -616,6 +616,15 @@ export function drawProfilePlots(panel, regions, code, signal, highlightRegion, 
     const title = colorPlot(widget.append('h3').attr('class', 'widget-title'), domain);
     domainLabel(title, domain);
     mapControl(title, domain, preview);
+    const subtitle = widget.append('p').attr('class', 'widget-subtitle');
+    subtitle.append('span').attr('class', 'widget-measure').text(measureLabel || regions.get(code)?.name || code);
+    const countryData = regions.keys().next().value.length === 2;
+    subtitle.node().append(' · ');
+    subtitle.append('span').attr('class', 'widget-level').text(countryData ? 'Country data' : 'Regional data');
+    subtitle.node().append(' · ');
+    subtitle.append('span').attr('class', 'widget-year').text(year);
+    widget.append('p').attr('class', 'widget-description')
+      .text(`Each line connects the measures grouped under ${new Intl.ListFormat('en').format(dimensions[domain].map(name => name.toLowerCase()))}.`);
     const plot = widget.append('div').attr('class', 'sdhd-pcp sdhd-pcp-measures');
     return drawParallelCoordinates(plot, regions, code, signal, highlightRegion, selectRegion, preview, domain);
   });
@@ -649,7 +658,7 @@ export async function renderProfile(container, code, year, packSwarm, signal, hi
   const glyph = summary.append('svg');
   const overall = summary.append('div');
   const detail = panel.append('p');
-  const comparePlots = drawProfilePlots(panel, regions, code, signal, highlightRegion, selectRegion, preview, openMeasure);
+  const comparePlots = drawProfilePlots(panel, regions, code, signal, highlightRegion, selectRegion, preview, openMeasure, year);
   const controls = panel.append('div').attr('class', 'sdhd-view-controls');
   const explanation = controls.append('span');
   const toggle = controls.append('button').attr('type', 'button');
@@ -712,7 +721,13 @@ export async function renderProfile(container, code, year, packSwarm, signal, hi
       else button.text(name);
       showReading(button.append('span'), selected, name, selected?.value, regions.size);
     } else {
-      showReading(heading.text(name).append('span'), selected, name, selected?.value, regions.size);
+      if (name === 'SDHD') {
+        const label = heading.append('span').attr('class', 'domain-label');
+        appendIcon(label.append('svg').attr('viewBox', '0 0 24 24').attr('aria-hidden', 'true'),
+          name, 24, 'none', 0);
+        label.append('span').text(name);
+      } else heading.text(name);
+      showReading(heading.append('span'), selected, name, selected?.value, regions.size);
     }
     const svg = host.append('svg').attr('role', 'img')
       .attr('aria-label', `${name}: ${reading(selected)} for ${code}. ${scored.length} scores, ${missing.length} missing.`);
