@@ -1,0 +1,174 @@
+measure_id,name,description,csv,txt
+Activity,Activity,Economic Activity rate (% 15-64),data/measures/measure_activity.csv,data/measures/measure_activity.txt
+AdultLearn,Adult Learn,Adult participation in learning (% 25-64),data/measures/measure_adultlearn.csv,data/measures/measure_adultlearn.txt
+AgriAmmonia,Agri Ammonia,Ammonia emissions from agriculture (kg/hectare),data/measures/measure_agriammonia.csv,data/measures/measure_agriammonia.txt
+AgriFactorIncome,Agri Factor Income,Agricultural factor income per annual work unit (AWU) (Euro per AWU),data/measures/measure_agrifactorincome.csv,data/measures/measure_agrifactorincome.txt
+AgriRD,Agri RD,Government support to agricultural research and development (Million Euro),data/measures/measure_agrird.csv,data/measures/measure_agrird.txt
+AirPollution,Air Pollution,PM10 emission (population weighted annual mean concentration),data/measures/measure_airpollution.csv,data/measures/measure_airpollution.txt
+AROP,AROP,At Risk of Poverty Rate (%),data/measures/measure_arop.csv,data/measures/measure_arop.txt
+AROPE,AROPE,At Risk of Poverty or Social Exclusion Rate,data/measures/measure_arope.csv,data/measures/measure_arope.txt
+AROPEUrbanization,AROPEUrbanization,People at risk of poverty or social exclusion in Rural Area (%),data/measures/measure_aropeurbanization.csv,data/measures/measure_aropeurbanization.txt
+BERD,BERD,Business enterprise expenditure on R&D (% GDP),data/measures/measure_berd.csv,data/measures/measure_berd.txt
+Biowaste,Biowaste,Recycling of biowaste (kg/per capita),data/measures/measure_biowaste.csv,data/measures/measure_biowaste.txt
+Bribery,Bribery,Bribary Rates for public services (%),data/measures/measure_bribery.csv,data/measures/measure_bribery.txt
+BusTrain,Bus Train,Share of Bus and Train use in total passenger transportation (%),data/measures/measure_bustrain.csv,data/measures/measure_bustrain.txt
+CA,CA,"Current Account Balance (3yr avg, %GDP)",data/measures/measure_ca.csv,data/measures/measure_ca.txt
+CarEmission,Car Emission,Average CO2 emissions per km by new passenger cars,data/measures/measure_caremission.csv,data/measures/measure_caremission.txt
+CarZeroEmission,Car Zero Emission,Zero emission vehicles in newly registered passenger cars (%),data/measures/measure_carzeroemission.csv,data/measures/measure_carzeroemission.txt
+Circ_MatUse,Circ Mat Use,Circular material use rate (% material back into economy),data/measures/measure_circ_matuse.csv,data/measures/measure_circ_matuse.txt
+Circ_Patent,Circ Patent,Patents related to recycling and secondary raw materials,data/measures/measure_circ_patent.csv,data/measures/measure_circ_patent.txt
+CircEcon,Circ Econ,Private Investment Related to Circular Economy Sectors (million Euro),data/measures/measure_circecon.csv,data/measures/measure_circecon.txt
+CircMatEmp,Circ Mat Emp,Circular Economy Material Provider Employment (Number Employed),data/measures/measure_circmatemp.csv,data/measures/measure_circmatemp.txt
+CircMatTurn,Circ Mat Turn,Circular Economy Material Provider Turnover (million Euro),data/measures/measure_circmatturn.csv,data/measures/measure_circmatturn.txt
+CircModelEmp,Circ Model Emp,Circular Economy Business Model Employment (Number Employed),data/measures/measure_circmodelemp.csv,data/measures/measure_circmodelemp.txt
+CircModelTurn,Circ Model Turn,Circular Economy Business Model Turnover (000s Euros),data/measures/measure_circmodelturn.csv,data/measures/measure_circmodelturn.txt
+CircTechEmp,Circ Tech Emp,Circular Economy Technology Provider Employment (Number Employed),data/measures/measure_circtechemp.csv,data/measures/measure_circtechemp.txt
+CircTechTurn,Circ Tech Turn,Circular Economy Technology Provider Turnover (million Euro),data/measures/measure_circtechturn.csv,data/measures/measure_circtechturn.txt
+Clim_Invest,Clim Invest,Contribution to International 100B Climate Commitment,data/measures/measure_clim_invest.csv,data/measures/measure_clim_invest.txt
+COFOG,COFOG,Total Gov Exp (% GDP),data/measures/measure_cofog.csv,data/measures/measure_cofog.txt
+COFOG_Cult,COFOG Cult,"Gov Exp Recreation, Culture and Religion (% GDP)",data/measures/measure_cofog_cult.csv,data/measures/measure_cofog_cult.txt
+COFOG_Def,COFOG Def,Gov Exp Defence (%GDP),data/measures/measure_cofog_def.csv,data/measures/measure_cofog_def.txt
+COFOG_Econ,COFOG Econ,Gov Exp Economic Affairs (% GDP),data/measures/measure_cofog_econ.csv,data/measures/measure_cofog_econ.txt
+COFOG_Edu,COFOG Edu,Gov Exp Education (%GDP),data/measures/measure_cofog_edu.csv,data/measures/measure_cofog_edu.txt
+COFOG_Env,COFOG Env,Gov Exp Environmental Protection (%GDP),data/measures/measure_cofog_env.csv,data/measures/measure_cofog_env.txt
+COFOG_Health,COFOG Health,Gov Exp Health (% GDP),data/measures/measure_cofog_health.csv,data/measures/measure_cofog_health.txt
+COFOG_House,COFOG House,Gov Exp Housing and Community Amenities (%GDP),data/measures/measure_cofog_house.csv,data/measures/measure_cofog_house.txt
+COFOG_PubOrder,COFOG Pub Order,Gov Exp Public Order and Safety (%GDP),data/measures/measure_cofog_puborder.csv,data/measures/measure_cofog_puborder.txt
+COFOG_PubServ,COFOG Pub Serv,Gov Exp General Public Services (% GDP),data/measures/measure_cofog_pubserv.csv,data/measures/measure_cofog_pubserv.txt
+COFOG_Soc,COFOG Soc,Gov Exp Social Protection (%GDP),data/measures/measure_cofog_soc.csv,data/measures/measure_cofog_soc.txt
+CommDesign,Comm Design,Community design (CD) applications per million population,data/measures/measure_commdesign.csv,data/measures/measure_commdesign.txt
+Corruption,Corruption,"Corruption Perceptions Index (0 = High, 100 = Low)",data/measures/measure_corruption.csv,data/measures/measure_corruption.txt
+Crimes,Crimes,Total crimes recorded by police,data/measures/measure_crimes.csv,data/measures/measure_crimes.txt
+data_circular,data circular,Private Investment Related to Circular Economy Sectors (million Euro),data/measures/measure_data_circular.csv,data/measures/measure_data_circular.txt
+DemocracyMatrix,Democracy Matrix,Democracy Index,data/measures/measure_democracymatrix.csv,data/measures/measure_democracymatrix.txt
+DigSkills,Dig Skills,High digital skills (% Individals),data/measures/measure_digskills.csv,data/measures/measure_digskills.txt
+Dim1,Dim1,Growth domestic expenditure on R&D (% GDP),data/measures/measure_dim1.csv,data/measures/measure_dim1.txt
+Dim2,Dim2,Gov Exp Social Protection (%GDP),data/measures/measure_dim2.csv,data/measures/measure_dim2.txt
+Dim3,Dim3,Contribution to International 100B Climate Commitment,data/measures/measure_dim3.csv,data/measures/measure_dim3.txt
+Dim4,Dim4,Use internet to submit competed forms in last 12 months (% individuals),data/measures/measure_dim4.csv,data/measures/measure_dim4.txt
+Dim5,Dim5,Total Population,data/measures/measure_dim5.csv,data/measures/measure_dim5.txt
+EarlyLeave,Early Leave,Total Early Leavers from Education and Training (% 18-24),data/measures/measure_earlyleave.csv,data/measures/measure_earlyleave.txt
+EcologicalFootprint,Ecological Footprint,Cropland Footprint,data/measures/measure_ecologicalfootprint.csv,data/measures/measure_ecologicalfootprint.txt
+Education,Education,Percentage of Total Population with Primary Education,data/measures/measure_education.csv,data/measures/measure_education.txt
+EduLack,Edu Lack,Underachievement in math (% 15 year olds failing level 2 PISA),data/measures/measure_edulack.csv,data/measures/measure_edulack.txt
+EmissionIntensity,Emission Intensity,Manufacturing PM10 emission intensity (PM10 emissions / Gross Value Added),data/measures/measure_emissionintensity.csv,data/measures/measure_emissionintensity.txt
+Emissions,Emissions,Greenhouse Gas Emmissions (Tonnes/per capita),data/measures/measure_emissions.csv,data/measures/measure_emissions.txt
+Employment,Employment,Total Employment (Thousands),data/measures/measure_employment.csv,data/measures/measure_employment.txt
+Employment_20_64,Employment 20 64,Female Employment 20-64 (Thousands),data/measures/measure_employment_20_64.csv,data/measures/measure_employment_20_64.txt
+Employment_Pct,Employment Pct,Total Employment (% Total Employment),data/measures/measure_employment_pct.csv,data/measures/measure_employment_pct.txt
+EmpTech,Emp Tech,Employment in Technology/Knowledge-Intensive Sectors,data/measures/measure_emptech.csv,data/measures/measure_emptech.txt
+EnergyDependence,Energy Dependence,Total Energy needs met by imports (%),data/measures/measure_energydependence.csv,data/measures/measure_energydependence.txt
+EnergyProductivity,Energy Productivity,Purchasing power standard (PPS) of economic output per Kg of oil equivalent (KGO,data/measures/measure_energyproductivity.csv,data/measures/measure_energyproductivity.txt
+EnvExp,Env Exp,Environmental Expenditure Total,data/measures/measure_envexp.csv,data/measures/measure_envexp.txt
+EnvTax,Env Tax,Total Enviornmental Taxes (Including Households and Non-residents),data/measures/measure_envtax.csv,data/measures/measure_envtax.txt
+Ethnic,Ethnic,Historical Index of Ethic Fractionalization: Pr(Different ethnic groups),data/measures/measure_ethnic.csv,data/measures/measure_ethnic.txt
+EU_Category,EU Category,,data/measures/measure_eu_category.csv,data/measures/measure_eu_category.txt
+EU_Cohesion,EU Cohesion,Total funding from EU investment programs (euros),data/measures/measure_eu_cohesion.csv,data/measures/measure_eu_cohesion.txt
+EU_Competitiveness,EU Competitiveness,,data/measures/measure_eu_competitiveness.csv,data/measures/measure_eu_competitiveness.txt
+European_Dataset_rough_I,European Dataset rough I,Growth domestic expenditure on R&D (% GDP),data/measures/measure_european_dataset_rough_i.csv,data/measures/measure_european_dataset_rough_i.txt
+ExpImp,Exp Imp,Export to import ratio,data/measures/measure_expimp.csv,data/measures/measure_expimp.txt
+Export,Export,Export Market Shares (% world total 3yr change),data/measures/measure_export.csv,data/measures/measure_export.txt
+Exports,Exports,Exports of goods and services (% GDP),data/measures/measure_exports.csv,data/measures/measure_exports.txt
+Fertility,Fertility,Total Fertility Rate,data/measures/measure_fertility.csv,data/measures/measure_fertility.txt
+FinEnergyUse,Fin Energy Use,Final energy consumption (Tonnes of oil equivalent (TOE) per capita),data/measures/measure_finenergyuse.csv,data/measures/measure_finenergyuse.txt
+FixedCap,Fixed Cap,Total Gross Fixed Capital Formation (Million Euro),data/measures/measure_fixedcap.csv,data/measures/measure_fixedcap.txt
+Foreign,Foreign,Total Foreign Born Population,data/measures/measure_foreign.csv,data/measures/measure_foreign.txt
+GDP,GDP,GDP (million PPS (EU27 2020),data/measures/measure_gdp.csv,data/measures/measure_gdp.txt
+GDPAggregates,GDPAggregates,"Output Total (Million Euros, current prices)",data/measures/measure_gdpaggregates.csv,data/measures/measure_gdpaggregates.txt
+GendCorp,Gend Corp,Female board members (%),data/measures/measure_gendcorp.csv,data/measures/measure_gendcorp.txt
+GendEmpGap,Gend Emp Gap,OBS_VALUE,data/measures/measure_gendempgap.csv,data/measures/measure_gendempgap.txt
+GendGov,Gend Gov,Seats in national government held by women (%),data/measures/measure_gendgov.csv,data/measures/measure_gendgov.txt
+GendPayGap,Gend Pay Gap,Gender pay gap in unadjusted form,data/measures/measure_gendpaygap.csv,data/measures/measure_gendpaygap.txt
+GendViolence,Gend Violence,Experienced physical or sexual violence against women (% Aged 17-74),data/measures/measure_gendviolence.csv,data/measures/measure_gendviolence.txt
+GERD,GERD,Growth domestic expenditure on R&D (% GDP),data/measures/measure_gerd.csv,data/measures/measure_gerd.txt
+GHG,GHG,Total Greenhouse Gas Emissions (000s tonnes),data/measures/measure_ghg.csv,data/measures/measure_ghg.txt
+GHG_Emissions_EU,GHG Emissions EU,Average Annual GHG Substance CH4 (Tons),data/measures/measure_ghg_emissions_eu.csv,data/measures/measure_ghg_emissions_eu.txt
+GovDebt,Gov Debt,General Government Gross Debt (% GDP),data/measures/measure_govdebt.csv,data/measures/measure_govdebt.txt
+GreenInfra,Green Infra,,data/measures/measure_greeninfra.csv,data/measures/measure_greeninfra.txt
+GVA,GVA,Total Gross Value Added at basic prices (Million Euro),data/measures/measure_gva.csv,data/measures/measure_gva.txt
+GVAEnv,GVAEnv,"GVA from enviornmental goods and services (Million Eur, chain-linked volume 2010",data/measures/measure_gvaenv.csv,data/measures/measure_gvaenv.txt
+GVAg,GVAg,Real Growth Rate of Regional Gross Value Added (% change yr),data/measures/measure_gvag.csv,data/measures/measure_gvag.txt
+HealthPersonnel,Health Personnel,"Medical Doctors per 100,000 population",data/measures/measure_healthpersonnel.csv,data/measures/measure_healthpersonnel.txt
+HHCarbonFootprint,HHCarbon Footprint,Household Carbon Footprint (kgCO2e/cap),data/measures/measure_hhcarbonfootprint.csv,data/measures/measure_hhcarbonfootprint.txt
+HHComp,HHComp,Households with access to the internet at home (% households),data/measures/measure_hhcomp.csv,data/measures/measure_hhcomp.txt
+HHEnergyUse,HHEnergy Use,Electricity and heat used per household (Kg of oil equivalent (KGOE)),data/measures/measure_hhenergyuse.csv,data/measures/measure_hhenergyuse.txt
+HHIncome,HHIncome,"Household Net Disposable Income (Million PPS, EU27 from 2020)",data/measures/measure_hhincome.csv,data/measures/measure_hhincome.txt
+HighSpeedInternet,High Speed Internet,Share of low-settled areas with fixed very high capacity network (VHCN) connecti,data/measures/measure_highspeedinternet.csv,data/measures/measure_highspeedinternet.txt
+HLY,HLY,Healthy life years at birth (Total),data/measures/measure_hly.csv,data/measures/measure_hly.txt
+HLY65,HLY65,Healthy life years at less than 1 year,data/measures/measure_hly65.csv,data/measures/measure_hly65.txt
+HRST,HRST,Human resources in science and technology (thousands),data/measures/measure_hrst.csv,data/measures/measure_hrst.txt
+Imp_soctransf,Imp soctransf,Reduction in risk of poverty from social transfers(%),data/measures/measure_imp_soctransf.csv,data/measures/measure_imp_soctransf.txt
+Imports,Imports,Imports of goods and services (% GDP),data/measures/measure_imports.csv,data/measures/measure_imports.txt
+IncB40,Inc B40,Income share of the bottom 40 % of the population,data/measures/measure_incb40.csv,data/measures/measure_incb40.txt
+IncDist,Inc Dist,Income top quintile / Income bottom quintile,data/measures/measure_incdist.csv,data/measures/measure_incdist.txt
+IncIneq,Inc Ineq,Income Quintile Share Ratio S80/S20,data/measures/measure_incineq.csv,data/measures/measure_incineq.txt
+InfMort,Inf Mort,Infant Mortality (Under-1 deaths/1000 births),data/measures/measure_infmort.csv,data/measures/measure_infmort.txt
+Innovation,Innovation,0 Summary Innovation Index,data/measures/measure_innovation.csv,data/measures/measure_innovation.txt
+IntellectualProp,Intellectual Prop,Patent Applications to the EPO per million population,data/measures/measure_intellectualprop.csv,data/measures/measure_intellectualprop.txt
+LandCover,Land Cover,Artificial Land Cover (%),data/measures/measure_landcover.csv,data/measures/measure_landcover.txt
+LandProtect,Land Protect,(mean) LandProtect,data/measures/measure_landprotect.csv,data/measures/measure_landprotect.txt
+LandUse,Land Use,Total Land Use (%),data/measures/measure_landuse.csv,data/measures/measure_landuse.txt
+LifeExp,Life Exp,Life Expectancy at birth,data/measures/measure_lifeexp.csv,data/measures/measure_lifeexp.txt
+LowIntensity,Low Intensity,Persons living in a household with very low work   intensity (% age <60),data/measures/measure_lowintensity.csv,data/measures/measure_lowintensity.txt
+LTUnemp,LTUnemp,Long-term unemployment rate (% Labour force aged 15-74),data/measures/measure_ltunemp.csv,data/measures/measure_ltunemp.txt
+MatDepr,Mat Depr,Severe Material Deprivation Rate,data/measures/measure_matdepr.csv,data/measures/measure_matdepr.txt
+MunWaste,Mun Waste,Generation of municipal waste (kg/per capita),data/measures/measure_munwaste.csv,data/measures/measure_munwaste.txt
+MunWasteCon,Mun Waste Con,Generation of municipal waste (% Domestic Material Consumption),data/measures/measure_munwastecon.csv,data/measures/measure_munwastecon.txt
+MunWasteGDP,Mun Waste GDP,Generation of municipal waste (kg/per 1000 Euro),data/measures/measure_munwastegdp.csv,data/measures/measure_munwastegdp.txt
+NEET,NEET,"Total Young People Neither in Employment, Education or Training (15-29)",data/measures/measure_neet.csv,data/measures/measure_neet.txt
+NoComp,No Comp,Individuals who have never used a computer (% individuals),data/measures/measure_nocomp.csv,data/measures/measure_nocomp.txt
+NoHeat,No Heat,Population unable to keep home adequately home (% Total),data/measures/measure_noheat.csv,data/measures/measure_noheat.txt
+NoSanitation,No Sanitation,"Population without a bath, shower, indoor flushing toilet (% Total)",data/measures/measure_nosanitation.csv,data/measures/measure_nosanitation.txt
+OECD_Regional,OECD Regional,Air Pollution in PM2.5 (average level in µg/m³ experienced by the population),data/measures/measure_oecd_regional.csv,data/measures/measure_oecd_regional.txt
+OrganicFarm,Organic Farm,Area under organic farming (% Agricultural Acreage),data/measures/measure_organicfarm.csv,data/measures/measure_organicfarm.txt
+Overcrowding,Overcrowding,Overcrowding rate(% Total),data/measures/measure_overcrowding.csv,data/measures/measure_overcrowding.txt
+Participation,Participation,Number of valid votes cast in the region,data/measures/measure_participation.csv,data/measures/measure_participation.txt
+Patent,Patent,Patent Applications to the EPO per million population,data/measures/measure_patent.csv,data/measures/measure_patent.txt
+Patent_EPO,Patent EPO,,data/measures/measure_patent_epo.csv,data/measures/measure_patent_epo.txt
+Patent_Final,Patent Final,Patent Applications to the EPO (number),data/measures/measure_patent_final.csv,data/measures/measure_patent_final.txt
+Patent_Full,Patent Full,,data/measures/measure_patent_full.csv,data/measures/measure_patent_full.txt
+Patent_N,Patent N,Patent Applications to the EPO (number),data/measures/measure_patent_n.csv,data/measures/measure_patent_n.txt
+PesticidesRisk,Pesticides Risk,"Harmonised risk indicator for pesticides (HRI1) (Index, Average 2015-2017 = 100)",data/measures/measure_pesticidesrisk.csv,data/measures/measure_pesticidesrisk.txt
+pm25_EU,pm25 EU,Average Annual PM2.5 (Tons),data/measures/measure_pm25_eu.csv,data/measures/measure_pm25_eu.txt
+PolRegime,Pol Regime,"0 = Closed Autocracy, 1 = Electoral Autocracy, 2 = Electoral Democracy, 3 = Libe",data/measures/measure_polregime.csv,data/measures/measure_polregime.txt
+PoorInWork,Poor In Work,In work at-risk-of-poverty rate (%),data/measures/measure_poorinwork.csv,data/measures/measure_poorinwork.txt
+Pop,Pop,Total Population,data/measures/measure_pop.csv,data/measures/measure_pop.txt
+PopChange,Pop Change,PopChange z_,data/measures/measure_popchange.csv,data/measures/measure_popchange.txt
+PopDensity,Pop Density,Population Density (Pop/km2),data/measures/measure_popdensity.csv,data/measures/measure_popdensity.txt
+PopGDP,Pop GDP,Average Population used for GDP (000s),data/measures/measure_popgdp.csv,data/measures/measure_popgdp.txt
+PreventDeath,Prevent Death,Standardised preventable and treatable mortality (Standardized Rate),data/measures/measure_preventdeath.csv,data/measures/measure_preventdeath.txt
+PrimEnergyUse,Prim Energy Use,Primary energy consumption (Tonnes of oil equivalent (TOE) per capita),data/measures/measure_primenergyuse.csv,data/measures/measure_primenergyuse.txt
+PrivDebt,Priv Debt,Private Sector Debt (% GDP),data/measures/measure_privdebt.csv,data/measures/measure_privdebt.txt
+Pub_Comp,Pub Comp,Use internet to submit competed forms in last 12 months (% individuals),data/measures/measure_pub_comp.csv,data/measures/measure_pub_comp.txt
+QualityGov,Quality Gov,EQI Index,data/measures/measure_qualitygov.csv,data/measures/measure_qualitygov.txt
+RDPersonnel,RDPersonnel,R&D personnel and researchers Total (% Employment),data/measures/measure_rdpersonnel.csv,data/measures/measure_rdpersonnel.txt
+RecycleDemolition,Recycle Demolition,Recovery rate of construction and demolition waste (%),data/measures/measure_recycledemolition.csv,data/measures/measure_recycledemolition.txt
+RecycleEWaste,Recycle EWaste,Recycling rate of e-waste waste (%),data/measures/measure_recycleewaste.csv,data/measures/measure_recycleewaste.txt
+RecycleMunWaste,Recycle Mun Waste,Recycling rate of municipal waste (%),data/measures/measure_recyclemunwaste.csv,data/measures/measure_recyclemunwaste.txt
+RecyclePackage,Recycle Package,Recycling rate of Total packaging waste (%),data/measures/measure_recyclepackage.csv,data/measures/measure_recyclepackage.txt
+Recycling,Recycling,Recycling rate of Municipal Waste (%),data/measures/measure_recycling.csv,data/measures/measure_recycling.txt
+Regional_Circ,Regional Circ,,data/measures/measure_regional_circ.csv,data/measures/measure_regional_circ.txt
+Regional_Green,Regional Green,,data/measures/measure_regional_green.csv,data/measures/measure_regional_green.txt
+Renewable,Renewable,Renewable energy in gross total final energy consumption (%),data/measures/measure_renewable.csv,data/measures/measure_renewable.txt
+ResourceProductivity,Resource Productivity,"Resource productivity (Index, 2000 = 100)",data/measures/measure_resourceproductivity.csv,data/measures/measure_resourceproductivity.txt
+RGEP,RGEP,,data/measures/measure_rgep.csv,data/measures/measure_rgep.txt
+RGEP_Econ,RGEP Econ,"RGEP Economic sphere (Index of green products/service offered, green patents)",data/measures/measure_rgep_econ.csv,data/measures/measure_rgep_econ.txt
+RGEP_Econosphere,RGEP Econosphere,RGEP Econosphere Sphere (Index of GDP per CO2-unit and GVA per energy unit),data/measures/measure_rgep_econosphere.csv,data/measures/measure_rgep_econosphere.txt
+RGEP_Env,RGEP Env,RGEP Environment Sphere (Index of environmental/natural assets and emission of a,data/measures/measure_rgep_env.csv,data/measures/measure_rgep_env.txt
+RGEP_Soc,RGEP Soc,"RGEP Social Sphere (Index of life expectance and exposure to air pollution (O3,",data/measures/measure_rgep_soc.csv,data/measures/measure_rgep_soc.txt
+RGEP_Ter,RGEP Ter,RGEP Territorial Sphere (Index of renewable energy production and land take per,data/measures/measure_rgep_ter.csv,data/measures/measure_rgep_ter.txt
+SubjHealth,Subj Health,Share of people with good or very good perceived health (Total),data/measures/measure_subjhealth.csv,data/measures/measure_subjhealth.txt
+TempDays,Temp Days,Cooling Degree Days (∑ Average Daily temp - 21) if temp ≥21,data/measures/measure_tempdays.csv,data/measures/measure_tempdays.txt
+TradeMark,Trade Mark,European Union trade mark (EUTM) applications per million population,data/measures/measure_trademark.csv,data/measures/measure_trademark.txt
+TransportInfra,Transport Infra,"Motorways (KM per 1,000KM2)",data/measures/measure_transportinfra.csv,data/measures/measure_transportinfra.txt
+Trust,Trust,Most people can be trusted (% Agree),data/measures/measure_trust.csv,data/measures/measure_trust.txt
+Unemp,Unemp,Unemployment Rate (3yr avg),data/measures/measure_unemp.csv,data/measures/measure_unemp.txt
+Unemployment,Unemployment,Total Unemployment (% Labour Force),data/measures/measure_unemployment.csv,data/measures/measure_unemployment.txt
+UnmetHealth,Unmet Health,Self-repoted unmet need for medical care (%),data/measures/measure_unmethealth.csv,data/measures/measure_unmethealth.txt
+Vehicles,Vehicles,Number of Total vehicles,data/measures/measure_vehicles.csv,data/measures/measure_vehicles.txt
+WasteDisposal,Waste Disposal,"Recovery Capacity (ton/yr) for Recycling, Energy Recovery, Backfilling",data/measures/measure_wastedisposal.csv,data/measures/measure_wastedisposal.txt
+WaterExploit,Water Exploit,Water exploitation index (% Freshwater used ),data/measures/measure_waterexploit.csv,data/measures/measure_waterexploit.txt
+WaterQual,Water Qual,"Biochemical oxygen demand in rivers (<1 = low pollution, >2 = high pollution)",data/measures/measure_waterqual.csv,data/measures/measure_waterqual.txt
+WorkDeath,Work Death,"Total killed in accidents at work (per 100,000 employed)",data/measures/measure_workdeath.csv,data/measures/measure_workdeath.txt
+WorkHours,Work Hours,Total Weekly average hours of work,data/measures/measure_workhours.csv,data/measures/measure_workhours.txt
+YouthUnemp,Youth Unemp,Economic Activity rate (% 15-64),data/measures/measure_youthunemp.csv,data/measures/measure_youthunemp.txt

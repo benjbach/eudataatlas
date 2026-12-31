@@ -1,0 +1,188 @@
+id,type,name,hue,color,icon,parent
+spes_domain_productivity,domain,Productivity,207,"hsl(207, 72%, 62%)",static/graphics/spes-icons.svg#productivity,
+spes_dimension_economicopportunity,dimension,Economic opportunities,198,"hsl(198, 72%, 62%)",static/graphics/spes-icons.svg#economic-opportunity,Productivity
+Employment_20_64,measure,Employment_20_64,194,"hsl(194, 72%, 62%)",,Economic opportunities
+GDP,measure,GDP,199,"hsl(199, 72%, 62%)",,Economic opportunities
+HHIncome,measure,HHIncome,203,"hsl(203, 72%, 62%)",,Economic opportunities
+spes_dimension_innovation,dimension,Innovation,216,"hsl(216, 72%, 62%)",static/graphics/spes-icons.svg#innovation,Productivity
+EmpTech,measure,EmpTech,212,"hsl(212, 72%, 62%)",,Innovation
+GERD,measure,GERD,217,"hsl(217, 72%, 62%)",,Innovation
+Patent,measure,Patent,221,"hsl(221, 72%, 62%)",,Innovation
+spes_domain_equity,domain,Equity,278,"hsl(278, 72%, 62%)",static/graphics/spes-icons.svg#equity,
+spes_dimension_humancapital,dimension,Human capital,265,"hsl(265, 72%, 62%)",static/graphics/spes-icons.svg#human-capital,Equity
+AdultLearn,measure,AdultLearn,261,"hsl(261, 72%, 62%)",,Human capital
+EarlyLeave,measure,EarlyLeave,266,"hsl(266, 72%, 62%)",,Human capital
+Education,measure,Education,270,"hsl(270, 72%, 62%)",,Human capital
+spes_dimension_socialinclusion,dimension,Social inclusion,282,"hsl(282, 72%, 62%)",static/graphics/spes-icons.svg#social-inclusion,Equity
+AROP,measure,AROP,278,"hsl(278, 72%, 62%)",,Social inclusion
+LTUnemp,measure,LTUnemp,283,"hsl(283, 72%, 62%)",,Social inclusion
+MatDepr,measure,MatDepr,287,"hsl(287, 72%, 62%)",,Social inclusion
+spes_dimension_socialwellbeing,dimension,Social wellbeing,295,"hsl(295, 72%, 62%)",static/graphics/spes-icons.svg#social-wellbeing,Equity
+InfMort,measure,InfMort,291,"hsl(291, 72%, 62%)",,Social wellbeing
+LifeExp,measure,LifeExp,296,"hsl(296, 72%, 62%)",,Social wellbeing
+UnmetHealth,measure,UnmetHealth,300,"hsl(300, 72%, 62%)",,Social wellbeing
+spes_domain_sustainability,domain,Sustainability,151,"hsl(151, 72%, 62%)",static/graphics/spes-icons.svg#sustainability,
+spes_dimension_environmentalimpact,dimension,Environmental impact,142,"hsl(142, 72%, 62%)",static/graphics/spes-icons.svg#environmental-impact,Sustainability
+AirPollution,measure,AirPollution,138,"hsl(138, 72%, 62%)",,Environmental impact
+Emissions,measure,Emissions,143,"hsl(143, 72%, 62%)",,Environmental impact
+ResourceProductivity,measure,ResourceProductivity,147,"hsl(147, 72%, 62%)",,Environmental impact
+spes_dimension_greentransition,dimension,Green transition,160,"hsl(160, 72%, 62%)",static/graphics/spes-icons.svg#green-transition,Sustainability
+EnergyProductivity,measure,EnergyProductivity,156,"hsl(156, 72%, 62%)",,Green transition
+Recycling,measure,Recycling,161,"hsl(161, 72%, 62%)",,Green transition
+Renewable,measure,Renewable,165,"hsl(165, 72%, 62%)",,Green transition
+spes_domain_empowerment,domain,Empowerment,34,"hsl(34, 72%, 62%)",static/graphics/spes-icons.svg#empowerment,
+spes_dimension_crimeandcorruption,dimension,Crime and corruption,25,"hsl(25, 72%, 62%)",static/graphics/spes-icons.svg#crime-and-corruption,Empowerment
+Corruption,measure,Corruption,21,"hsl(21, 72%, 62%)",,Crime and corruption
+Crimes,measure,Crimes,26,"hsl(26, 72%, 62%)",,Crime and corruption
+OECD_Regional,measure,OECD_Regional,30,"hsl(30, 72%, 62%)",,Crime and corruption
+spes_dimension_governanceanddemocracy,dimension,Governance and democracy,43,"hsl(43, 72%, 62%)",static/graphics/spes-icons.svg#governance-and-democracy,Empowerment
+Dim4,measure,Dim4,39,"hsl(39, 72%, 62%)",,Governance and democracy
+Participation,measure,Participation,44,"hsl(44, 72%, 62%)",,Governance and democracy
+QualityGov,measure,QualityGov,48,"hsl(48, 72%, 62%)",,Governance and democracy
+Activity,measure,Activity,,#bfc3c7,,
+AgriAmmonia,measure,AgriAmmonia,,#bfc3c7,,
+AgriFactorIncome,measure,AgriFactorIncome,,#bfc3c7,,
+AgriRD,measure,AgriRD,,#bfc3c7,,
+AROPE,measure,AROPE,,#bfc3c7,,
+AROPEUrbanization,measure,AROPEUrbanization,,#bfc3c7,,
+BERD,measure,BERD,,#bfc3c7,,
+Biowaste,measure,Biowaste,,#bfc3c7,,
+Bribery,measure,Bribery,,#bfc3c7,,
+BusTrain,measure,BusTrain,,#bfc3c7,,
+CA,measure,CA,,#bfc3c7,,
+CarEmission,measure,CarEmission,,#bfc3c7,,
+CarZeroEmission,measure,CarZeroEmission,,#bfc3c7,,
+Circ_MatUse,measure,Circ_MatUse,,#bfc3c7,,
+Circ_Patent,measure,Circ_Patent,,#bfc3c7,,
+CircEcon,measure,CircEcon,,#bfc3c7,,
+CircMatEmp,measure,CircMatEmp,,#bfc3c7,,
+CircMatTurn,measure,CircMatTurn,,#bfc3c7,,
+CircModelEmp,measure,CircModelEmp,,#bfc3c7,,
+CircModelTurn,measure,CircModelTurn,,#bfc3c7,,
+CircTechEmp,measure,CircTechEmp,,#bfc3c7,,
+CircTechTurn,measure,CircTechTurn,,#bfc3c7,,
+Clim_Invest,measure,Clim_Invest,,#bfc3c7,,
+COFOG,measure,COFOG,,#bfc3c7,,
+COFOG_Cult,measure,COFOG_Cult,,#bfc3c7,,
+COFOG_Def,measure,COFOG_Def,,#bfc3c7,,
+COFOG_Econ,measure,COFOG_Econ,,#bfc3c7,,
+COFOG_Edu,measure,COFOG_Edu,,#bfc3c7,,
+COFOG_Env,measure,COFOG_Env,,#bfc3c7,,
+COFOG_Health,measure,COFOG_Health,,#bfc3c7,,
+COFOG_House,measure,COFOG_House,,#bfc3c7,,
+COFOG_PubOrder,measure,COFOG_PubOrder,,#bfc3c7,,
+COFOG_PubServ,measure,COFOG_PubServ,,#bfc3c7,,
+COFOG_Soc,measure,COFOG_Soc,,#bfc3c7,,
+CommDesign,measure,CommDesign,,#bfc3c7,,
+data_circular,measure,data_circular,,#bfc3c7,,
+DemocracyMatrix,measure,DemocracyMatrix,,#bfc3c7,,
+DigSkills,measure,DigSkills,,#bfc3c7,,
+Dim1,measure,Dim1,,#bfc3c7,,
+Dim2,measure,Dim2,,#bfc3c7,,
+Dim3,measure,Dim3,,#bfc3c7,,
+Dim5,measure,Dim5,,#bfc3c7,,
+EcologicalFootprint,measure,EcologicalFootprint,,#bfc3c7,,
+EduLack,measure,EduLack,,#bfc3c7,,
+EmissionIntensity,measure,EmissionIntensity,,#bfc3c7,,
+Employment,measure,Employment,,#bfc3c7,,
+Employment_Pct,measure,Employment_Pct,,#bfc3c7,,
+EnergyDependence,measure,EnergyDependence,,#bfc3c7,,
+EnvExp,measure,EnvExp,,#bfc3c7,,
+EnvTax,measure,EnvTax,,#bfc3c7,,
+Ethnic,measure,Ethnic,,#bfc3c7,,
+EU_Category,measure,EU_Category,,#bfc3c7,,
+EU_Cohesion,measure,EU_Cohesion,,#bfc3c7,,
+EU_Competitiveness,measure,EU_Competitiveness,,#bfc3c7,,
+European_Dataset_rough_I,measure,European_Dataset_rough_I,,#bfc3c7,,
+ExpImp,measure,ExpImp,,#bfc3c7,,
+Export,measure,Export,,#bfc3c7,,
+Exports,measure,Exports,,#bfc3c7,,
+Fertility,measure,Fertility,,#bfc3c7,,
+FinEnergyUse,measure,FinEnergyUse,,#bfc3c7,,
+FixedCap,measure,FixedCap,,#bfc3c7,,
+Foreign,measure,Foreign,,#bfc3c7,,
+GDPAggregates,measure,GDPAggregates,,#bfc3c7,,
+GendCorp,measure,GendCorp,,#bfc3c7,,
+GendEmpGap,measure,GendEmpGap,,#bfc3c7,,
+GendGov,measure,GendGov,,#bfc3c7,,
+GendPayGap,measure,GendPayGap,,#bfc3c7,,
+GendViolence,measure,GendViolence,,#bfc3c7,,
+GHG,measure,GHG,,#bfc3c7,,
+GHG_Emissions_EU,measure,GHG_Emissions_EU,,#bfc3c7,,
+GovDebt,measure,GovDebt,,#bfc3c7,,
+GreenInfra,measure,GreenInfra,,#bfc3c7,,
+GVA,measure,GVA,,#bfc3c7,,
+GVAEnv,measure,GVAEnv,,#bfc3c7,,
+GVAg,measure,GVAg,,#bfc3c7,,
+HealthPersonnel,measure,HealthPersonnel,,#bfc3c7,,
+HHCarbonFootprint,measure,HHCarbonFootprint,,#bfc3c7,,
+HHComp,measure,HHComp,,#bfc3c7,,
+HHEnergyUse,measure,HHEnergyUse,,#bfc3c7,,
+HighSpeedInternet,measure,HighSpeedInternet,,#bfc3c7,,
+HLY,measure,HLY,,#bfc3c7,,
+HLY65,measure,HLY65,,#bfc3c7,,
+HRST,measure,HRST,,#bfc3c7,,
+Imp_soctransf,measure,Imp_soctransf,,#bfc3c7,,
+Imports,measure,Imports,,#bfc3c7,,
+IncB40,measure,IncB40,,#bfc3c7,,
+IncDist,measure,IncDist,,#bfc3c7,,
+IncIneq,measure,IncIneq,,#bfc3c7,,
+Innovation,measure,Innovation,,#bfc3c7,,
+IntellectualProp,measure,IntellectualProp,,#bfc3c7,,
+LandCover,measure,LandCover,,#bfc3c7,,
+LandProtect,measure,LandProtect,,#bfc3c7,,
+LandUse,measure,LandUse,,#bfc3c7,,
+LowIntensity,measure,LowIntensity,,#bfc3c7,,
+MunWaste,measure,MunWaste,,#bfc3c7,,
+MunWasteCon,measure,MunWasteCon,,#bfc3c7,,
+MunWasteGDP,measure,MunWasteGDP,,#bfc3c7,,
+NEET,measure,NEET,,#bfc3c7,,
+NoComp,measure,NoComp,,#bfc3c7,,
+NoHeat,measure,NoHeat,,#bfc3c7,,
+NoSanitation,measure,NoSanitation,,#bfc3c7,,
+OrganicFarm,measure,OrganicFarm,,#bfc3c7,,
+Overcrowding,measure,Overcrowding,,#bfc3c7,,
+Patent_EPO,measure,Patent_EPO,,#bfc3c7,,
+Patent_Final,measure,Patent_Final,,#bfc3c7,,
+Patent_Full,measure,Patent_Full,,#bfc3c7,,
+Patent_N,measure,Patent_N,,#bfc3c7,,
+PesticidesRisk,measure,PesticidesRisk,,#bfc3c7,,
+pm25_EU,measure,pm25_EU,,#bfc3c7,,
+PolRegime,measure,PolRegime,,#bfc3c7,,
+PoorInWork,measure,PoorInWork,,#bfc3c7,,
+Pop,measure,Pop,,#bfc3c7,,
+PopChange,measure,PopChange,,#bfc3c7,,
+PopDensity,measure,PopDensity,,#bfc3c7,,
+PopGDP,measure,PopGDP,,#bfc3c7,,
+PreventDeath,measure,PreventDeath,,#bfc3c7,,
+PrimEnergyUse,measure,PrimEnergyUse,,#bfc3c7,,
+PrivDebt,measure,PrivDebt,,#bfc3c7,,
+Pub_Comp,measure,Pub_Comp,,#bfc3c7,,
+RDPersonnel,measure,RDPersonnel,,#bfc3c7,,
+RecycleDemolition,measure,RecycleDemolition,,#bfc3c7,,
+RecycleEWaste,measure,RecycleEWaste,,#bfc3c7,,
+RecycleMunWaste,measure,RecycleMunWaste,,#bfc3c7,,
+RecyclePackage,measure,RecyclePackage,,#bfc3c7,,
+Regional_Circ,measure,Regional_Circ,,#bfc3c7,,
+Regional_Green,measure,Regional_Green,,#bfc3c7,,
+RGEP,measure,RGEP,,#bfc3c7,,
+RGEP_Econ,measure,RGEP_Econ,,#bfc3c7,,
+RGEP_Econosphere,measure,RGEP_Econosphere,,#bfc3c7,,
+RGEP_Env,measure,RGEP_Env,,#bfc3c7,,
+RGEP_Soc,measure,RGEP_Soc,,#bfc3c7,,
+RGEP_Ter,measure,RGEP_Ter,,#bfc3c7,,
+SubjHealth,measure,SubjHealth,,#bfc3c7,,
+TempDays,measure,TempDays,,#bfc3c7,,
+TradeMark,measure,TradeMark,,#bfc3c7,,
+TransportInfra,measure,TransportInfra,,#bfc3c7,,
+Trust,measure,Trust,,#bfc3c7,,
+Unemp,measure,Unemp,,#bfc3c7,,
+Unemployment,measure,Unemployment,,#bfc3c7,,
+Vehicles,measure,Vehicles,,#bfc3c7,,
+WasteDisposal,measure,WasteDisposal,,#bfc3c7,,
+WaterExploit,measure,WaterExploit,,#bfc3c7,,
+WaterQual,measure,WaterQual,,#bfc3c7,,
+WorkDeath,measure,WorkDeath,,#bfc3c7,,
+WorkHours,measure,WorkHours,,#bfc3c7,,
+YouthUnemp,measure,YouthUnemp,,#bfc3c7,,
+spes_total_sdhd,total,SDHD,43,"hsl(43, 72%, 62%)",static/graphics/SPES-logo.svg,

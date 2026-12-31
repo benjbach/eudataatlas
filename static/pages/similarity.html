@@ -3,31 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Similarity Analysis across Countries and Measures · EU Data Atlas</title>
-  <link rel="stylesheet" href="../styles.css?v=theme-logos">
-  <link rel="stylesheet" href="../heatmap.css?v=section-list">
+  <title>Similarity Analysis across Countries, Measures and Regions · EU Data Atlas</title>
+  <link rel="stylesheet" href="../css/styles.css?v=theme-logos">
+  <link rel="stylesheet" href="../css/heatmap.css?v=section-list">
   <script src="../js/theme.js"></script>
-  <script defer src="../js/site-config.js"></script>
+  <script defer src="../js/formatting.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
-  <script defer src="../js/heatmap-order.js?v=shared"></script>
-  <script defer src="../js/heatmap-mds.js?v=measures"></script>
-  <script defer src="../js/measure-comparison.js?v=release"></script>
-  <script defer src="../js/heatmap.js?v=shared"></script>
+  <script type="module" src="../js/similarity.js"></script>
+
 </head>
 <body>
   <main>
     <a class="atlas-logo" href="../../" aria-label="EU Data Atlas home"></a>
     <header>
-      <h1>Similarity Analysis across Countries and Measures</h1>
+      <h1>Similarity Analysis across Countries, Measures and Regions</h1>
       <span id="counts" role="status">Reading country values…</span>
     </header>
     <div class="analysis-overview">
-      <p class="analysis-intro">Explore which countries have similar values across measures and which measures show similar patterns across countries. Move the year slider to compare heatmaps over time. Use the matrices to inspect pairs, or switch to multidimensional scaling (MDS) to see which countries or measures cluster together.</p>
+      <p class="analysis-intro">Explore which countries have similar values across measures and which measures show similar patterns across countries. Move the year slider to compare heatmaps over time. Use the matrices to inspect pairs, or switch to multidimensional scaling (MDS) to see which countries or measures cluster together. The regional plot compares profiles across measures for the selected year.</p>
       <nav class="section-links" aria-labelledby="explore-title">
         <h2 id="explore-title">Explore similarities:</h2>
         <ul>
           <li><a href="#country-heading">Country similarity</a></li>
           <li><a href="#measure-heading">Measure similarity</a></li>
+          <li><a href="#region-heading">Region similarity</a></li>
         </ul>
       </nav>
     </div>
@@ -127,7 +126,39 @@
       <div id="brushed-measures" hidden>
         <strong role="status"></strong>
       </div>
-      <p class="measure-guide">Each row is a measure. Flags identify countries in the left heatmap. The matrix and MDS use the same comparisons as the heatmap ordering. Use the similarity buttons above to change the comparison year or include all years. Hover or use the arrow keys to inspect values. Drag across rows to expand their labels. Release to clear.</p>
+      <p class="measure-guide">Each row is a measure. Flags identify countries in the left heatmap. The matrix and MDS compare measures across regions in the selected year. The ordering controls change only the order. Hover or use the arrow keys to inspect values. Drag across rows to expand their labels. Release to clear.</p>
+    </section>
+    <section class="region-similarity" aria-labelledby="region-heading">
+      <h2 class="row-title" id="region-heading">Region similarity</h2>
+      <p id="mds-status" role="status">Loading layout…</p>
+      <div id="mds-view" hidden>
+        <div class="mds-chart">
+          <h3 class="widget-title">Multidimensional scaling <span id="mds-metadata"></span></h3>
+          <div class="ordering">
+            <label>Show
+              <select id="mds-level">
+                <option value="regions">NUTS 2 regions</option>
+                <option value="countries">Countries</option>
+              </select>
+            </label>
+            <label><input id="mds-labels" type="checkbox"> Show IDs</label>
+            <button id="mds-rotation" type="button">Stop animation</button>
+            <button id="mds-zoom-out" type="button" aria-label="Zoom out">−</button>
+            <span id="mds-zoom-value">100%</span>
+            <button id="mds-zoom-in" type="button" aria-label="Zoom in">+</button>
+            <button id="mds-reset" type="button">Reset</button>
+            <span id="mds-fit"></span>
+          </div>
+          <svg id="mds-plot" role="group" aria-label="Similarity across measures"></svg>
+          <div id="mds-tip" hidden></div>
+          <p>Nearby points represent similar profiles. Colors identify countries. Drag to pan, scroll or pinch to zoom. The timeline above controls the year. Missing regional inputs use same-year country data where available.</p>
+        </div>
+        <aside aria-labelledby="mds-country-title">
+          <h3 class="widget-title" id="mds-country-title">Countries</h3>
+          <p>Hover to highlight a country. Select it to keep it highlighted.</p>
+          <div id="mds-legend"></div>
+        </aside>
+      </div>
     </section>
     <div id="detail" role="status" hidden></div>
   </main>

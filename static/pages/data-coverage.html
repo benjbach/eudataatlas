@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Compare data coverage by measure, year, country and region in the EU Data Atlas.">
+    <title>Data Coverage by Year, Country and Region · EU Data Atlas</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/theme.js"></script>
+    <script src="../js/formatting.js" defer></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+    <script defer src="../js/data-coverage.js"></script>
+  </head>
+  <body>
+    <main class="page coverage-page">
+      <a class="atlas-logo" href="../../" aria-label="EU Data Atlas home"></a>
+      <h1>Data Coverage by Year, Country and Region</h1>
+      <p class="analysis-intro">Each row shows one measure. The colored strips show how much data is missing for each year, country or region. Green means complete coverage. Yellow and red indicate increasingly large gaps. Hover over a cell for the percentage missing, or select a measure to explore its map and charts.</p>
+      <section class="measure-catalog" aria-labelledby="measure-catalog-title">
+        <h2 id="measure-catalog-title">Loading coverage…</h2>
+        <div class="measure-table-scroll">
+        <table class="measure-table">
+          <thead>
+            <tr>
+              <th scope="col" class="measure-number" aria-label="Measure number">#</th>
+              <th scope="col">Measure</th>
+              <th scope="col">EU27</th>
+              <th scope="col">Years covered</th>
+              <th scope="col">Missing country data</th>
+              <th scope="col">Missing regional data</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

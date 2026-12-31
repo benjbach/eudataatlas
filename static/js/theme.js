@@ -32,7 +32,7 @@
       update();
       controls.append(button);
     }
-    document.body.prepend(controls);
+    (document.querySelector('.info-display-controls') || document.body).prepend(controls);
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount);

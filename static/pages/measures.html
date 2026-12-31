@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore regional indicators by country or region over time.">
+    <script src="../js/theme.js"></script>
+    <title>Regional indicator</title>
+    <link rel="stylesheet" href="../css/styles.css?v=theme-logos">
+    <link rel="stylesheet" href="../css/measure.css?v=sdhd3">
+    <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+    <script src="../js/formatting.js" defer></script>
+    <script src="../js/measures.js?v=sdhd3" defer></script>
+  </head>
+  <body class="measure-page">
+    <main class="page">
+      <header class="info-menu" aria-label="Current selection and display options">
+        <div class="info-display-controls"></div>
+        <div class="info-selection">
+          <h1 class="info-measure-name"></h1>
+          <div class="level-switch" role="group" aria-label="Geographic level" hidden>
+            <button type="button" data-level="countries">Countries</button>
+            <button type="button" data-level="regions">Regions</button>
+          </div>
+        </div>
+        <div class="info-region-names" hidden></div>
+      </header>
+      <section class="measure-map" aria-label="Interactive map">
+        <div id="map-viewport" class="map-viewport" aria-label="Map of Europe. Drag to pan, scroll to zoom.">
+          <div id="map-content" class="map-content" role="img" aria-label="Regional map"></div>
+          <a class="atlas-logo map-atlas-title" href="../../" aria-label="EU Data Atlas home"></a>
+          <fieldset id="map-mode-selector" class="measure-column-selector">
+            <legend>Map mode</legend>
+            <div class="measure-column-options">
+              <label class="measure-column-option"><input type="radio" name="map-mode" value="choropleth" checked>Choropleth</label>
+              <label class="measure-column-option"><input type="radio" name="map-mode" value="circle">Circle</label>
+              <label class="measure-column-option" hidden><input type="radio" name="map-mode" value="stripes">Show stripes</label>
+            </div>
+          </fieldset>
+          <div id="map-top-right">
+            <nav class="measure-menu-bar map-measure-navigation" aria-label="Atlas navigation">
+              <div class="measure-menu-controls">
+                <button type="button" class="measure-order-button" data-measure-direction="previous" disabled>Previous</button>
+                <details class="measure-page-dropdown">
+                  <summary>All measures</summary>
+                  <ul class="measure-page-list"></ul>
+                </details>
+                <button type="button" class="measure-order-button" data-measure-direction="next" disabled>Next</button>
+                <button type="button" class="measure-order-button measure-automate" aria-pressed="false" title="Advance to the next measure every 8 seconds" disabled>Automate<span aria-hidden="true"></span></button>
+              </div>
+            </nav>
+            <h1 id="map-measure-title" class="page-title map-measure-title">Loading measure…</h1>
+            <div id="map-current-year" class="page-title map-current-year" aria-live="polite">—</div>
+            <div class="map-legend" role="img">
+              <div class="stripe-key"></div>
+              <div class="map-legend-gradient"></div>
+              <div class="map-legend-labels"><span id="legend-below"></span><span id="legend-min"></span><span id="legend-max"></span><span id="legend-above"></span></div>
+              <div>Values outside the data range are black.</div>
+            </div>
+            <fieldset id="measure-column-selector" class="measure-column-selector">
+              <legend>Data column</legend>
+              <div class="measure-column-options"></div>
+            </fieldset>
+          </div>
+          <div id="map-tooltip" class="map-tooltip" role="status" aria-live="polite">
+            <strong id="map-tooltip-region"></strong>
+            <span id="map-tooltip-country"></span>
+            <span class="map-tooltip-label" data-measure-label></span>
+            <strong id="map-tooltip-measure" class="map-tooltip-value"></strong>
+          </div>
+        </div>
+        <section class="remote-region-section" aria-label="Regional detail maps">
+          <div id="remote-map-grid" class="remote-map-grid"></div>
+          <p class="widget-description map-caption"></p>
+        </section>
+      </section>
+      <div class="measure-info">
+        <header class="measure-header">
+          <div class="widget measure-title-block measure-description-widget">
+            <div class="widget-intro">
+              <h2 class="widget-title">Description</h2>
+            </div>
+            <p class="measure-description" aria-live="polite"></p>
+          </div>
+          <section class="widget classification-widget" hidden>
+            <div class="widget-intro">
+              <h2 class="widget-title" id="classification-title">Classification</h2>
+              <p class="widget-description">Choose a name to open its page or a number to expand a branch.</p>
+            </div>
+            <div class="tree-container"><nav class="spes-tree" aria-labelledby="classification-title"></nav></div>
+          </section>
+          <section class="coverage-overview" aria-label="Data coverage summary">
+            <div class="widget-intro">
+              <h2 class="coverage-overview-heading">Data Coverage</h2>
+              <p class="widget-description">Green cells show complete coverage, while yellow to red indicates increasing gaps.</p>
+            </div>
+            <div class="coverage-overview-block coverage-overview-years">
+              <div class="coverage-overview-title">Years <span id="coverage-year-count"></span></div>
+              <div id="coverage-year-cells" class="summary-heatmap" role="group" aria-label="Missing data fraction by year"></div>
+            </div>
+            <div class="coverage-overview-block coverage-overview-countries">
+              <div class="coverage-overview-title">Countries <span id="coverage-country-summary"></span></div>
+              <div id="coverage-country-cells" class="summary-heatmap" role="group" aria-label="Missing-year fraction by country"></div>
+            </div>
+            <div class="coverage-overview-block coverage-overview-regions">
+              <div class="coverage-overview-title">Regions <span id="coverage-region-summary"></span></div>
+              <div id="coverage-region-cells" class="summary-heatmap summary-region-heatmap" role="group" aria-label="Missing-year fraction by region"></div>
+            </div>
+            <details class="coverage-explanation">
+              <summary>Explain chart</summary>
+              <p class="widget-description">Each cell represents one year, country or region. Green means complete data. Yellow to red shows a growing share of missing values.</p>
+            </details>
+          </section>
+        </header>
+        <div class="measure-data distribution-row">
+          <div class="widget bar-widget">
+            <div class="widget-intro">
+              <h2 id="bar-chart-title" class="widget-title">Values by country</h2>
+              <p class="widget-description bar-caption">Bars show national values and white dots show individual regions within each country.</p>
+            </div>
+            <p id="load-status" role="status">Loading data…</p>
+            <div id="measure-data"></div>
+          </div>
+          <div class="widget swarm-widget">
+            <div class="widget-intro">
+              <h2 class="widget-title" id="swarm-title">Value distribution</h2>
+              <p class="widget-description swarm-caption"></p>
+            </div>
+            <p class="widget-description" id="swarm-summary"></p>
+            <div id="beeswarm" role="group" aria-labelledby="swarm-title"></div>
+          </div>
+        </div>
+        <section class="trend-section">
+          <div class="widget trend-widget trend-main">
+            <div class="widget-intro">
+              <h2 class="widget-title">Temporal trends</h2>
+              <p class="widget-description trend-description"></p>
+            </div>
+            <div class="trend-hover-summary" aria-live="polite" hidden>
+              <div class="trend-hover-place"><strong class="trend-hover-region"></strong><span class="trend-hover-country"></span></div>
+              <div class="trend-hover-measure"><span class="trend-hover-label"></span><strong class="trend-hover-value"></strong></div>
+            </div>
+            <div id="trend-chart" class="trend-chart"></div>
+            <div class="trend-widget-footer">
+            </div>
+          </div>
+          <div class="widget scatter-widget scatter-panel" role="group" aria-labelledby="scatter-title">
+            <div class="widget-intro">
+              <h2 id="scatter-title" class="widget-title">Measure comparison</h2>
+              <p class="widget-description scatter-caption"></p>
+            </div>
+            <div class="scatter-controls">
+              <label class="scatter-select-label" for="scatter-measure-select">Y-axis measure</label>
+              <select id="scatter-measure-select" class="scatter-measure-select"></select>
+              <div id="scatter-stats" title="Pearson correlation and root mean square error in Y-axis units"></div>
+            </div>
+            <div id="scatter-chart" class="scatter-chart" role="img" aria-label="Measure comparison by region or country"></div>
+            <p id="scatter-status" class="widget-description scatter-status" role="status">Each dot represents a region or country with values in both measures.</p>
+          </div>
+        </section>
+        <section hidden class="widget measure-pcps" aria-labelledby="pcp-title">
+          <div class="widget-intro">
+            <h2 class="widget-title" id="pcp-title">Regional SPES profiles</h2>
+            <p class="widget-description profile-caption"></p>
+          </div>
+          <div class="pcp-overview"></div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

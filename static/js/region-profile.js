@@ -1,25 +1,13 @@
+import { loadSpesColors } from './spes-indicators.js?v=sdhd3';
 let scores;
-const dimensions = {
-  Productivity: ['Economic opportunity', 'Innovation'],
-  Equity: ['Social wellbeing', 'Social inclusion', 'Human capital'],
-  Sustainability: ['Environmental impact', 'Green transition'],
-  Empowerment: ['Governance and democracy', 'Crime and corruption'],
-};
+// The classification is authoritative. The display labels below also fix the
+// order of axes so they remain comparable as the slider changes year.
+const classification = await d3.text(new URL('../../data/manual/measure_classification.csv',import.meta.url));
+const tags = new Map(d3.csvParse(classification.slice(classification.indexOf('\n')+1))
+  .filter(row => row['SPES-Dimension']).map(row => [row.measure,row]));
+const dimensions = {};
 const iconLinks = new Map();
 const atlasRoot = new URL('../../', import.meta.url);
-
-async function loadIconLinks() {
-  const csv = await d3.text(new URL('data/meta/classification.csv', atlasRoot));
-  // The first row contains group headings, followed by the column names.
-  const rows = d3.csvParse(csv.slice(csv.indexOf('\n') + 1));
-  for (const row of rows) {
-    for (const field of ['SPES-Domain', 'SPES-Dimension']) {
-      const name = row[field] === 'Economic opportunities' ? 'Economic opportunity' : row[field];
-      const link = row[field + '-Icon'];
-      if (name && link && !iconLinks.has(name)) iconLinks.set(name, new URL(link, atlasRoot).href);
-    }
-  }
-}
 
 function appendIcon(parent, name, size, stroke, weight) {
   return parent.append('use').attr('href', iconLinks.get(name) ?? null)
@@ -41,17 +29,27 @@ function domainLabel(parent, name) {
   label.append('span').text(name);
 }
 
-const measures = {
-  'Economic opportunity': { GDP: 'GDP per capita', Employment_20_64: 'Employment (ages 20–64)', HHIncome: 'Disposable income' },
-  Innovation: { GERD: 'R&D expenditure', Patent: 'Patent applications', EmpTech: 'Knowledge-intensive employment' },
-  'Social wellbeing': { LifeExp: 'Life expectancy', InfMort: 'Infant mortality', UnmetHealth: 'Unmet healthcare needs' },
-  'Social inclusion': { AROP: 'Poverty risk', MatDepr: 'Material deprivation', LTUnemp: 'Long-term unemployment' },
-  'Human capital': { Education: 'Tertiary education', EarlyLeave: 'Early school leaving', AdultLearn: 'Lifelong learning' },
-  'Environmental impact': { AirPollution: 'PM2.5 concentration', Emissions: 'Greenhouse gas emissions', ResourceProductivity: 'Domestic material consumption' },
-  'Green transition': { Renewable: 'Renewable energy', Recycling: 'Recycling', EnergyProductivity: 'Energy efficiency' },
-  'Governance and democracy': { QualityGov: 'Government quality', Participation: 'Electoral participation', Dim4: 'Institutional impartiality' },
-  'Crime and corruption': { Crimes: 'Recorded crimes', Corruption: 'Perceived corruption', OECD_Regional: 'Homicide rate' },
+export const displayLabels = {
+  GDP: 'GDP per capita', Employment_20_64: 'Employment (ages 20–64)', HHIncome: 'Disposable income',
+  GERD: 'R&D expenditure', Patent: 'Patent applications', EmpTech: 'Knowledge-intensive employment',
+  LifeExp: 'Life expectancy', InfMort: 'Infant mortality', UnmetHealth: 'Unmet healthcare needs',
+  AROP: 'Poverty risk', MatDepr: 'Material deprivation', LTUnemp: 'Long-term unemployment',
+  Education: 'Tertiary education', EarlyLeave: 'Early school leaving', AdultLearn: 'Lifelong learning',
+  AirPollution: 'PM2.5 concentration', Emissions: 'Greenhouse gas emissions', ResourceProductivity: 'Domestic material consumption',
+  Renewable: 'Renewable energy', Recycling: 'Recycling', EnergyProductivity: 'Energy efficiency',
+  QualityGov: 'Government quality', Participation: 'Electoral participation', Dim4: 'Institutional impartiality',
+  Crimes: 'Recorded crimes', Corruption: 'Perceived corruption', OECD_Regional: 'Homicide rate',
 };
+const measures = {};
+for (const [id,label] of Object.entries(displayLabels)) {
+  const row = tags.get(id);
+  if (!row) continue;
+  const domain = row['SPES-Domain'];
+  const dim = row['SPES-Dimension'].replace('Economic opportunities','Economic opportunity');
+  const children = dimensions[domain] ??= [];
+  if (!children.includes(dim)) children.push(dim);
+  (measures[dim] ??= {})[id] = label;
+}
 const units = {
   GDP: 'PPS', Employment_20_64: 'thousand', HHIncome: 'PPS per capita',
   GERD: 'PPP per capita (2005)', Patent: 'per million', EmpTech: '%',
@@ -64,20 +62,9 @@ const units = {
 };
 const measureUnits = new Map();
 const domains = Object.keys(dimensions);
-// Keep each dimension close to its domain hue and vary lightness for its measures.
-const hues = { Productivity: 207, Equity: 278, Sustainability: 151, Empowerment: 34 };
-const palette = new Map();
-for (const domain of domains) {
-  palette.set(domain, [hues[domain], 0]);
-  const children = dimensions[domain];
-  children.forEach((dimension, i) => {
-    const hue = hues[domain] + (children.length === 2 ? [-9, 9] : [-13, 4, 17])[i];
-    palette.set(dimension, [hue, 0]);
-    Object.values(measures[dimension]).forEach((name, j) => {
-      palette.set(name, [hue, [-8, 0, 8][j]]);
-    });
-  });
-}
+export const profileColors = await loadSpesColors();
+const palette = new Map(profileColors.map(row => [row.id, row.color]));
+
 const fields = [...domains, ...Object.values(dimensions).flat()].map(name => [
   name, 'spes-' + (domains.includes(name) ? 'domain-' : 'dimension-') + name.toLowerCase().replaceAll(' ', ''),
 ]);
@@ -87,34 +74,69 @@ export const scoreNames = new Map(fields.map(([name, id]) => [id, name]));
 
 for (const group of Object.values(measures)) {
   for (const [id, label] of Object.entries(group)) {
-    fields.push([label, 'spes-raw-' + id, 'spes-measure-' + id]);
+    fields.push([label]);
     measureUnits.set(label, units[id]);
   }
 }
 
-function parseScore(row) {
-  const value = Number(row.sdhd);
-  if (!row.sdhd?.trim() || !Number.isFinite(value)) return null;
-  const scoresByName = {};
-  const ranks = { SDHD: row['sdhd-rank'] };
-  for (const [name, field, scoreField = field] of fields) {
-    ranks[name] = row[scoreField + '-rank'];
-    const raw = row[field];
-    scoresByName[name] = raw?.trim() && Number.isFinite(+raw) ? +raw : null;
+// Join the fourteen annual files once. Explicit readings are retained
+// separately so a national substitute never becomes an observed map value.
+async function annualScores() {
+  const colors = profileColors;
+  const labels = new Map([...measureIds].map(([label,id]) => [id,label]));
+  const indices = colors.filter(r => r.type !== 'measure');
+  for (const row of indices) {
+    const name = row.type === 'total' ? 'SDHD' : scoreNames.get(row.id.replaceAll('_','-'));
+    if (row.icon) iconLinks.set(name, row.icon.startsWith('#') ? row.icon : new URL(row.icon, atlasRoot).href);
   }
-  return { code: row.NUTS_ID, name: row.NUTS_NAME, country: row.country, value, scoresByName, ranks };
+  const years = new Map();
+  await Promise.all(indices.map(async index => {
+    const name = index.type === 'total' ? 'SDHD' : scoreNames.get(index.id.replaceAll('_','-'));
+    if (!name) throw new Error('Unrecognized SPES index '+index.id);
+    const rows = await d3.csv(new URL('data/spes/'+index.id+'.csv', atlasRoot));
+    const components = rows.columns.filter(key => key.endsWith('_score')).map(key => key.slice(0,-6));
+    const national = new Map(rows.filter(r => r.NUTS_ID.length === 2).map(r => [r.Year+r.NUTS_ID,r]));
+    for (const r of rows) {
+      const code = r.NUTS_ID;
+      if (code.length !== 4 && code.length !== 2) continue;
+      if (!years.has(+r.Year)) years.set(+r.Year,new Map());
+      const group = years.get(+r.Year);
+      if (!group.has(code)) group.set(code,{code,scoresByName:{},ranks:{},substituted:new Set()});
+      const point = group.get(code);
+      point.ranks[name] = r.rank;
+      if (index.type === 'total') {
+        Object.assign(point,{name:r.NUTS_NAME,country:r.country,value:r.value ? +r.value : null});
+      } else point.scoresByName[name] = r.value ? +r.value : null;
+      for (const key of components) {
+        const label = labels.get(key);
+        point.ranks[label] = r[key+'_rank'];
+        let raw = r[key+'_raw'];
+        if (r[key+'_source'] === 'national_fallback') {
+          point.substituted.add(label);
+          raw = national.get(r.Year+code.slice(0,2).replace('GR','EL'))?.[key+'_raw'];
+        }
+        point.scoresByName[label] = raw && r[key+'_score'] ? +raw : null;
+      }
+    }
+  }));
+  // Keep the two populations separate for ranks, axis ranges and medians.
+  function population(group, length) {
+    const rows = [...group.values()].filter(r => r.code.length === length && r.value != null)
+      .sort((a,b) => a.code.localeCompare(b.code));
+    const counts = Object.fromEntries(['SDHD',...fields.map(([name]) => name)].map(name =>
+      [name, rows.filter(row => Number(row.ranks[name]) > 0).length]));
+    for (const row of rows) row.counts = counts;
+    return rows;
+  }
+  for (const [year,group] of years) {
+    years.set(year, {regions: population(group, 4), countries: population(group, 2)});
+  }
+  return years;
 }
 
-export function loadScores(url) {
-  // Share the same score snapshot between selections, even during a pending load.
-  scores ??= Promise.all([
-    d3.csv(url, parseScore),
-    loadIconLinks().catch(error => console.warn('SPES icons unavailable', error)),
-  ]).then(([rows]) => rows).catch(error => {
-    scores = null;
-    throw error;
-  });
-  return scores;
+export async function loadScores(year, level = 'regions') {
+  scores ??= annualScores().catch(error => { scores = null; throw error; });
+  return (await scores).get(+year)?.[level] || [];
 }
 
 // Keep the cached observations intact. In rank view, every plot uses the
@@ -122,9 +144,7 @@ export function loadScores(url) {
 const rankCache = new WeakMap();
 export function rankedRows(rows) {
   if (rankCache.has(rows)) return rankCache.get(rows);
-  const names = ['SDHD', ...fields.map(([name]) => name)];
-  const counts = Object.fromEntries(names.map(name =>
-    [name, rows.filter(row => Number(row.ranks[name]) > 0).length]));
+  const counts = rows[0]?.counts;
   const result = rows.map(row => {
     const position = name => {
       const rank = Number(row.ranks[name]);
@@ -147,10 +167,16 @@ export function positionLabel(position, count) {
   return ordinal(rank);
 }
 
+// A measure and a dimension can share a name (e.g. Innovation).
+// Match the CSV's stable IDs rather than indexing colors by display text.
+function colorId(name) {
+  return scoreIds.get(name)?.replaceAll('-', '_') ?? measureIds.get(name);
+}
+
 function colorPlot(selection, name) {
-  const [hue, shade] = palette.get(name);
-  return selection.classed('sdhd-plot', true)
-    .style('--plot-hue', hue).style('--plot-shade', shade + '%');
+  const id = colorId(name);
+  return selection.classed('sdhd-plot', true).attr('data-color-id', id)
+    .style('--series-color', palette.get(id));
 }
 
 function formatReading(value, unit) {
@@ -170,17 +196,11 @@ export function profileMap(id, rows) {
   const values = new Map();
   for (const row of rows) {
     const value = row.scoresByName[name];
-    if (value != null) values.set(row.code, { code: row.code, value });
+    if (value != null && !row.substituted.has(name)) values.set(row.code, { code: row.code, value });
   }
-  const [hue, shade] = palette.get(name);
   return {
     id, name, unit, values, ...(score ? { min: 0, max: 1 } : {}), format: value => formatReading(value, unit),
-    get color() {
-      const bright = document.documentElement.dataset.theme === 'bright';
-      const lightness = bright ? 33 : 71;
-      const saturation = score ? (bright ? .80 : .77) : .56;
-      return d3.hsl(hue, saturation, (lightness + shade) / 100).formatHex();
-    },
+    color: palette.get(colorId(name)),
   };
 }
 
@@ -234,21 +254,6 @@ export function domainHatch(defs, id, row, pitch) {
     x += widths[i];
   });
   return `url(#${id})`;
-}
-
-function scoreControl(element, name, preview) {
-  function activate(event) {
-    event.stopPropagation();
-    preview(scoreIds.get(name), true);
-  }
-  element.attr('role', 'button').attr('tabindex', 0).style('cursor', 'pointer')
-    .attr('aria-label', 'Show ' + name + ' on the map')
-    .on('click.score', activate)
-    .on('keydown.score', event => {
-      if (event.key !== 'Enter' && event.key !== ' ') return;
-      event.preventDefault();
-      activate(event);
-    });
 }
 
 function drawDomainGlyph(svg, region, total, preview) {
@@ -319,28 +324,6 @@ function drawDomainGlyph(svg, region, total, preview) {
   };
 }
 
-function addHistogram(parent, name, regions, rankCount) {
-  const bins = Array.from({ length: 20 }, () => []);
-  let total = 0;
-  for (const region of regions.values()) {
-    const value = region.scoresByName[name];
-    if (!Number.isFinite(value)) continue;
-    bins[Math.min(bins.length - 1, Math.floor(value * bins.length))].push(value);
-    total++;
-  }
-  const peak = Math.max(1, ...bins.map(bin => bin.length));
-  const histogram = parent.append('div').attr('class', 'sdhd-histogram')
-    .attr('role', 'img').attr('aria-label', `${name} distribution across ${total} regions, ${rankCount ? 'best rank at right' : 'from 0 to 1'}`);
-  bins.forEach((bin, i) => {
-    const low = rankCount ? positionLabel(d3.min(bin), rankCount) : (i / bins.length).toFixed(2);
-    const high = rankCount ? positionLabel(d3.max(bin), rankCount) : ((i + 1) / bins.length).toFixed(2);
-    const range = low === high ? low : `${low}–${high}`;
-    histogram.append('span')
-      .attr('title', bin.length ? `${range} · ${bin.length} ${bin.length === 1 ? 'region' : 'regions'}` : null)
-      .style('--frequency', (100 * bin.length / peak) + '%');
-  });
-}
-
 const ordinalRules = new Intl.PluralRules('en', { type: 'ordinal' });
 const ordinalSuffix = { one: 'st', two: 'nd', few: 'rd', other: 'th' };
 
@@ -351,7 +334,7 @@ function rankLabel(region, name) {
 
 function rankPercent(region, name, total) {
   const rank = region?.ranks[name];
-  total = region?.rankCounts?.[name] ?? total;
+  total = region?.rankCounts?.[name] ?? region?.counts?.[name] ?? total;
   return rank && total ? '(' + (100 * rank / total).toFixed(1) + '%)' : '';
 }
 
@@ -359,7 +342,7 @@ function showReading(element, region, name, value, total) {
   element.append('b').attr('class', 'sdhd-rank').text(rankLabel(region, name));
   const percent = rankPercent(region, name, total);
   if (percent) element.append('small').attr('class', 'sdhd-percent')
-    .attr('title', 'Rank divided by ' + (region?.rankCounts?.[name] ?? total) + ' regions').text(percent);
+    .attr('title', 'Rank divided by ' + (region?.rankCounts?.[name] ?? region?.counts?.[name] ?? total) + ' regions').text(percent);
   if (region?.rankCounts) return;
   element.append('span').attr('class', 'sdhd-value').text(formatReading(value, measureUnits.get(name)));
 }
@@ -377,134 +360,45 @@ function measureRange(regions, name) {
   return min || max ? [Math.min(0, min), Math.max(0, max)] : [0, 1];
 }
 
-function drawDomainBars(host, selected, regions, expandAll, expanded, preview) {
-  const values = selected?.scoresByName || {};
-  const rankCounts = regions.values().next().value?.rankCounts;
-  const markers = [];
-  const sections = new Map();
-  function syncExpansion() {
-    for (const [name, { list, toggle }] of sections) {
-      const open = expanded.has(name);
-      list.property('hidden', !open);
-      toggle.attr('aria-expanded', open).attr('title', open ? 'Collapse measures' : 'Expand measures');
-    }
-    expandAll.text(expanded.size === sections.size ? 'Collapse all' : 'Expand all');
-  }
-  function addBar(parent, name, unit) {
-    const value = values[name];
-    if (!unit) addHistogram(parent, name, regions, rankCounts?.[name]);
-    const track = parent.append('div').attr('class', 'sdhd-track');
-    const scale = d3.scaleLinear().range([0, 100]);
-    if (unit && !rankCounts) {
-      scale.domain(measureRange(regions, name));
-      if (scale.domain()[0] < 0) track.append('b').style('left', scale(0) + '%');
-    }
-    if (value == null) track.classed('no-score', true);
-    else track.append('div')
-      .style('margin-left', Math.min(scale(0), scale(value)) + '%')
-      .style('width', Math.abs(scale(value) - scale(0)) + '%');
-    const median = d3.median(regions.values(), row => row.scoresByName[name]);
-    if (median != null) {
-      const label = 'Regional median: ' + (rankCounts ? positionLabel(median, rankCounts[name]) : formatReading(median, unit));
-      track.attr('title', label).attr('role', 'img').attr('aria-label', label);
-      track.append('span').attr('class', 'sdhd-median')
-        .classed('median-below-selected', value != null && median < value)
-        .style('left', scale(median) + '%');
-    }
-    const difference = track.append('span').attr('class', 'bar-difference').property('hidden', true);
-    const marker = track.append('i').property('hidden', true);
-    markers.push({ name, marker, difference, scale });
-  }
-
-  for (const domain of domains) {
-    const column = colorPlot(host.append('section'), domain);
-    const domainWidget = column.append('div').attr('class', 'score-widget');
-    scoreControl(domainWidget, domain, preview);
-    const title = domainWidget.append('h3');
-    domainLabel(title, domain);
-    showReading(title.append('span'), selected, domain, values[domain], regions.size);
-    addBar(domainWidget, domain);
-    for (const dimension of dimensions[domain]) {
-      const group = colorPlot(column.append('section').attr('class', 'sdhd-dimension'), dimension);
-      const listId = 'sdhd-measures-' + dimension.toLowerCase().replaceAll(' ', '-');
-      const widget = group.append('div').attr('class', 'score-widget');
-      scoreControl(widget, dimension, preview);
-      const heading = widget.append('h4');
-      const label = heading.append('span').attr('class', 'dimension-label');
-      const icon = label.append('svg').attr('viewBox', '0 0 24 24').attr('aria-hidden', 'true');
-      appendIcon(icon, dimension, 24, 'var(--plot-color)', 2);
-      label.node().append(dimension);
-      showReading(heading.append('span'), selected, dimension, values[dimension], regions.size);
-      addBar(widget, dimension);
-      const toggle = group.append('button').attr('type', 'button')
-        .attr('class', 'dimension-toggle').attr('aria-controls', listId)
-        .attr('aria-label', dimension + ' measures').attr('aria-expanded', 'false');
-      const list = group.append('ul').attr('id', listId).property('hidden', true);
-      sections.set(dimension, { list, toggle });
-      toggle.on('click', () => {
-        if (!expanded.delete(dimension)) expanded.add(dimension);
-        syncExpansion();
-      });
-      for (const name of Object.values(measures[dimension])) {
-        const unit = measureUnits.get(name);
-        const item = colorPlot(list.append('li'), name);
-        mapControl(item, name, preview);
-        item.append('span').text(name);
-        showReading(item.append('strong'), selected, name, values[name], regions.size);
-        addBar(item, name, unit);
-      }
-    }
-  }
-  expandAll.on('click', () => {
-    if (expanded.size === sections.size) expanded.clear();
-    else for (const name of sections.keys()) expanded.add(name);
-    syncExpansion();
-  });
-  syncExpansion();
-  return otherCode => {
-    const other = regions.get(otherCode);
-    host.classed('comparing', Boolean(other));
-    for (const { name, marker, difference, scale } of markers) {
-      const score = other?.scoresByName[name];
-      const base = values[name];
-      const color = comparisonColor(selected, other, name);
-      marker.property('hidden', score == null);
-      difference.property('hidden', score == null || base == null || !color);
-      if (score == null) continue;
-      const position = scale(score);
-      marker.style('left', position + '%').style('background-color', color);
-      if (base == null || !color) continue;
-      difference.style('left', Math.min(position, scale(base)) + '%')
-        .style('width', Math.abs(position - scale(base)) + '%')
-        .style('background-color', color);
-    }
-  };
-}
-
 const swarmHeight = 94;
 const swarmAxisSpace = 32;
 
-function drawParallelCoordinates(host, regions, selectedCode, signal, highlightRegion, selectRegion, baseMeasures = false) {
+function drawParallelCoordinates(host, regions, selectedCode, signal, highlightRegion, selectRegion, preview, domain = null) {
   const rows = [...regions.values()];
   const current = regions.get(selectedCode);
+  const countries = rows[0].code.length === 2;
   const top = 6;
-  const barWidth = 7;
+  const barWidth = 13;
   const scales = new Map();
   const bars = [];
-  const dimensionsInOrder = Object.values(dimensions).flat();
-  const names = baseMeasures
-    ? dimensionsInOrder.flatMap(dimension => Object.values(measures[dimension]))
-    : dimensionsInOrder;
+  const baseMeasures = Boolean(domain);
+  const names = domain
+    ? dimensions[domain].flatMap(dimension => Object.values(measures[dimension]))
+    : Object.values(dimensions).flat();
   const ranks = Boolean(rows[0].rankCounts);
   const raw = baseMeasures && !ranks;
-  const height = swarmHeight + (baseMeasures ? 170 : swarmAxisSpace);
-  const subject = baseMeasures ? '27 SPES base measures' : 'nine SPES dimensions';
+  const subject = baseMeasures ? `${names.length} ${domain} measures` : 'nine SPES dimensions';
   const svg = host.append('svg').attr('role', 'group')
-    .attr('aria-label', `Regional ${ranks ? 'ranks' : 'values'} across ${subject}. Gaps indicate missing data.`);
+    .attr('aria-label', `${countries ? 'Country' : 'Regional'} ${ranks ? 'ranks' : 'values'} across ${subject}. Hatched axes and gaps indicate missing data.`);
+  const bracketHeight = domain ? 70 : 0;
+  const brackets = svg.selectAll('.pcp-bracket').data(dimensions[domain] ?? [])
+    .join('g').attr('class', 'pcp-bracket');
+  brackets.each(function(name) {
+    const group = colorPlot(d3.select(this), name);
+    mapControl(group, name, preview);
+    group.append('rect').attr('fill', 'transparent').attr('y', -bracketHeight).attr('height', bracketHeight);
+    group.append('path').attr('stroke', 'var(--plot-color)');
+    appendIcon(group, name, 19, 'var(--plot-color)', 2);
+    group.append('text').attr('text-anchor', 'middle');
+  });
   const markerLayer = svg.append('g').attr('pointer-events', 'none');
-  const axes = svg.append('g').selectAll('g').data(names).join('g');
+  const axisLayer = svg.append('g');
+  const axes = axisLayer.selectAll('g').data(names).join('g');
   axes.each(function(name) {
     const axis = colorPlot(d3.select(this), name);
+    mapControl(axis, name, preview);
+    axis.on('focus.map', () => preview(scoreIds.get(name) ?? measureIds.get(name)))
+      .on('blur.map', () => preview(null));
     const value = current?.scoresByName[name];
     const y = d3.scaleLinear().range([swarmHeight, top]);
     if (raw) y.domain(measureRange(regions, name));
@@ -512,13 +406,11 @@ function drawParallelCoordinates(host, regions, selectedCode, signal, highlightR
     const bar = axis.append('g').attr('transform', `translate(${-barWidth / 2},0)`);
     const reading = ranks ? rankLabel(current, name) : formatReading(value, measureUnits.get(name));
     bar.append('title').text(`${name}: ${reading}`);
-    bar.append('rect').attr('width', barWidth).attr('y', top)
+    const track = bar.append('rect').attr('class', 'pcp-track').attr('width', barWidth).attr('y', top)
       .attr('height', swarmHeight - top).attr('fill', 'var(--track)');
     if (value != null) {
       bar.append('rect').attr('width', barWidth).attr('y', Math.min(y(0), y(value)))
         .attr('height', Math.abs(y(0) - y(value))).attr('fill', 'var(--plot-color)');
-    } else {
-      bar.append('text').attr('x', barWidth + 3).attr('y', top + 8).text('N/A');
     }
     if (y(0) < swarmHeight) {
       bar.append('rect').attr('width', barWidth).attr('height', 1).attr('y', y(0)).attr('fill', 'var(--heading)');
@@ -526,42 +418,81 @@ function drawParallelCoordinates(host, regions, selectedCode, signal, highlightR
     const difference = bar.append('rect').attr('width', barWidth);
     const marker = markerLayer.append('circle').attr('class', 'pcp-marker')
       .attr('r', 5).attr('display', 'none');
-    bars.push({ name, value, difference, marker, y });
-    if (baseMeasures) {
-      const label = axis.append('text').attr('text-anchor', 'end')
-        .attr('transform', `translate(3,${swarmHeight + 9}) rotate(-65)`).text(name);
-      label.append('title').text(`${name}: ${reading}`);
-      return;
-    }
-    const caption = axis.append('g').attr('class', 'pcp-dimension-label');
-    appendIcon(caption, name, 16, 'var(--plot-color)', 2).attr('y', -8);
-    const label = caption.append('text').attr('x', 19);
-    const words = name.replace(' and ', ' & ').split(' ');
-    label.append('tspan').attr('x', 19).attr('y', words.length > 1 ? -2 : 3).text(words[0]);
-    if (words.length > 1) label.append('tspan').attr('x', 19).attr('y', 9).text(words.slice(1).join(' '));
-    axis.append('title').text(name);
+    const median = d3.median(rows, row => row.scoresByName[name]);
+    const tick = median == null ? null : bar.append('line')
+      .attr('class', 'median-line pcp-median').attr('pointer-events', 'none')
+      .attr('x1', 0).attr('x2', barWidth).attr('y1', y(median)).attr('y2', y(median));
+    bars.push({ name, value, difference, marker, y, track, median, tick });
+    const caption = axis.append('g').attr('class', 'pcp-label');
+    caption.append('line').attr('y1', swarmHeight).attr('stroke', 'var(--plot-color)').attr('opacity', .5);
+    if (!baseMeasures) appendIcon(caption, name, 18, 'var(--plot-color)', 2)
+      .attr('x', -9).attr('y', swarmHeight + 5);
+    caption.append('text').attr('text-anchor','middle');
+    caption.append('title').text(name + ': ' + reading);
+    axis.append('rect').attr('x', -barWidth/2).attr('y', top)
+      .attr('width',barWidth).attr('height',swarmHeight-top).attr('fill','transparent')
+      .append('title').text(name + ': ' + reading);
   });
   const ends = svg.append('g').attr('class', 'pcp-scale');
   ends.append('text').attr('y', top + 8).text(ranks ? '1st' : raw ? 'Max' : '1');
   ends.append('text').attr('y', swarmHeight).text(ranks ? 'Last' : raw ? 'Min' : '0');
 
+  const tip = host.append('div').attr('class', 'pcp-tooltip').attr('role', 'tooltip')
+    .property('hidden', true).node();
+  function moveTip(event) {
+    const { clientX: x, clientY: y } = event;
+    const left = x + 12 + tip.offsetWidth > innerWidth - 8 ? x - tip.offsetWidth - 12 : x + 12;
+    const top = y + 12 + tip.offsetHeight > innerHeight - 8 ? y - tip.offsetHeight - 12 : y + 12;
+    tip.style.left = Math.max(8, left) + 'px';
+    tip.style.top = Math.max(8, top) + 'px';
+  }
   const lines = svg.append('g').selectAll('path').data(rows).join('path')
     .attr('class', 'pcp-region').attr('data-region-code', row => row.code)
-    .on('pointerenter', (_, row) => highlightRegion(row.code))
-    .on('pointerleave', () => highlightRegion(null))
-    .on('click', (_, row) => {
+    .on('pointerenter', (event, row) => {
+      highlightRegion(row.code);
+      tip.textContent = countries ? row.name || row.code : [row.name || row.code, row.country].filter(Boolean).join(' · ');
+      tip.hidden = false;
+      moveTip(event);
+    })
+    .on('pointermove', moveTip)
+    .on('pointerleave pointercancel', () => {
+      tip.hidden = true;
+      highlightRegion(null);
+    })
+    .on('click', !selectRegion ? null : (_, row) => {
+      tip.hidden = true;
       if (row.code !== selectedCode) selectRegion(row.code, row);
     });
-  lines.append('title').text(row => row.name + ' · ' + row.country);
   const selected = svg.append('path').attr('class', 'pcp-selected');
   const comparison = svg.append('path').attr('class', 'pcp-comparison');
+  axisLayer.raise();
   markerLayer.raise();
   const paths = new Map();
   let hoveredCode = null;
   function compare(code) {
     hoveredCode = code;
-    comparison.attr('d', paths.get(code) ?? null);
     const other = regions.get(code);
+    // A neutral track is not a missing value when no region is in focus.
+    for (const { name, track, median, tick } of bars) {
+      const reading = (current ?? other)?.scoresByName[name];
+      tick?.classed('median-below-selected', reading != null &&
+        median >= Math.min(0, reading) && median <= Math.max(0, reading));
+      const missing = median == null || (current && current.scoresByName[name] == null)
+        || (other && other.scoresByName[name] == null);
+      track.attr('fill', missing ? 'url(#no-data-hatch)' : 'var(--track)');
+    }
+    // Without a pinned region, the hovered profile supplies the line and bars.
+    if (!selectedCode) {
+      selected.attr('d', paths.get(code) ?? null);
+      for (const { name, difference, y } of bars) {
+        const score = other?.scoresByName[name];
+        difference.attr('fill', 'var(--plot-color)')
+          .attr('y', score == null ? y(0) : Math.min(y(0), y(score)))
+          .attr('height', score == null ? 0 : Math.abs(y(0) - y(score)));
+      }
+      return;
+    }
+    comparison.attr('d', paths.get(code) ?? null);
     svg.classed('comparing', Boolean(other));
     for (const { name, value, difference, marker, y } of bars) {
       const score = other?.scoresByName[name];
@@ -579,20 +510,71 @@ function drawParallelCoordinates(host, regions, selectedCode, signal, highlightR
     }
   }
 
+  let drawnWidth;
   function draw() {
     const width = svg.node().clientWidth;
-    if (!width) return;
-    svg.attr('viewBox', `0 0 ${width} ${height}`);
-    const x = d3.scalePoint().domain(names).range(baseMeasures ? [80, width - 22] : [44, width - 38]);
+    if (!width || width === drawnWidth) return;
+    drawnWidth = width;
+    const stagger = (width - 22) / names.length < 74;
+    const x = d3.scalePoint().domain(names).padding(stagger ? 1 : .5).range([22, width]);
+    const available = x.step() * (stagger ? 2 : 1) - 6;
+    let bottom = swarmHeight;
     for (const { name, marker } of bars) marker.attr('cx', x(name));
     axes.attr('transform', name => `translate(${x(name)},0)`);
-    if (!baseMeasures) {
-      axes.select('.pcp-dimension-label').attr('transform', function() {
-        const width = this.getBBox().width;
-        const scale = Math.min(1, (x.step() - 5) / width);
-        return `translate(${-width * scale / 2},${swarmHeight + 17}) scale(${scale})`;
+    brackets.each(function(name) {
+      const group = d3.select(this);
+      const positions = Object.values(measures[name]).map(x);
+      const first = positions[0], last = positions.at(-1);
+      const center = (first + last) / 2;
+      const span = last - first + x.step() - 6;
+      group.select('rect').attr('x', center - span / 2).attr('width', span);
+      group.select('path').attr('d', `M${first},-9H${last}` + positions.map(px => `M${px},-9v9`).join(''));
+      const label = group.select('text').attr('transform', null).text(name);
+      if (label.node().getComputedTextLength() > span && name.includes(' ')) {
+        const [head, ...tail] = name.replace(' and ', ' & ').split(' ');
+        label.text('');
+        label.append('tspan').attr('x', 0).attr('y', -15).text(head);
+        label.append('tspan').attr('x', 0).text(tail.join(' ')).attr('y', 0);
+      }
+      const bounds = label.node().getBBox();
+      const scale = Math.min(1, span / bounds.width);
+      group.select('use').attr('x', center - 9.5).attr('y', -17 + bounds.y * scale - 22);
+      label.attr('transform', `translate(${center},-17) scale(${scale})`);
+    });
+    // Stagger narrow axes so adjacent labels can each use two columns.
+    for (const lane of [0, 1]) {
+      const start = lane ? bottom + 7 : swarmHeight + (baseMeasures ? 8 : 26);
+      axes.filter((_, i) => (stagger ? i % 2 : 0) === lane).each(function(name) {
+        const caption = d3.select(this).select('.pcp-label');
+        const label = caption.select('text').text('');
+        const words = name.replace(' and ', ' & ').split(' ');
+        let y = start + 12;
+        const line = () => label.append('tspan').attr('x', 0).attr('y', y);
+        let span = line();
+        for (let word of words) {
+          const prior = span.text();
+          span.text(prior ? prior + ' ' + word : word);
+          if (span.node().getComputedTextLength() <= available) continue;
+          if (prior) {
+            span.text(prior);
+            y += 14;
+            span = line().text(word);
+          }
+          while (span.node().getComputedTextLength() > available && word.length > 3) {
+            let at = word.length - 2;
+            while (at > 2 && span.text(word.slice(0,at)+'-').node().getComputedTextLength() > available) at--;
+            span.text(word.slice(0,at)+'-');
+            word = word.slice(at);
+            y += 14;
+            span = line().text(word);
+          }
+        }
+        caption.select('line').attr('y2', baseMeasures ? start - 2 : swarmHeight + 3);
+        bottom = Math.max(bottom, y + 5);
       });
+      if (!stagger) break;
     }
+    svg.attr('viewBox', `0 ${-bracketHeight} ${width} ${bottom + bracketHeight}`);
     lines.attr('d', row => {
       let path = '';
       let connected = false;
@@ -617,14 +599,51 @@ function drawParallelCoordinates(host, regions, selectedCode, signal, highlightR
     selected.attr('d', paths.get(selectedCode) ?? null);
     compare(hoveredCode);
   }
-  const observer = new ResizeObserver(draw);
+  const observer = new ResizeObserver(() => requestAnimationFrame(() => { if (!signal.aborted) draw(); }));
+  draw();
   observer.observe(svg.node());
   signal.addEventListener('abort', () => observer.disconnect(), { once: true });
   return compare;
 }
 
-export async function renderProfile(container, code, url, packSwarm, signal, highlightRegion, preview, selectRegion, ranks) {
-  const source = await loadScores(url);
+export function drawProfilePlots(panel, regions, code, signal, highlightRegion, selectRegion, previewMap, openMeasure, year, measureLabel) {
+  // Hover previews just the map. Activating a PCP control opens the full page.
+  const preview = (id, activate) => activate ? openMeasure(id) : previewMap(id);
+  const pcp = panel.append('div').attr('class', 'sdhd-pcp');
+  const compareLines = drawParallelCoordinates(pcp, regions, code, signal, highlightRegion, selectRegion, preview);
+  const domainGrid = panel.append('div').attr('class', 'domain-pcp-grid');
+  const compareDomains = domains.map(domain => {
+    const widget = domainGrid.append('section').attr('class', 'widget domain-pcp');
+    const title = colorPlot(widget.append('h3').attr('class', 'widget-title'), domain);
+    domainLabel(title, domain);
+    mapControl(title, domain, preview);
+    const subtitle = widget.append('p').attr('class', 'widget-subtitle');
+    subtitle.append('span').attr('class', 'widget-measure').text(measureLabel || regions.get(code)?.name || code);
+    const countryData = regions.keys().next().value.length === 2;
+    subtitle.node().append(' · ');
+    subtitle.append('span').attr('class', 'widget-level').text(countryData ? 'Country data' : 'Regional data');
+    subtitle.node().append(' · ');
+    subtitle.append('span').attr('class', 'widget-year').text(year);
+    widget.append('p').attr('class', 'widget-description')
+      .text(`Each line connects the measures grouped under ${new Intl.ListFormat('en').format(dimensions[domain].map(name => name.toLowerCase()))}.`);
+    const plot = widget.append('div').attr('class', 'sdhd-pcp sdhd-pcp-measures');
+    return drawParallelCoordinates(plot, regions, code, signal, highlightRegion, selectRegion, preview, domain);
+  });
+  const dimensionAxes = pcp.selectAll('.sdhd-plot');
+  domainGrid.selectAll('.pcp-bracket')
+    .on('pointerenter.axis focus.axis', (_, name) => {
+      dimensionAxes.classed('linked-dimension', dimension => dimension === name);
+    })
+    .on('pointerleave.axis blur.axis', () => dimensionAxes.classed('linked-dimension', false));
+
+  return hovered => {
+    compareLines(hovered);
+    for (const update of compareDomains) update(hovered);
+  };
+}
+
+export async function renderProfile(container, code, year, packSwarm, signal, highlightRegion, preview, selectRegion, ranks, openMeasure) {
+  const source = await loadScores(year);
   const rows = ranks ? rankedRows(source) : source;
   const rankCounts = rows[0]?.rankCounts;
   if (signal.aborted) return;
@@ -640,16 +659,10 @@ export async function renderProfile(container, code, url, packSwarm, signal, hig
   const glyph = summary.append('svg');
   const overall = summary.append('div');
   const detail = panel.append('p');
-  const pcp = panel.append('div').attr('class', 'sdhd-pcp');
-  const compareLines = drawParallelCoordinates(pcp, regions, code, signal, highlightRegion, selectRegion);
-  const measurePcp = panel.append('div').attr('class', 'sdhd-pcp sdhd-pcp-measures');
-  const compareMeasureLines = drawParallelCoordinates(measurePcp, regions, code, signal, highlightRegion, selectRegion, true);
+  const comparePlots = drawProfilePlots(panel, regions, code, signal, highlightRegion, selectRegion, preview, openMeasure, year);
   const controls = panel.append('div').attr('class', 'sdhd-view-controls');
   const explanation = controls.append('span');
   const toggle = controls.append('button').attr('type', 'button');
-  const histogramToggle = controls.append('button').attr('type', 'button');
-  const expandAll = controls.append('button').attr('type', 'button');
-  const bars = panel.append('div').attr('class', 'sdhd-bars');
   const grid = panel.append('div').attr('class', 'sdhd-columns');
   const left = grid.append('div').attr('class', 'sdhd-domains');
   const center = grid.append('div').attr('class', 'sdhd-dimensions');
@@ -659,35 +672,20 @@ export async function renderProfile(container, code, url, packSwarm, signal, hig
   const caption = ranks
     ? ''
     : rows.some(p => p.code === code)
-    ? `Highlighted among ${rows.length} regions. SDHD, domains and dimensions use a 0–1 scale. Measures use their original units. N/A marks missing values.`
+    ? `${year} · Highlighted among ${rows.length} regions. SDHD, domains and dimensions use a 0–1 scale. Measures use their original units. N/A marks missing values.`
     : `No SDHD score for ${code}. Showing all ${rows.length} scored regions.`;
   detail.text(caption);
   const format = d3.format('.3f');
   const compareGlyph = drawDomainGlyph(glyph, regions.get(code), regions.size, preview);
   const comparisons = new Map();
-  const expanded = container.expandedDimensions ??= new Set();
-  const compareBars = drawDomainBars(bars, regions.get(code), regions, expandAll, expanded, preview);
-  function setHistograms(visible) {
-    container.dataset.histograms = visible ? 'shown' : 'hidden';
-    bars.classed('hide-histograms', !visible);
-    histogramToggle.text(visible ? 'Hide histograms' : 'Show histograms');
+  function showSwarms(visible) {
+    container.dataset.view = visible ? 'swarms' : 'plots';
+    grid.property('hidden', !visible);
+    toggle.attr('aria-expanded', visible).text(visible ? 'Hide beeswarms' : 'Show beeswarms');
+    explanation.text(visible ? 'Select a domain, then a dimension to explore its measures.' : '');
   }
-  histogramToggle.on('click', () => setHistograms(container.dataset.histograms === 'hidden'));
-  setHistograms(container.dataset.histograms !== 'hidden');
-  function setView(view) {
-    const showBars = view === 'bars';
-    container.dataset.view = view;
-    grid.property('hidden', showBars);
-    bars.property('hidden', !showBars);
-    histogramToggle.property('hidden', !showBars);
-    expandAll.property('hidden', !showBars);
-    toggle.text(showBars ? 'Show beeswarms' : 'Show bars');
-    explanation.text(showBars
-      ? 'Select a domain, dimension or glyph square to map its score. Use + to show individual measures. Dashed lines and ticks mark regional medians.'
-      : 'Select a domain, then a dimension to explore its measures.');
-  }
-  toggle.on('click', () => setView(container.dataset.view === 'bars' ? 'swarms' : 'bars'));
-  setView(container.dataset.view || 'bars');
+  toggle.on('click', () => showSwarms(grid.property('hidden')));
+  showSwarms(container.dataset.view === 'swarms');
   let hovered = null;
 
   function compare(otherCode) {
@@ -696,12 +694,10 @@ export async function renderProfile(container, code, url, packSwarm, signal, hig
     if (hovered === next) return other;
     hovered = next;
     compareGlyph(other || null);
-    compareBars(hovered);
-    compareLines(hovered);
-    compareMeasureLines(hovered);
+    comparePlots(hovered);
     for (const update of comparisons.values()) update(hovered);
     detail.text(other
-      ? `${other.name} · ${other.code} · SDHD ${rankLabel(other, 'SDHD')} ${rankPercent(other, 'SDHD', regions.size)}${ranks ? '' : ' · ' + format(other.value)}. ${container.dataset.view === 'bars' ? 'Circles mark the hovered region’s position. ' : ''}`
+      ? `${other.name} · ${other.code} · SDHD ${rankLabel(other, 'SDHD')} ${rankPercent(other, 'SDHD', regions.size)}${ranks ? '' : ' · ' + format(other.value)}. Circles mark the hovered region’s position.`
       : caption);
     return other;
   }
@@ -726,7 +722,13 @@ export async function renderProfile(container, code, url, packSwarm, signal, hig
       else button.text(name);
       showReading(button.append('span'), selected, name, selected?.value, regions.size);
     } else {
-      showReading(heading.text(name).append('span'), selected, name, selected?.value, regions.size);
+      if (name === 'SDHD') {
+        const label = heading.append('span').attr('class', 'domain-label');
+        appendIcon(label.append('svg').attr('viewBox', '0 0 24 24').attr('aria-hidden', 'true'),
+          name, 24, 'none', 0);
+        label.append('span').text(name);
+      } else heading.text(name);
+      showReading(heading.append('span'), selected, name, selected?.value, regions.size);
     }
     const svg = host.append('svg').attr('role', 'img')
       .attr('aria-label', `${name}: ${reading(selected)} for ${code}. ${scored.length} scores, ${missing.length} missing.`);
@@ -833,7 +835,7 @@ export async function renderProfile(container, code, url, packSwarm, signal, hig
       update(hovered);
     }
 
-    const observer = new ResizeObserver(draw);
+    const observer = new ResizeObserver(() => requestAnimationFrame(() => { if (!signal.aborted) draw(); }));
     observer.observe(host.node());
     signal.addEventListener('abort', () => observer.disconnect(), { once: true });
   }

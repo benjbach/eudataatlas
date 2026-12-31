@@ -1,55 +1,80 @@
-# CSV Explorer
+# EU Data Atlas
 
-A small web app that serves a CSV-backed JSON API and a browser UI for filtering,
-viewing, and charting the data.
+The atlas is a static website. Edit `index.html` for the landing page and
+`static/pages/` for the visualizations. The browser builds the classification
+tree and coverage table from the annual workflow outputs.
 
 ## Atlas data flow
 
 Open the [interactive diagram](docs/data-flow.html) and hover over or select a
-file to highlight its connections. Two-way arrows indicate dependencies in both
-directions. The [standalone SVG](docs/data-flow.svg) shows the same graph.
+file to highlight its connections. Arrows run from left to right. When a script updates a file in
+place, the arrow points to the updated file. The workflow explorer lists both
+its read and write operations. The [standalone SVG](docs/data-flow.svg) shows the same graph.
 Use the [workflow explorer](docs/data-workflow.html) to search and filter the detailed steps.
 
-## Run with Docker
+Regenerate both pages and their SVG previews with
+`python3 aux/create_workflow_docs.py`. The script uses the Python standard
+library. Edit `STEPS` to change the documented dependencies. The graph
+layout updates automatically. Run `python3 aux/create_workflow_docs.py --check` to
+verify that the four outputs match the generator without writing files.
+
+## Preview locally
+
+From the repository root, run `python3 -m http.server 8000 --bind 127.0.0.1`
+or `docker compose up --build web` and open [the atlas](http://localhost:8000).
+Docker serves the same website with nginx and mounts the assets read-only.
+Use HTTP so the browser can request the CSV, JSON and SVG files.
+
+Edit `data/manual/leader_questions.json` to change the homepage questions.
+
+## Refresh the data
+
+Use Python 3 with `pip install -r aux/requirements.txt`. From the repository root run
 
 ```sh
-docker compose up --build
+python3 -m aux.data_preparation.unpack_dta2csv
+python3 -m aux.data_preparation.calculate_colors
+python3 -m aux.spes.calculate_SPES_indices
+python3 -m aux.analysis.analyze_data_coverage
+python3 -m aux.analysis.analyze_distance_mds
+python3 -m aux.codex.validate_atlas
+python3 aux/create_workflow_docs.py
 ```
 
-Open [http://localhost:8000](http://localhost:8000). Compose mounts the app
-source, templates, static assets, and data into the container read-only. Edit
-the files on your host and reload the browser to see changes; CSV edits are
-loaded by the API on each request. Python changes trigger Flask's development
-reloader and template changes are re-read automatically, without restarting the
-container. The interactive debugger is disabled.
+See [migration notes](docs/migration.md) for calculation choices, outputs and the
+legacy inventory. The manual classification is an input. Rebuild after edits.
+The site reads the generated files directly. The similarity page accepts
+`?scope=spes` to restrict the comparisons to tagged measures.
 
-Replace `data/data.csv` with your CSV (including a header row) to use another
-dataset. The app detects numeric columns for chart values and uses the other
-columns as chart labels. The Compose setup uses Flask's development server and
-should not be used as a production deployment.
+## Regional boundary changes
 
-The API is available at `/api/data`. Optional query parameters:
+Run `python3 aux/compare_nuts2_changes.py` with Shapely 2 installed after
+changing GISCO archives in `data/geo/geo-temporal/`. Commit the resulting
+`data/analysis/region_changes.json`. Each NUTS level and year lists new IDs
+and absolute percentage area changes from the preceding edition. The first
+edition is the baseline. The page reads the original zipped SVGs directly
+using the browser’s `DecompressionStream` API and applies the selected threshold.
 
-- `column` and `value` filter for an exact, case-insensitive column value.
-- `q` searches all columns for a case-insensitive substring.
+## GitHub Pages
 
-The API returns at most 5,000 matching rows and indicates when results were
-truncated.
+Publish the repository root on the main branch. Commit the static files,
+including the generated JSON and `.nojekyll`. The site uses relative URLs
+so the same files work under a project path such as `/eudataatlas/`.
 
 ## Convert Stata files to CSV
 
-The converter searches `data/raw/` and all its subfolders for `.dta` files, then
-writes the corresponding `.csv` and `.txt` metadata files under `data/csv/`:
+The converter searches only `data/raw/measures/` for `.dta` files, then
+writes the corresponding `.csv` and `.txt` metadata files under `data/measures/`:
 
 ```sh
 pip install -r aux/requirements.txt
-python aux/dta2csv.py
+python -m aux.data_preparation.unpack_dta2csv
 ```
 
-It reports each conversion and exits with a non-zero status if any files fail.
+It reports the number of conversions and exits with a non-zero status if any files fail.
 Each text file lists the source dataset and descriptions recorded for each
 header in the Stata variable labels. Headers without a recorded label are
-identified explicitly. Subfolder structure is preserved under `data/csv/`.
+identified explicitly. The archived datasets in `data/raw/nuts/` are excluded.
 
 ## Download Eurostat NUTS 3 datasets
 
@@ -62,25 +87,3 @@ docker compose --profile download run --rm nuts3-download
 CSV files and the download inventories are written to `aux/EUROSTAT_NUTS3/` on
 the host. The downloader image installs its own dependencies and can be rebuilt
 with `docker compose --profile download build nuts3-download`.
-
-## Run locally
-
-```sh
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-CSV_FILE=./data/data.csv flask --app app run --port 8000
-```
-
-## GitHub Pages
-
-In Settings → Pages, select **Deploy from a branch**, **main**, and **/(root)**.
-The checked-in static site uses the existing CSVs, maps, and flags. Flask is only
-needed for local development and rebuilding the export.
-
-After changing data, the homepage template, or exported API responses, run
-`python build_pages.py` from the repository root with the dependencies in
-`requirements.txt` installed. Include `index.html`, `measure-catalog.json`,
-`pages-data/`, and `.nojekyll` in the commit along with the source changes.
-To preview the export, run `python -m http.server 8080 --bind 127.0.0.1` and
-open [the local site](http://127.0.0.1:8080/).

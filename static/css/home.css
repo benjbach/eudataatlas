@@ -1,0 +1,206 @@
+.atlas-home {
+  width: min(94%, 1900px);
+  margin: auto;
+  padding: clamp(3.5rem, 8vh, 7rem) 0 3rem;
+}
+.atlas-home header { text-align: center; margin-bottom: clamp(2rem, 5vh, 4rem); }
+.atlas-home .atlas-logo { width: min(20rem, 80vw); margin: 0 auto 1.25rem; cursor: default; }
+.atlas-home h1 {
+  margin: 0;
+  color: var(--heading);
+  font-size: clamp(2.2rem, 5vw, 4.25rem);
+  line-height: 1.08;
+  letter-spacing: -.045em;
+}
+#leader { display: grid; }
+#leader span { grid-area: 1 / 1; align-self: center; }
+#leader .question-size { visibility: hidden; }
+@media (prefers-reduced-motion: no-preference) {
+  #leader span:first-child::after {
+    content: "";
+    margin-left: .06em;
+    border-right: .045em solid currentColor;
+    animation: leader-caret 1s steps(1) infinite;
+  }
+}
+@keyframes leader-caret {
+  50% { opacity: 0; }
+}
+.atlas-home p.subtitle { 
+  margin: .75rem 0 0; 
+  font-size: 2rem; 
+  font-weight: 200;
+  margin-top: 30px;
+  color: var(--secondary); 
+}
+.atlas-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: clamp(1rem, 2vw, 3rem);
+  align-items: start;
+}
+.atlas-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.atlas-card {
+  flex: 0 0 calc((100% - 1rem) / 2);
+  min-width: 0;
+  padding: .7rem;
+  border-radius: .2rem;
+  text-decoration: none;
+  transition: background-color .15s;
+}
+.atlas-card:hover, .atlas-card:focus-visible { background: var(--panel); }
+.atlas-card h2, .spes h2 {
+  margin: 0;
+  padding-bottom: .35rem;
+  border-bottom: 1px solid var(--grid);
+  color: var(--text);
+  font-size: var(--widget-title-size);
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+.atlas-card:hover h2, .atlas-card:focus-visible h2 { color: var(--accent); }
+.atlas-card img {
+  display: block;
+  width: 100%;
+  margin: .7rem 0;
+  aspect-ratio: 1.65;
+  object-fit: cover;
+}
+.atlas-card .preview-similarity { object-position: center 69%; }
+.atlas-card .preview-data-coverage { object-position: center 82%; }
+.atlas-card .preview-nuts-changes, .atlas-card .preview-data-flow { object-position: center top; }
+.atlas-card p { margin: 0; color: var(--muted); font-size: .95rem; line-height: 1.45; }
+@media (max-width: 1050px) { .atlas-layout { grid-template-columns: 1fr; } }
+@media (max-width: 660px) { .atlas-card { flex-basis: 100%; } }
+
+.spes {
+  position: relative;
+  padding: .7rem;
+  min-width: 0;
+  --pillar-1: #62cba0;
+  --pillar-2: #c59bf7;
+  --pillar-3: #ff977e;
+  --pillar-4: #f0c561;
+  --pillar-5: #70bcff;
+}
+[data-theme="bright"] .spes {
+  --pillar-1: #117252;
+  --pillar-2: #7943ac;
+  --pillar-3: #ae4230;
+  --pillar-4: #916000;
+  --pillar-5: #1668aa;
+}
+.spes p { color: var(--secondary); }
+.spes-scroll { overflow-x: auto; }
+.spes svg { display: block; width: 100%; height: auto; font-size: 14px; }
+.spes-branch { fill: var(--branch); transition: opacity .16s; }
+.spes-stem, .spes-link { fill: none; stroke: var(--muted); }
+.spes-stem { stroke-width: 3; }
+.spes-link { stroke-opacity: .55; stroke-width: 1.3; }
+.spes a text, .spes-root { fill: var(--text); }
+.spes a:hover text, .spes a:focus-visible text { fill: var(--branch); text-decoration: underline; }
+.spes-scroll:not(.searching) svg:has(.spes-branch:is(:hover, :focus-within)) .spes-branch:not(:hover, :focus-within) { opacity: .35; }
+.searching a:not(.match, :hover, :focus-visible) { opacity: .25; }
+.searching a.match text {
+  fill: var(--accent);
+  font-size: 22px;
+  font-weight: 700;
+}
+.searching a.match:has(+ a.match) text,
+.searching a.match + a.match text { font-size: 17px; }
+.searching a.match circle { stroke: var(--text); stroke-width: 1.5; }
+.tree-search {
+  position: absolute;
+  inset: .7rem .7rem auto auto;
+  z-index: 1;
+  width: min(13rem, 29%);
+  text-align: right;
+  font-size: .9rem;
+}
+.tree-search input {
+  width: 100%;
+  padding: .45rem .6rem;
+  border: 1px solid var(--border);
+  border-radius: .3rem;
+  background: var(--panel);
+  color: var(--text);
+  font: inherit;
+}
+.tree-search input::placeholder { color: var(--muted); }
+.tree-search output { display: block; margin-top: .25rem; color: var(--secondary); }
+.spes-caption, .spes-root { text-anchor: middle; font-size: 19px; font-weight: 600; }
+.spes-caption { paint-order: stroke; stroke: var(--canvas); stroke-width: 7px; stroke-linejoin: round; }
+.spes-count { font-size: 15px; font-weight: 400; fill: var(--secondary); }
+
+.spes { --tree-lightness: 72%; }
+[data-theme="bright"] .spes { --tree-lightness: 36%; }
+.tree-controls {
+  position: absolute;
+  inset: .7rem auto auto .7rem;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .3rem;
+  font-size: .9rem;
+}
+@media (max-width: 640px) {
+  .tree-search { position: static; width: 100%; margin-top: .6rem; }
+  .tree-controls {
+    position: static;
+    flex-flow: row wrap;
+    align-items: center;
+    gap: .5rem;
+  }
+}
+.tree-controls label, .tree-controls input { cursor: pointer; accent-color: var(--accent); }
+.tree-controls label:has(:checked) { color: var(--accent); }
+.tree-auto {
+  position: relative;
+  overflow: hidden;
+  padding: .3rem .65rem;
+  font: inherit;
+  font-size: .85rem;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: .3rem;
+  cursor: pointer;
+}
+.tree-controls button[aria-pressed="true"] { color: var(--accent); border-color: currentColor; }
+.tree-auto span {
+  position: absolute;
+  inset: auto 0 0;
+  height: 2px;
+  background: currentColor;
+  opacity: .65;
+  transform-origin: left;
+  transform: scaleX(0);
+}
+
+.spes:has([data-tree="SPES2"]:not([hidden])) .tree-controls {
+  position: static;
+  flex-flow: row wrap;
+  align-items: center;
+  gap: .6rem;
+  margin-right: 31%;
+}
+.spes svg.level-tree { min-width: 760px; font-size: 16px; }
+.level-tree .level-category {
+  font-weight: 600;
+  paint-order: stroke;
+  stroke: var(--canvas);
+  stroke-width: 8px;
+  stroke-linejoin: round;
+}
+.level-tree .spes-stem { stroke-width: 1.6; }
+.spes .level-tree a:not(.match) text { fill: currentColor; }
+.level-tree a.match text { font-size: 17px; }
+.spes-levels section { margin-left: 1rem; }
+.spes-levels a { display: block; color: var(--text); }
+.spes-levels a.match { color: var(--accent); font-weight: bold; }
