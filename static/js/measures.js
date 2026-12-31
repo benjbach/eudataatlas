@@ -930,7 +930,7 @@
         try {
           const [base, palette, tags] = await Promise.all([
             d3.csv(atlasUrl('data/meta/measure_catalog.csv')),
-            import('./region-profile.js?v=sdhd2').then(module => module.profileColors),
+            import('./region-profile.js?v=sdhd3').then(module => module.profileColors),
             d3.text(atlasUrl('data/manual/measure_classification.csv')),
           ]);
           const eu = new Set(d3.csvParse(tags.slice(tags.indexOf('\n')+1)).filter(r => r.EU27).map(r => r.measure));
@@ -952,8 +952,8 @@
         const requestedRegion = currentUrl.searchParams.get('region')?.trim().toUpperCase();
         const selectedParameter = currentUrl.searchParams.get('measure');
         const requestedProfile = currentUrl.searchParams.get('profileMeasure');
-        const { indicators } = await import('./spes-indicators.js');
-        const { scoreNames, displayLabels } = await import('./region-profile.js?v=sdhd2');
+        const { indicators } = await import('./spes-indicators.js?v=sdhd3');
+        const { scoreNames, displayLabels } = await import('./region-profile.js?v=sdhd3');
         const requestedScore = scoreNames.has(selectedParameter) ? selectedParameter : null;
         const baseMeasure = currentUrl.searchParams.get('baseMeasure');
         measureName = requestedScore
@@ -1023,7 +1023,7 @@
             d3.select(link).append('svg:svg').attr('aria-hidden', 'true')
               .classed('domain-icon', row.type === 'domain')
               .classed('sdhd-icon', row.type === 'total')
-              .append('use').attr('href', atlasUrl(row.icon))
+              .append('use').attr('href', row.icon.startsWith('#') ? row.icon : atlasUrl(row.icon))
               .attr('width', '100%').attr('height', '100%');
           }
         }
@@ -1298,7 +1298,7 @@
             `Each line connects one ${countryOnly ? 'country' : 'region'}’s scores across the nine SPES dimensions.`;
           overview.textContent = 'Loading profiles…';
           try {
-            const { loadScores, drawProfilePlots } = await import('./region-profile.js?v=sdhd2');
+            const { loadScores, drawProfilePlots } = await import('./region-profile.js?v=sdhd3');
             const rows = await loadScores(year, countryOnly ? 'countries' : 'regions');
             if (signal.aborted) return;
             if (!rows.length) {
@@ -1615,7 +1615,7 @@
           const container = panel.querySelector('.sdhd-swarm');
           container.textContent = 'Loading SDHD scores…';
           try {
-            const { renderProfile } = await import('./region-profile.js?v=sdhd2');
+            const { renderProfile } = await import('./region-profile.js?v=sdhd3');
             if (signal.aborted) return;
             signal.addEventListener('abort', () => previewMeasure(null), { once: true });
             const compare = await renderProfile(container, code, profileYear, packSwarm, signal, highlightPlotRegion, previewMeasure, openRegionPage, showRanks, openMeasure);
@@ -2052,7 +2052,7 @@
             const snapshotId = hoveredMap || pinnedMap || (isSdhdIndex && stripeRadio.checked ? 'SDHD' : null);
             if (snapshotId) {
               try {
-                const { loadScores, profileMap, domainHatch, drawStripeKey, rankedRows, positionLabel } = await import('./region-profile.js?v=sdhd2');
+                const { loadScores, profileMap, domainHatch, drawStripeKey, rankedRows, positionLabel } = await import('./region-profile.js?v=sdhd3');
                 const source = await loadScores(profileYear, level);
                 const scores = showRanks ? rankedRows(source) : source;
                 if (request !== requestId) return;
@@ -2316,7 +2316,7 @@
             // A swarm can include regions absent from the current map edition.
             let point;
             if (!mapRegionElements.has(requestedRegion) && !remoteRegionElements.has(requestedRegion)) {
-              const { loadScores } = await import('./region-profile.js?v=sdhd2');
+              const { loadScores } = await import('./region-profile.js?v=sdhd3');
               point = (await loadScores(profileYear)).find(row => row.code === requestedRegion);
             }
             openRegionPage(requestedRegion, point);

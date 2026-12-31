@@ -28,7 +28,7 @@ def main():
                 add('measure',name,base+[-4,1,5][j],parent=dim)
     for name in tags.index[tags['SPES-Dimension']=='']:
         add('measure',name,None)
-    add('total','SDHD',43,'static/graphics/SPES-logo.svg#sdhd')
+    add('total','SDHD',43,'static/graphics/SPES-logo.svg')
     (DATA/'aux').mkdir(exist_ok=True)
     pd.DataFrame(rows).to_csv(DATA/'aux/colors.csv',index=False,float_format='%g')
 

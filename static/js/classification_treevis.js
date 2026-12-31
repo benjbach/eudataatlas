@@ -2,9 +2,9 @@
   const panel = document.querySelector('.spes');
   const chart = panel.querySelector('.spes-scroll');
   const trees = [...chart.querySelectorAll('[data-tree]')];
-  const { indicators } = await import('./spes-indicators.js');
+  const { indicators, loadSpesColors } = await import('./spes-indicators.js?v=sdhd3');
   const [catalog, csv] = await Promise.all([
-    d3.csv('data/aux/colors.csv', {cache: 'no-cache'}),
+    loadSpesColors(),
     d3.text('data/manual/measure_classification.csv'),
   ]);
   const measuresById = new Map(catalog.filter(row => row.type === 'measure').map(row => [row.id, row]));

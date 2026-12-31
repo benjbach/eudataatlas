@@ -1,3 +1,4 @@
+import { loadSpesColors } from './spes-indicators.js?v=sdhd3';
 let scores;
 // The classification is authoritative. The display labels below also fix the
 // order of axes so they remain comparable as the slider changes year.
@@ -61,7 +62,7 @@ const units = {
 };
 const measureUnits = new Map();
 const domains = Object.keys(dimensions);
-export const profileColors = await d3.csv(new URL('data/aux/colors.csv', atlasRoot), {cache: 'no-cache'});
+export const profileColors = await loadSpesColors();
 const palette = new Map(profileColors.map(row => [row.id, row.color]));
 
 const fields = [...domains, ...Object.values(dimensions).flat()].map(name => [
@@ -86,7 +87,7 @@ async function annualScores() {
   const indices = colors.filter(r => r.type !== 'measure');
   for (const row of indices) {
     const name = row.type === 'total' ? 'SDHD' : scoreNames.get(row.id.replaceAll('_','-'));
-    if (row.icon) iconLinks.set(name, new URL(row.icon, atlasRoot).href);
+    if (row.icon) iconLinks.set(name, row.icon.startsWith('#') ? row.icon : new URL(row.icon, atlasRoot).href);
   }
   const years = new Map();
   await Promise.all(indices.map(async index => {

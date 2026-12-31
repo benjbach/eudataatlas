@@ -7,7 +7,7 @@ import re
 import pandas as pd
 import numpy as np
 
-DATA = Path(__file__).resolve().parents[1] / 'data'
+DATA = Path(__file__).resolve().parents[2] / 'data'
 META = set('nuts_id year nuts_level nuts_label nuts nuts_name country country_code cntr_code time_period nuts1_id'.split())
 
 
