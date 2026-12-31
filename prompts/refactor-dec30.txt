@@ -1,0 +1,74 @@
+We will now do some major refactoring of the project to create a more sustainable data workflow. This will concern the python files in aux/ as well as the various json and csv files generated and some of the JS files and their data processing logic. Don't delete any files for now, but instead create this parallel workflow. Once this workflow has been tested and is working, I will give instructions to remove the old files not used anymore but they contain information I might have missed here. Here are the files to create/modify.
+
+Before I tell you to start making these changes, read the following description of changes and do the following. Once we are on the same page, I will tell you to start making the changes.
+- create a diagram of the mentioned files as in docs/data-flow.html. Include only the files mentioned here. 
+- check for any dependencies I might have forgotten.
+- let me know you have any questions
+
+Changes: 
+- /aux/data_preparation/unpack_dta2csv.py: make its output files (.csv and .txt) write into /data/measures/ instead of data/csv/. Do remove the data/csv/measures folder and its content.
+
+- create /aux/data_preparation/calculate_colors.py. The file reads /data/manual/measure_classification.csv and creates a unique color hue per measure and classification index (found in the columns of the csv file. For now, the only classification schemes (columns) of importance are:SPES-Domain and SPES-Dimension. This SPES classificaiton is a hierarchical classification of measures. On the top level, each of the 4 SPES-Domains has several SPES-Dimensions, which in turn has several measures. Static/js/classification.js should have the code that currently generates the classification colors and hierarchy. Colors should be created as follows: a distinctive color for each of the SPES-Domains, hue variations for the respective SPES-Dimensions. Eventually, again hue variations thereof for the final measures. Eventually, for all remaining measures not part of the SPES classification, assign a light gray for now. Store all hues for measures, SPES-Dimensions, and SPES-Domains in a file /data/aux/colors.csv. For the four SPES-Domains and Dimensions, you also find links to icons in the SPES ICONS column in measures_classification.csv. Write the links into colors.csv for the respective SPES Domains and Dimensions.
+
+- create an aux/spes/calculate_SPES_indices.py that combine calculations from the current files /aux/spes_calculation.py and spes_sdhd.py. Both python files calculate aggregated indicices for all regions based on the SPES classification and the formula already in the two python files. Start calculating SPES dimensions based on the measures, then calculate SPES domains, and eventually a unique SPES value. Calculate one value per dimension and domain for each NUTS2 region, as well as countries. Create one value per year so we can track changes over time. If no region data is available for a given region, use country data. Flag when neither is available. Write the results, i.e., the calculated indices per region and country into individual files similar to the files in data/csv/measures/: one for each index you calculate into a respective data/spes/{type}_{index}.csv where {type} is one of 'dimension', 'domain', or 'total' depending whether it's a SPES domain, a SPES dimension, or the final SDHD index. Read the classification hierarchy from data/manual/measure_classification.csv. For each region (row) in one of the measure files of index files, also store the rank of this region for that year and the respective measure or index. The rank calculation is already in calculate_SPES_indices.py.
+
+- measures.html should still read data from data/csv/measures for each of the measures available, but now also include those index files in data/spes. I.e., add the data/spes indices to the drop-down menu on top of the page and allow for the encoding of spes index names into the URL. Link to the respective pages from the tree visualization on index.html. For indices, there is no description yet, we will add this later so you can leave the respective div on measures.html blank for now.
+
+- the file /aux/analyze_measure_data.py needs to be renamed analyze_data_coverage.py. The renamed file does analyze data coverage for all measures in data/csv/measures/.. and now should also do the same for all files inside data/spes/ created by aux/spes/calculate_SPES_indices.py. Currently, the results are stored in data/meta/measures.csv but this should now go to data/analysis/data_coverage.json. data-coverage.html and data-coverage.js read all their data from data/analysis/data_coverage.json.
+
+- Rename aux/generate_mds_regions_allmeasures.py to aux/analysis/analyze_distance_mds.py. Based on the measure files in data/csv/measures and the index files in data/spes, calculate distances based on normalized measures and indices. Use only the latest data available, i.e., the latest year data is available. A distance of 0 means that two regions or countries have exactly the same values for each measure and index. You can check measure-comparison.js, mds.js, and heatmap.js, heatmap-mds.js and heatmap-order.js. You can translate the respective distance (similarity) and mds calculations to python.
+1. distance between all regions, based on all measures (but not indices)
+2. distance between all regions, based only on those measures that are part of the SPES classification.
+2. distance between all countries, based on all measures (but not indices)
+3. distance between all countries, based only on those measures that are part of the SPES classification.
+2. distance between all measures, based on all regions (or country data if regional data is not available for a region)
+4. distance between all measures mentioned in the SPES classification (data/manual/measure_classification.csv), based on all regions (or country data if regional data is not available for a region)
+5. Respective MDS layouts for 1., 2., 3., 4., 5., and 6. 
+Write all these distances and MDS layouts into a file data/analysis/distances_and_mds.json. 
+
+- Eventually, use the distances and mds layouts to create the visualizations in similarity.html. Remove any distance / similarity calculation from the mds.js and heatmap.js and combine both into a new static/js/similarity.js as the only js input for input for static/pages/similarity.html.
+
+- index.html keeps only one tree (in classification.js, but renamed into classification_treevis.js): the SPES classification. Read the classification from data/manual/measure_classification.csv and the respective colors and icons from data/aux/colors.csv.
+
+REPLY: 
+1. Yes. Let's use data/measures as main directory for data files and their descriptions. 
+2. OK. Create a new file data/meta/measure_catalog.csv with each measure ID, its name, its,  description, and link to files. Write this file as part of unpack_dta2csv.txt. Don't include classification information into this file. Classification information is exclusively read from measure_classification.csv (this file will be manually updated for now.  Do not include SPES indices here. Only those measures listed in csv/measures.
+3. Yes. normalize across all years. 
+4. Yes. regions and countries ranked separately. Yes, ranks are calculated per year as they can change across years. Yes, rank 1 goes to best performance. Yes, preserve competing ranks (we can visualize this later). Yes, unranked for missing observations. Calculate ranks for all sub-measures (and spes indices, of course), yes. 
+5. Depends what you mean: if you're talking about the SPES indices classification, then yes, do that. However, for showing data on the map, show only explicit values, i.e., if a region does not have data for a measure, show it as missing.
+6. You are right, calculate distances per year. Same for the MDS. See that I have updated the original description to include 2 more distance and MDS calculations.: 
+   2. distance between all regions, based only on those measures that are part of the SPES classification.
+    4. distance between all countries, based only on those measures that are part of the SPES classification,
+7. You are right. This was a mistake. Let's remove indices from the all measures calculation since we create separate MDS with those measures part of the SPES classification.
+    1. distance between all regions, based on all measures (but not indices)
+    3. distance between all countries, based on all measures (but not indices)
+8. Yes, it should. There should be no changes in the visualization, just in where the data comes from and where calculations are done (python or JS).  The general logic of this rework is to perform as much of the heavy lifting and calculations that will be reused across pages in python, store the results in files and keep JS for visualization and UI logic. Over time, as we create more visualizations, we may move more of JS logic and local calculations into the python workflows and files.  
+  
+Check what you think about this.
+
+REPLY 2
+- This sounds good.
+- for all files in spes/,  prepand "spes_" so their name schema becomes: "spes_{type}_{name}.csv.  
+- for all files in measures/, prepend "measure_". Make names lower case.  
+1. yes
+2. exactly
+3. Yes. Store the respective direction information in the measure_classification.csv based on your best guesses. The current code already proposes a direction.
+4. Yes. In general, keep a note of any such decisions in the documentation inside the respective file that computes them. We will later gather all this info and make it available to the user. 
+5. yes. In your calculations 5 and 6, if region data is not available, use country data.  Yes, store the number of observations for each distance. Keep these in a separate matrix in the same distance file (to keep everthing in same place). Yes, use Procrustes alignment to stablize layouts for now. File size: exclude any data prior to 1999 for now. We deal with this later. Don't keep them in separate json files. Store all of them in thesame distances_and_mds.json. It's much smaller now.
+6. Not all. We only want 'sharable' calculations in python. calculations that are very specific to a given visualization will be kept in js and moved as necesary.
+- no, keep heatmap values in the js
+- no, keep orderings in js
+- no, keep orderings in js
+- what is "SPES normalized indicator values"? You suggest storing these in the respective data/spes/ indices files?  
+- no, keep annual percentiles in js.
+7. answers below 
+- 7.1 yes, to measure_classification.csv
+- 7.2 yes, first meaningful sub-measure
+- 7.3 yes
+- 7.4 no. keep everthing in the same file. makes it easier for humans to understand.
+
+
+> started at 11:03 with 65% credits (5h)
+
+ 
+

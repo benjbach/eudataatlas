@@ -1,9 +1,5 @@
 (async () => {
-  const [catalog, metadata] = await Promise.all([
-    d3.json('../../data/meta/measure-catalog.json'),
-    d3.csv('../../data/meta/measures.csv'),
-  ]);
-  const byName = new Map(metadata.map(row => [row.measure, row]));
+  const catalog = await d3.json('../../data/analysis/data_coverage.json');
   const body = document.querySelector('.measure-table tbody');
   const fragment = document.createDocumentFragment();
 
@@ -31,23 +27,23 @@
     const grid = add(wrap, 'div', `entity-coverage-grid ${type}-coverage-grid`);
     grid.setAttribute('role', 'group');
     grid.setAttribute('aria-label', type + ' missing-year fractions');
-    const values = JSON.parse(raw || '{}');
+    const values = raw || {};
     for (const code of Object.keys(values).sort()) cell(grid, code, values[code]);
     if (!grid.childElementCount) add(grid, 'span', 'catalog-empty', '—');
   }
 
-  for (const {name, hue, hasEu} of catalog) {
-    const data = byName.get(name);
+  for (const data of catalog) {
+    const {name, color, hasEu} = data;
     const row = add(fragment, 'tr');
     add(row, 'td', 'measure-number', fragment.childElementCount);
     const header = add(row, 'th');
     header.scope = 'row';
-    add(header, 'span', 'measure-hue-dot').style.setProperty('--measure-hue', hue);
-    add(header, 'a', '', formatMeasureName(name)).href = 'measures.html?measure=' + encodeURIComponent(name);
+    add(header, 'span', 'measure-hue-dot').style.background = color;
+    add(header, 'a', '', formatMeasureName(data.label)).href = 'measures.html?measure=' + encodeURIComponent(name);
     add(add(row, 'td'), 'span', hasEu ? 'level-badge level-badge--eu' : 'catalog-empty', hasEu ? 'EU27' : '—');
 
-    const countries = JSON.parse(data.country_coverage_by_year || '{}');
-    const regions = JSON.parse(data.region_coverage_by_year || '{}');
+    const countries = data.country_coverage_by_year;
+    const regions = data.region_coverage_by_year;
     const years = new Set([...Object.keys(countries), ...Object.keys(regions)]);
     const wrap = add(add(row, 'td'), 'div', 'years-cell');
     add(wrap, 'span', 'years-count', years.size);

@@ -2,7 +2,7 @@
 
 The atlas is a static website. Edit `index.html` for the landing page and
 `static/pages/` for the visualizations. The browser builds the classification
-trees and coverage table from the catalog and CSV metadata.
+tree and coverage table from the annual workflow outputs.
 
 ## Atlas data flow
 
@@ -29,13 +29,22 @@ Edit `data/manual/leader_questions.json` to change the homepage questions.
 
 ## Refresh the data
 
-Run `python3 aux/build_atlas_data.py` after editing measure CSVs or catalog
-metadata. This standard-library script writes
-`data/meta/measure-catalog.json` and `data/analysis/heatmap.json`. The measures page loads
-inset maps directly from the original SVGs in `data/geo/`.
-It never rewrites HTML. Changes to `data/manual/classification.csv` are read on
-page load. Coverage statistics, SPES scores and MDS layouts have separate
-preprocessing scripts in `aux/`.
+Use Python 3 with `pip install -r aux/requirements.txt`. From the repository root run
+
+```sh
+python3 -m aux.data_preparation.unpack_dta2csv
+python3 -m aux.data_preparation.calculate_colors
+python3 -m aux.spes.calculate_SPES_indices
+python3 -m aux.analysis.analyze_data_coverage
+python3 -m aux.analysis.analyze_distance_mds
+python3 -m aux.codex.validate_atlas
+python3 aux/create_workflow_docs.py
+```
+
+See [migration notes](docs/migration.md) for calculation choices, outputs and the
+legacy inventory. The manual classification is an input. Rebuild after edits.
+The site reads the generated files directly. The similarity page accepts
+`?scope=spes` to restrict the comparisons to tagged measures.
 
 ## Regional boundary changes
 
@@ -55,14 +64,14 @@ so the same files work under a project path such as `/eudataatlas/`.
 ## Convert Stata files to CSV
 
 The converter searches only `data/raw/measures/` for `.dta` files, then
-writes the corresponding `.csv` and `.txt` metadata files under `data/csv/measures/`:
+writes the corresponding `.csv` and `.txt` metadata files under `data/measures/`:
 
 ```sh
 pip install -r aux/requirements.txt
-python aux/unpack_dta2csv.py
+python -m aux.data_preparation.unpack_dta2csv
 ```
 
-It reports each conversion and exits with a non-zero status if any files fail.
+It reports the number of conversions and exits with a non-zero status if any files fail.
 Each text file lists the source dataset and descriptions recorded for each
 header in the Stata variable labels. Headers without a recorded label are
 identified explicitly. The archived datasets in `data/raw/nuts/` are excluded.

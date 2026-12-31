@@ -1,0 +1,802 @@
+path,status,replacement_or_note,bytes
+app.py,review,No active page dependency,13626
+aux/analyze_measure_data.py,superseded,aux/analysis/analyze_data_coverage.py,7717
+aux/build_atlas_data.py,superseded,aux/data_preparation/unpack_dta2csv.py + aux/analysis/analyze_distance_mds.py,3664
+aux/generate_mds_regions_allmeasures.py,superseded,aux/analysis/analyze_distance_mds.py,7039
+aux/generate_nuts2regions.py,superseded,aux/utils.py,3467
+aux/spes_calculation/calculate_SPES_indices.py,superseded,aux/spes/calculate_SPES_indices.py,13089
+aux/spes_sdhd.py,superseded,aux/spes/calculate_SPES_indices.py,7131
+data/analysis/heatmap.json,superseded,data/analysis/distances_and_mds.json,922350
+data/csv/measures/AROP.csv,original fields preserved,data/measures/measure_arop.csv,59748
+data/csv/measures/AROP.txt,identical,data/measures/measure_arop.txt,149
+data/csv/measures/AROPE.csv,original fields preserved,data/measures/measure_arope.csv,46156
+data/csv/measures/AROPE.txt,identical,data/measures/measure_arope.txt,167
+data/csv/measures/AROPEUrbanization.csv,original fields preserved,data/measures/measure_aropeurbanization.csv,14387
+data/csv/measures/AROPEUrbanization.txt,identical,data/measures/measure_aropeurbanization.txt,369
+data/csv/measures/Activity.csv,original fields preserved,data/measures/measure_activity.csv,390239
+data/csv/measures/Activity.txt,identical,data/measures/measure_activity.txt,332
+data/csv/measures/AdultLearn.csv,original fields preserved,data/measures/measure_adultlearn.csv,336502
+data/csv/measures/AdultLearn.txt,identical,data/measures/measure_adultlearn.txt,378
+data/csv/measures/AgriAmmonia.csv,original fields preserved,data/measures/measure_agriammonia.csv,16449
+data/csv/measures/AgriAmmonia.txt,identical,data/measures/measure_agriammonia.txt,246
+data/csv/measures/AgriFactorIncome.csv,original fields preserved,data/measures/measure_agrifactorincome.csv,11043
+data/csv/measures/AgriFactorIncome.txt,identical,data/measures/measure_agrifactorincome.txt,214
+data/csv/measures/AgriRD.csv,original fields preserved,data/measures/measure_agrird.csv,9801
+data/csv/measures/AgriRD.txt,identical,data/measures/measure_agrird.txt,200
+data/csv/measures/AirPollution.csv,original fields preserved,data/measures/measure_airpollution.csv,9586
+data/csv/measures/AirPollution.txt,identical,data/measures/measure_airpollution.txt,280
+data/csv/measures/BERD.csv,original fields preserved,data/measures/measure_berd.csv,12407
+data/csv/measures/BERD.txt,identical,data/measures/measure_berd.txt,168
+data/csv/measures/Biowaste.csv,original fields preserved,data/measures/measure_biowaste.csv,7366
+data/csv/measures/Biowaste.txt,identical,data/measures/measure_biowaste.txt,167
+data/csv/measures/Bribery.csv,original fields preserved,data/measures/measure_bribery.csv,718
+data/csv/measures/Bribery.txt,identical,data/measures/measure_bribery.txt,120
+data/csv/measures/BusTrain.csv,original fields preserved,data/measures/measure_bustrain.csv,17470
+data/csv/measures/BusTrain.txt,identical,data/measures/measure_bustrain.txt,322
+data/csv/measures/CA.csv,original fields preserved,data/measures/measure_ca.csv,8187
+data/csv/measures/CA.txt,identical,data/measures/measure_ca.txt,157
+data/csv/measures/COFOG.csv,original fields preserved,data/measures/measure_cofog.csv,269597
+data/csv/measures/COFOG.txt,identical,data/measures/measure_cofog.txt,3479
+data/csv/measures/COFOG_Cult.csv,original fields preserved,data/measures/measure_cofog_cult.csv,29695
+data/csv/measures/COFOG_Cult.txt,identical,data/measures/measure_cofog_cult.txt,488
+data/csv/measures/COFOG_Def.csv,original fields preserved,data/measures/measure_cofog_def.csv,26370
+data/csv/measures/COFOG_Def.txt,identical,data/measures/measure_cofog_def.txt,318
+data/csv/measures/COFOG_Econ.csv,original fields preserved,data/measures/measure_cofog_econ.csv,39487
+data/csv/measures/COFOG_Econ.txt,identical,data/measures/measure_cofog_econ.txt,551
+data/csv/measures/COFOG_Edu.csv,original fields preserved,data/measures/measure_cofog_edu.csv,36338
+data/csv/measures/COFOG_Edu.txt,identical,data/measures/measure_cofog_edu.txt,508
+data/csv/measures/COFOG_Env.csv,original fields preserved,data/measures/measure_cofog_env.csv,29675
+data/csv/measures/COFOG_Env.txt,identical,data/measures/measure_cofog_env.txt,436
+data/csv/measures/COFOG_Health.csv,original fields preserved,data/measures/measure_cofog_health.csv,29827
+data/csv/measures/COFOG_Health.txt,identical,data/measures/measure_cofog_health.txt,390
+data/csv/measures/COFOG_House.csv,original fields preserved,data/measures/measure_cofog_house.csv,29782
+data/csv/measures/COFOG_House.txt,identical,data/measures/measure_cofog_house.txt,429
+data/csv/measures/COFOG_PubOrder.csv,original fields preserved,data/measures/measure_cofog_puborder.csv,29880
+data/csv/measures/COFOG_PubOrder.txt,identical,data/measures/measure_cofog_puborder.txt,395
+data/csv/measures/COFOG_PubServ.csv,original fields preserved,data/measures/measure_cofog_pubserv.csv,36204
+data/csv/measures/COFOG_PubServ.txt,identical,data/measures/measure_cofog_pubserv.txt,542
+data/csv/measures/COFOG_Soc.csv,original fields preserved,data/measures/measure_cofog_soc.csv,40539
+data/csv/measures/COFOG_Soc.txt,identical,data/measures/measure_cofog_soc.txt,473
+data/csv/measures/CarEmission.csv,original fields preserved,data/measures/measure_caremission.csv,8881
+data/csv/measures/CarEmission.txt,identical,data/measures/measure_caremission.txt,186
+data/csv/measures/CarZeroEmission.csv,original fields preserved,data/measures/measure_carzeroemission.csv,4891
+data/csv/measures/CarZeroEmission.txt,identical,data/measures/measure_carzeroemission.txt,197
+data/csv/measures/CircEcon.csv,original fields preserved,data/measures/measure_circecon.csv,16365
+data/csv/measures/CircEcon.txt,identical,data/measures/measure_circecon.txt,583
+data/csv/measures/CircMatEmp.csv,original fields preserved,data/measures/measure_circmatemp.csv,10821
+data/csv/measures/CircMatEmp.txt,identical,data/measures/measure_circmatemp.txt,228
+data/csv/measures/CircMatTurn.csv,original fields preserved,data/measures/measure_circmatturn.csv,10427
+data/csv/measures/CircMatTurn.txt,identical,data/measures/measure_circmatturn.txt,225
+data/csv/measures/CircModelEmp.csv,original fields preserved,data/measures/measure_circmodelemp.csv,5021
+data/csv/measures/CircModelEmp.txt,identical,data/measures/measure_circmodelemp.txt,229
+data/csv/measures/CircModelTurn.csv,original fields preserved,data/measures/measure_circmodelturn.csv,5569
+data/csv/measures/CircModelTurn.txt,identical,data/measures/measure_circmodelturn.txt,224
+data/csv/measures/CircTechEmp.csv,original fields preserved,data/measures/measure_circtechemp.csv,10698
+data/csv/measures/CircTechEmp.txt,identical,data/measures/measure_circtechemp.txt,232
+data/csv/measures/CircTechTurn.csv,original fields preserved,data/measures/measure_circtechturn.csv,10247
+data/csv/measures/CircTechTurn.txt,identical,data/measures/measure_circtechturn.txt,229
+data/csv/measures/Circ_MatUse.csv,original fields preserved,data/measures/measure_circ_matuse.csv,4822
+data/csv/measures/Circ_MatUse.txt,identical,data/measures/measure_circ_matuse.txt,193
+data/csv/measures/Circ_Patent.csv,original fields preserved,data/measures/measure_circ_patent.csv,7893
+data/csv/measures/Circ_Patent.txt,identical,data/measures/measure_circ_patent.txt,192
+data/csv/measures/Clim_Invest.csv,original fields preserved,data/measures/measure_clim_invest.csv,3319
+data/csv/measures/Clim_Invest.txt,identical,data/measures/measure_clim_invest.txt,189
+data/csv/measures/CommDesign.csv,original fields preserved,data/measures/measure_commdesign.csv,77446
+data/csv/measures/CommDesign.txt,identical,data/measures/measure_commdesign.txt,191
+data/csv/measures/Corruption.csv,original fields preserved,data/measures/measure_corruption.csv,5825
+data/csv/measures/Corruption.txt,identical,data/measures/measure_corruption.txt,132
+data/csv/measures/Crimes.csv,original fields preserved,data/measures/measure_crimes.csv,125331
+data/csv/measures/Crimes.txt,identical,data/measures/measure_crimes.txt,389
+data/csv/measures/DemocracyMatrix.csv,original fields preserved,data/measures/measure_democracymatrix.csv,425021
+data/csv/measures/DemocracyMatrix.txt,identical,data/measures/measure_democracymatrix.txt,2329
+data/csv/measures/DigSkills.csv,original fields preserved,data/measures/measure_digskills.csv,41037
+data/csv/measures/DigSkills.txt,identical,data/measures/measure_digskills.txt,3704
+data/csv/measures/Dim1.csv,original fields preserved,data/measures/measure_dim1.csv,9099934
+data/csv/measures/Dim1.txt,identical,data/measures/measure_dim1.txt,20961
+data/csv/measures/Dim2.csv,original fields preserved,data/measures/measure_dim2.csv,3368949
+data/csv/measures/Dim2.txt,identical,data/measures/measure_dim2.txt,6097
+data/csv/measures/Dim3.csv,original fields preserved,data/measures/measure_dim3.csv,5601518
+data/csv/measures/Dim3.txt,identical,data/measures/measure_dim3.txt,20455
+data/csv/measures/Dim4.csv,original fields preserved,data/measures/measure_dim4.csv,4640806
+data/csv/measures/Dim4.txt,identical,data/measures/measure_dim4.txt,4861
+data/csv/measures/Dim5.csv,original fields preserved,data/measures/measure_dim5.csv,10505951
+data/csv/measures/Dim5.txt,identical,data/measures/measure_dim5.txt,12774
+data/csv/measures/EU_Category.csv,original fields preserved,data/measures/measure_eu_category.csv,26877
+data/csv/measures/EU_Category.txt,identical,data/measures/measure_eu_category.txt,169
+data/csv/measures/EU_Cohesion.csv,original fields preserved,data/measures/measure_eu_cohesion.csv,480198
+data/csv/measures/EU_Cohesion.txt,identical,data/measures/measure_eu_cohesion.txt,626
+data/csv/measures/EU_Competitiveness.csv,original fields preserved,data/measures/measure_eu_competitiveness.csv,17300
+data/csv/measures/EU_Competitiveness.txt,identical,data/measures/measure_eu_competitiveness.txt,154
+data/csv/measures/EarlyLeave.csv,original fields preserved,data/measures/measure_earlyleave.csv,322881
+data/csv/measures/EarlyLeave.txt,identical,data/measures/measure_earlyleave.txt,441
+data/csv/measures/EcologicalFootprint.csv,original fields preserved,data/measures/measure_ecologicalfootprint.csv,3581
+data/csv/measures/EcologicalFootprint.txt,identical,data/measures/measure_ecologicalfootprint.txt,836
+data/csv/measures/EduLack.csv,original fields preserved,data/measures/measure_edulack.csv,5988
+data/csv/measures/EduLack.txt,identical,data/measures/measure_edulack.txt,353
+data/csv/measures/Education.csv,original fields preserved,data/measures/measure_education.csv,555568
+data/csv/measures/Education.txt,identical,data/measures/measure_education.txt,688
+data/csv/measures/EmissionIntensity.csv,original fields preserved,data/measures/measure_emissionintensity.csv,8335
+data/csv/measures/EmissionIntensity.txt,identical,data/measures/measure_emissionintensity.txt,312
+data/csv/measures/Emissions.csv,original fields preserved,data/measures/measure_emissions.csv,12997
+data/csv/measures/Emissions.txt,identical,data/measures/measure_emissions.txt,177
+data/csv/measures/EmpTech.csv,original fields preserved,data/measures/measure_emptech.csv,142518
+data/csv/measures/EmpTech.txt,identical,data/measures/measure_emptech.txt,180
+data/csv/measures/Employment.csv,original fields preserved,data/measures/measure_employment.csv,827829
+data/csv/measures/Employment.txt,identical,data/measures/measure_employment.txt,1882
+data/csv/measures/Employment_20_64.csv,original fields preserved,data/measures/measure_employment_20_64.csv,304006
+data/csv/measures/Employment_20_64.txt,identical,data/measures/measure_employment_20_64.txt,272
+data/csv/measures/Employment_Pct.csv,original fields preserved,data/measures/measure_employment_pct.csv,736611
+data/csv/measures/Employment_Pct.txt,identical,data/measures/measure_employment_pct.txt,2238
+data/csv/measures/EnergyDependence.csv,original fields preserved,data/measures/measure_energydependence.csv,30606
+data/csv/measures/EnergyDependence.txt,identical,data/measures/measure_energydependence.txt,407
+data/csv/measures/EnergyProductivity.csv,original fields preserved,data/measures/measure_energyproductivity.csv,10979
+data/csv/measures/EnergyProductivity.txt,identical,data/measures/measure_energyproductivity.txt,230
+data/csv/measures/EnvExp.csv,original fields preserved,data/measures/measure_envexp.csv,36700
+data/csv/measures/EnvExp.txt,identical,data/measures/measure_envexp.txt,3034
+data/csv/measures/EnvTax.csv,original fields preserved,data/measures/measure_envtax.csv,274404
+data/csv/measures/EnvTax.txt,identical,data/measures/measure_envtax.txt,5581
+data/csv/measures/Ethnic.csv,original fields preserved,data/measures/measure_ethnic.csv,7602
+data/csv/measures/Ethnic.txt,identical,data/measures/measure_ethnic.txt,154
+data/csv/measures/European_Dataset_rough_I.csv,original fields preserved,data/measures/measure_european_dataset_rough_i.csv,32185227
+data/csv/measures/European_Dataset_rough_I.txt,identical,data/measures/measure_european_dataset_rough_i.txt,64630
+data/csv/measures/ExpImp.csv,original fields preserved,data/measures/measure_expimp.csv,8264
+data/csv/measures/ExpImp.txt,identical,data/measures/measure_expimp.txt,148
+data/csv/measures/Export.csv,original fields preserved,data/measures/measure_export.csv,9371
+data/csv/measures/Export.txt,identical,data/measures/measure_export.txt,173
+data/csv/measures/Exports.csv,original fields preserved,data/measures/measure_exports.csv,7208
+data/csv/measures/Exports.txt,identical,data/measures/measure_exports.txt,165
+data/csv/measures/Fertility.csv,original fields preserved,data/measures/measure_fertility.csv,790894
+data/csv/measures/Fertility.txt,identical,data/measures/measure_fertility.txt,564
+data/csv/measures/FinEnergyUse.csv,original fields preserved,data/measures/measure_finenergyuse.csv,15065
+data/csv/measures/FinEnergyUse.txt,identical,data/measures/measure_finenergyuse.txt,291
+data/csv/measures/FixedCap.csv,original fields preserved,data/measures/measure_fixedcap.csv,702141
+data/csv/measures/FixedCap.txt,identical,data/measures/measure_fixedcap.txt,1036
+data/csv/measures/Foreign.csv,original fields preserved,data/measures/measure_foreign.csv,27109
+data/csv/measures/Foreign.txt,identical,data/measures/measure_foreign.txt,658
+data/csv/measures/GDP.csv,original fields preserved,data/measures/measure_gdp.csv,329756
+data/csv/measures/GDP.txt,identical,data/measures/measure_gdp.txt,210
+data/csv/measures/GDPAggregates.csv,original fields preserved,data/measures/measure_gdpaggregates.csv,1008321
+data/csv/measures/GDPAggregates.txt,identical,data/measures/measure_gdpaggregates.txt,12972
+data/csv/measures/GERD.csv,original fields preserved,data/measures/measure_gerd.csv,140416
+data/csv/measures/GERD.txt,identical,data/measures/measure_gerd.txt,240
+data/csv/measures/GHG.csv,original fields preserved,data/measures/measure_ghg.csv,46504
+data/csv/measures/GHG.txt,identical,data/measures/measure_ghg.txt,600
+data/csv/measures/GHG_Emissions_EU.csv,original fields preserved,data/measures/measure_ghg_emissions_eu.csv,207556
+data/csv/measures/GHG_Emissions_EU.txt,identical,data/measures/measure_ghg_emissions_eu.txt,252
+data/csv/measures/GVA.csv,original fields preserved,data/measures/measure_gva.csv,1910471
+data/csv/measures/GVA.txt,identical,data/measures/measure_gva.txt,1841
+data/csv/measures/GVAEnv.csv,original fields preserved,data/measures/measure_gvaenv.csv,6629
+data/csv/measures/GVAEnv.txt,identical,data/measures/measure_gvaenv.txt,268
+data/csv/measures/GVAg.csv,original fields preserved,data/measures/measure_gvag.csv,119214
+data/csv/measures/GVAg.txt,identical,data/measures/measure_gvag.txt,182
+data/csv/measures/GendCorp.csv,original fields preserved,data/measures/measure_gendcorp.csv,11102
+data/csv/measures/GendCorp.txt,identical,data/measures/measure_gendcorp.txt,185
+data/csv/measures/GendEmpGap.csv,original fields preserved,data/measures/measure_gendempgap.csv,92814
+data/csv/measures/GendEmpGap.txt,identical,data/measures/measure_gendempgap.txt,143
+data/csv/measures/GendGov.csv,original fields preserved,data/measures/measure_gendgov.csv,13176
+data/csv/measures/GendGov.txt,identical,data/measures/measure_gendgov.txt,235
+data/csv/measures/GendPayGap.csv,original fields preserved,data/measures/measure_gendpaygap.csv,6964
+data/csv/measures/GendPayGap.txt,identical,data/measures/measure_gendpaygap.txt,167
+data/csv/measures/GendViolence.csv,original fields preserved,data/measures/measure_gendviolence.csv,710
+data/csv/measures/GendViolence.txt,identical,data/measures/measure_gendviolence.txt,625
+data/csv/measures/GovDebt.csv,original fields preserved,data/measures/measure_govdebt.csv,10181
+data/csv/measures/GovDebt.txt,identical,data/measures/measure_govdebt.txt,165
+data/csv/measures/GreenInfra.csv,original fields preserved,data/measures/measure_greeninfra.csv,5009
+data/csv/measures/GreenInfra.txt,identical,data/measures/measure_greeninfra.txt,207
+data/csv/measures/HHCarbonFootprint.csv,original fields preserved,data/measures/measure_hhcarbonfootprint.csv,3110
+data/csv/measures/HHCarbonFootprint.txt,identical,data/measures/measure_hhcarbonfootprint.txt,155
+data/csv/measures/HHComp.csv,original fields preserved,data/measures/measure_hhcomp.csv,74937
+data/csv/measures/HHComp.txt,identical,data/measures/measure_hhcomp.txt,187
+data/csv/measures/HHEnergyUse.csv,original fields preserved,data/measures/measure_hhenergyuse.csv,10351
+data/csv/measures/HHEnergyUse.txt,identical,data/measures/measure_hhenergyuse.txt,202
+data/csv/measures/HHIncome.csv,original fields preserved,data/measures/measure_hhincome.csv,217588
+data/csv/measures/HHIncome.txt,identical,data/measures/measure_hhincome.txt,265
+data/csv/measures/HLY.csv,original fields preserved,data/measures/measure_hly.csv,13274
+data/csv/measures/HLY.txt,identical,data/measures/measure_hly.txt,247
+data/csv/measures/HLY65.csv,original fields preserved,data/measures/measure_hly65.csv,556035
+data/csv/measures/HLY65.txt,identical,data/measures/measure_hly65.txt,528
+data/csv/measures/HRST.csv,original fields preserved,data/measures/measure_hrst.csv,168888
+data/csv/measures/HRST.txt,identical,data/measures/measure_hrst.txt,175
+data/csv/measures/HealthPersonnel.csv,original fields preserved,data/measures/measure_healthpersonnel.csv,206356
+data/csv/measures/HealthPersonnel.txt,identical,data/measures/measure_healthpersonnel.txt,363
+data/csv/measures/HighSpeedInternet.csv,original fields preserved,data/measures/measure_highspeedinternet.csv,5196
+data/csv/measures/HighSpeedInternet.txt,identical,data/measures/measure_highspeedinternet.txt,314
+data/csv/measures/Imp_soctransf.csv,original fields preserved,data/measures/measure_imp_soctransf.csv,35723
+data/csv/measures/Imp_soctransf.txt,identical,data/measures/measure_imp_soctransf.txt,193
+data/csv/measures/Imports.csv,original fields preserved,data/measures/measure_imports.csv,7198
+data/csv/measures/Imports.txt,identical,data/measures/measure_imports.txt,165
+data/csv/measures/IncB40.csv,original fields preserved,data/measures/measure_incb40.csv,9010
+data/csv/measures/IncB40.txt,identical,data/measures/measure_incb40.txt,175
+data/csv/measures/IncDist.csv,original fields preserved,data/measures/measure_incdist.csv,8619
+data/csv/measures/IncDist.txt,identical,data/measures/measure_incdist.txt,172
+data/csv/measures/IncIneq.csv,original fields preserved,data/measures/measure_incineq.csv,39641
+data/csv/measures/IncIneq.txt,identical,data/measures/measure_incineq.txt,117
+data/csv/measures/InfMort.csv,original fields preserved,data/measures/measure_infmort.csv,132376
+data/csv/measures/InfMort.txt,identical,data/measures/measure_infmort.txt,173
+data/csv/measures/Innovation.csv,original fields preserved,data/measures/measure_innovation.csv,467348
+data/csv/measures/Innovation.txt,identical,data/measures/measure_innovation.txt,2746
+data/csv/measures/IntellectualProp.csv,original fields preserved,data/measures/measure_intellectualprop.csv,301522
+data/csv/measures/IntellectualProp.txt,identical,data/measures/measure_intellectualprop.txt,395
+data/csv/measures/LTUnemp.csv,original fields preserved,data/measures/measure_ltunemp.csv,310478
+data/csv/measures/LTUnemp.txt,identical,data/measures/measure_ltunemp.txt,419
+data/csv/measures/LandCover.csv,original fields preserved,data/measures/measure_landcover.csv,141363
+data/csv/measures/LandCover.txt,identical,data/measures/measure_landcover.txt,639
+data/csv/measures/LandProtect.csv,original fields preserved,data/measures/measure_landprotect.csv,104181
+data/csv/measures/LandProtect.txt,identical,data/measures/measure_landprotect.txt,185
+data/csv/measures/LandUse.csv,original fields preserved,data/measures/measure_landuse.csv,250632
+data/csv/measures/LandUse.txt,identical,data/measures/measure_landuse.txt,1499
+data/csv/measures/LifeExp.csv,original fields preserved,data/measures/measure_lifeexp.csv,314209
+data/csv/measures/LifeExp.txt,identical,data/measures/measure_lifeexp.txt,285
+data/csv/measures/LowIntensity.csv,original fields preserved,data/measures/measure_lowintensity.csv,47764
+data/csv/measures/LowIntensity.txt,identical,data/measures/measure_lowintensity.txt,210
+data/csv/measures/MatDepr.csv,original fields preserved,data/measures/measure_matdepr.csv,45091
+data/csv/measures/MatDepr.txt,identical,data/measures/measure_matdepr.txt,160
+data/csv/measures/MunWaste.csv,original fields preserved,data/measures/measure_munwaste.csv,9526
+data/csv/measures/MunWaste.txt,identical,data/measures/measure_munwaste.txt,175
+data/csv/measures/MunWasteCon.csv,original fields preserved,data/measures/measure_munwastecon.csv,3410
+data/csv/measures/MunWasteCon.txt,identical,data/measures/measure_munwastecon.txt,199
+data/csv/measures/MunWasteGDP.csv,original fields preserved,data/measures/measure_munwastegdp.csv,4747
+data/csv/measures/MunWasteGDP.txt,identical,data/measures/measure_munwastegdp.txt,184
+data/csv/measures/NEET.csv,original fields preserved,data/measures/measure_neet.csv,344770
+data/csv/measures/NEET.txt,identical,data/measures/measure_neet.txt,409
+data/csv/measures/NoComp.csv,original fields preserved,data/measures/measure_nocomp.csv,40674
+data/csv/measures/NoComp.txt,identical,data/measures/measure_nocomp.txt,184
+data/csv/measures/NoHeat.csv,original fields preserved,data/measures/measure_noheat.csv,14229
+data/csv/measures/NoHeat.txt,identical,data/measures/measure_noheat.txt,376
+data/csv/measures/NoSanitation.csv,original fields preserved,data/measures/measure_nosanitation.csv,11482
+data/csv/measures/NoSanitation.txt,identical,data/measures/measure_nosanitation.txt,396
+data/csv/measures/OECD_Regional.csv,original fields preserved,data/measures/measure_oecd_regional.csv,456981
+data/csv/measures/OECD_Regional.txt,identical,data/measures/measure_oecd_regional.txt,1665
+data/csv/measures/OrganicFarm.csv,original fields preserved,data/measures/measure_organicfarm.csv,8379
+data/csv/measures/OrganicFarm.txt,identical,data/measures/measure_organicfarm.txt,187
+data/csv/measures/Overcrowding.csv,original fields preserved,data/measures/measure_overcrowding.csv,12413
+data/csv/measures/Overcrowding.txt,identical,data/measures/measure_overcrowding.txt,324
+data/csv/measures/Participation.csv,original fields preserved,data/measures/measure_participation.csv,1136708
+data/csv/measures/Participation.txt,identical,data/measures/measure_participation.txt,328
+data/csv/measures/Patent.csv,original fields preserved,data/measures/measure_patent.csv,88029
+data/csv/measures/Patent.txt,identical,data/measures/measure_patent.txt,179
+data/csv/measures/Patent_EPO.csv,original fields preserved,data/measures/measure_patent_epo.csv,6216
+data/csv/measures/Patent_EPO.txt,identical,data/measures/measure_patent_epo.txt,224
+data/csv/measures/Patent_Final.csv,original fields preserved,data/measures/measure_patent_final.csv,183112
+data/csv/measures/Patent_Final.txt,identical,data/measures/measure_patent_final.txt,173
+data/csv/measures/Patent_Full.csv,original fields preserved,data/measures/measure_patent_full.csv,527714
+data/csv/measures/Patent_Full.txt,identical,data/measures/measure_patent_full.txt,616
+data/csv/measures/Patent_N.csv,original fields preserved,data/measures/measure_patent_n.csv,109800
+data/csv/measures/Patent_N.txt,identical,data/measures/measure_patent_n.txt,226
+data/csv/measures/PesticidesRisk.csv,original fields preserved,data/measures/measure_pesticidesrisk.csv,2029
+data/csv/measures/PesticidesRisk.txt,identical,data/measures/measure_pesticidesrisk.txt,222
+data/csv/measures/PolRegime.csv,original fields preserved,data/measures/measure_polregime.csv,10823
+data/csv/measures/PolRegime.txt,identical,data/measures/measure_polregime.txt,167
+data/csv/measures/PoorInWork.csv,original fields preserved,data/measures/measure_poorinwork.csv,8193
+data/csv/measures/PoorInWork.txt,identical,data/measures/measure_poorinwork.txt,169
+data/csv/measures/Pop.csv,original fields preserved,data/measures/measure_pop.csv,5023981
+data/csv/measures/Pop.txt,identical,data/measures/measure_pop.txt,2410
+data/csv/measures/PopChange.csv,original fields preserved,data/measures/measure_popchange.csv,705390
+data/csv/measures/PopChange.txt,identical,data/measures/measure_popchange.txt,386
+data/csv/measures/PopDensity.csv,original fields preserved,data/measures/measure_popdensity.csv,153441
+data/csv/measures/PopDensity.txt,identical,data/measures/measure_popdensity.txt,162
+data/csv/measures/PopGDP.csv,original fields preserved,data/measures/measure_popgdp.csv,162895
+data/csv/measures/PopGDP.txt,identical,data/measures/measure_popgdp.txt,164
+data/csv/measures/PreventDeath.csv,original fields preserved,data/measures/measure_preventdeath.csv,5797
+data/csv/measures/PreventDeath.txt,identical,data/measures/measure_preventdeath.txt,206
+data/csv/measures/PrimEnergyUse.csv,original fields preserved,data/measures/measure_primenergyuse.csv,15168
+data/csv/measures/PrimEnergyUse.txt,identical,data/measures/measure_primenergyuse.txt,298
+data/csv/measures/PrivDebt.csv,original fields preserved,data/measures/measure_privdebt.csv,10729
+data/csv/measures/PrivDebt.txt,identical,data/measures/measure_privdebt.txt,157
+data/csv/measures/Pub_Comp.csv,original fields preserved,data/measures/measure_pub_comp.csv,62640
+data/csv/measures/Pub_Comp.txt,identical,data/measures/measure_pub_comp.txt,296
+data/csv/measures/QualityGov.csv,original fields preserved,data/measures/measure_qualitygov.csv,51551
+data/csv/measures/QualityGov.txt,identical,data/measures/measure_qualitygov.txt,527
+data/csv/measures/RDPersonnel.csv,original fields preserved,data/measures/measure_rdpersonnel.csv,255104
+data/csv/measures/RDPersonnel.txt,identical,data/measures/measure_rdpersonnel.txt,484
+data/csv/measures/RGEP.csv,original fields preserved,data/measures/measure_rgep.csv,4796
+data/csv/measures/RGEP.txt,identical,data/measures/measure_rgep.txt,195
+data/csv/measures/RGEP_Econ.csv,original fields preserved,data/measures/measure_rgep_econ.csv,4317
+data/csv/measures/RGEP_Econ.txt,identical,data/measures/measure_rgep_econ.txt,240
+data/csv/measures/RGEP_Econosphere.csv,original fields preserved,data/measures/measure_rgep_econosphere.csv,4326
+data/csv/measures/RGEP_Econosphere.txt,identical,data/measures/measure_rgep_econosphere.txt,252
+data/csv/measures/RGEP_Env.csv,original fields preserved,data/measures/measure_rgep_env.csv,4318
+data/csv/measures/RGEP_Env.txt,identical,data/measures/measure_rgep_env.txt,241
+data/csv/measures/RGEP_Soc.csv,original fields preserved,data/measures/measure_rgep_soc.csv,4318
+data/csv/measures/RGEP_Soc.txt,identical,data/measures/measure_rgep_soc.txt,240
+data/csv/measures/RGEP_Ter.csv,original fields preserved,data/measures/measure_rgep_ter.csv,4312
+data/csv/measures/RGEP_Ter.txt,identical,data/measures/measure_rgep_ter.txt,240
+data/csv/measures/RecycleDemolition.csv,original fields preserved,data/measures/measure_recycledemolition.csv,2072
+data/csv/measures/RecycleDemolition.txt,identical,data/measures/measure_recycledemolition.txt,202
+data/csv/measures/RecycleEWaste.csv,original fields preserved,data/measures/measure_recycleewaste.csv,4044
+data/csv/measures/RecycleEWaste.txt,identical,data/measures/measure_recycleewaste.txt,175
+data/csv/measures/RecycleMunWaste.csv,original fields preserved,data/measures/measure_recyclemunwaste.csv,9868
+data/csv/measures/RecycleMunWaste.txt,identical,data/measures/measure_recyclemunwaste.txt,181
+data/csv/measures/RecyclePackage.csv,original fields preserved,data/measures/measure_recyclepackage.csv,24309
+data/csv/measures/RecyclePackage.txt,identical,data/measures/measure_recyclepackage.txt,533
+data/csv/measures/Recycling.csv,original fields preserved,data/measures/measure_recycling.csv,9438
+data/csv/measures/Recycling.txt,identical,data/measures/measure_recycling.txt,169
+data/csv/measures/Regional_Circ.csv,original fields preserved,data/measures/measure_regional_circ.csv,45292
+data/csv/measures/Regional_Circ.txt,identical,data/measures/measure_regional_circ.txt,730
+data/csv/measures/Regional_Green.csv,original fields preserved,data/measures/measure_regional_green.csv,19348
+data/csv/measures/Regional_Green.txt,identical,data/measures/measure_regional_green.txt,726
+data/csv/measures/Renewable.csv,original fields preserved,data/measures/measure_renewable.csv,23891
+data/csv/measures/Renewable.txt,identical,data/measures/measure_renewable.txt,457
+data/csv/measures/ResourceProductivity.csv,original fields preserved,data/measures/measure_resourceproductivity.csv,28463
+data/csv/measures/ResourceProductivity.txt,identical,data/measures/measure_resourceproductivity.txt,384
+data/csv/measures/SubjHealth.csv,original fields preserved,data/measures/measure_subjhealth.csv,14870
+data/csv/measures/SubjHealth.txt,identical,data/measures/measure_subjhealth.txt,359
+data/csv/measures/TempDays.csv,original fields preserved,data/measures/measure_tempdays.csv,146753
+data/csv/measures/TempDays.txt,identical,data/measures/measure_tempdays.txt,257
+data/csv/measures/TradeMark.csv,original fields preserved,data/measures/measure_trademark.csv,102820
+data/csv/measures/TradeMark.txt,identical,data/measures/measure_trademark.txt,200
+data/csv/measures/TransportInfra.csv,original fields preserved,data/measures/measure_transportinfra.csv,694135
+data/csv/measures/TransportInfra.txt,identical,data/measures/measure_transportinfra.txt,548
+data/csv/measures/Trust.csv,original fields preserved,data/measures/measure_trust.csv,2323
+data/csv/measures/Trust.txt,identical,data/measures/measure_trust.txt,115
+data/csv/measures/Unemp.csv,original fields preserved,data/measures/measure_unemp.csv,9002
+data/csv/measures/Unemp.txt,identical,data/measures/measure_unemp.txt,154
+data/csv/measures/Unemployment.csv,original fields preserved,data/measures/measure_unemployment.csv,281461
+data/csv/measures/Unemployment.txt,identical,data/measures/measure_unemployment.txt,331
+data/csv/measures/UnmetHealth.csv,original fields preserved,data/measures/measure_unmethealth.csv,126951
+data/csv/measures/UnmetHealth.txt,identical,data/measures/measure_unmethealth.txt,998
+data/csv/measures/Vehicles.csv,original fields preserved,data/measures/measure_vehicles.csv,314910
+data/csv/measures/Vehicles.txt,identical,data/measures/measure_vehicles.txt,240
+data/csv/measures/WasteDisposal.csv,original fields preserved,data/measures/measure_wastedisposal.csv,187841
+data/csv/measures/WasteDisposal.txt,identical,data/measures/measure_wastedisposal.txt,828
+data/csv/measures/WaterExploit.csv,original fields preserved,data/measures/measure_waterexploit.csv,9267
+data/csv/measures/WaterExploit.txt,identical,data/measures/measure_waterexploit.txt,183
+data/csv/measures/WaterQual.csv,original fields preserved,data/measures/measure_waterqual.csv,6108
+data/csv/measures/WaterQual.txt,identical,data/measures/measure_waterqual.txt,209
+data/csv/measures/WorkDeath.csv,original fields preserved,data/measures/measure_workdeath.csv,8578
+data/csv/measures/WorkDeath.txt,identical,data/measures/measure_workdeath.txt,336
+data/csv/measures/WorkHours.csv,original fields preserved,data/measures/measure_workhours.csv,266402
+data/csv/measures/WorkHours.txt,identical,data/measures/measure_workhours.txt,316
+data/csv/measures/YouthUnemp.csv,original fields preserved,data/measures/measure_youthunemp.csv,322267
+data/csv/measures/YouthUnemp.txt,identical,data/measures/measure_youthunemp.txt,342
+data/csv/measures/data_circular.csv,original fields preserved,data/measures/measure_data_circular.csv,331285
+data/csv/measures/data_circular.txt,identical,data/measures/measure_data_circular.txt,2286
+data/csv/measures/pm25_EU.csv,original fields preserved,data/measures/measure_pm25_eu.csv,209718
+data/csv/measures/pm25_EU.txt,identical,data/measures/measure_pm25_eu.txt,221
+data/csv/nuts2regions.csv,superseded,data/spes/spes_*.csv,385010
+data/csv/regions/AL01.csv,superseded,data/spes/spes_*.csv,4499
+data/csv/regions/AL02.csv,superseded,data/spes/spes_*.csv,4711
+data/csv/regions/AL03.csv,superseded,data/spes/spes_*.csv,4654
+data/csv/regions/AT11.csv,superseded,data/spes/spes_*.csv,5458
+data/csv/regions/AT12.csv,superseded,data/spes/spes_*.csv,5740
+data/csv/regions/AT13.csv,superseded,data/spes/spes_*.csv,5377
+data/csv/regions/AT21.csv,superseded,data/spes/spes_*.csv,5491
+data/csv/regions/AT22.csv,superseded,data/spes/spes_*.csv,5551
+data/csv/regions/AT31.csv,superseded,data/spes/spes_*.csv,5656
+data/csv/regions/AT32.csv,superseded,data/spes/spes_*.csv,5380
+data/csv/regions/AT33.csv,superseded,data/spes/spes_*.csv,5414
+data/csv/regions/AT34.csv,superseded,data/spes/spes_*.csv,5492
+data/csv/regions/BA01.csv,superseded,data/spes/spes_*.csv,4840
+data/csv/regions/BA02.csv,superseded,data/spes/spes_*.csv,4462
+data/csv/regions/BA03.csv,superseded,data/spes/spes_*.csv,4543
+data/csv/regions/BE10.csv,superseded,data/spes/spes_*.csv,6830
+data/csv/regions/BE21.csv,superseded,data/spes/spes_*.csv,5639
+data/csv/regions/BE22.csv,superseded,data/spes/spes_*.csv,5713
+data/csv/regions/BE23.csv,superseded,data/spes/spes_*.csv,5753
+data/csv/regions/BE24.csv,superseded,data/spes/spes_*.csv,5775
+data/csv/regions/BE25.csv,superseded,data/spes/spes_*.csv,5775
+data/csv/regions/BE31.csv,superseded,data/spes/spes_*.csv,5772
+data/csv/regions/BE32.csv,superseded,data/spes/spes_*.csv,5588
+data/csv/regions/BE33.csv,superseded,data/spes/spes_*.csv,5573
+data/csv/regions/BE34.csv,superseded,data/spes/spes_*.csv,5813
+data/csv/regions/BE35.csv,superseded,data/spes/spes_*.csv,5546
+data/csv/regions/BG31.csv,superseded,data/spes/spes_*.csv,5789
+data/csv/regions/BG32.csv,superseded,data/spes/spes_*.csv,5910
+data/csv/regions/BG33.csv,superseded,data/spes/spes_*.csv,5861
+data/csv/regions/BG34.csv,superseded,data/spes/spes_*.csv,5775
+data/csv/regions/BG41.csv,superseded,data/spes/spes_*.csv,5705
+data/csv/regions/BG42.csv,superseded,data/spes/spes_*.csv,5912
+data/csv/regions/CH01.csv,superseded,data/spes/spes_*.csv,5896
+data/csv/regions/CH02.csv,superseded,data/spes/spes_*.csv,5862
+data/csv/regions/CH03.csv,superseded,data/spes/spes_*.csv,5792
+data/csv/regions/CH04.csv,superseded,data/spes/spes_*.csv,5597
+data/csv/regions/CH05.csv,superseded,data/spes/spes_*.csv,5687
+data/csv/regions/CH06.csv,superseded,data/spes/spes_*.csv,5779
+data/csv/regions/CH07.csv,superseded,data/spes/spes_*.csv,5571
+data/csv/regions/CY00.csv,superseded,data/spes/spes_*.csv,5277
+data/csv/regions/CZ01.csv,superseded,data/spes/spes_*.csv,5252
+data/csv/regions/CZ02.csv,superseded,data/spes/spes_*.csv,5610
+data/csv/regions/CZ03.csv,superseded,data/spes/spes_*.csv,5410
+data/csv/regions/CZ04.csv,superseded,data/spes/spes_*.csv,5493
+data/csv/regions/CZ05.csv,superseded,data/spes/spes_*.csv,5510
+data/csv/regions/CZ06.csv,superseded,data/spes/spes_*.csv,5476
+data/csv/regions/CZ07.csv,superseded,data/spes/spes_*.csv,5580
+data/csv/regions/CZ08.csv,superseded,data/spes/spes_*.csv,5555
+data/csv/regions/DE11.csv,superseded,data/spes/spes_*.csv,5367
+data/csv/regions/DE12.csv,superseded,data/spes/spes_*.csv,5384
+data/csv/regions/DE13.csv,superseded,data/spes/spes_*.csv,5355
+data/csv/regions/DE14.csv,superseded,data/spes/spes_*.csv,5381
+data/csv/regions/DE21.csv,superseded,data/spes/spes_*.csv,5402
+data/csv/regions/DE22.csv,superseded,data/spes/spes_*.csv,5435
+data/csv/regions/DE23.csv,superseded,data/spes/spes_*.csv,5379
+data/csv/regions/DE24.csv,superseded,data/spes/spes_*.csv,5438
+data/csv/regions/DE25.csv,superseded,data/spes/spes_*.csv,5468
+data/csv/regions/DE26.csv,superseded,data/spes/spes_*.csv,5468
+data/csv/regions/DE27.csv,superseded,data/spes/spes_*.csv,5356
+data/csv/regions/DE30.csv,superseded,data/spes/spes_*.csv,5294
+data/csv/regions/DE40.csv,superseded,data/spes/spes_*.csv,5429
+data/csv/regions/DE41.csv,superseded,data/spes/spes_*.csv,4503
+data/csv/regions/DE42.csv,superseded,data/spes/spes_*.csv,4530
+data/csv/regions/DE50.csv,superseded,data/spes/spes_*.csv,5294
+data/csv/regions/DE60.csv,superseded,data/spes/spes_*.csv,5310
+data/csv/regions/DE71.csv,superseded,data/spes/spes_*.csv,5369
+data/csv/regions/DE72.csv,superseded,data/spes/spes_*.csv,5316
+data/csv/regions/DE73.csv,superseded,data/spes/spes_*.csv,5299
+data/csv/regions/DE80.csv,superseded,data/spes/spes_*.csv,5736
+data/csv/regions/DE91.csv,superseded,data/spes/spes_*.csv,5431
+data/csv/regions/DE92.csv,superseded,data/spes/spes_*.csv,5357
+data/csv/regions/DE93.csv,superseded,data/spes/spes_*.csv,5364
+data/csv/regions/DE94.csv,superseded,data/spes/spes_*.csv,5386
+data/csv/regions/DEA1.csv,superseded,data/spes/spes_*.csv,5426
+data/csv/regions/DEA2.csv,superseded,data/spes/spes_*.csv,5249
+data/csv/regions/DEA3.csv,superseded,data/spes/spes_*.csv,5359
+data/csv/regions/DEA4.csv,superseded,data/spes/spes_*.csv,5304
+data/csv/regions/DEA5.csv,superseded,data/spes/spes_*.csv,5355
+data/csv/regions/DEB1.csv,superseded,data/spes/spes_*.csv,5321
+data/csv/regions/DEB2.csv,superseded,data/spes/spes_*.csv,5263
+data/csv/regions/DEB3.csv,superseded,data/spes/spes_*.csv,5603
+data/csv/regions/DEC0.csv,superseded,data/spes/spes_*.csv,5301
+data/csv/regions/DED1.csv,superseded,data/spes/spes_*.csv,4152
+data/csv/regions/DED2.csv,superseded,data/spes/spes_*.csv,5325
+data/csv/regions/DED3.csv,superseded,data/spes/spes_*.csv,4125
+data/csv/regions/DED4.csv,superseded,data/spes/spes_*.csv,5347
+data/csv/regions/DED5.csv,superseded,data/spes/spes_*.csv,5277
+data/csv/regions/DEE0.csv,superseded,data/spes/spes_*.csv,5520
+data/csv/regions/DEF0.csv,superseded,data/spes/spes_*.csv,5624
+data/csv/regions/DEG0.csv,superseded,data/spes/spes_*.csv,5411
+data/csv/regions/DK01.csv,superseded,data/spes/spes_*.csv,5491
+data/csv/regions/DK02.csv,superseded,data/spes/spes_*.csv,5445
+data/csv/regions/DK03.csv,superseded,data/spes/spes_*.csv,5464
+data/csv/regions/DK04.csv,superseded,data/spes/spes_*.csv,5494
+data/csv/regions/DK05.csv,superseded,data/spes/spes_*.csv,5471
+data/csv/regions/EE00.csv,superseded,data/spes/spes_*.csv,5047
+data/csv/regions/EL11.csv,superseded,data/spes/spes_*.csv,4999
+data/csv/regions/EL12.csv,superseded,data/spes/spes_*.csv,4675
+data/csv/regions/EL13.csv,superseded,data/spes/spes_*.csv,4631
+data/csv/regions/EL14.csv,superseded,data/spes/spes_*.csv,4475
+data/csv/regions/EL21.csv,superseded,data/spes/spes_*.csv,4421
+data/csv/regions/EL22.csv,superseded,data/spes/spes_*.csv,4519
+data/csv/regions/EL23.csv,superseded,data/spes/spes_*.csv,4569
+data/csv/regions/EL24.csv,superseded,data/spes/spes_*.csv,4573
+data/csv/regions/EL25.csv,superseded,data/spes/spes_*.csv,4552
+data/csv/regions/EL30.csv,superseded,data/spes/spes_*.csv,5433
+data/csv/regions/EL41.csv,superseded,data/spes/spes_*.csv,5651
+data/csv/regions/EL42.csv,superseded,data/spes/spes_*.csv,5667
+data/csv/regions/EL43.csv,superseded,data/spes/spes_*.csv,5446
+data/csv/regions/EL51.csv,superseded,data/spes/spes_*.csv,6091
+data/csv/regions/EL52.csv,superseded,data/spes/spes_*.csv,5788
+data/csv/regions/EL53.csv,superseded,data/spes/spes_*.csv,5710
+data/csv/regions/EL54.csv,superseded,data/spes/spes_*.csv,5443
+data/csv/regions/EL61.csv,superseded,data/spes/spes_*.csv,5510
+data/csv/regions/EL62.csv,superseded,data/spes/spes_*.csv,5572
+data/csv/regions/EL63.csv,superseded,data/spes/spes_*.csv,5653
+data/csv/regions/EL64.csv,superseded,data/spes/spes_*.csv,5681
+data/csv/regions/EL65.csv,superseded,data/spes/spes_*.csv,5619
+data/csv/regions/ES11.csv,superseded,data/spes/spes_*.csv,5318
+data/csv/regions/ES12.csv,superseded,data/spes/spes_*.csv,5766
+data/csv/regions/ES13.csv,superseded,data/spes/spes_*.csv,5402
+data/csv/regions/ES21.csv,superseded,data/spes/spes_*.csv,5457
+data/csv/regions/ES22.csv,superseded,data/spes/spes_*.csv,5843
+data/csv/regions/ES23.csv,superseded,data/spes/spes_*.csv,5385
+data/csv/regions/ES24.csv,superseded,data/spes/spes_*.csv,5350
+data/csv/regions/ES30.csv,superseded,data/spes/spes_*.csv,5605
+data/csv/regions/ES41.csv,superseded,data/spes/spes_*.csv,5593
+data/csv/regions/ES42.csv,superseded,data/spes/spes_*.csv,5630
+data/csv/regions/ES43.csv,superseded,data/spes/spes_*.csv,5503
+data/csv/regions/ES51.csv,superseded,data/spes/spes_*.csv,5399
+data/csv/regions/ES52.csv,superseded,data/spes/spes_*.csv,5711
+data/csv/regions/ES53.csv,superseded,data/spes/spes_*.csv,5512
+data/csv/regions/ES61.csv,superseded,data/spes/spes_*.csv,5472
+data/csv/regions/ES62.csv,superseded,data/spes/spes_*.csv,5645
+data/csv/regions/ES63.csv,superseded,data/spes/spes_*.csv,5438
+data/csv/regions/ES64.csv,superseded,data/spes/spes_*.csv,5506
+data/csv/regions/ES70.csv,superseded,data/spes/spes_*.csv,5384
+data/csv/regions/FI13.csv,superseded,data/spes/spes_*.csv,4533
+data/csv/regions/FI18.csv,superseded,data/spes/spes_*.csv,4587
+data/csv/regions/FI19.csv,superseded,data/spes/spes_*.csv,5557
+data/csv/regions/FI1A.csv,superseded,data/spes/spes_*.csv,4614
+data/csv/regions/FI1B.csv,superseded,data/spes/spes_*.csv,5772
+data/csv/regions/FI1C.csv,superseded,data/spes/spes_*.csv,5666
+data/csv/regions/FI1D.csv,superseded,data/spes/spes_*.csv,5939
+data/csv/regions/FI20.csv,superseded,data/spes/spes_*.csv,5218
+data/csv/regions/FR10.csv,superseded,data/spes/spes_*.csv,5425
+data/csv/regions/FR21.csv,superseded,data/spes/spes_*.csv,4542
+data/csv/regions/FR22.csv,superseded,data/spes/spes_*.csv,4297
+data/csv/regions/FR23.csv,superseded,data/spes/spes_*.csv,4457
+data/csv/regions/FR24.csv,superseded,data/spes/spes_*.csv,4217
+data/csv/regions/FR25.csv,superseded,data/spes/spes_*.csv,4443
+data/csv/regions/FR26.csv,superseded,data/spes/spes_*.csv,4298
+data/csv/regions/FR30.csv,superseded,data/spes/spes_*.csv,4596
+data/csv/regions/FR41.csv,superseded,data/spes/spes_*.csv,4295
+data/csv/regions/FR42.csv,superseded,data/spes/spes_*.csv,4203
+data/csv/regions/FR43.csv,superseded,data/spes/spes_*.csv,4429
+data/csv/regions/FR51.csv,superseded,data/spes/spes_*.csv,4484
+data/csv/regions/FR52.csv,superseded,data/spes/spes_*.csv,4272
+data/csv/regions/FR53.csv,superseded,data/spes/spes_*.csv,4488
+data/csv/regions/FR61.csv,superseded,data/spes/spes_*.csv,4319
+data/csv/regions/FR62.csv,superseded,data/spes/spes_*.csv,4453
+data/csv/regions/FR63.csv,superseded,data/spes/spes_*.csv,4272
+data/csv/regions/FR71.csv,superseded,data/spes/spes_*.csv,4347
+data/csv/regions/FR72.csv,superseded,data/spes/spes_*.csv,4292
+data/csv/regions/FR81.csv,superseded,data/spes/spes_*.csv,4591
+data/csv/regions/FR82.csv,superseded,data/spes/spes_*.csv,4805
+data/csv/regions/FR83.csv,superseded,data/spes/spes_*.csv,4209
+data/csv/regions/FR91.csv,superseded,data/spes/spes_*.csv,4328
+data/csv/regions/FR92.csv,superseded,data/spes/spes_*.csv,4338
+data/csv/regions/FR93.csv,superseded,data/spes/spes_*.csv,4220
+data/csv/regions/FR94.csv,superseded,data/spes/spes_*.csv,4247
+data/csv/regions/FRB0.csv,superseded,data/spes/spes_*.csv,5587
+data/csv/regions/FRC1.csv,superseded,data/spes/spes_*.csv,5176
+data/csv/regions/FRC2.csv,superseded,data/spes/spes_*.csv,5290
+data/csv/regions/FRD1.csv,superseded,data/spes/spes_*.csv,5340
+data/csv/regions/FRD2.csv,superseded,data/spes/spes_*.csv,5352
+data/csv/regions/FRE1.csv,superseded,data/spes/spes_*.csv,5452
+data/csv/regions/FRE2.csv,superseded,data/spes/spes_*.csv,5171
+data/csv/regions/FRF1.csv,superseded,data/spes/spes_*.csv,5122
+data/csv/regions/FRF2.csv,superseded,data/spes/spes_*.csv,5393
+data/csv/regions/FRF3.csv,superseded,data/spes/spes_*.csv,5205
+data/csv/regions/FRG0.csv,superseded,data/spes/spes_*.csv,5393
+data/csv/regions/FRH0.csv,superseded,data/spes/spes_*.csv,5177
+data/csv/regions/FRI1.csv,superseded,data/spes/spes_*.csv,5200
+data/csv/regions/FRI2.csv,superseded,data/spes/spes_*.csv,5146
+data/csv/regions/FRI3.csv,superseded,data/spes/spes_*.csv,5419
+data/csv/regions/FRJ1.csv,superseded,data/spes/spes_*.csv,5506
+data/csv/regions/FRJ2.csv,superseded,data/spes/spes_*.csv,5358
+data/csv/regions/FRK1.csv,superseded,data/spes/spes_*.csv,5169
+data/csv/regions/FRK2.csv,superseded,data/spes/spes_*.csv,5277
+data/csv/regions/FRL0.csv,superseded,data/spes/spes_*.csv,5746
+data/csv/regions/FRM0.csv,superseded,data/spes/spes_*.csv,5069
+data/csv/regions/FRY1.csv,superseded,data/spes/spes_*.csv,5238
+data/csv/regions/FRY2.csv,superseded,data/spes/spes_*.csv,5284
+data/csv/regions/FRY3.csv,superseded,data/spes/spes_*.csv,5056
+data/csv/regions/FRY4.csv,superseded,data/spes/spes_*.csv,5257
+data/csv/regions/FRY5.csv,superseded,data/spes/spes_*.csv,4856
+data/csv/regions/GR11.csv,superseded,data/spes/spes_*.csv,4788
+data/csv/regions/GR12.csv,superseded,data/spes/spes_*.csv,4491
+data/csv/regions/GR13.csv,superseded,data/spes/spes_*.csv,4437
+data/csv/regions/GR14.csv,superseded,data/spes/spes_*.csv,4248
+data/csv/regions/GR21.csv,superseded,data/spes/spes_*.csv,4194
+data/csv/regions/GR22.csv,superseded,data/spes/spes_*.csv,4302
+data/csv/regions/GR23.csv,superseded,data/spes/spes_*.csv,4356
+data/csv/regions/GR24.csv,superseded,data/spes/spes_*.csv,4356
+data/csv/regions/GR25.csv,superseded,data/spes/spes_*.csv,4329
+data/csv/regions/GR30.csv,superseded,data/spes/spes_*.csv,4167
+data/csv/regions/GR41.csv,superseded,data/spes/spes_*.csv,4356
+data/csv/regions/GR42.csv,superseded,data/spes/spes_*.csv,4329
+data/csv/regions/GR43.csv,superseded,data/spes/spes_*.csv,4140
+data/csv/regions/HR01.csv,superseded,data/spes/spes_*.csv,4513
+data/csv/regions/HR02.csv,superseded,data/spes/spes_*.csv,5219
+data/csv/regions/HR03.csv,superseded,data/spes/spes_*.csv,5638
+data/csv/regions/HR04.csv,superseded,data/spes/spes_*.csv,5608
+data/csv/regions/HR05.csv,superseded,data/spes/spes_*.csv,5069
+data/csv/regions/HR06.csv,superseded,data/spes/spes_*.csv,5220
+data/csv/regions/HU10.csv,superseded,data/spes/spes_*.csv,5450
+data/csv/regions/HU11.csv,superseded,data/spes/spes_*.csv,5507
+data/csv/regions/HU12.csv,superseded,data/spes/spes_*.csv,5437
+data/csv/regions/HU21.csv,superseded,data/spes/spes_*.csv,5858
+data/csv/regions/HU22.csv,superseded,data/spes/spes_*.csv,5775
+data/csv/regions/HU23.csv,superseded,data/spes/spes_*.csv,5832
+data/csv/regions/HU31.csv,superseded,data/spes/spes_*.csv,5945
+data/csv/regions/HU32.csv,superseded,data/spes/spes_*.csv,5770
+data/csv/regions/HU33.csv,superseded,data/spes/spes_*.csv,5679
+data/csv/regions/IE01.csv,superseded,data/spes/spes_*.csv,5633
+data/csv/regions/IE02.csv,superseded,data/spes/spes_*.csv,5382
+data/csv/regions/IE04.csv,superseded,data/spes/spes_*.csv,5766
+data/csv/regions/IE05.csv,superseded,data/spes/spes_*.csv,5410
+data/csv/regions/IE06.csv,superseded,data/spes/spes_*.csv,5742
+data/csv/regions/IS00.csv,superseded,data/spes/spes_*.csv,4941
+data/csv/regions/ITC1.csv,superseded,data/spes/spes_*.csv,5345
+data/csv/regions/ITC2.csv,superseded,data/spes/spes_*.csv,5980
+data/csv/regions/ITC3.csv,superseded,data/spes/spes_*.csv,5321
+data/csv/regions/ITC4.csv,superseded,data/spes/spes_*.csv,5364
+data/csv/regions/ITD1.csv,superseded,data/spes/spes_*.csv,4673
+data/csv/regions/ITD2.csv,superseded,data/spes/spes_*.csv,4484
+data/csv/regions/ITD3.csv,superseded,data/spes/spes_*.csv,3971
+data/csv/regions/ITD4.csv,superseded,data/spes/spes_*.csv,4376
+data/csv/regions/ITD5.csv,superseded,data/spes/spes_*.csv,4187
+data/csv/regions/ITE1.csv,superseded,data/spes/spes_*.csv,3998
+data/csv/regions/ITE2.csv,superseded,data/spes/spes_*.csv,3971
+data/csv/regions/ITE3.csv,superseded,data/spes/spes_*.csv,3971
+data/csv/regions/ITE4.csv,superseded,data/spes/spes_*.csv,3944
+data/csv/regions/ITF1.csv,superseded,data/spes/spes_*.csv,5344
+data/csv/regions/ITF2.csv,superseded,data/spes/spes_*.csv,5310
+data/csv/regions/ITF3.csv,superseded,data/spes/spes_*.csv,5372
+data/csv/regions/ITF4.csv,superseded,data/spes/spes_*.csv,5353
+data/csv/regions/ITF5.csv,superseded,data/spes/spes_*.csv,5428
+data/csv/regions/ITF6.csv,superseded,data/spes/spes_*.csv,5394
+data/csv/regions/ITG1.csv,superseded,data/spes/spes_*.csv,5281
+data/csv/regions/ITG2.csv,superseded,data/spes/spes_*.csv,5389
+data/csv/regions/ITH1.csv,superseded,data/spes/spes_*.csv,6033
+data/csv/regions/ITH2.csv,superseded,data/spes/spes_*.csv,5849
+data/csv/regions/ITH3.csv,superseded,data/spes/spes_*.csv,5263
+data/csv/regions/ITH4.csv,superseded,data/spes/spes_*.csv,5653
+data/csv/regions/ITH5.csv,superseded,data/spes/spes_*.csv,5470
+data/csv/regions/ITI1.csv,superseded,data/spes/spes_*.csv,5278
+data/csv/regions/ITI2.csv,superseded,data/spes/spes_*.csv,5245
+data/csv/regions/ITI3.csv,superseded,data/spes/spes_*.csv,5262
+data/csv/regions/ITI4.csv,superseded,data/spes/spes_*.csv,5214
+data/csv/regions/LI00.csv,superseded,data/spes/spes_*.csv,3992
+data/csv/regions/LT00.csv,superseded,data/spes/spes_*.csv,4759
+data/csv/regions/LT01.csv,superseded,data/spes/spes_*.csv,5574
+data/csv/regions/LT02.csv,superseded,data/spes/spes_*.csv,6106
+data/csv/regions/LU00.csv,superseded,data/spes/spes_*.csv,5277
+data/csv/regions/LV00.csv,superseded,data/spes/spes_*.csv,5236
+data/csv/regions/ME00.csv,superseded,data/spes/spes_*.csv,5122
+data/csv/regions/MK00.csv,superseded,data/spes/spes_*.csv,5981
+data/csv/regions/MT00.csv,superseded,data/spes/spes_*.csv,5005
+data/csv/regions/NL11.csv,superseded,data/spes/spes_*.csv,5415
+data/csv/regions/NL12.csv,superseded,data/spes/spes_*.csv,5426
+data/csv/regions/NL13.csv,superseded,data/spes/spes_*.csv,5413
+data/csv/regions/NL21.csv,superseded,data/spes/spes_*.csv,5490
+data/csv/regions/NL22.csv,superseded,data/spes/spes_*.csv,5489
+data/csv/regions/NL23.csv,superseded,data/spes/spes_*.csv,5459
+data/csv/regions/NL31.csv,superseded,data/spes/spes_*.csv,5377
+data/csv/regions/NL32.csv,superseded,data/spes/spes_*.csv,5573
+data/csv/regions/NL33.csv,superseded,data/spes/spes_*.csv,5542
+data/csv/regions/NL34.csv,superseded,data/spes/spes_*.csv,5373
+data/csv/regions/NL41.csv,superseded,data/spes/spes_*.csv,5574
+data/csv/regions/NL42.csv,superseded,data/spes/spes_*.csv,5522
+data/csv/regions/NO01.csv,superseded,data/spes/spes_*.csv,5394
+data/csv/regions/NO02.csv,superseded,data/spes/spes_*.csv,5299
+data/csv/regions/NO03.csv,superseded,data/spes/spes_*.csv,5354
+data/csv/regions/NO04.csv,superseded,data/spes/spes_*.csv,5430
+data/csv/regions/NO05.csv,superseded,data/spes/spes_*.csv,5244
+data/csv/regions/NO06.csv,superseded,data/spes/spes_*.csv,5719
+data/csv/regions/NO07.csv,superseded,data/spes/spes_*.csv,5350
+data/csv/regions/NO08.csv,superseded,data/spes/spes_*.csv,4877
+data/csv/regions/NO09.csv,superseded,data/spes/spes_*.csv,5098
+data/csv/regions/NO0A.csv,superseded,data/spes/spes_*.csv,4805
+data/csv/regions/NO0B.csv,superseded,data/spes/spes_*.csv,4348
+data/csv/regions/PL11.csv,superseded,data/spes/spes_*.csv,4342
+data/csv/regions/PL12.csv,superseded,data/spes/spes_*.csv,4359
+data/csv/regions/PL21.csv,superseded,data/spes/spes_*.csv,5532
+data/csv/regions/PL22.csv,superseded,data/spes/spes_*.csv,5466
+data/csv/regions/PL31.csv,superseded,data/spes/spes_*.csv,4266
+data/csv/regions/PL32.csv,superseded,data/spes/spes_*.csv,4375
+data/csv/regions/PL33.csv,superseded,data/spes/spes_*.csv,4500
+data/csv/regions/PL34.csv,superseded,data/spes/spes_*.csv,4311
+data/csv/regions/PL41.csv,superseded,data/spes/spes_*.csv,5516
+data/csv/regions/PL42.csv,superseded,data/spes/spes_*.csv,5685
+data/csv/regions/PL43.csv,superseded,data/spes/spes_*.csv,5451
+data/csv/regions/PL51.csv,superseded,data/spes/spes_*.csv,5590
+data/csv/regions/PL52.csv,superseded,data/spes/spes_*.csv,5429
+data/csv/regions/PL61.csv,superseded,data/spes/spes_*.csv,5708
+data/csv/regions/PL62.csv,superseded,data/spes/spes_*.csv,5743
+data/csv/regions/PL63.csv,superseded,data/spes/spes_*.csv,5423
+data/csv/regions/PL71.csv,superseded,data/spes/spes_*.csv,5381
+data/csv/regions/PL72.csv,superseded,data/spes/spes_*.csv,5580
+data/csv/regions/PL81.csv,superseded,data/spes/spes_*.csv,5378
+data/csv/regions/PL82.csv,superseded,data/spes/spes_*.csv,5442
+data/csv/regions/PL84.csv,superseded,data/spes/spes_*.csv,5397
+data/csv/regions/PL91.csv,superseded,data/spes/spes_*.csv,5680
+data/csv/regions/PL92.csv,superseded,data/spes/spes_*.csv,5684
+data/csv/regions/PT11.csv,superseded,data/spes/spes_*.csv,5314
+data/csv/regions/PT15.csv,superseded,data/spes/spes_*.csv,5388
+data/csv/regions/PT16.csv,superseded,data/spes/spes_*.csv,5470
+data/csv/regions/PT17.csv,superseded,data/spes/spes_*.csv,5946
+data/csv/regions/PT18.csv,superseded,data/spes/spes_*.csv,5424
+data/csv/regions/PT20.csv,superseded,data/spes/spes_*.csv,5937
+data/csv/regions/PT30.csv,superseded,data/spes/spes_*.csv,5955
+data/csv/regions/RO11.csv,superseded,data/spes/spes_*.csv,5528
+data/csv/regions/RO12.csv,superseded,data/spes/spes_*.csv,5414
+data/csv/regions/RO21.csv,superseded,data/spes/spes_*.csv,5481
+data/csv/regions/RO22.csv,superseded,data/spes/spes_*.csv,5469
+data/csv/regions/RO31.csv,superseded,data/spes/spes_*.csv,5574
+data/csv/regions/RO32.csv,superseded,data/spes/spes_*.csv,5665
+data/csv/regions/RO41.csv,superseded,data/spes/spes_*.csv,5693
+data/csv/regions/RO42.csv,superseded,data/spes/spes_*.csv,5365
+data/csv/regions/RS11.csv,superseded,data/spes/spes_*.csv,5479
+data/csv/regions/RS12.csv,superseded,data/spes/spes_*.csv,5882
+data/csv/regions/RS21.csv,superseded,data/spes/spes_*.csv,5946
+data/csv/regions/RS22.csv,superseded,data/spes/spes_*.csv,5908
+data/csv/regions/SE11.csv,superseded,data/spes/spes_*.csv,5405
+data/csv/regions/SE12.csv,superseded,data/spes/spes_*.csv,5683
+data/csv/regions/SE21.csv,superseded,data/spes/spes_*.csv,5660
+data/csv/regions/SE22.csv,superseded,data/spes/spes_*.csv,5445
+data/csv/regions/SE23.csv,superseded,data/spes/spes_*.csv,5513
+data/csv/regions/SE31.csv,superseded,data/spes/spes_*.csv,5704
+data/csv/regions/SE32.csv,superseded,data/spes/spes_*.csv,5678
+data/csv/regions/SE33.csv,superseded,data/spes/spes_*.csv,5555
+data/csv/regions/SI01.csv,superseded,data/spes/spes_*.csv,5208
+data/csv/regions/SI02.csv,superseded,data/spes/spes_*.csv,5206
+data/csv/regions/SI03.csv,superseded,data/spes/spes_*.csv,5608
+data/csv/regions/SI04.csv,superseded,data/spes/spes_*.csv,5587
+data/csv/regions/SK01.csv,superseded,data/spes/spes_*.csv,5750
+data/csv/regions/SK02.csv,superseded,data/spes/spes_*.csv,5819
+data/csv/regions/SK03.csv,superseded,data/spes/spes_*.csv,5785
+data/csv/regions/SK04.csv,superseded,data/spes/spes_*.csv,5820
+data/csv/regions/TR10.csv,superseded,data/spes/spes_*.csv,5137
+data/csv/regions/TR21.csv,superseded,data/spes/spes_*.csv,5735
+data/csv/regions/TR22.csv,superseded,data/spes/spes_*.csv,5525
+data/csv/regions/TR31.csv,superseded,data/spes/spes_*.csv,5051
+data/csv/regions/TR32.csv,superseded,data/spes/spes_*.csv,5598
+data/csv/regions/TR33.csv,superseded,data/spes/spes_*.csv,5958
+data/csv/regions/TR41.csv,superseded,data/spes/spes_*.csv,5670
+data/csv/regions/TR42.csv,superseded,data/spes/spes_*.csv,5985
+data/csv/regions/TR51.csv,superseded,data/spes/spes_*.csv,5037
+data/csv/regions/TR52.csv,superseded,data/spes/spes_*.csv,5330
+data/csv/regions/TR61.csv,superseded,data/spes/spes_*.csv,5603
+data/csv/regions/TR62.csv,superseded,data/spes/spes_*.csv,5316
+data/csv/regions/TR63.csv,superseded,data/spes/spes_*.csv,5790
+data/csv/regions/TR71.csv,superseded,data/spes/spes_*.csv,6323
+data/csv/regions/TR72.csv,superseded,data/spes/spes_*.csv,5536
+data/csv/regions/TR81.csv,superseded,data/spes/spes_*.csv,5701
+data/csv/regions/TR82.csv,superseded,data/spes/spes_*.csv,5700
+data/csv/regions/TR83.csv,superseded,data/spes/spes_*.csv,5758
+data/csv/regions/TR90.csv,superseded,data/spes/spes_*.csv,6299
+data/csv/regions/TRA1.csv,superseded,data/spes/spes_*.csv,5675
+data/csv/regions/TRA2.csv,superseded,data/spes/spes_*.csv,5729
+data/csv/regions/TRB1.csv,superseded,data/spes/spes_*.csv,5898
+data/csv/regions/TRB2.csv,superseded,data/spes/spes_*.csv,5597
+data/csv/regions/TRC1.csv,superseded,data/spes/spes_*.csv,5660
+data/csv/regions/TRC2.csv,superseded,data/spes/spes_*.csv,5568
+data/csv/regions/TRC3.csv,superseded,data/spes/spes_*.csv,5655
+data/csv/regions/UKC1.csv,superseded,data/spes/spes_*.csv,5717
+data/csv/regions/UKC2.csv,superseded,data/spes/spes_*.csv,6004
+data/csv/regions/UKD1.csv,superseded,data/spes/spes_*.csv,5322
+data/csv/regions/UKD2.csv,superseded,data/spes/spes_*.csv,4232
+data/csv/regions/UKD3.csv,superseded,data/spes/spes_*.csv,5616
+data/csv/regions/UKD4.csv,superseded,data/spes/spes_*.csv,5386
+data/csv/regions/UKD5.csv,superseded,data/spes/spes_*.csv,4286
+data/csv/regions/UKD6.csv,superseded,data/spes/spes_*.csv,5323
+data/csv/regions/UKD7.csv,superseded,data/spes/spes_*.csv,5388
+data/csv/regions/UKE1.csv,superseded,data/spes/spes_*.csv,6199
+data/csv/regions/UKE2.csv,superseded,data/spes/spes_*.csv,5516
+data/csv/regions/UKE3.csv,superseded,data/spes/spes_*.csv,5526
+data/csv/regions/UKE4.csv,superseded,data/spes/spes_*.csv,5500
+data/csv/regions/UKF1.csv,superseded,data/spes/spes_*.csv,5905
+data/csv/regions/UKF2.csv,superseded,data/spes/spes_*.csv,6369
+data/csv/regions/UKF3.csv,superseded,data/spes/spes_*.csv,5440
+data/csv/regions/UKG1.csv,superseded,data/spes/spes_*.csv,6407
+data/csv/regions/UKG2.csv,superseded,data/spes/spes_*.csv,5881
+data/csv/regions/UKG3.csv,superseded,data/spes/spes_*.csv,5500
+data/csv/regions/UKH1.csv,superseded,data/spes/spes_*.csv,5425
+data/csv/regions/UKH2.csv,superseded,data/spes/spes_*.csv,5910
+data/csv/regions/UKH3.csv,superseded,data/spes/spes_*.csv,5272
+data/csv/regions/UKI1.csv,superseded,data/spes/spes_*.csv,4994
+data/csv/regions/UKI2.csv,superseded,data/spes/spes_*.csv,5015
+data/csv/regions/UKI3.csv,superseded,data/spes/spes_*.csv,5573
+data/csv/regions/UKI4.csv,superseded,data/spes/spes_*.csv,5598
+data/csv/regions/UKI5.csv,superseded,data/spes/spes_*.csv,6012
+data/csv/regions/UKI6.csv,superseded,data/spes/spes_*.csv,5637
+data/csv/regions/UKI7.csv,superseded,data/spes/spes_*.csv,5957
+data/csv/regions/UKJ1.csv,superseded,data/spes/spes_*.csv,6303
+data/csv/regions/UKJ2.csv,superseded,data/spes/spes_*.csv,5952
+data/csv/regions/UKJ3.csv,superseded,data/spes/spes_*.csv,5857
+data/csv/regions/UKJ4.csv,superseded,data/spes/spes_*.csv,5191
+data/csv/regions/UKK1.csv,superseded,data/spes/spes_*.csv,6459
+data/csv/regions/UKK2.csv,superseded,data/spes/spes_*.csv,5649
+data/csv/regions/UKK3.csv,superseded,data/spes/spes_*.csv,5881
+data/csv/regions/UKK4.csv,superseded,data/spes/spes_*.csv,5248
+data/csv/regions/UKL1.csv,superseded,data/spes/spes_*.csv,5822
+data/csv/regions/UKL2.csv,superseded,data/spes/spes_*.csv,5392
+data/csv/regions/UKM2.csv,superseded,data/spes/spes_*.csv,5277
+data/csv/regions/UKM3.csv,superseded,data/spes/spes_*.csv,5287
+data/csv/regions/UKM5.csv,superseded,data/spes/spes_*.csv,5688
+data/csv/regions/UKM6.csv,superseded,data/spes/spes_*.csv,5697
+data/csv/regions/UKM7.csv,superseded,data/spes/spes_*.csv,5533
+data/csv/regions/UKM8.csv,superseded,data/spes/spes_*.csv,5648
+data/csv/regions/UKM9.csv,superseded,data/spes/spes_*.csv,5522
+data/csv/regions/UKN0.csv,superseded,data/spes/spes_*.csv,5575
+data/csv/regions/XK00.csv,superseded,data/spes/spes_*.csv,3858
+data/geo/NUTS_AT_2024.csv,identical,data/geo/geo-temporal/ref-nuts-2024-03m.svg/NUTS_AT_2024.csv,92282
+data/geo/NUTS_BN_03M_2024_3035_LEVL_0.svg,superseded,data/geo/geo-temporal/editions.json,639680
+data/geo/NUTS_RG_03M_2024_3035_LEVL_0.svg,superseded,data/geo/geo-temporal/editions.json,678994
+data/geo/NUTS_RG_10M_2024_3035_LEVL_2.svg,superseded,data/geo/geo-temporal/editions.json,365993
+data/geo/geo-temporal/ref-nuts-2027-03m.svg/NUTS_RG_03M_2027_3035_LEVL_2.svg copy.zip,identical,data/geo/geo-temporal/ref-nuts-2027-03m.svg/NUTS_RG_03M_2027_3035_LEVL_2.svg.zip,445644
+data/image.png,review,No active page dependency,82067
+data/mds/mds.json,superseded,data/analysis/distances_and_mds.json,70533
+data/meta/measure-catalog.json,superseded,data/meta/measure_catalog.csv + data/aux/colors.csv + data/analysis/data_coverage.json,20831
+data/meta/measures.csv,superseded,data/meta/measure_catalog.csv,1278827
+data/meta/spes_scores.csv,superseded,data/spes/spes_*.csv,121663
+docs/proposed-data-flow.html,superseded,docs/data-flow.html + docs/data-workflow.html,23733
+docs/proposed-data-flow.svg,superseded,docs/data-flow.html + docs/data-workflow.html,20466
+static/graphics/logo.png,review,No active page dependency,157482
+static/graphics/previous/logo-eudataatlas-1.png,review,No active page dependency,52618
+static/graphics/previous/page-similarity.png,identical,static/graphics/page-similarity.png,505001
+static/js/classification.js,superseded,static/js/classification_treevis.js,10753
+static/js/heatmap-mds.js,superseded,static/js/similarity.js,3231
+static/js/heatmap-order.js,superseded,static/js/similarity.js,3983
+static/js/heatmap.js,superseded,static/js/similarity.js,18639
+static/js/measure-comparison.js,superseded,static/js/similarity.js,13396
+static/js/region-similarity.js,superseded,static/js/similarity.js,10024

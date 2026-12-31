@@ -20,10 +20,11 @@ services:
       - ./static:/usr/share/nginx/html/static:ro
       - ./docs:/usr/share/nginx/html/docs:ro
       - ./data/analysis:/usr/share/nginx/html/data/analysis:ro
-      - ./data/csv:/usr/share/nginx/html/data/csv:ro
+      - ./data/measures:/usr/share/nginx/html/data/measures:ro
+      - ./data/aux:/usr/share/nginx/html/data/aux:ro
+      - ./data/spes:/usr/share/nginx/html/data/spes:ro
       - ./data/manual:/usr/share/nginx/html/data/manual:ro
       - ./data/meta:/usr/share/nginx/html/data/meta:ro
       - ./data/geo:/usr/share/nginx/html/data/geo:ro
-      - ./data/mds:/usr/share/nginx/html/data/mds:ro
       - ./data/flags:/usr/share/nginx/html/data/flags:ro
     restart: unless-stopped

@@ -3,3 +3,16 @@
 **/__pycache__
 *.py[cod]
 data/raw
+
+# Keep retired exports and scripts out of the image if restored locally.
+data/csv
+data/mds
+data/meta/measure-catalog.json
+data/meta/measures.csv
+data/meta/spes_scores.csv
+data/analysis/heatmap.json
+static/js/classification.js
+static/js/heatmap*.js
+static/js/measure-comparison.js
+static/js/region-similarity.js
+docs/proposed-data-flow.*

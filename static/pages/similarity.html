@@ -7,13 +7,10 @@
   <link rel="stylesheet" href="../css/styles.css?v=theme-logos">
   <link rel="stylesheet" href="../css/heatmap.css?v=section-list">
   <script src="../js/theme.js"></script>
-  <script defer src="../js/site-config.js"></script>
+  <script defer src="../js/formatting.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
-  <script defer src="../js/heatmap-order.js?v=shared"></script>
-  <script defer src="../js/heatmap-mds.js?v=measures"></script>
-  <script defer src="../js/measure-comparison.js?v=release"></script>
-  <script defer src="../js/heatmap.js?v=shared"></script>
-  <script type="module" src="../js/mds.js"></script>
+  <script type="module" src="../js/similarity.js"></script>
+
 </head>
 <body>
   <main>
@@ -23,7 +20,7 @@
       <span id="counts" role="status">Reading country values…</span>
     </header>
     <div class="analysis-overview">
-      <p class="analysis-intro">Explore which countries have similar values across measures and which measures show similar patterns across countries. Move the year slider to compare heatmaps over time. Use the matrices to inspect pairs, or switch to multidimensional scaling (MDS) to see which countries or measures cluster together. The regional plot compares profiles across measures using the latest available observations.</p>
+      <p class="analysis-intro">Explore which countries have similar values across measures and which measures show similar patterns across countries. Move the year slider to compare heatmaps over time. Use the matrices to inspect pairs, or switch to multidimensional scaling (MDS) to see which countries or measures cluster together. The regional plot compares profiles across measures for the selected year.</p>
       <nav class="section-links" aria-labelledby="explore-title">
         <h2 id="explore-title">Explore similarities:</h2>
         <ul>
@@ -129,7 +126,7 @@
       <div id="brushed-measures" hidden>
         <strong role="status"></strong>
       </div>
-      <p class="measure-guide">Each row is a measure. Flags identify countries in the left heatmap. The matrix and MDS use the same comparisons as the heatmap ordering. Use the similarity buttons above to change the comparison year or include all years. Hover or use the arrow keys to inspect values. Drag across rows to expand their labels. Release to clear.</p>
+      <p class="measure-guide">Each row is a measure. Flags identify countries in the left heatmap. The matrix and MDS compare measures across regions in the selected year. The ordering controls change only the order. Hover or use the arrow keys to inspect values. Drag across rows to expand their labels. Release to clear.</p>
     </section>
     <section class="region-similarity" aria-labelledby="region-heading">
       <h2 class="row-title" id="region-heading">Region similarity</h2>
@@ -154,7 +151,7 @@
           </div>
           <svg id="mds-plot" role="group" aria-label="Similarity across measures"></svg>
           <div id="mds-tip" hidden></div>
-          <p>Nearby points represent similar profiles. Colors identify countries. Drag to pan, scroll or pinch to zoom. This plot uses the latest comparable year for each measure, independently of the timeline above.</p>
+          <p>Nearby points represent similar profiles. Colors identify countries. Drag to pan, scroll or pinch to zoom. The timeline above controls the year. Missing regional inputs use same-year country data where available.</p>
         </div>
         <aside aria-labelledby="mds-country-title">
           <h3 class="widget-title" id="mds-country-title">Countries</h3>

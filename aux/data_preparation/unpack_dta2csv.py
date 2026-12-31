@@ -1,12 +1,14 @@
+"""Export local Stata measures, labels and a classification-free catalog.
+Preserve source values and IDs. Directions in the manual CSV are editorial
+estimates, seeded from SPES where possible. Apply each direction to all numeric
+subcolumns except space-separated opposite_columns in that row. Neutral means largest first without a welfare judgment.
+No country substitution in observations or their annual ranks.
+"""
+import re
+from aux.utils import DATA, classification, fields, measure, ranks
 from pathlib import Path
 
 import pandas as pd
-
-"Converts DTA data, downloaded from Eurostat, into CSV format and extracts metadata into a separate text file."
-
-DATA_DIR = Path(__file__).resolve().parents[1] / "data"
-RAW_DIR = DATA_DIR / "raw/measures"
-CSV_DIR = DATA_DIR / "csv/measures"
 
 
 def write_metadata(stata_file: Path, metadata_file: Path) -> None:
@@ -28,44 +30,36 @@ def write_metadata(stata_file: Path, metadata_file: Path) -> None:
     metadata_file.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
-def main(raw_dir: Path = RAW_DIR, csv_dir: Path = CSV_DIR) -> int:
-    if not raw_dir.is_dir():
-        print(f"Raw data folder not found: {raw_dir}")
-        return 1
-
-    stata_files = sorted(
-        path
-        for path in raw_dir.glob("*")
-        if path.is_file() and path.suffix.lower() == ".dta"
-    )
-    if not stata_files:
-        print(f"No .dta files found in {raw_dir}")
-        return 0
-
-    try:
-        csv_dir.mkdir(parents=True, exist_ok=True)
-    except OSError as error:
-        print(f"Could not create CSV output folder {csv_dir}: {error}")
-        return 1
-
-    failures = 0
-    for stata_file in stata_files:
-        csv_file = csv_dir / stata_file.relative_to(raw_dir).with_suffix(".csv")
-        metadata_file = csv_file.with_suffix(".txt")
-        try:
-            csv_file.parent.mkdir(parents=True, exist_ok=True)
-            pd.read_stata(stata_file).to_csv(csv_file, index=False)
-            write_metadata(stata_file, metadata_file)
-        except (OSError, UnicodeError, ValueError) as error:
-            print(f"Failed to convert {stata_file}: {error}")
-            failures += 1
-        else:
-            print(f"Converted {stata_file} -> {csv_file} and {metadata_file}")
-
-    converted = len(stata_files) - failures
-    print(f"Finished: {converted} converted, {failures} failed.")
-    return 1 if failures else 0
+def main():
+    tags = classification()
+    entries = []
+    for path in sorted((DATA / 'raw/measures').glob('*.dta'), key=lambda p:p.stem.lower()):
+        name = path.stem
+        dest = measure(name)
+        dest.parent.mkdir(exist_ok=True)
+        frame = pd.read_stata(path, convert_categoricals=False)
+        cols = fields(frame)
+        direction = tags.direction.get(name, 'neutral')
+        opposite = tags.opposite_columns.get(name,'').split()
+        if direction not in ('lower','higher','neutral') or set(opposite)-set(cols):
+            raise ValueError(f'Check classification directions for {name}')
+        ranked = ranks(frame[cols], frame.NUTS_ID, frame.Year, direction)
+        if opposite:
+            ranked[opposite] = ranks(frame[opposite],frame.NUTS_ID,frame.Year,
+                                     'higher' if direction == 'lower' else 'lower')
+        pd.concat([frame, ranked.add_suffix('_rank')], axis=1).to_csv(dest, index=False)
+        txt = dest.with_suffix('.txt')
+        write_metadata(path, txt)
+        labels = dict(re.findall(r'^- (.*?): (.*)$', txt.read_text(), re.M))
+        desc = labels.get(cols[0], '') if cols else ''
+        entries.append(dict(measure_id=name, name=re.sub(r'(?<=[a-z])(?=[A-Z])',' ',name.replace('_',' ')),
+                            description='' if desc.startswith('No description recorded') else desc,
+                            csv=str(dest.relative_to(DATA.parent)), txt=str(txt.relative_to(DATA.parent))))
+    assert entries and len({r['csv'] for r in entries}) == len(entries)
+    (DATA / 'meta').mkdir(exist_ok=True)
+    pd.DataFrame(entries).to_csv(DATA / 'meta/measure_catalog.csv', index=False)
+    print(len(entries), 'measures')
 
 
-if __name__ == "__main__":
-    raise SystemExit(main())
+if __name__ == '__main__':
+    main()

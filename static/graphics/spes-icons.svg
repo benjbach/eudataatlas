@@ -38,4 +38,7 @@
   <symbol id="empowerment" viewBox="0 0 24 24">
     <path d="M2 9H8L19 3V19L8 14H2ZM8 9V14L11 21H6L4 14M22 9V13" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
   </symbol>
+  <symbol id="sdhd" viewBox="0 0 24 24">
+    <path d="M2 2H10V10H2ZM14 4H20V10H14ZM5 14H10V19H5ZM14 14H22V22H14Z" fill="currentColor" stroke="none"/>
+  </symbol>
 </svg>

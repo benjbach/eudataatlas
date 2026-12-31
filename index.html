@@ -19,23 +19,15 @@
       </header>
       <div class="atlas-layout">
         <section class="spes" aria-label="Measure classifications">
-          <div class="tree-controls" role="group" aria-label="Classification">
-            <label><input type="radio" name="classification" value="Eurostats"> Eurostats</label>
-            <label><input type="radio" name="classification" value="SPES"> SPES</label>
-            <label><input type="radio" name="classification" value="SPES2" checked> SPES · 2 levels</label>
-            <button type="button" aria-pressed="false" class="tree-auto">Automate<span></span></button>
-          </div>
           <div class="tree-search">
             <input id="measure-search" type="search" placeholder="Search measures" aria-label="Search measure names">
             <output for="measure-search"></output>
           </div>
           <div class="spes-scroll">
-            <div data-tree="Eurostats" hidden></div>
-            <div data-tree="SPES" hidden></div>
             <div data-tree="SPES2">Loading classifications…</div>
           </div>
           <script defer src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
-          <script defer src="static/js/classification.js"></script>
+          <script defer src="static/js/classification_treevis.js"></script>
         </section>
         <nav class="atlas-cards" aria-label="Atlas visualizations">
           <a class="atlas-card" href="static/pages/measures.html">

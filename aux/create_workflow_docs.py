@@ -9,7 +9,7 @@ from collections import defaultdict
 from graphlib import TopologicalSorter
 from itertools import combinations
 from statistics import mean
-import json
+import csv
 from html import escape
 from pathlib import Path
 import xml.etree.ElementTree as ET
@@ -18,9 +18,9 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 FILES = {
     "raw": "data/raw/measures/*.dta",
-    "csv": "data/csv/measures/*.csv",
-    "txt": "data/csv/measures/*.txt",
-    "meta": "data/meta/measures.csv",
+    "csv": "data/measures/measure_*.csv",
+    "txt": "data/measures/measure_*.txt",
+    "meta": "data/analysis/data_coverage.json",
     "zip": "data/geo/geo-temporal/**/*.svg.zip",
     "names": "data/geo/geo-temporal/ref-*/NUTS_AT_*.csv",
     "maps": "data/geo/geo-temporal/NUTS_*.svg",
@@ -28,13 +28,15 @@ FILES = {
     "ids": "data/geo/region_codes.json",
     "remote": "data/geo/NUTS_*_2024_*_{code}.svg",
     "changes": "data/analysis/region_changes.json",
-    "nuts": "data/csv/nuts2regions.csv",
-    "tags": "data/manual/classification.csv",
-    "detail": "data/csv/regions/{code}.csv",
-    "summary": "data/meta/spes_scores.csv",
-    "catalog": "data/meta/measure-catalog.json",
-    "heat": "data/analysis/heatmap.json",
-    "all": "data/mds/mds.json",
+    "spes": "data/spes/spes_*.csv",
+    "colors": "data/aux/colors.csv",
+    "calculate_colors.py": "aux/data_preparation/calculate_colors.py",
+    "analyze_data_coverage.py": "aux/analysis/analyze_data_coverage.py",
+    "analyze_distance_mds.py": "aux/analysis/analyze_distance_mds.py",
+    "tags": "data/manual/measure_classification.csv",
+    "descriptions": "data/manual/classification-description.csv",
+    "catalog": "data/meta/measure_catalog.csv",
+    "all": "data/analysis/distances_and_mds.json",
     "flags": "data/flags/*.svg",
     "icons": "static/graphics/spes-icons.svg",
     "questions": "data/manual/leader_questions.json",
@@ -44,7 +46,7 @@ FILES = {
     "out": "EUROSTAT_NUTS3/{dataset}.csv",
     "logs": "EUROSTAT_NUTS3/{inventory,failed}.csv",
     "unpack_dta2csv.py": "aux/data_preparation/unpack_dta2csv.py",
-    "calculate_SPES_indices.py": "aux/spes_calculation/calculate_SPES_indices.py",
+    "calculate_SPES_indices.py": "aux/spes/calculate_SPES_indices.py",
     "flow": "docs/data-flow.{html,svg}",
     "workflow": "docs/data-workflow.{html,svg}",
 }
@@ -61,59 +63,51 @@ def path(key):
 # steps the outputs are pages and the description starts with a widget name.
 STEPS = [
     ("Prepare measures and boundaries", "Individual measures and GISCO geography are prepared separately.", [
-        ("raw", "unpack_dta2csv.py", "csv txt",
-         "Convert individual Stata measures and extract the original variable labels."),
-        ("csv txt meta", "analyze_measure_data.py", "meta",
-         "Update descriptions, value ranges and coverage by year and geography for existing metadata rows."),
+        ("raw tags", "unpack_dta2csv.py", "csv txt catalog",
+         "Convert Stata observations, rank each numeric field by year and level, extract descriptions and publish the base catalogue."),
+        ("tags", "calculate_colors.py", "colors",
+         "Generate hierarchical colors and icon links from the manually maintained classification."),
         ("zip", "prepare_measure_maps.py", "maps ed ids",
          "Prepare map layers, an edition index and the regional code list. The polygon helper comes from compare_nuts2_changes.py."),
         ("zip", "compare_nuts2_changes.py", "changes",
          "Compare consecutive editions at NUTS levels 0–3. Record new IDs and percentage changes in area."),
     ]),
-    ("Compute regional scores and layouts", "Build the region directory before calculating scores. Rebuilding the directory clears the score columns.", [
-        ("meta ids names", "generate_nuts2regions.py", "nuts",
-         "Match coverage to valid region IDs and use the latest available names, including historical regions."),
-        ("nuts tags meta csv", "calculate_SPES_indices.py", "nuts detail summary",
-         "Use the latest observations for tagged measures. Compute scores and ranks, flag national inputs and export regional details."),
-        ("nuts tags meta csv", "spes_sdhd.py", "nuts",
-         "Provide the scoring functions. When run directly, use the same inputs to refresh the regional directory only."),
-        ("csv names ids", "generate_mds_regions_allmeasures.py", "all",
-         "Standardize the available observations and calculate separate two-dimensional layouts for regions and countries."),
-    ]),
-    ("Build static resources", "Local previews and GitHub Pages use the same files.", [
-        ("meta csv", "build_atlas_data.py", "catalog heat",
-         "Generate the measure catalog and extract country observations for the similarity heatmaps."),
+    ("Compute annual scores and layouts", "Run the analysis modules from the project root. Shared Python helpers live in aux/utils.py.", [
+        ("catalog csv tags ids names", "calculate_SPES_indices.py", "spes",
+         "Score regions and countries by year. Keep source flags, national substitutions, component scores, ranks and completeness."),
+        ("catalog csv tags colors spes", "analyze_data_coverage.py", "meta",
+         "Compute observed coverage for original data and derived indices separately."),
+        ("catalog csv tags ids names", "analyze_distance_mds.py", "all",
+         "Store six distance, observation and MDS results per year from 1999. Use only original measures."),
         ("", "create_workflow_docs.py", "flow workflow",
          "Generate both interactive pages and their SVG previews from the workflow definitions in this script."),
     ]),
     ("Explore the atlas", "Each row shows the data files, the browser script and the page that uses them.", [
-        ("tags catalog", "classification.js", "index",
-         "Classification trees · Group measures by Eurostats, SPES or the two-level SPES hierarchy."),
+        ("tags colors icons spes-indicators.js", "classification_treevis.js", "index",
+         "Classification tree · Link domains, dimensions and individual indicators to the explorer."),
         ("questions", "leader.js", "index",
          "Homepage questions · Cycle through the manually maintained questions."),
         ("images flow workflow", "", "index",
          "Homepage cards · Link to the tools and documentation with screenshot and SVG previews."),
-        ("catalog csv txt", "measure.js", "measures.html",
-         "Measure navigation · Load the selected CSV and show the description for the active column."),
-        ("csv ed maps names", "measure.js", "measures.html",
-         "Maps and small multiples · Match map editions to the year and show changes between consecutive years."),
-        ("csv ed flags", "measure.js", "measures.html",
+        ("catalog csv txt tags descriptions colors spes spes-indicators.js", "measures.js", "measures.html",
+         "Measure navigation · Follow the catalogue links to each ranked CSV and its description file. Show the SPES hierarchy and the manually written index descriptions."),
+        ("csv ed maps names", "measures.js", "measures.html",
+         "Regional maps · Match the boundary edition to the selected year."),
+        ("csv ed flags", "measures.js", "measures.html",
          "Country bars, beeswarm and timeline · Use the observations, country codes and local flags."),
-        ("catalog csv", "measure.js", "measures.html",
+        ("catalog csv", "measures.js", "measures.html",
          "Scatterplot · Match the two measures by year and geography to calculate correlation."),
-        ("remote names csv", "measure.js", "measures.html",
+        ("remote names csv", "measures.js", "measures.html",
          "Regional inset maps · Load three SVG layers per inset, local names and observed values."),
-        ("nuts tags icons", "region-profile.js", "measures.html",
-         "Region profiles · Display scores, ranks, raw values, icons and both parallel coordinate plots."),
-        ("nuts ed maps names", "measure.js", "measures.html",
-         "SDHD and domain maps · Use the regional directory for scores, stripes and base-measure previews."),
-        ("heat flags", "heatmap.js", "similarity.html",
-         "Country and measure similarity · heatmap-order.js, heatmap-mds.js and measure-comparison.js calculate and display comparisons."),
-        ("all flags", "mds.js", "similarity.html",
-         "Region similarity · Display the saved layouts and select countries using flag buttons."),
+        ("spes tags colors icons", "region-profile.js", "measures.html",
+         "Regional profiles · Link map hover to five parallel coordinate plots and show scores and ranks for selected regions."),
+        ("spes ed maps names", "measures.js", "measures.html",
+         "SDHD and domain maps · Use annual files for scores, stripes and base-measure previews."),
+        ("all flags", "similarity.js", "similarity.html",
+         "Annual comparisons · Display precomputed matrices and aligned layouts. Order rows and columns and color heatmaps in the browser."),
         ("zip changes", "nuts-changes.js", "nuts-changes.html",
          "Boundary changes · Load the original zipped polygons and apply the chosen area-change threshold to the JSON results."),
-        ("catalog meta", "data-coverage.js", "table",
+        ("meta", "data-coverage.js", "table",
          "Data coverage · Show missing data by year, country and region for each catalog entry."),
     ]),
     ("Optional download", "This standalone utility is independent of the atlas build.", [
@@ -124,20 +118,20 @@ STEPS = [
 
 
 def file_examples(key):
-    """Use repository-relative paths, keeping related measure examples aligned."""
+    """Show filenames only. The node title retains the full path."""
     pattern = path(key)
     if key in {"logs", "flow", "workflow"}:
         # Expand the exact pair even when generating docs for the first time.
         prefix, options = pattern.split("{")
         choices, suffix = options.split("}")
-        return [prefix + choice + suffix for choice in choices.split(",")]
+        return [Path(prefix + choice + suffix).name for choice in choices.split(",")]
     if key == "out":
-        names = sorted({p.relative_to(ROOT).as_posix() for folder in (ROOT, ROOT / "aux")
+        names = sorted({p.name for folder in (ROOT, ROOT / "aux")
                         for p in (folder / "EUROSTAT_NUTS3").glob("*.csv")
                         if p.name not in {"inventory.csv", "failed.csv"}})
         # The optional download isn't part of the static site. Illustrate
         # the filename convention without requiring a network connection.
-        return names[:3] or [pattern.replace("{dataset}", code)
+        return names[:3] or [Path(pattern).name.replace("{dataset}", code)
                              for code in ("demo_r_pjangrp3", "nama_10r_3gdp", "demo_r_d3dens")]
     if "*" not in pattern and "{code}" not in pattern:
         return []
@@ -145,15 +139,15 @@ def file_examples(key):
         pattern = "data/geo/geo-temporal/ref-*/NUTS_RG_03M_*_3035_LEVL_*.svg.zip"
     elif key == "remote":
         pattern = "data/geo/NUTS_*_2024_3035_LEVL_?_{code}.svg"
-    names = sorted(p.relative_to(ROOT).as_posix()
+    names = sorted(p.name
                    for p in ROOT.glob(pattern.replace("{code}", "*")) if p.is_file())
     if len(names) <= 3:
         return names
     preferred = {
         "raw": ("Activity", "GDP", "LifeExp"),
-        "csv": ("Activity", "GDP", "LifeExp"),
-        "txt": ("Activity", "GDP", "LifeExp"),
-        "detail": ("DE11", "FR10", "ITC1"),
+        "csv": ("measure_activity", "measure_gdp", "measure_lifeexp"),
+        "txt": ("measure_activity", "measure_gdp", "measure_lifeexp"),
+        "spes": ("spes_total_sdhd", "spes_domain_equity", "spes_dimension_innovation"),
         "flags": ("de", "fr", "it"),
     }
     selected = [name for name in names if Path(name).stem in preferred.get(key, ())]
@@ -178,8 +172,6 @@ def dependencies():
                     edges.add((src, script or outputs))
             if script:
                 edges.update((script, dst) for dst in targets)
-    for helper in ("heatmap-order.js", "heatmap-mds.js", "measure-comparison.js"):
-        edges.add((helper, "heatmap.js"))
     return sorted(edges)
 
 
@@ -281,7 +273,7 @@ def layout(edges, examples):
     labels = {k: path(k).replace("/*.", "/{measure}.") if k in {"csv", "txt"} else path(k)
               for k in rank}
     widths = {
-        k: round(max(78, len(label) * 9.1, max(map(len, examples[k]), default=0) * 7.4) + 62)
+        k: round(max(78, len(label) * 9.1 + len(Path(label).name) * 2.6, max(map(len, examples[k]), default=0) * 7.4) + 62)
         for k, label in labels.items()
     }
     # Reserve less vertical space for routing channels than for file labels.
@@ -348,8 +340,8 @@ def layout(edges, examples):
 GRAPH_HEADER = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 __SIZE__" role="group" aria-label="Atlas file dependencies">
 <defs><marker id="arrow" orient="auto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4"><path d="M0 0L8 4 0 8 2 4Z" fill="#abc2d7"/></marker></defs>
 <style>
-text{font:600 15px system-ui,sans-serif;fill:var(--ink);text-anchor:middle}
-.directory{font-weight:400;opacity:.82}
+text{font:600 19px system-ui,sans-serif;fill:var(--ink);text-anchor:middle}
+.directory{font-size:15px;font-weight:400;opacity:.82}
 .example{font:12px ui-monospace,Menlo,Consolas,monospace;fill:#b5c7d7}
 .node{cursor:pointer;outline:none}
 .node:focus-visible > rect,.node.active > rect{stroke:white;stroke-width:2}
@@ -477,7 +469,7 @@ aside{padding:10px 3%;background:#f0f7fa;color:#34546a}article{overflow:auto}svg
 @media print{body{background:white}nav,aside{display:none}svg{min-width:0}article{overflow:visible}}
 </style></head>
 <body><main><nav aria-label="Diagram filters"><a href="../" style="color:#176550;font-weight:600">← Atlas</a><a href="data-flow.html">File diagram</a><label for="q">Find a dependency</label>
-<input id="q" type="search" placeholder="Try nuts2regions.csv, MDS or build_atlas_data.py" autocomplete="off">
+<input id="q" type="search" placeholder="Try colors.csv, MDS or calculate_SPES_indices.py" autocomplete="off">
 <select aria-label="Diagram section" id="section"><option value="">All sections</option></select>
 <button id="clear">Show all</button><output id="count" aria-live="polite"></output></nav>
 <aside>Click a filename, script or page to trace its direct connections across sections. Press Esc to reset.</aside>
@@ -593,8 +585,8 @@ def render_workflow():
         parts.append(f'<path d="M{x} {y}h37m-8 -7 8 7-8 7" fill="none" stroke="#698394" '
                      'stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>')
 
-    catalog = json.loads((ROOT / path("catalog")).read_text(encoding="utf-8"))
-    layout_data = json.loads((ROOT / path("all")).read_text(encoding="utf-8"))
+    with (ROOT / path("catalog")).open(encoding="utf-8") as source:
+        catalog = list(csv.DictReader(source))
     rect(0, 0, 1540, 157, "#102d40")
     text(42, 36, "EU DATA ATLAS     /     REPOSITORY GUIDE", 15, "#7cdeca", 700)
     text(40, 91, "How data reaches the atlas", 44, "white", 700)
@@ -624,15 +616,7 @@ def render_workflow():
             box(576, 426, height, script.split(), fill, color, "Direct HTML links")
             arrow(1012, height/2)
             box(1058, 440, height, dst, "#e3f5ef" if browser else "#eaf0f4", "#165b49" if browser else "#183f55")
-            if script == "mds.js":
-                regions = len(layout_data["regions"]["points"])
-                countries = len(layout_data["countries"]["points"])
-                note += f" The layouts contain {regions} regions and {countries} countries."
-            warning = (script == "unpack_dta2csv.py" and
-                       'parents[1] / "data"' in (ROOT / path(script)).read_text(encoding="utf-8"))
-            if warning:
-                note += " The current default paths point to aux/data/."
-            text(45, height + 25, note, 15, "#a54423" if warning else "#425d6e")
+            text(45, height + 25, note, 15, "#425d6e")
             parts.append("</g>")
             y += height + 52
         parts.append("</g>")
