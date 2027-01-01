@@ -12,10 +12,17 @@ place, the arrow points to the updated file. The workflow explorer lists both
 its read and write operations. The [standalone SVG](docs/data-flow.svg) shows the same graph.
 Use the [workflow explorer](docs/data-workflow.html) to search and filter the detailed steps.
 
+Hover over a node or focus it for a summary. Select the node or **Read details**
+to expand its entry in the workflow sidebar. Search by stage, filename, path
+or description and select any listed file to expand or collapse its details.
+Selecting an HTML page also filters the diagram to its upstream dependencies.
+Edit [workflow descriptions](docs/workflow-descriptions.json) by repository path
+or file pattern. Regenerate the pages to embed the updated text for offline use.
+
 Regenerate both pages and their SVG previews with
-`python3 aux/create_workflow_docs.py`. The script uses the Python standard
+`python3 aux/utils/create_workflow_docs.py`. The script uses the Python standard
 library. Edit `STEPS` to change the documented dependencies. The graph
-layout updates automatically. Run `python3 aux/create_workflow_docs.py --check` to
+layout updates automatically. Run `python3 aux/utils/create_workflow_docs.py --check` to
 verify that the four outputs match the generator without writing files.
 
 ## Preview locally
@@ -38,7 +45,7 @@ python3 -m aux.spes.calculate_SPES_indices
 python3 -m aux.analysis.analyze_data_coverage
 python3 -m aux.analysis.analyze_distance_mds
 python3 -m aux.codex.validate_atlas
-python3 aux/create_workflow_docs.py
+python3 aux/utils/create_workflow_docs.py
 ```
 
 See [migration notes](docs/migration.md) for calculation choices, outputs and the

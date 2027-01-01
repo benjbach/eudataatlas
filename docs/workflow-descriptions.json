@@ -1,0 +1,170 @@
+{
+  "data/manual/measure_classification.csv": {
+    "summary": "Defines how measures are grouped and ranked.",
+    "description": "This manually maintained table assigns measures to classifications, including SPES domains and dimensions. Direction and column exceptions tell the export script whether a higher or lower observation ranks first."
+  },
+  "data/geo/geo-temporal/ref-*/NUTS_AT_*.csv": {
+    "summary": "Provides region and country names for each NUTS edition.",
+    "description": "The geography helper reads editions in chronological order and keeps the latest name for each ID. It prefers NAME_LATN and falls back to NUTS_NAME. These names label SDHD and similarity results without affecting scores."
+  },
+  "data/manual/classification-description.csv": {
+    "summary": "Supplies the explanations and references shown for SPES indices.",
+    "description": "Each row identifies an index and gives its display name, explanatory text and optional paper reference. The measure explorer uses the index ID to find the appropriate description."
+  },
+  "data/geo/geo-temporal/**/*.svg.zip": {
+    "summary": "Contains archived European boundary maps.",
+    "description": "Each archive contains an SVG for a particular year, geographic level and resolution. Map preparation extracts display layers, while boundary analysis compares polygon areas across editions."
+  },
+  "aux/data_preparation/downloadNUTS3.py": {
+    "summary": "Downloads optional NUTS 3 datasets from Eurostat.",
+    "description": "This standalone utility writes one CSV per successful dataset and records its inventory and failures in the output directory. The atlas build does not depend on these downloads."
+  },
+  "data/manual/leader_questions.json": {
+    "summary": "Holds the questions animated on the homepage.",
+    "description": "The homepage script cycles through this collection, typing and erasing one question at a time. Editing this file changes the prompts without changing the animation."
+  },
+  "data/raw/measures/*.dta": {
+    "summary": "Contains the original Stata datasets for individual measures.",
+    "description": "The exporter reads observations, geographic identifiers, years and variable labels from each dataset. A single dataset may contain several numeric series, such as a total and separate demographic groups."
+  },
+  "EUROSTAT_NUTS3/{inventory,failed}.csv": {
+    "summary": "Records the inventory and failures of the optional Eurostat download.",
+    "description": "The inventory lists datasets encountered by the downloader. The failure log identifies requests that did not produce a usable dataset, so missing downloads can be investigated separately."
+  },
+  "EUROSTAT_NUTS3/{dataset}.csv": {
+    "summary": "Stores one CSV per downloaded Eurostat dataset.",
+    "description": "The dataset code determines the filename. These optional NUTS 3 tables remain separate from the ranked country and NUTS 2 measure files used by the atlas."
+  },
+  "aux/data_preparation/calculate_colors.py": {
+    "summary": "Assigns display colors and icon references to the classification.",
+    "description": "The script follows the hierarchy in the manual classification and writes a shared palette. Related domains, dimensions and indicators can then use consistent hues across the atlas."
+  },
+  "aux/data_preparation/prepare_measure_maps.py": {
+    "summary": "Prepares map layers and a geographic lookup for each edition.",
+    "description": "The script extracts regional polygons and country layers, adjusts the SVG view and records the available files in editions.json. It also collects region IDs for filtering observations in the analytical scripts."
+  },
+  "aux/data_preparation/unpack_dta2csv.py": {
+    "summary": "Converts Stata datasets into ranked CSVs, descriptions and a catalog.",
+    "description": "Each numeric series is ranked separately by year and geographic level using the classification’s direction rules. Ties share a rank and missing observations stay unranked. Variable labels supply the text descriptions and catalog entries."
+  },
+  "data/aux/colors.csv": {
+    "summary": "Defines the shared palette and icons used in the atlas.",
+    "description": "Rows associate an ID with its name, type, color, icon and parent where available. The homepage, measure explorer and coverage pipeline use these identifiers to match visual styles."
+  },
+  "data/geo/region_codes.json": {
+    "summary": "Lists the region IDs recognized across map editions.",
+    "description": "Map preparation collects the regional path IDs from historical editions and adds the Svalbard inset code. Analysis uses this list to distinguish mapped regions from other geographic levels."
+  },
+  "data/meta/measure_catalog.csv": {
+    "summary": "Lists the available base measures and their source files.",
+    "description": "Each row contains a measure ID, display name, description and relative paths to the CSV and text files. Classification and derived SPES indices are maintained separately."
+  },
+  "data/measures/measure_*.csv": {
+    "summary": "Contains annual observations and ranks for each base measure.",
+    "description": "Rows identify the year and geographic unit. Each numeric observation column has a corresponding rank column. The files retain missing values, so a national substitute used in an analysis does not become an observed regional value."
+  },
+  "data/measures/measure_*.txt": {
+    "summary": "Describes the columns of an individual measure.",
+    "description": "The exporter copies the source dataset label and variable descriptions from Stata. The measure explorer uses the selected column name to show its corresponding explanation."
+  },
+  "aux/spes/calculate_SPES_indices.py": {
+    "summary": "Combines 27 indicators into nine dimensions, four domains and SDHD.",
+    "description": "The script uses common normalization bounds across years and places. If a regional observation is missing, it can use a same-year national value and flag the substitution. It averages available indicators within dimensions, then combines dimensions and domains using the MSI formula."
+  },
+  "data/spes/spes_*.csv": {
+    "summary": "Stores annual SPES scores, ranks and information about their inputs.",
+    "description": "Each file covers a dimension, domain or the overall SDHD index. Contributor and substitution counts show how much data supports a score. Dimension files also include component observations, scores, ranks and source flags."
+  },
+  "aux/analysis/compare_nuts2_changes.py": {
+    "summary": "Compares regional boundaries between consecutive NUTS editions.",
+    "description": "For levels 0 through 3, the script reconstructs polygons from SVG paths and compares areas for matching IDs. It records new IDs separately. An area comparison can miss shape changes that preserve total area."
+  },
+  "data/analysis/region_changes.json": {
+    "summary": "Records newly introduced IDs and area changes by edition.",
+    "description": "The file groups results by NUTS level and year. The first edition is the baseline. Later entries list new IDs and absolute percentage changes in area for continuing IDs, leaving the display threshold to the viewer."
+  },
+  "aux/analysis/analyze_distance_mds.py": {
+    "summary": "Calculates annual distances and two-dimensional similarity layouts.",
+    "description": "From 1999 onward, the script compares regions, countries and measures using both the full and SPES subsets. It calculates root-mean-square differences over shared values, then aligns successive multidimensional scaling layouts to reduce arbitrary rotation and reflection."
+  },
+  "data/analysis/distances_and_mds.json": {
+    "summary": "Stores annual distances, shared observation counts and MDS coordinates.",
+    "description": "Each comparison uses the same ID order for the layout and the two triangular matrices. A missing distance indicates no common observations. The file also provides country values, geographic names and regional substitution flags."
+  },
+  "aux/analysis/analyze_data_coverage.py": {
+    "summary": "Measures the availability of observations across years and places.",
+    "description": "The script scans cataloged measures and generated SPES files. It calculates coverage separately for countries and regions, then adds names, colors and EU coverage information for the website."
+  },
+  "data/analysis/data_coverage.json": {
+    "summary": "Summarizes coverage for each measure and derived index.",
+    "description": "Annual counts show how many countries and regions have data. Missing fractions by geographic ID show where gaps persist across years. The file also includes value ranges and display metadata."
+  },
+  "data/aux/flags/*.svg": {
+    "summary": "Supplies country flags for comparisons.",
+    "description": "Each SVG represents a country. The country bar chart and similarity views use these flags to identify countries alongside names or in compact labels."
+  },
+  "data/geo/NUTS_*_2024_*_{code}.svg": {
+    "summary": "Contains the separate 2024 inset maps for outlying territories.",
+    "description": "These SVGs provide local outlines for territories displayed separately from the main European map. The measure explorer matches their path IDs to the selected observations."
+  },
+  "static/js/spes-indicators.js": {
+    "summary": "Maps SPES indicators to readable labels and source columns.",
+    "description": "The shared lookup pairs a measure ID with its display label and the data column used for that indicator. Both classification trees can link to the same series."
+  },
+  "static/js/leader.js": {
+    "summary": "Animates the rotating questions on the atlas homepage.",
+    "description": "The script reads the question list and controls the typing, pause and deletion sequence. The text changes while the rest of the homepage remains available."
+  },
+  "data/geo/geo-temporal/editions.json": {
+    "summary": "Indexes map files and geographic codes by NUTS edition.",
+    "description": "Each entry points to the region, country, outline and name files for an edition. The map uses this index to select the applicable geographic boundaries for a year."
+  },
+  "data/geo/geo-temporal/NUTS_*.svg": {
+    "summary": "Provides prepared country and regional layers for the main map.",
+    "description": "The SVG paths identify geographic units by code. The measure explorer matches these codes to observations and combines the regional layer with country outlines where needed."
+  },
+  "static/js/classification_treevis.js": {
+    "summary": "Draws the interactive measure classification tree.",
+    "description": "The script groups measures using the selected classification, applies shared colors and symbols, and highlights search matches. Selecting a term opens the corresponding measure or index."
+  },
+  "static/js/nuts-changes.js": {
+    "summary": "Draws the sequence of maps showing boundary changes.",
+    "description": "The viewer combines the archived maps with the calculated changes for the selected NUTS level. It distinguishes new IDs from area changes and highlights matching regions across editions."
+  },
+  "index.html": {
+    "summary": "Introduces the atlas and links to its visualizations.",
+    "description": "The homepage combines rotating questions, the classification tree and preview cards. The tree links directly to individual measures and composite indices."
+  },
+  "static/pages/nuts-changes.html": {
+    "summary": "Shows how European geographic boundaries evolve over time.",
+    "description": "Choose a NUTS level to compare successive editions side by side. Hover over a geographic unit to follow the same ID across maps and distinguish new units from area changes."
+  },
+  "static/js/similarity.js": {
+    "summary": "Coordinates the heatmaps, similarity matrices and MDS views.",
+    "description": "The script reads annual comparison data and manages ordering, color scales and linked highlights. It lets users compare countries, measures and regions while changing the selected year."
+  },
+  "static/js/measures.js": {
+    "summary": "Drives the map, charts and controls in the measure explorer.",
+    "description": "The script loads the chosen series or index and synchronizes the map with the timeline, country bars and distribution charts. It also manages geographic level, map mode and selections in the URL."
+  },
+  "static/js/region-profile.js": {
+    "summary": "Builds the SPES profiles and regional comparisons.",
+    "description": "The script joins scores, ranks and indicator values with classification labels, icons and colors. It draws the profile glyph, distribution and parallel coordinates, and links highlighted regions to the map."
+  },
+  "static/pages/similarity.html": {
+    "summary": "Compares countries, measures and regions through their data.",
+    "description": "The page brings together heatmaps, pairwise similarity matrices and multidimensional scaling plots. Nearby points in a layout represent similar profiles, subject to the limits of a two-dimensional projection."
+  },
+  "static/pages/measures.html": {
+    "summary": "Explores an individual measure or SPES index across places and years.",
+    "description": "The page pairs a map with linked charts and coverage information. Selecting a region opens its profile, where another region can be highlighted for comparison."
+  },
+  "static/js/data-coverage.js": {
+    "summary": "Renders the data availability table.",
+    "description": "The script reads the coverage summaries and translates observed and missing fractions into colored cells. It uses precomputed results so the page can display coverage without loading every underlying measure."
+  },
+  "static/pages/data-coverage.html": {
+    "summary": "Shows where the atlas has data and where observations are missing.",
+    "description": "Use the table to compare availability across measures, years and geographic units. The colors describe completeness, independently of whether a measured value is high or low."
+  }
+}

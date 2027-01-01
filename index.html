@@ -7,7 +7,7 @@
     <script src="static/js/theme.js"></script>
     <title>EU Data Atlas</title>
     <link rel="stylesheet" href="static/css/styles.css">
-    <link rel="stylesheet" href="static/css/home.css">
+    <link rel="stylesheet" href="static/css/index.css">
   </head>
   <body>
     <main class="atlas-home">
@@ -19,10 +19,19 @@
       </header>
       <div class="atlas-layout">
         <section class="spes" aria-label="Measure classifications">
-          <div class="tree-search">
-            <input id="measure-search" type="search" placeholder="Search measures" aria-label="Search measure names">
-            <output for="measure-search"></output>
+          <div class="tree-heading">
+            <h2>Wellbeing and Sustainability Index (SDHD)</h2>
+            <div class="tree-search">
+              <input id="measure-search" type="search" placeholder="Search measures" aria-label="Search measure names">
+              <output for="measure-search"></output>
+            </div>
           </div>
+          <p class="index-intro">
+            <!-- The <a href="https://www.sustainabilityperformances.eu/">SPES project</a> explores how Europe can improve people’s wellbeing while reducing pressure on the environment. -->
+            The atlas’s features the <a href="static/pages/measures.html?measure=spes_total_sdhd">SDHD index</a> which combines 27 measures into nine dimensions and four domains of human development.
+            Each ∑ in the tree shows where the measures or scores to its right combine into a single score on the left.
+            A weak result in one domain can lower the overall score even when the other three are strong.
+          </p>
           <div class="spes-scroll">
             <div data-tree="SPES2">Loading classifications…</div>
           </div>
@@ -31,7 +40,7 @@
         </section>
         <nav class="atlas-cards" aria-label="Atlas visualizations">
           <a class="atlas-card" href="static/pages/measures.html">
-            <h2>Explore measures</h2>
+            <h2>Explore All EU Data</h2>
             <img class="preview-measures" src="static/graphics/page-measures.png" alt="">
             <p>Follow a measure over time with maps, country rankings and regional trends.</p>
           </a>
@@ -55,18 +64,20 @@
             <img class="preview-data-coverage" src="static/graphics/page-data-coverage.png" alt="">
             <p>Check which years, countries and regions have missing data for each measure.</p>
           </a>
-          <a class="atlas-card" href="docs/data-flow.html">
-            <h2>Data flow</h2>
-            <img class="preview-data-flow" src="docs/data-flow.svg" alt="">
-            <p>See how files, scripts and visualizations connect in a single diagram.</p>
-          </a>
-          <a class="atlas-card" href="docs/data-workflow.html">
-            <h2>Workflow explorer</h2>
-            <img class="preview-data-flow" src="docs/data-workflow.svg" alt="">
-            <p>Search for a file or script and trace its inputs and outputs through the atlas.</p>
-          </a>
         </nav>
       </div>
+      <nav class="atlas-cards workflow-cards" aria-label="Atlas workflows">
+        <a class="atlas-card" href="docs/data-flow.html">
+          <h2>Workflow diagram</h2>
+          <img class="preview-data-flow" src="static/graphics/page-data-flow.png" alt="">
+          <p>See how files, scripts and visualizations connect in a single diagram.</p>
+        </a>
+        <a class="atlas-card" href="docs/data-workflow.html">
+          <h2>Workflow explorer</h2>
+          <img class="preview-data-flow" src="docs/data-workflow.svg" alt="">
+          <p>Search for a file or script and trace its inputs and outputs through the atlas.</p>
+        </a>
+      </nav>
     </main>
   </body>
 </html>

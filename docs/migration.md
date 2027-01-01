@@ -4,7 +4,7 @@ The static site now reads the annual workflow outputs. The legacy files have bee
 
 ## Build and verification
 
-Run the five modules in the README in order, then run `python3 -m aux.codex.validate_atlas` and `python3 aux/create_workflow_docs.py --check`. The inputs are local Stata files, geographic reference tables and the manual classification. Run from the repository root. No download is part of the build.
+Run the five modules in the README in order, then run `python3 -m aux.codex.validate_atlas` and `python3 aux/utils/create_workflow_docs.py --check`. The inputs are local Stata files, geographic reference tables and the manual classification. Run from the repository root. No download is part of the build.
 
 - 173 source measures and description files. All 633,462 original rows match the previous exports field by field, and all 173 descriptions match byte for byte. The generated catalogue excludes SPES indices and classifications. Eight sources lack a usable description for the first numeric variable. The catalogue leaves those descriptions empty.
 - 9 dimensions, 4 domains and SDHD for 425 historical NUTS 2 IDs and 49 country codes over 50 years. Rows without usable components have empty values and ranks. The source and SPES series retain their full histories.
@@ -30,7 +30,7 @@ The analytical population includes retired regions. A region can receive a score
 | `static/pages/similarity.html` | `data/analysis/distances_and_mds.json` and flags |
 | `static/pages/data-coverage.html` | `data/analysis/data_coverage.json` |
 | `static/pages/nuts-changes.html` | `data/analysis/region_changes.json` and zipped regional SVGs from `data/geo/geo-temporal/` |
-| `docs/data-flow.html`, `docs/data-workflow.html` | Embedded graphs from `aux/create_workflow_docs.py` |
+| `docs/data-flow.html`, `docs/data-workflow.html` | Embedded graphs from `aux/utils/create_workflow_docs.py` |
 
 The audit ran all seven pages in Chrome under a project subpath with the legacy files omitted. A separate clean build using only raw measures, manual inputs, geographic reference tables and region codes reproduced all 364 annual output files byte for byte. The map preparation workflow stays separate. The validator follows local script references and imports, rejects known legacy paths and checks both links in every catalogue row.
 

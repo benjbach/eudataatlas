@@ -29,17 +29,20 @@
         }),
       })),
     })) });
-    d3.tree().size([456, 1]).separation((a, b) => a.parent === b.parent ? 1 : 1.15)(root);
-    const columns = [57, 210, 448, 625];
+    // Keep measure rows 16 units apart and add 12 between dimensions.
+    d3.tree().nodeSize([16, 1]).separation((a, b) =>
+      a.parent === b.parent ? 1 : a.depth === 3 ? 1.75 : 1.15)(root);
+    const [first, last] = d3.extent(root.leaves(), d => d.x);
+    const columns = [38, 178, 386, 640];
     root.each(node => {
       node.y = columns[node.depth];
-      node.x += 12;
+      node.x += 57 - first;
     });
     const svg = d3.create('svg').attr('class', 'level-tree')
-      .attr('viewBox', '0 0 940 480').attr('aria-label', 'SPES domains, dimensions and measures');
-    svg.selectAll('path').data(root.links()).join('path')
-      .attr('class', edge => edge.target.depth === 3 ? 'spes-link' : 'spes-stem')
-      .attr('d', d3.linkHorizontal().x(d => d.y).y(d => d.x));
+      .attr('viewBox', `0 0 940 ${last - first + 78}`).attr('aria-label', 'SPES domains, dimensions and measures');
+    svg.selectAll('.level-heading').data(['4x Domains', '9x Dimensions', '27x Measures'])
+      .join('text').attr('class', 'level-heading').attr('y', 28)
+      .attr('x', (_, i) => columns[i + 1] + (i === 2 ? 11 : 0)).text(label => label);
     const translate = d => `translate(${d.y},${d.x})`;
     container.replaceChildren(svg.node());
     const categories = svg.selectAll('.category').data(root.descendants().filter(d => d.children))
@@ -47,11 +50,12 @@
       .attr('href', d => measureUrl(indices.get(d.data.label).id))
       .style('color', d => indices.get(d.data.label).color);
     categories.append('text').attr('class','level-category')
-      .attr('dy','.35em').attr('text-anchor','middle').text(d => d.data.label);
+      .attr('dy','.35em').attr('text-anchor','start').text(d => d.data.label);
     categories.each(function(d) {
       const row = indices.get(d.data.label);
       const link = d3.select(this);
-      const x = -link.select('text').node().getComputedTextLength()/2 - (row.type === 'total' ? 19 : 15);
+      d.labelWidth = link.select('text').node().getComputedTextLength();
+      const x = row.type === 'total' ? -19 : -16;
       const domain = row.type === 'domain';
       const size = row.type === 'total' ? 28 : domain ? 16 : 20;
       link.append('circle').attr('cx', x).attr('r', 11)
@@ -60,6 +64,21 @@
         .attr('x', x - size/2).attr('y', -size/2).attr('width', size).attr('height', size)
         .attr('stroke', domain ? '#10171d' : 'currentColor').attr('stroke-width', 2);
     });
+    // Place each level's shared spine between its widest label and the next column.
+    const startX = d => d.y + d.labelWidth + 6;
+    const endX = d => d.y - (d.children ? 30 : 5);
+    const spine = d3.rollup(categories.data(), nodes =>
+      (d3.max(nodes, startX) + endX(nodes[0].children[0])) / 2, d => d.depth);
+    const connector = ({source, target}) =>
+      `M${startX(source)},${source.x}H${spine.get(source.depth)}V${target.x}H${endX(target)}`;
+    svg.insert('g', ':first-child').selectAll('path').data(root.links()).join('path')
+      .attr('class', 'tree-connector')
+      .attr('d', connector);
+    const sums = categories.append('g').attr('class', 'level-sum')
+      .attr('transform', d => `translate(${spine.get(d.depth) - d.y},0)`);
+    sums.append('title').text(d => `Combines ${d.children.length} ${['domains', 'dimensions', 'measures'][d.depth]} into ${d.data.label}`);
+    sums.append('circle').attr('r', 9);
+    sums.append('text').attr('text-anchor', 'middle').attr('dy', '.34em').text('∑');
     const links = svg.selectAll('a.leaf').data(root.leaves()).join('a').attr('class','leaf')
       .attr('transform', translate).attr('href', d => d.data.href)
       .attr('data-name', d => d.data.name).style('color', d => d.data.color);
